@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T00:00:06Z",
+ "actualizado": "2026-11-29T07:57:13Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -39,12 +39,6 @@
      "titulo": "De donantes vivos: Cuatro hospitales públicos realizan inédito trasplante quíntuple cruzado de riñón en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOemhhNEFDQU9WekY5OThoYW9iUWdSSGRGMHBDYUJsQUNRWnlrdU5ER2VYWHhfenIxUjhGakdZYkFDTHd6WHYyWThuaUJWU0R4T1gwamdFSVJXWTNEeXUyaUI2Y3dhMVMyYnhHRE1rZjUtSU1LQWs3NXFIVUVlRGY0MjN1eWRPUTZLSkxEWUlWM1VMQ3ZLOXVpVFlpd2hYeUEtaFNFU2lydFFkM1FkUlBsdWs5dHo2UmpGWHpjNVJtcndBMTd2UkNpS3Vhaw?oc=5",
      "fecha": "2026-06-04T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Ministerios de Salud y Seguridad Pública firman convenio que agiliza procedimientos policiales en servicios de urgencia de la red pública",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYk9FWDVXWjYxWnEtOEJGMUlzZkl0eWJNUVZoUUlybXNtRUVZMmZ6aEM2ck9Cb04tUnBjMDNQcUhsaGN2cUdOZWhvek1zMU5jNmNHUUR6NHdXeTF6Z3ZDWF9TQ0l1akIyZUFzdjZ5ODZnYXRCRlN4NWVRZ0xlbVp6ZkxNTHhWOF84Q1VuQUhqQlFsQmpmWmNVNzFUbW82SUVYcm15eTZXX0RzWUlrbXljZnIxaTdKeG1CTVZ6VG5UcWkxcDlXdnlSYzVtRFNBUUNrQ1dhV1RQR0ctU3EzbFowZGNWREY2RWFlMjBOVmJtWW1RUQ?oc=5",
-     "fecha": "2026-05-11T07:00:00Z",
      "medio": "Ministerio de Salud de Chile"
     },
     {
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0NsYmt1ZmM0YWlCeGJKMW96VzA3RTdRSHhGc1RsZDZlZmJzTkJyOXVESW1aTEtnazU0QlJ0Wm9DRkxTNVZleWRTMDhmdmlXVVh2NDltNDV0QTJ1bGtYbzNMYzlnY1BQUUdva0VMV0tCSVpNTS0tRGhKY19KMUhWcVNYNEhTZDZDMS03UDQtQmk4MjRCWWVFOFVVUTB3aVFPRjhIYVJaYU9ZQWxoQmtlNm9tYWdrSWR5bE1ELUNlV3lFYkhVaGZhN2Jn?oc=5",
      "fecha": "2025-10-09T07:00:00Z",
      "medio": "Ministerio de Salud de Chile"
+    },
+    {
+     "titulo": "Artículo: Salud A La Vanguardia: Inteligencia Artificial Para Mejorar La Gestión En La Salud Pública",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT21DcU52Mll1UXB5Vk1uZWliSVhPRW94Z0g2aTJnbGRPeU9SLWNkNXdYVzVFMGlQcUx4ekNDWjlFR1Roc1RUMHpac0kxZDJ6a3NLRjVzWkZzRzlRWXBPR2g2X2kxbVAwR0k5WlFSTE1yRUJQdTEtZ2UtRzFITHNHeG0zYXFhZU5qcU9QUm9hc0RSWWJkcXNQZXdJbUh6bFJXY3VxZlpMWDM2TnQtakhaaGdidFpNTzBQZEU1dUN2WGVvdmhnaU5EQQ?oc=5",
+     "fecha": "2025-10-01T07:00:00Z",
+     "medio": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "gremios",
    "nombre": "Gremios de salud y públicos",
    "items": [
+    {
+     "titulo": "ANEF denuncia que despidos de funcionarios públicos son injustificados",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUXdUMER4aGtxbXFadjdmaGtGMlJLUC15bHBlMnJPS3BnZ0xPYjZPSlRQT2luX1JBYV9heTBlMXZKUlRxR2xFWnVCMk4xZnpHQmVSWElsRzk1LVVDMG5kWUdnQi1tYUJJeEpabk5VLXFuVWpFd2ZDRUJMVUZybEZ4WmlvaW5rOEkyejR1cEp5RV9QVnE1X29FZHd5Q2lqekMyeUFV?oc=5",
+     "fecha": "2026-11-28T21:32:31Z",
+     "medio": "http://www.diariolaregion.cl"
+    },
     {
      "titulo": "Presidente nacional de la ANEF valora acuerdo por reajuste del 4,6% y destaca medidas para evitar desvinculaciones arbitrarias",
      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLTBLQjd2WDFPemRBSE5lWHNfWW84NFU2dGVmZVp4VWk2MG1RYk9jMHhsVG1oSXdHOG42RWdQR3dfc3hqZXdnNmliMG5fb1ZhdUdkZDhJYnRaekN0R0ZqWGt2TGc2SlRESFJNVlBteGh5cWcyX205S0NIa25VUkU2VlRJd0E1MGJoMVJaRUdtZlBxbGlTemlPMTROd1ViQWtqQ1BBTDhJb2pUTVN2ME5zc1k0cldUVGhMZVZ5dGRXc1R1QllPdXBDYnUxV2FoNkN1V0Q2OEc5RGt5d1Y2QjNnakdSc3poSUJpZDdKbm9YRkJhSDJ1ajFOOGFKOA?oc=5",
@@ -126,6 +132,12 @@
      "medio": "https://estapasando.cl/"
     },
     {
+     "titulo": "Gobierno y gremios del sector público acuerdan reajuste de 4,6 %: tres organizaciones no firman",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZzB3ak1QTGd2M3VBUmlJNHVCT1BxTk1VNF9fTnBMZ1BMYWs0VDFUV2czbjZoS2dobGdrRnVFYlRxeXlPZXBHSUoxUldJRVlCUWxsRFJScEZQZXM1c1N3b3ZocW9kdDdlWWNRTzFtT1R5eWF3OURfWTVudnJXcWlxVXNDZldxZWRNR2xZWE5wT3ZBWWxxTWdramFBX0NDVEFpLXBPaU5VbFFrNW1OYVpXRkRrUE0zYzBTS0ZFMU5KQVVsWE5wNDBGdmVsRDlXbWNhY3RQODFIZnFMMkJv?oc=5",
+     "fecha": "2026-11-27T20:57:21Z",
+     "medio": "El Mostrador"
+    },
+    {
      "titulo": "No renovación de contratas 2026: el conflicto que tensiona la negociación del reajuste del sector público",
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWkFsZ29zdGYxREtqU0hUbVg4TE03M0I5WmI0RzFmTkZ3MW1hM3VyWS1qYTVENF9wN3h5RFY5WXRJRjlMVjVNMGlPZHlKc2tLbkxkR01FWk9XcHNablFGYWhKNG1ycDVKYzNPWlhZYjU0cmNKdFcxSThIamM3T2xLMnd6Z2hscFBxVER0WUx6ZlU2bVpTNFBBX2hDWXg0dk5OM3d4aDhWdUhTRWxqY3FsZVJjWlktSEhyNmR2a1dVTlVaVFE?oc=5",
      "fecha": "2026-11-27T20:46:50Z",
@@ -134,12 +146,6 @@
     {
      "titulo": "ANEF Atacama advierte que los recortes y despidos afectarán el acceso a la justicia y a los derechos humanos",
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVBtSlJyamp1ZXBNMWVrYjBtc0dNNEJtRkNKMVJKbC1YUlFBdGlydGUtSkd4dUZiUDJhRXZfVkozMnQ3VndyLUphUUJKTzI3REpzSXBOQ2hwR2xJSmdMamtuSmNtZ2g3Nnh5U0gtbDRWU2ZyM0NNR2VsM0dLRmgxd2prYVJKRmZ6bDNYSk9nbV9ubzVHMUNVMkJNNy02MkZxUjJwQmdBRWJFREF1cFZ0Nk93REU5NDM4SklPZkNfWFBCQWs?oc=5",
-     "fecha": "2026-11-27T14:20:39Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "ANEF Arica participa en acción en el Día Internacional de la Eliminación de la Violencia contra las Mujeres",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbnhvOU5yU21maldaQlY1RTkyMnJQbEs1QldTdkxQZUpVNWFvM1JybWNvWVIta3dRcDgxakpqSE04bkN5SVE1cjJQVVhoMWE4dEYzVzJLVXktaDlQN0pGR0dTUUdqZDAzV2NhY1FDNWx3NEtUb01FWklEdVNOcTA2b3ZwSHlnbGh4dGZjS0ZqcnNPTTB2ZHNsckdpTEgwa2gzc19lUWFNem5fM3ZfeEtsUTdVZ256VFJGaEJuNWdIcnNPZw?oc=5",
      "fecha": "2026-11-27T14:20:39Z",
      "medio": "anef chile"
     },
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmVpblE5SUwzUnVPdG5ibVdsVlE4LVZEb29tNTRHb24zMzdSSlY0U3V1eXRCUWRRMjR0N3NkZmRTREsyQU1iWDR6T0lPMlVwaFgyM2x4VkZEQnBkQUJlX1hNX0hFZ294MkpuRHFiOE15ZGZSOFAzQ2Y3MG1OaGhnQzU1cGpnNzR4TUNYNWQ4ZlNuLWpVS1NQVWM3RWR0YXZ0TmxENzJR?oc=5",
      "fecha": "2026-11-26T14:58:55Z",
      "medio": "Fenpruss"
-    },
-    {
-     "titulo": "ANEF Magallanes anuncia banderazo en defensa del empleo público y la estabilidad laboral",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdVh4Rk1TNS1rOFM0ZzBIcG9PUFkzQkRrUXFFMEtnU0RneXp5NTFfek0wOXN1RngyamhTNFJiWkhZcnlISkRvZG93OWFpdC0yellOT1AwOUN4S0E0akNTVDhsY0ZQcWdPOTRoOWR0bE1WWVBIX3FwNXJkNUxLWVJrUjZ0WWwwNXhkcUlJT2tlZmNoSzZHbjFWQjdrdzZqdE9CazR1WHBqMWo?oc=5",
-     "fecha": "2026-11-26T13:12:48Z",
-     "medio": "anef chile"
     }
    ]
   },
@@ -198,22 +198,28 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Directrices para la clasificación salarial de los funcionarios públicos a partir del 1 de diciembre de 2026.",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kcE0wTW9Vc2JGOW5WajV5TzI1V2JmcXdNT2ZaRGFCaElyX084VnA1ekxjbTNZZnphWHZzdTlMMU9UNWZ6eUVlNlBFOEExM2dfaEtlS09LYzYwa2dyWWdfa0liUjc1c1RfcG9KcG1UMXEwdXJnTHFUM05wY0Fvdw?oc=5",
+     "fecha": "2026-11-29T07:41:10Z",
+     "medio": "Vietnam.vn"
+    },
+    {
      "titulo": "En alerta hasta el lunes: funcionarios públicos temen nuevas desvinculaciones en la región",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQekR1X3VvNm9lXzR4SmJNd3hrQkZfZm9sLVpOeUttTzNCb2lOMGJQZnZPbng0UDQ0dTYxS3BqdjVFWW03OUtiUW5iNmdGaGFuazNDMDRRNXZnVEtKYzZCa2RRTkVMSmpuQUlycElYS0FPMzRXN2Z0ZmRXZlphR0pNVi1SN2V5Z2Vuc3l2WkZmQWF6cE5SSEtiVWlMNG1EMGE0b2RUd3ZpWG1tZ1locHZYei1tRUYzTUF1VEdVWmFxeHdVeS1PT1cybzV1NV8zZjZHOHVnNTJuenZiYUU?oc=5",
-     "fecha": "2026-11-28T18:49:04Z",
-     "medio": "www.diarioeldia.cl"
+     "fecha": "2026-11-28T23:33:13Z",
+     "medio": "El Día"
+    },
+    {
+     "titulo": "ANEF denuncia que despidos de funcionarios públicos son injustificados",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUXdUMER4aGtxbXFadjdmaGtGMlJLUC15bHBlMnJPS3BnZ0xPYjZPSlRQT2luX1JBYV9heTBlMXZKUlRxR2xFWnVCMk4xZnpHQmVSWElsRzk1LVVDMG5kWUdnQi1tYUJJeEpabk5VLXFuVWpFd2ZDRUJMVUZybEZ4WmlvaW5rOEkyejR1cEp5RV9QVnE1X29FZHd5Q2lqekMyeUFV?oc=5",
+     "fecha": "2026-11-28T21:32:31Z",
+     "medio": "http://www.diariolaregion.cl"
     },
     {
      "titulo": "Funcionarios públicos tendrán reajuste salarial de 4,6% tras acuerdo entre Hacienda y 13 organizaciones gremiales",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzE1eEcwLUZiTmRkOTBweWVhSjYzSGQtMmtnYVdEb0lMZW1DUU96SzQyRjFUSG0tMDhMc2NHTTUyQVN1cVVUelZSbzlyUC1vT3JTVm9XUjJVR19oSEFTbmotRXZUNWQ4Y09NTk5TVGNjcDUzT2tub05iTDB5N3FvN0RqMmpZc2ZQZlo1RHZrWWc5OHlPNXBzMURTRk95V2pVa3Nsa042UU04VEVheThvUTMzbGVZdXFaSERZTlBLdHU2T0ZIMnBYMnFHVzkwbE0?oc=5",
      "fecha": "2026-11-28T12:13:53Z",
      "medio": "Publimicro"
-    },
-    {
-     "titulo": "El Departamento de Asuntos Internos de Thai Nguyen evalúa a los funcionarios públicos en función de los resultados individuales de su trabajo.",
-     "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SajNmYWZtamhOY01ZelZiU2NqU19KV1d2aUp1WEtUeWtObXhJV3VBUlVKeHlmejNGWXZxZHZkUnVZNDNUSEFaYlE2ZVpBRHJJczFV?oc=5",
-     "fecha": "2026-11-28T11:34:49Z",
-     "medio": "شبكة تواصل الإخبارية"
     },
     {
      "titulo": "Funcionarios públicos a contrata: qué cambió en el oficio de Hacienda y por qué podrían ser desvinculados",
@@ -228,34 +234,10 @@
      "medio": "Radio Maray"
     },
     {
-     "titulo": "Gobierno alcanza acuerdo por reajuste del sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0ZFejVFdFB1NEF1MUstNnFDblB4ODZLaVhsS0RyX2ItNF8tTHM5Wjl6MXc3ZmtTMTZFZGZnMGN6UG8zMUVIS0dtaVJfMnVxZGVQYlhtTjAtVGZKMVlNR3QyMmZYMmZNenRMTmpZd3FxUzRpNGRYR0JDLXZ1aW9TT1RhMTVxVENQZExNYjlES2w3RE0?oc=5",
-     "fecha": "2026-11-28T00:35:00Z",
-     "medio": "pulsoangelino.cl"
-    },
-    {
-     "titulo": "Revelan que dos funcionarios públicos del Poder Judicial de Puebla están en prisión",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNXNOYUVKbkZfMmN6Z1dUR3oxMHd6OEJfQnI0c3ItM21LUjRaR3cxYU5oYUNQczczWi1udTZrZnI4eEd6MTJvV0Q0RWowQ0Zod2VBbjNPdW1kSWx2amlJQlhIanM2THhmdEhHUmpKWVFLOEFNd3hvanZOcmFIa3FSNTZYdTRUNlUyb1hkOU80N1QtNEs5VGRhaVRHZzRfR2cycmNONzhOc3ZRMVBuWWtQRkVIVEJzQjZ1ZlRsZ3h4eURvVC1FMEl3d3UxUkFCMzBXVzdhS1dpdXNsVU04THBDWmhrcENCZXp3WG5F?oc=5",
-     "fecha": "2026-11-28T00:03:33Z",
-     "medio": "Periódico Central"
-    },
-    {
      "titulo": "Funcionarios públicos protestaron en Punta Arenas por despidos y falta de acuerdo en negociación salarial",
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPb2szMGpJWWN4bXBMTWxjZlEwTm5aNm1SRE0zQW41elBkRU1DdWlXNjBVbGs3ZUZVb2JSeXVueHAtbk5TU3RkUXRldXdTUTFndy1ZX2tDeUFCU3NjMWcwUkNOWEc5cjJjTHZ2MEw1UkNOdl9uWUg1SExqZFBSYllyUWpxYzV5UlEydEY2MkZOTFg1Q0oyUjJVenl4Y3pfb29uWFBCOVV3WS1WU1VkM2ZXbC1WbTVLRGpIN3l5eVRjYjBpb1ViX1NzNkIwRUNtS0J0RkJJYjByRzhUX1BjT3lMaTYyc2hDcTFoakFQLUMzdjh5NTdiR3pV?oc=5",
      "fecha": "2026-11-27T23:42:40Z",
      "medio": "ITV Patagonia"
-    },
-    {
-     "titulo": "Funcionarios públicos se capacitan en Pago por Resultados para mejorar el gasto estatal",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUUhqNng0cmR2dDdIUVgyOVZXNnFMRXRsampEcHhUUDhhdlhGV1RqeDZ1Nk5rc2lUS3dpV05UU0ZTYjc3VFBpUUM3S1hzcVlWZHVQMC1wX1dJUHA4eXY1UzRnRktSMS1PMnpqYXdxQm9sZlZXSk1ORldpRUpzMWllVUswMV95RjBhUUktMk5CWVlCUnVUYk80eUNzSFlENUdZWEJQcWczWEpGTG5NY2RoQ3BzNUhoMjJZRG9N?oc=5",
-     "fecha": "2026-11-27T23:35:52Z",
-     "medio": "Serperuano"
-    },
-    {
-     "titulo": "¿Los funcionarios públicos que ocupan cargos en tres unidades diferentes tienen derecho a complementos salariales adicionales?",
-     "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mWXlVeTF5WkpaMVFVb3VUc0RYRk5oMTkteG9rX29UbkpmVHlLTHlYNU5rT3lTS2dvMmV2MG5KR2ZrWGdGRE5taTREYnVqblFzQmFZ?oc=5",
-     "fecha": "2026-11-27T23:22:49Z",
-     "medio": "شبكة تواصل الإخبارية"
     },
     {
      "titulo": "Hacienda establece criterios objetivos para la no renovación de funcionarios públicos a contrata",
@@ -276,16 +258,34 @@
      "medio": "Radio Paulina"
     },
     {
-     "titulo": "Gobierno alcanza acuerdo por reajuste del sector público: alza salarial será de 4,6%: Se pagará en dos etapas",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVXJ2WUpMUGNWcXE1RlZkY01sUEo1V29iOGt3R2lLVlpwWURmRTM0bnUxdWRpdXMtUm1lTFJ0bG1fRmt5N3NydW5aN0RMY2h2azR4Y3hDcmpkSjBiWHNEUUVNbUdMaExkVlFraDIxSEhaNDFqdENfWHJBdHI3WW4yREMyRzVHY1NwTmFTbkdIbWs2d1BWZFU1RlpickVVWmFVa3JlQUhHdmZBWGlfdGR5MUw5bVhWc2hhSlVoRDJnaXFZWGt3TzhzeGZOZU1vRWpwSko3bG9zcEtHVkFURDctSU93?oc=5",
-     "fecha": "2026-11-27T21:38:48Z",
-     "medio": "Epicentro Chile"
+     "titulo": "Gobierno cierra acuerdo de reajuste del sector público por un 4,6% nominal dividido en dos cuotas",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYW1yczU4cmdjQmpBeFdsS0RDZjhWeWNIQjRuUnZJTDVER1BZUjhUQmRocUh4Y0Z3RElRcmpqNmQwRG9qQlFFWm95QVM5djh1RTlEa3lkakZ2bWdQMFVwUG15MnlYTWNTWVFwaUZEaG9uTXliTVdTSGR1bW0zMVhWeHZrT1FZenBfWkltaGlLWC1menByZ2s3bjZQaDVmb2ZVUHZlemI4ajNmbUhsTk52SDlvcjF2NE51M2liOWF4bDhRR3J1aTE1d01nb9IB3wFBVV95cUxOQVJLRTQ1N0lNSTU0MmdVV2xsdnNsSXR1TmF1SjV6cXJOWlZuNy1CNW5XT2NJREFNQ0JSODJudENzekhyaGo3SXVUcEhLVDIzZV9oM210U3UxdFpGWlZ6bjdkYVZlY0R5RUd4TEFpY0hpZjB4ZXhMNDFFNDNVV3g1OHEwQ3k0YmpsZ3M5aXFCQjBCQkpBdmhOSnhVSmpRb00yVFpGZnBWV3ZyT1ZjUVZEcldERFlPd0g5RkRRX3lxeGY4ZkpiSHhmeUxIWGd2MWFyZ1FhU3NLa1dIRV84aC1n?oc=5",
+     "fecha": "2026-11-27T20:27:55Z",
+     "medio": "ADN Radio"
+    },
+    {
+     "titulo": "Habría funcionarios públicos involucrados: Interponen querella por presunta estafa a vecinos de Bajos de Mena",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdjUzbVU2TllfbzdPMnRQbnp5OTVWMk4zTm83SFJZcFZaS2Q2YlRzLTE5ZWZpanhlbElYdWxrSThjd0RVRm5IcjR6MkIxVHFIR1NmZHFtb1R1SnZOME40OUkwZklaaV9vX1ZjcnNQb1FXVVAyU3RXc1FrSjhqeXJrVGNnZ1Q5ekRiWHpfcVhsSlNWYjBrY1E3NVRjZkRPc29JWE5iNjFLeG9zTHVfWVNDaG1aNS1reENiN1NKNW01aHR4TVFQbkl0Sl9iZlBjNkRyUGlN?oc=5",
+     "fecha": "2026-11-27T20:25:39Z",
+     "medio": "ContrapoderChile.cl"
     },
     {
      "titulo": "Reajuste del sector público: gobierno logra acuerdo con 13 de los 16 gremios y pacta alza salarial de 4,6% nominal",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU0JGMnRuazBWWUxsUGJZbjg2aTlLQWhsSHJQOXRaSGUxWnJ2MzdsRXRsdXJlWGhEcnFNVVdwU3FpUUV1V0NGb1hnYTVFTWhNN05vZm5JZmFqcGtCSjE1SlgzMUpMaXBSemp4Y3VZU1JtNjJMQ1BzbjZxSkVLQWU3UlU0YVhBQ3EtZjBVckgyZlFISE1tZE40VmVNSEhiQ1EyWjloZnVXUDNHZTNtTGxpTkVPZWh0Y1R3SURHS1J5NWtYeVhGTWs5ZXR4SVFjS1ZFMHlrdA?oc=5",
-     "fecha": "2026-11-27T21:06:10Z",
-     "medio": "Teletrece"
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdE5OaW5uU0FWenZ5ZTBFY1BvVVo2NXZTOGZyYkVvSTlhWkxBUjRnQ1cxakxUWjlqNnRoY09fMDVUY1V4Z3llY2ZJcnRReHpzeGdRVU1sZ2VMaWVIN1FBWE43bGp0Ri1jbkZRMXkyRlVBS2IwMmU1bmF3U1NnV2NGRGZGckxsMl8zMHJXNWdhTVl5Z3VZR2ZvVXNIUzNCMi1jN1RXVE1MQXNxVUc5ak1rb2wxajlkc0ZyT0ZNT3NHTQ?oc=5",
+     "fecha": "2026-11-27T20:23:00Z",
+     "medio": "Diario Financiero"
+    },
+    {
+     "titulo": "Gobierno cierra acuerdo por reajuste del sector público: alza salarial cubrirá la inflación a noviembre de 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORUhSalB5VDE5YnFISFR6eDZLY2dSdVJLdFEtS1ZNbkZmdC1SU0g3WUZ3ekFBRkdfaTR5S0I5RWh3SWNsUWtJZFdld3lnY3lNeEFWQ2lNcVN0UmlWZXR6YzRyVXltZ1JLekJPMDB2Vkg0b0NkclE0dlYzNmRUZmd0MTIzQmRNZlFoWlZQdVdxVV9xaC1NbmRKaDN4VmczUTdqS1k5RUpIbFFEYVRLTlUwcl9lVjdTU1ZsSnlsMDRIbXBLT0VkSVhRMTN0OXByTDBOcnRSWVNWRldRYVNZX0ZfWnIxT0dVRmPSAYgCQVVfeXFMUHdaQVQtU0FlSXVYRGtUelFPbHN2YUEyQVVFd09HSmRnRDlNSnpwS3BNdkJmQjdRNUd5Q2RwVEtwamp5UV9OMnZ6N0JhYUV3V1B2Y1dLdVVjbldXTFFxOTdwUnY1b0RGRWNSSHBkbE5Qb3Y3OUdJOUU3TmYtdXNaT2ZCU2UzRVJQX3NSZ1R2Yk01cWxJZkFzNk1HeHFhVHRSbnc1RHpDZkU2RUlaWkYxV3d4bVAzVjZNWlVPVVdiQmw5RWZQZnpWbjYwOGNvSDlaV1ZMMExucDlLTnlSNnkwN3pKMUdlckhhX3JqUDdvQVVGQWhaQ1J3VC0yemFsYUlOSkpXdy1fZ1hZ?oc=5",
+     "fecha": "2026-11-27T20:11:00Z",
+     "medio": "La Tercera"
+    },
+    {
+     "titulo": "No renovación de contratas 2026: el conflicto que tensiona la negociación del reajuste del sector público",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMWlEMVpWc3EyYXlLZHkwcFlzcFMxWDlLX2dhN3BjU0ZDV1R5eWRpS3BqNVRmZTZLMGJhejUtN2x6TFMzZ0F0T2ptc0ZtcWZmalFlYjZnTms0cUhfemFoTTJUSHgtN1RSVnB5djlyOFBxbDdwbmtXVkE1OG9vVElZcnVfM3NCMW03bHdjNk1LRGprWklzSHRRVFpTTy1qb3VKTzRoaGVpdEszaFlaX3hpb2lUS1YxUmQ1V0djX3dzbGFwRWF1MUdISQ?oc=5",
+     "fecha": "2026-11-27T20:06:27Z",
+     "medio": "El Observatodo"
     }
    ]
   },
@@ -306,12 +306,6 @@
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "Trekking interescolar fortalece la participación juvenil y abre espacios de diálogo sobre salud mental en Villarrica",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
-     "fecha": "2026-11-23T05:58:21Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
      "titulo": "Después de 10 años de espera: adjudican construcción del nuevo Cesfam Villa Alegre para 30 mil usuarios de Temuco",
      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zanhkREo5N3hobVFIczU3Nm9meXk2UXFkb3RYTWtuUGhqQWd0ZjA1UXF3MU45QkctdXI2YWtKSjFFdk5WNlRNamJjTlpCUXVtQnJKVEVMcW1qNVVoVHRhSDktNkxRMEl0ZFl5cE40NkhYa0U?oc=5",
      "fecha": "2026-11-20T00:09:36Z",
@@ -327,7 +321,7 @@
      "titulo": "Cesfam El Carmen de Temuco sufrió tres robos en una semana y municipio anuncia querella criminal",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUZqUmVhSHB5YjBWcGZtaTVIMDRWTDZTdkJIZ0ZSSHFxUWVGTnVYaHV6TWdzZVN0WkJCMTJMTThNNEhSV2FNVlV4cHRqWUExQlY0X3NVR1NFQ2t2ejhFOVJUd2dBSnpBUGFBLTI4TTdyMjhjS0VCbGFoNHB2QVF4WTRDVEt4dU1mcWZfbDFhdzZCQTg5TlF2RUQ1RFRwRHpNVDF3R1M4V0wxZUdWQmRSRk16WmYtemdRRmhjY2NhLUZtdw?oc=5",
      "fecha": "2026-11-16T17:27:15Z",
-     "medio": "La Opiñon.cl, Noticias de Temuco y Araucanía"
+     "medio": "laopinon.cl"
     },
     {
      "titulo": "Delincuentes han robado tres veces en menos de 10 días en un Cesfam de Temuco",
@@ -363,6 +357,12 @@
      "titulo": "Nuevo CESFAM Huequén de Angol alcanza un 49% de avance con inversión superior a $15 mil millones",
      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12YnROM0FNaXM0d1JlTDQ3Y0FnUVVTaVdOOUdmYUduMkg2Z2U5aDYwYkxjYU1vVVRldHZxRWxxcEZYOThiMDdMZkVOaU5sSTloWnFsXzZKWE8zWjgyZXlQWnRPZ053VUpucmtKbEI3RGJDOG5kTENkUV8xWlQ?oc=5",
      "fecha": "2026-11-10T13:43:07Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Trekking interescolar fortalece la participación juvenil y abre espacios de diálogo sobre salud mental en Villarrica",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
+     "fecha": "2026-11-10T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
