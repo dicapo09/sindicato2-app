@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-11-29T17:09:56Z",
+ "actualizado": "2026-11-30T00:46:06Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
+    {
+     "titulo": "Investigación aborda diferencias en la acreditación en Salud Pública de exdirectora de Atención Primaria del SSMC",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUJEWEJSbWg0a0YwLXBna1h4SHVCamh4VXcxaVVqTDZFN2pyVEVQcGs3UGJZR191WXZsQUo5V1AxRzJFMlFybTIxaVJLakdyUnlOTEFsbmRXTXBId2hFOHJ2a1Z2SHJGQnlqRHJMMl9aRFp0X2V3OFBkYTI3QjM1ZzNTcnJyMEFiRmF4ODdtbXZ1ZnhTS0pBWXNR?oc=5",
+     "fecha": "2026-11-29T14:40:49Z",
+     "medio": "Diario La Batalla de Maipú"
+    },
     {
      "titulo": "Ministerio de Salud presenta proyectos de inversión 2026-2030 para fortalecer la atención oncológica en la red pública del país",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQckhya2FlR3IwUENPNy1ELVVyNm5ZSWYwX3JPWlFRcTMyN3V0aktnQVJRclRRZ0Q0V0RENGJKYlhZa0NrS21pejJ6NXFiQUFVSEpfV3RfN2JoYk1oNnd1NlluMWVVVWcxVElfcldvLXJ5Zmk5bzRrcUFpZE9iX1pFNUFFakNHenpFazM4U3h0a19EQmc5QTRERGxkVkxfeS1PQUw3QmlwVTlyTHZYZHNNU1QzS3Q0eHFubGhNTEl0ZWxOZWxsMnlLcnNnUGFjREg2VEtwUjNRVkQyOWg0R05lbnhBYzM?oc=5",
@@ -21,12 +27,6 @@
      "titulo": "Hospital de Urgencia Asistencia Pública lidera ranking de gestión entre los 62 hospitales de mayor complejidad",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHBhZTJkTEt0RHlONmxJNDRPQjJYOXNfYlYxQTMwc2VYYXZjOFBWRHBndHgtcmVXSFRyZnlNOFVnX2twbm5UcjBNMThNSXNKOU1MdGI3bzh6WG9oWlFDbXJ3WGUwbG1iNUszSU9HcTFpbzRMZG83a0pNM2c5QV9YaEl5LVd5MVFaOVluUENoSHJBRTZXTHFaVzdBMkhuUzQ1R044SkdURXIxc1JxdGVTak1feVZMMk1zVG0wa1BVSjhrc1pjb2dpbDNiS3VFUQ?oc=5",
      "fecha": "2026-08-04T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Ministerio de Salud declara Alerta Sanitaria por hantavirus desde Atacama a Magallanes",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1NvTmQwekk2WFhTUE5CZV9QRXJ5N2R6S3VuMkpySjRxVXlLd2x5Qkd5YjhjaG1YdkRRMmh6dkowa1pSbXFyQld6eVVSYUpFRF9OZ3p0anJ2N3NwY2VtVDJEY2FWLUFmTWlxRC1QNFZtb3F4ZXdmdmxJUHRUTUE2a0t2aWxKeVR1MDZ5RndBY1dKSFZPTEJiNXJXbEpzMXpQN0xKZjFDLUY0MUxhOUE?oc=5",
-     "fecha": "2026-07-28T07:00:00Z",
      "medio": "Ministerio de Salud de Chile"
     },
     {
@@ -66,16 +66,16 @@
      "medio": "Ministerio de Salud de Chile"
     },
     {
+     "titulo": "Más de 2 millones de personas han egresado de la lista de espera en 2025 y un aumento del 35% en la producción de la Red Asistencial",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNFljMkpMNUljOUs3bkhpYkxNOTluMkFPZFJLVWFXd05ZR0luLXlVUkNmSjFTSnQyR3V1RTM4cGNQaFNBN1ptZEhsVzFobWlNdTdLc0pIaVkwVGlUWDdZcDR0elZfY3JoUGU5T1IyR1VmWTF6Vkl2dkp6aFdZQ0R3U2lMUF84QVlDMEtDZ1RnNVJmbGwzVTRhbzJtX2h2TEZKeHFnb01OcFZlaHJxV3ZVbmM4UXJjYWhRczZNUTM1MkxxTEhzd0pxYnR6VC1UdEZQLVBieHByWTRucUR1Ui0tT0xILXdmOEp2cXc?oc=5",
+     "fecha": "2025-11-24T08:00:00Z",
+     "medio": "Ministerio de Salud de Chile"
+    },
+    {
      "titulo": "Orientaciones para la planificación y programación en red 2027",
      "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzcTJNdDhWSHlIeDQyZ2RwNXJ3Y0E0YVcweEVERjg2UzFzeUk2MW1FcGpZZ0lpeDBuekZIVnFqZTlGRWFqYTBRRWtLZXB1Yy1LemhKOXJoSDBlUzJYSUVyTE1HckpwRzY3ZGc?oc=5",
      "fecha": "2025-11-19T16:25:49Z",
      "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Colmed Santiago alerta problemas con insumos y suspensión de cirugías: las consecuencias de la falta de presupuesto que afecta a los hospitales del sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNU0Q2NHYtUXpPX3JrSHVCbExWR3FpaW8ta0JFN3dmTXA3Y2w0WkpRVm5UMk5IRE92MExyVzdtUEpDZVpaTDdlbTRidHdMeUFDNjBCLTNjS2xKdW9XNW1sZkVHT25jbXhLeDIzeUdQZ3ZpVGJLZV9kaFFZYmYyanhncXVkX1ZHWXloZ2lMbFhSeVRRaVg5V1dVSlYyM2t2YzgyV1hCdmpldUktLTB2VFgxNHBKYVZVQlBFb21xdlJMZ0ZkMTd2YlROeW04QUhhV3pvUlp0RzlETjNPZ1JXT0gwcjk2R3pfdHN2YXFRN1I1WHRQRGpPQUhxVE1mdTZwaGtFYnJnb2oxeHJVdWo0MDRQVEcxRkFlU205NWQxZkkwRQ?oc=5",
-     "fecha": "2025-11-12T08:00:00Z",
-     "medio": "Colegio Médico Santiago"
     },
     {
      "titulo": "Día Mundial de la Alimentación: Minsal presenta herramienta digital para monitorear el estado nutricional de la población",
@@ -90,10 +90,10 @@
      "medio": "Ministerio de Salud de Chile"
     },
     {
-     "titulo": "Artículo: Salud A La Vanguardia: Inteligencia Artificial Para Mejorar La Gestión En La Salud Pública",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT21DcU52Mll1UXB5Vk1uZWliSVhPRW94Z0g2aTJnbGRPeU9SLWNkNXdYVzVFMGlQcUx4ekNDWjlFR1Roc1RUMHpac0kxZDJ6a3NLRjVzWkZzRzlRWXBPR2g2X2kxbVAwR0k5WlFSTE1yRUJQdTEtZ2UtRzFITHNHeG0zYXFhZU5qcU9QUm9hc0RSWWJkcXNQZXdJbUh6bFJXY3VxZlpMWDM2TnQtakhaaGdidFpNTzBQZEU1dUN2WGVvdmhnaU5EQQ?oc=5",
-     "fecha": "2025-10-01T07:00:00Z",
-     "medio": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación"
+     "titulo": "Gobierno impulsa primera Campaña Nacional de Salud Mental en la historia sanitaria en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjRTd1ZzTVEtQjQwOE1YYlRibzJNTnNZYm12VmxRdThWZm93TWtKTVFhUlFaX2I1MmRXZy1rM0I1SEUxREo4aDJCY1hNd3l3TnJxYmRvejlFX1FKOUFYWnJhWkcwbkZJTnFFUnNQdURBSW45TklMakFkRS15LXJTYmk0Z2tOZVV5LVAyMVhnMHNPQnRTeV9wRkZWMThmOVl4TTJCZk5jaTFzVVhjN3FUMExxY3M?oc=5",
+     "fecha": "2025-10-06T07:00:00Z",
+     "medio": "Ministerio de Salud de Chile"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "gremios",
    "nombre": "Gremios de salud y públicos",
    "items": [
+    {
+     "titulo": "ANEF Atacama advierte que los recortes y despidos afectarán el acceso a la justicia y a los derechos humanos",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQei1UcGVURzVVLWtEZ1htcEVZQjZsMlA4c3lCN0JfSXJ5RlFpaF94VzBYeXZDbXQ5VHU1MnBwVDF3bFl0ZjgwMzlBSktiRVFZb1FqNGdfakJKbEtuZTEwdUw4YVJ6N0xQYmdqcFNmMU9IbURNR1FMVndqWTBMV1l1OEUxeThZWlFlbDVsM3RHVHFWUXNvYlRBUl9qa3FIeXdpaTRmYkMyVTU0XzJpYVhJOVZwM0RQU3JoVWhDQk51TzJlblRMdFVBeUpXaG8xUmhTOVFMZkdrMVNtdlc4bTNUV0Jqaks?oc=5",
+     "fecha": "2026-11-29T04:05:46Z",
+     "medio": "Medio digital El Zorro Nortino"
+    },
     {
      "titulo": "ANEF denuncia que despidos de funcionarios públicos son injustificados",
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUXdUMER4aGtxbXFadjdmaGtGMlJLUC15bHBlMnJPS3BnZ0xPYjZPSlRQT2luX1JBYV9heTBlMXZKUlRxR2xFWnVCMk4xZnpHQmVSWElsRzk1LVVDMG5kWUdnQi1tYUJJeEpabk5VLXFuVWpFd2ZDRUJMVUZybEZ4WmlvaW5rOEkyejR1cEp5RV9QVnE1X29FZHd5Q2lqekMyeUFV?oc=5",
@@ -144,10 +150,10 @@
      "medio": "El Nortero"
     },
     {
-     "titulo": "ANEF Atacama advierte que los recortes y despidos afectarán el acceso a la justicia y a los derechos humanos",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVBtSlJyamp1ZXBNMWVrYjBtc0dNNEJtRkNKMVJKbC1YUlFBdGlydGUtSkd4dUZiUDJhRXZfVkozMnQ3VndyLUphUUJKTzI3REpzSXBOQ2hwR2xJSmdMamtuSmNtZ2g3Nnh5U0gtbDRWU2ZyM0NNR2VsM0dLRmgxd2prYVJKRmZ6bDNYSk9nbV9ubzVHMUNVMkJNNy02MkZxUjJwQmdBRWJFREF1cFZ0Nk93REU5NDM4SklPZkNfWFBCQWs?oc=5",
-     "fecha": "2026-11-27T14:20:39Z",
-     "medio": "anef chile"
+     "titulo": "Reajuste del 6,3% y estabilidad laboral: CUT y ANEF de Atacama acusan falta de avances en las negociaciones con Gobierno",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT1lHOTE0VkwtYmx6RGU0Z09icGRWYkoyZlNOaWlBTWpHbHdyUGlpVDdKMW5QMFZZcVo4T3BqMDAwV0xYOUlVTXBOWWFtNUZfZ294RXJvbjBUY2x5V3dpdnIxVHhmcnRkVHBNQ3pzZzd1VWczYzBlZHROb3FoSEd4bE4wTUxrNHhZSmV6ME1RTHpONUEydGREUVRkcEU2MmtNRTFWLTBtR0RfWGJSY0hickxlZDBmWTc2T0tzVWRONjVyQ1Q4MFJBVThaWGhQSjJXbFFNZVp3d2JoQQ?oc=5",
+     "fecha": "2026-11-27T18:00:33Z",
+     "medio": "Madero CL"
     },
     {
      "titulo": "ANEF alerta por posibles despidos masivos en el sector público y acusa que oficio de Hacienda abre la puerta a la discrecionalidad",
@@ -168,18 +174,6 @@
      "medio": "Fenpruss"
     },
     {
-     "titulo": "Trabajadores de Fundación Integra en Arica y Parinacota denuncian condiciones indignas en jardines infantiles y grave sobrecarga laboral",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR2p1R3U0RzFMQzJGWUUydzVXdEZ1bUF1dkFDQ2JyazQ2MmVsV0tMU3BiMzhGaGxZUnp1RUg0cG9DYnA2c1hYVER6NmJsVjV3b3ljMnljYmVOYVd0azFKVEJJTHlnQ1pqeklHTFFpaWZBMHNKSGN5OGxuRUJpeWpnRW1CT3pDMlp6QkFFbmZEVkZ2Mi1EN0ZkVjFfZE4tOTRrUGlCYlg1cVBYWWhJT1dBTkhkci1LY0pFZ1JldWdyXzRtWXZORjYtTk1QdktVd2RNaF9acGVILWJfS2NxWFNxdWZNY1dXTjVD?oc=5",
-     "fecha": "2026-11-26T18:02:51Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "ANEF Biobío expone su labor ante las y los funcionarios socios de ANFUSEN Biobío del Sence",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHlNM1N6VUpKaFFNbWNHbWo0ZF9CQWNJNG5qZ1pySl80MXBjcXJ2eHFNcVdnOW0tS1laNWtPMHdueWFwNE9QZVRyVWU3MEpIVkxjUjFEYVY2c3J0eXludGI3QUV4a2FuNFdES1BaYzNyMUJkQlFZZWp4bWtOZFJZSTJlSDhqU282S1djWnNYb3h1VHE1MFJORHJzWmd2dmEtWUdVRjY5clAxVm8?oc=5",
-     "fecha": "2026-11-26T17:03:42Z",
-     "medio": "anef chile"
-    },
-    {
      "titulo": "25N: Fenpruss se manifestó en todo Chile contra la violencia hacia las mujeres",
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQmVpblE5SUwzUnVPdG5ibVdsVlE4LVZEb29tNTRHb24zMzdSSlY0U3V1eXRCUWRRMjR0N3NkZmRTREsyQU1iWDR6T0lPMlVwaFgyM2x4VkZEQnBkQUJlX1hNX0hFZ294MkpuRHFiOE15ZGZSOFAzQ2Y3MG1OaGhnQzU1cGpnNzR4TUNYNWQ4ZlNuLWpVS1NQVWM3RWR0YXZ0TmxENzJR?oc=5",
      "fecha": "2026-11-26T14:58:55Z",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdVh4Rk1TNS1rOFM0ZzBIcG9PUFkzQkRrUXFFMEtnU0RneXp5NTFfek0wOXN1RngyamhTNFJiWkhZcnlISkRvZG93OWFpdC0yellOT1AwOUN4S0E0akNTVDhsY0ZQcWdPOTRoOWR0bE1WWVBIX3FwNXJkNUxLWVJrUjZ0WWwwNXhkcUlJT2tlZmNoSzZHbjFWQjdrdzZqdE9CazR1WHBqMWo?oc=5",
      "fecha": "2026-11-26T13:12:48Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "25N: ANEF participa en marcha contra la violencia hacia las mujeres en Santiago",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX09HcWpXdEtNUThXVV8yamRoTW44SERyeXV4eXFaQ0JvMG9BN0h6MFNWTEQzamRPODNLZ3NIcUtPajZkLXlMb01xdk9ET1lWeUVhcFMzNjNtMWVUbUtwX3BGV3hMbjJhc3lkN25iZjhjeUJ3bmYySVgtY2dyT2kxSXIzSVFLVldVNmxjVmtiUHE5bWFCNzcxYUtYQQ?oc=5",
+     "fecha": "2026-11-26T12:58:03Z",
+     "medio": "anef chile"
     }
    ]
   },
@@ -197,6 +197,18 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "Funcionarios públicos se capacitan en Pago por Resultados para que el gasto público genere mayor impacto",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2tXSWM3ODdLbFpZMzczU1N6eFpOaXFlOWZ2VmgxMGQ0cUpWNTc4Zm1UTEpnNWZOeXkxeUxIbnZOZ0IzZGYyQjdWdXB3Y3doRUJQckZFLWdQNmxOR2laOGViWW9jUXZEdGoxSkRaUnJQa2VGdS15RDFWcEFRVmlSekhGY2JFeDRyYW1jMTlmYWRyaFA5Sk1qbTZwaE9MeFNnSGRpRE9fV1JiVktMNXBWcy13Ni1rQVlRT0tuZ0djbVhuNmVTVUZxdjcxRlZrYmNPYTlobDhfN0lGNGll?oc=5",
+     "fecha": "2026-11-29T23:43:38Z",
+     "medio": "Business Empresarial"
+    },
+    {
+     "titulo": "Desde la historia de los zuecos de madera hasta la clasificación laboral.",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDZDeTI4RksxekdXLXdNcWg5NUszTFNjSUxsSnhybzl3X09ZRjduaWRGYV96VU9FRUkyS0JyMUp6VnVWZi1TNkVyZENhWURKZnJFQXdXdDMxbWtyZmtzR3JUbUJTbW9DbDBsd3Nud3lKNHE3ZG9aRDRQZ3dpNUs3ekRqRDJnamtxREE?oc=5",
+     "fecha": "2026-11-29T23:29:49Z",
+     "medio": "Vietnam.vn"
+    },
     {
      "titulo": "Más de 500 funcionarios públicos despedidos y sumando",
      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KMHM3dTZJME00dDNWeHBPR0x0ZVExNHpJTnFzcGtuQnFKMUgxTkd4bEx6VF9HZEtZYjc2TE5LMVZwZ29seHNMSjEtQWMxN0NGU3NaNFNFdFRpal9OdzdWVlIyUVNWNzRSRjRnUHZJWkFBNlNweVE1ZXg5XzdqUQ?oc=5",
@@ -214,18 +226,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3JwRTVhVmdUc0hhdW15RVE2YmtKQVp5MURUUTFBSnJmb3dzMk5vMGVqOExYUzBIZXNQS1NISDJkTjE0NTNtMXNJdGtoYVlvNVRLeFNlZ3BzblQ4QVFsTDEzZ2ZFaHJlQWJwbVJYQW5OTFlPYzFyMGtiZU9GT0VvcVNWamM4bWZ3V1VzX1VIWlhNS0YwS1FOalowNzd4eUFOTTR3OE1YQWRIU092?oc=5",
      "fecha": "2026-11-29T10:55:18Z",
      "medio": "El Reportero de Iquique"
-    },
-    {
-     "titulo": "Directrices para la clasificación salarial de los funcionarios públicos a partir del 1 de diciembre de 2026.",
-     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kcE0wTW9Vc2JGOW5WajV5TzI1V2JmcXdNT2ZaRGFCaElyX084VnA1ekxjbTNZZnphWHZzdTlMMU9UNWZ6eUVlNlBFOEExM2dfaEtlS09LYzYwa2dyWWdfa0liUjc1c1RfcG9KcG1UMXEwdXJnTHFUM05wY0Fvdw?oc=5",
-     "fecha": "2026-11-29T07:41:10Z",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Salarios de los funcionarios públicos al cambiar de puesto de trabajo a partir del 1 de diciembre.",
-     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc2FXUGItbDZqLXRWMlBROHppdllSb1R3c2k5QzBFN3JHb0NVbTRJRERISzlwSGZPaFMxOXJSUno0emR2Z2NpY1hZVzlrd0hWaHdsM2w5bG1zanVxUnRNVVk5cGt1V2N2bklBTEJTeXhPZW5KTHJZaEtCV0hNQlZMdndRNzJ0T0VnMUxz?oc=5",
-     "fecha": "2026-11-29T06:35:53Z",
-     "medio": "Vietnam.vn"
     },
     {
      "titulo": "En alerta hasta el lunes: funcionarios públicos temen nuevas desvinculaciones en la región",
