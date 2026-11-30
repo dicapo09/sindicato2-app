@@ -1,10 +1,28 @@
 {
- "actualizado": "2026-11-30T00:46:12Z",
+ "actualizado": "2026-11-30T12:19:49Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Expertos analizaron los desafíos de la agricultura regenerativa en encuentro organizado por Nestlé Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVGJWNHgyOWhTZkhZMTBUNU5YTFljeEdtY3hVYjZuem01Mmt1QWxGX3RXYlBMU3VKa2MzZlhrM1h1WXdEVGRZYjZwbmRlT1FJVlY4b0NtNDNLMUh0V1JrdW90NnpUTTV4TDZSYURhY2hLOGxmZE1GZU1pM24zTWF4cHI4WTRsSkUtcHc4WjZzb3ltbXB2OXJJMUVoUGdVOUM3Q3NYb1Q0cWZEZDJDenYwTE1OS292bnZYVzREZ1BpbzBhcjFoR0tRdE80dkZvb0JyeFpMNzRUNWdRQkJiMC1TT1gtNNIB6AFBVV95cUxNUDd3dkRRVUdBclYyMk9QUXRrb0dKWUl0UWhjTkVRSlJxWFlhc3l4UVJYQk9kTnNIZWM0X1pDTnRoWV9JXzBMNDlkbEx1OFVlLXN0b1d4X1VVcGp0Tk9ZaTFLMlI3YVQ5OHI5alFVZEV4QXVqQjlGbmtkV0JKb2VvTE05NWRnQ2VVaEZtUjUwNVFSZ20zbHdUVlR6S3FSX3ZFcGFUWHNxWXRjUGZmNVBXV2g2aG1pMDI5R0VIOEVNSkdFRDVjYk1uekFuQUpBV2lqb3R1WE1NbC15NDJCcFlNQkpybV9ScDB5?oc=5",
+     "fecha": "2026-11-30T11:41:00Z",
+     "medio": "Mega.cl"
+    },
+    {
+     "titulo": "SAG autoriza subida de ganado a veranadas en San Fabián con foco en la seguridad sanitaria",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnZBRFQ4QjZTVkN5U29IdUFZdXFzX0lDZVZkbndLWUYyNW5ISkJqRzhweWdkM3hHeUJsSnA4blBueXdqYXNrcEdUNjBQd2JQMnNNV1dpdFZuOHByMG91QzlTSWNxN1ZRb0szNmFyN0wyVlF5ZU1UUE9wN3ZzbDVWQ1Bja3g3MG1mUzM0bENrUkY5QzdNcEV2cVNsNXNnZWs3Tlppa2NGMWkxQlNPR3JyWGtTNUMtQmgtYnh1VzViUkhQYlVrN1M5UWd4bGRQZw?oc=5",
+     "fecha": "2026-11-30T11:28:52Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Universidad de Chile otorga el grado de Doctor Honoris Causa al agroecólogo Miguel Altieri",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHZ0WXhDRnhJX0xxOHVQSTI4M2dHQ1JHcU51RlkxNS1Md2l4bWlWYzdPdVRIc0NYNW1WSlF3NUNiSy12QVFqUXR1bVdmZmdscmVjUXFvNDJpeXB3emw1THRCRFRkRThSNW45MS1GbHZiWDMzY0dTMFRuQVV2SWNhZl9IN1BvUjdtRUhXUEdRbTdwdWE3LTZlc25xREc0dE1sQWJYX3NqSVlmZ2Roc2p3aW9DMFlhTGNFTUtib1RJakcxcTlERjVGMk1namlMUQ?oc=5",
+     "fecha": "2026-11-30T11:08:52Z",
+     "medio": "Portal Agro Chile"
+    },
     {
      "titulo": "Chile y la UE eligen cinco proyectos para reciclar paneles solares, textiles y plásticos de salmoneras",
      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON3Bhb05iMGU0NU1ycUx0N25GS2JOdEJEcHpBejhyYXVfRWF5Y0ZXZm1fZ3JfbFpWbXNGb2Z0UHlqS2xpNVhyN21oOHZ6VWhYYUdkSFlnQ3JHRjkwb2lmNTVTM3pDOTRJVnQ3RTJycEhXWmo4blZRMjNoR3NTSEs2U2UzTWpUSThsVzd6dHJfSkJ3V2swcENObDlSdk5JOHRRTGMzZk5WZXJ5NEZrMWdBWWk0aFpMalE3Q2xBUXdyQkg0bzN3WG1SUkVINXZXbFduUGQzTA?oc=5",
@@ -36,12 +54,6 @@
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "Trece artesanos de excelencia llegan de la mano de INDAP a la Feria Al Cateo Navidad 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU05GZ24wa19ma0drY0paQmlmQjdDUm5GaHdMdUdFUENySElqdEh0TkZEOThKQ3h2QXpKem0tc2p3VmpUc0NNMnNoamJUOUN6amNyQ2VPYm5iMkQ5RTE3UzEzdWhYLS1WY0FxNWxFRy1yWjU5NWd5SmpHbUFfWFcxaHZiRVdFcjU5MGU1T05BMHV5N3g1MWhyMHNWelZMUUJ0aVpzeUptVHl1UTVEY3U3ZWhhZjQzRlZZLWtaVkJjOEd0S1V3MFREbXBjV2I?oc=5",
-     "fecha": "2026-11-28T06:42:41Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
      "titulo": "Encuentro Chile Agrícola concluye destacando el rol de los jóvenes en el desarrollo y futuro del agro",
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYVBQSVdSN2lhS3gxZS1vT1hub2sxU2JkWWs0NnhaRjRZR0xPNko3ZGVSZ2NlTk5XZEd3TTRNU2NFRmstRUFlVjlzWTN3ZXNKN1ZVb0o4VGxjYTJwZ05Yd1c4eWVnLUF1aXVzdmlxQWtvdEl4Qlc3c1RVbVk4VzNSd3lZeVdaUjNqbFgwV1p3a2staEVjZVhFc1l5YkhUQmt2TzdZaDdJd3NCS1hoZ2F2bnVxOFJXU2RjMTMxa3dMeXhGWHN6NWh1aFBRRlFMZjcydHctaDRLa3JTcWd0?oc=5",
      "fecha": "2026-11-28T06:37:05Z",
@@ -60,34 +72,22 @@
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "Trigo chileno: la estrategia genética que busca mejorar la productividad agrícola",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2d3Sk1oQk1fam1HU3ZvRXdhYTN3Z0tMZGl3MVJZbHdHVGxoYmhWMWdKRnFXLTZBSWV6OHVLQ0VsdnNxUmVfQTJkNEstYW9BUURoVVhhcF83MFRWNHNNZGk2UW9HWXloUUVCbmpILVcwSnpMN0E3X2k3WVR2Zm5VZEtKM09PemNrN3F2YjlmbkN6Ylo5VjZDbFFlSUJ6Z3F6?oc=5",
-     "fecha": "2026-11-27T15:17:28Z",
-     "medio": "AgroLatam"
-    },
-    {
-     "titulo": "Limache protege su patrimonio agrícola e inaugura el primer Banco Municipal de Semillas de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHA5czJ5N0JqOHhfRlVwYzVTSktaaWgzcFVlMGtyR2d2dW93MmpCSHVPdHdPTlpWRno0NUVReUVUeWxjaFF1dFgwNU9sSGo5SF8ySUZqQnJ1Q3V4RElqUF95QzRhYkxYc01FaU80Nm1fZDJ5eU1hUEVLSUFXU0NpV0FOLWdsaFpoT1pmcTlXUXBQcXpqQWxsQmVuMEV6ekJldmdTYlZFYk5VdDJFOGhHSjlfSm9UeFkxcFFzMDA1bGhrRXI5X01uWVJR?oc=5",
-     "fecha": "2026-11-27T15:09:35Z",
-     "medio": "G5noticias"
-    },
-    {
-     "titulo": "Encuentro Chile Agricola 2026: el aporte de la juventud rural y la innovación en el rubro",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGdqalB1T0FHR3BWZGQzQTdqZDVlcWl2ZjhoTThSMFNQeVBDREduX0w1ZHNJckR2ZWhRU0JmV1pDbGdnamVFdEZ1SkRpLVRFdVZfTzcwbFR4ejFTRWlDVHhwbkVQdC1abngzSlM3YWw4MzVxSkQ3WE5DRk1WNzBqMDBDYWtHOUF4VXBqay0yZFBiSEFTN0NxTXJuN3d2MXFXZ0ZiZkpnQ3lDQmVBb3kxcUZ2a1VTMGxqYWxnS0NiaEE2UzQ?oc=5",
-     "fecha": "2026-11-27T14:47:04Z",
-     "medio": "Radios Regionales"
-    },
-    {
-     "titulo": "Frutas de Chile propone avanzar en una «Agenda de Innovación Frutícola 2040»",
-     "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZDhvT19NZHRfUFFaeU9odTVQNFdsS0FQTmgwZWVGRGZYOXlnd3EtQjM5aUNMSWl5OXROR2xhajBubU1fMmtlQjJ6ODUxa1hrQjhyd04yRU5zekVSNmJMV0x6eGxaNTNhaktjZjNfNGVzUjlpT3puZnBaMXcxU2tSZWJHc1dqaklZV1V5NDBudVo2dlFISlZsNTB3MV9kLUFmX2NRaDBmWXBpQl9CUmttcVQ5amVTbFVNM0FtS0hKaFBiRE5FcnJaMm1mbUtJS2J2Sy01c3p5VzRmZ0FDa3QtaUczbmJ5eE1VSmlPNWdoZTRQeVFrMDItSE5lTjRSV3ljMmZrS2p2X3Fab2V4SDNGdUFITGpMUlB0NXh3MFFB?oc=5",
-     "fecha": "2026-11-27T14:28:02Z",
-     "medio": "Portal Agro Chile"
+     "titulo": "Limache protege su patrimonio agrícola: inaugura el primer banco municipal de semillas de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPblE3M1VOb1RNT1BDdzNSY3lKeDJhREk3S2s0cC1qV01uZFQwaVR4bmdiNWl1YURJN3NERXFfejQ4UFoweG1ZSzBVRVUzbkcyZnZ2OXRDTnh1eFo1ZFF4SVVTSzZIOTNYQm1uRTczeVZCZnVqU05yZnFZNkZGQ0Q0RmQzQlpPOWFvRW14bmVnbjdqVGRxT01aVG9ocjhMZVpfLWVwOG1ycGNpSUFaeXBvV2lwN29KRkUwcjhn?oc=5",
+     "fecha": "2026-11-27T16:25:41Z",
+     "medio": "MargaMargaTV"
     },
     {
      "titulo": "Argentina | Cosecha Récord 2025/2026: Campo Aportaría u$45.000 Millones Impulsado por Maíz y Trigo",
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQUdCNThsOHlHV1p0N0pQZm1mNWMwcVRfSm0yU29NR0EzdVhEbzF6cXN6bkRXaHdtTjlKSjBVZHZFOFNPb092UzBqc3REZ3R0Z1paS2FsRTlUT3pyWWZBdEdZNVlxX1MyYjg4Z3BNX29YMU9aMUdpUTR0ZnpkTDhncUwwRGw5WkhGVGhxeUFfQ1RkcEFjNG9NckgyQXlaR21DYU84OGlwVVN5VTFCY3ljWU5kdFZPUExLSzhOczloRlJzUEZVZDVTZVVxTERoTjZseEFR?oc=5",
      "fecha": "2026-11-27T14:21:24Z",
      "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Nestlé e INIA reúnen al sector agropecuario para ampliar la agricultura regenerativa en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXVtU3VpdzRfaHBOdWxGY2VvWUhvMnA3M3VxemNoT1VVa01OOWRxN0FxNUVnczBmS0poNUZtSkZUZXp3dnNJTng2TF9xMHNFODhpWlY2SjJQbUZhUi1JN1hHUHdKNjNfRENWeXVreGpvVDBTQUNGLUY0NVZQUHpFcG91U0hIWFNxeUh6M3dsbHAyX29WR0tvYTN4SzVfSTZicGVrY3JyYkM?oc=5",
+     "fecha": "2026-11-27T13:56:00Z",
+     "medio": "reporteagricola.cl"
     },
     {
      "titulo": "INDAP invita a los productores a postular a la Expo Mundo Rural Los Lagos 2027",
@@ -101,6 +101,12 @@
    "clave": "araucania",
    "nombre": "Agro en La Araucanía",
    "items": [
+    {
+     "titulo": "AVANZA EL PROYECTO DEL MERCADO CONCENTRADOR EN PADRE LAS CASAS TRAS ASEGURAR RECURSOS EN EL PRESUPUESTO 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUE9UbnBUc240YTEwSmhtb1M1ZHl4clJ0b2hvU2t3MFVCTUNUY05lT2pxSURKWUdpSVBXTlFnbC1nX1ZleURJQjFxc2xfQTRoWlFlZnpYWHRDV05IOHNEdUoyNlo4Y2VtUHNIaFBmQWR3MUxvbkNXbUJEYlFTR1FMdjBvNEdfXzhhU05fRlVkeERmUW8yeERVRWNBRHd6bHI3YTlIOWFzTDZRbndLYnd6ejI4eEl5OGI1Qmg5Qm5QbGh2Qnd3YVFZOWl4WFFyMi1HM3hnVVRYZm11Qzh2aW5IdHI2UzY2VFlO?oc=5",
+     "fecha": "2026-11-29T22:00:53Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
     {
      "titulo": "TRIBUNAL ELECTORAL RECHAZA RECURSO DEL ALCALDE DE LONCOCHE Y AVANZA CAUSA DE DESTITUCIÓN",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR2Vxd1M0eGp3QUNCRGpsWWswblZoVWFrUVg0em5jNm0wQzR3b0FWNVFfUUpFbWY5VWFXZmVRYlQ0NEh3bUk1UU5ac1lfdHFBVHFPa2NPVTcxZ2RSbmpibTBhbWJmekUtLWY1ZXNxYWY0SzFDWTdXcjY0WVZrVUpuRmJtNjVQMFU1bkFkSVlwaTN6b2JhVTZNTUJVaDRZWGVQWUNXNHNDOXItVlZDSXlFSFVpZURxUU12XzZUSU5LTFlITlk1TVI2WTdLcE4xdw?oc=5",
@@ -117,12 +123,6 @@
      "titulo": "CONTRALORÍA DESESTIMA RECLAMO DEL GORE DE LA ARAUCANÍA POR RETRASOS EN RECURSOS Y PROYECTOS",
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQktNNHVnZjBkYnRja090UnRieUhZd0diMGxjSmkwWTVQMnQ3c0VVMWZwalFwYWZnQUFXaHZhVFhmbThZWlhjRGd1REFXR1htSmpHWFc2ZE9wRDNLTkxKOTk1MVliOFRhNXdnN1JsLTh6ZDJKYUZRSG5mSmg0WFJjaVpsUjYyaWtDaTdnR01qTDlXQkZDOUxnTWRSX0NHTDFlQ29VV09ZaWg4bUphSkVnZFFmMWF0WmxTSms2bzN2SDQxa1VMN1VvVXJYYXBKOXR6VUE?oc=5",
      "fecha": "2026-11-28T23:45:44Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "AGRICULTORES DE MALLECO ADVIERTEN IMPACTO ECONÓMICO POR CAMBIOS AL CÓDIGO DE COMERCIO Y RECHAZAN COSTOS POR TIEMPOS DE ESPERA",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdlpzcUJfcERTUFpMNEVta0xfdXc5dU9wTktZVXYwdVNQMXktVmF4T2hVdHB5a24tMmU3d1NaVndIMTR1VDA3WGRJS04xdVEzLV9YcDFGSW1iUFNKTEt6RWN4NlJkWmJfOXdrM2RUbEdOTXZ4Vk5pb09ZMzR3TzhTWnBhMkh0ZXk2YW96YWhXbEU5NXNXY1ZfYkRvbURiNkdKVGk3OWp0c3N4bzR0ZHFsVGNmTjJhdnV5cFVHSXlkNFdDRnRXY3FaTmVvNUg4bk5wN1NsenFzNllZWnFPZVNSV2sycHpUcEVoQzhpUE1MYWIyYlBhQkcyQ1MxOVdqTGM?oc=5",
-     "fecha": "2026-11-28T18:19:08Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
@@ -294,10 +294,10 @@
    "nombre": "Mundo sindical",
    "items": [
     {
-     "titulo": "El sindicato coreano de financiación agrícola se manifiesta contra el traslado forzoso de la sede de NongHyup",
-     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbDN3ZGY0d0lLaG1GNl9Cb0t2a094UlBTXzVhU0ltTjVYeWZWVWJmS0RQbTU0TWU4bXAwVC1iX0IxSnNZMlJVRzQ1bTNIV0I4N3BHWjgtYnRrc09MZFpCRlFYb0VPZUxxUUl6aUNwRWw0MjFYUEdlczBnWmV4S3o1M0pkV0dDS3lQZjNWZG00VlZ6OHNZdWc?oc=5",
-     "fecha": "2026-11-27T08:40:15Z",
-     "medio": "UNI Global Union"
+     "titulo": "Dolores Huerta, la histórica líder campesina, recibirá homenajes póstumos en la tierra de su lucha sindical",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2ZBV25jcTFvdzRzdTJQa1pQUVJiX0M5MFFnVnJHZ2dOdlp3MEpJaGtWUkRvS1NoMkFtRUFQM3BNUV9EQVpNdGtXLUY3VmF2TDVjVEJYVDc0eTU0blhlSjM5NHBKRy1vbVF5MWd1WVB4ckJOalVRRFFPaUdnUndubXBRYzBDRnZ1OENmYnVqMmI1enczTmZvVDJpZmZuRHFjeEhRcS1LSTVjV0prZ2JQZU5HZm9nSXFac1VXSl9WajJ3aHFKemcxbjc5c09LUHFESUFGYlVUaXJCNlXSAe8BQVVfeXFMTnBRVGRBVXVtZUw1SHNRSEtUNFlSWk1SYmUtazQ5VGdqZ3BrV2Z4SldtX3BVbnB5Skd2RFJvY05Tdk5VTms1emo0VnRjUmRhYUU2ZVhLRmt4ZVhpTmp0WVB2UXBrdDNUaTBOc1lBNC15NjV5MDhrNjI3Rkh6bFdrQnJJdG1FYUlybm9XR2EwXzNFY0Vxb2lCODlPOUh4Z1h5WUxOMjR2UlVlWHd5eDNYbi1Xa0hwUFU2dmxzZU9EQVdHZW1DVWRRZEV0ZTZTcVBUR0t0YTFycElXOTEtX3IxaEhTQ2VzdFltN25aNTRlNWs?oc=5",
+     "fecha": "2026-11-15T08:00:00Z",
+     "medio": "EL PAÍS"
     },
     {
      "titulo": "Quién fue Dolores Huerta, cofundadora del mayor sindicato agrícola de Estados Unidos y defensora de los derechos de jornaleros, mujeres e inmigrantes",
@@ -408,16 +408,46 @@
      "medio": "Banco Santander Chile"
     },
     {
-     "titulo": "Altas temperaturas: conoce los derechos de los trabajadores en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjhpM2JIQUlqOEtqaUpaSXI5blN3UWxHUjFubU9iTEdZZElTaXc1dnFEYWJudEhoQlhVaUlnYXA3Nkl6REZ2eENycHZjOEt4NHZKa0xxUWdEZm1xeUtlM0hBN2NWVWUxd2Q5NHhDMlhqdUVFWVdhdzg3MzJteWxNVkx2WmJtekI2cVJ3RGNn?oc=5",
-     "fecha": "2026-11-25T23:21:00Z",
-     "medio": "Radio Canal 95"
-    },
-    {
      "titulo": "Dirección del Trabajo recuerda normas de protección de trabajadores ante exposición a altas temperaturas: Todas estas medidas deben ser adoptadas oportunamente porque la salud de los trabajadores es l",
      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ka05ULUQtQzhNZ08yWVRmVzc5NXp1ZmZNN2VBOTBCZWo2MUpsWjlRQWEtQ25xREk5elZ2T1dmbEZFRHpyWDVCRlJGY2lGZTVFUkNMdEJkT0VsQzRpQVBfalhMcGNjOUE?oc=5",
      "fecha": "2026-11-23T13:35:22Z",
      "medio": "Dirección del Trabajo"
+    },
+    {
+     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
+     "fecha": "2026-11-21T08:00:00Z",
+     "medio": "El Mostrador"
+    },
+    {
+     "titulo": "Brasil reduce la jornada laboral: Lula establece dos días de descanso sin recortar salarios",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGd1Zks2b3E1N3RvX3RmeHJsN2JQakZQdFU5ZmhFN2dDTUIzaEhicTlCak45dDBSTHRIYmZPQ1pGT3JuVDByQi02cGJNQ2tGamdTQVNNclYyN2JBSDRSTGNVQVM5M1RhTHVVeHFKd2FZUlVIMHNJOS1NMzdmdEtNVVN2eFVReS12c1JudEJwT004cnZQUEZQcTVqZjlFbXdBUjZ3d18wTUEzaTRjcG84dVpUQUdyeFB3RVdva2tzQ1NwT2JUZ0lNWnNUMENpLXhiVTRN?oc=5",
+     "fecha": "2026-11-19T08:00:00Z",
+     "medio": "Publimetro"
+    },
+    {
+     "titulo": "Ley de 40 horas en Chile: ¿Cuándo será la próxima reducción de la jornada laboral?",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV85UFBvN2pCM3VER1FHYzc0SEFzTjI5RHg0Y195d21ZWG5wMVFOZkVQX1VkRS1PNUJKTkRjcTZiRDJSUnpDQXBXWFMyQms3NGpKZFB2TXladjBTSVVXTlRYOURhWFJKUGJOM3luYVdKczNpZk1YdUdGbkk4OWhHUndpWnlvU3RkLXMwcFVWMFRuSkNHSUIycHVnWkI5dlMxeVI4VF8zeTdfMnRueVVhYjNaU1k?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "Soy de Osorno"
+    },
+    {
+     "titulo": "Ley 40 Horas: ¿Cuándo será la próxima reducción de la jornada laboral en Chile?",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXpmWVNTa3dsSFFqUHY0MlVXWFdwNXlzenJkeW1Od1p6QTdkYU9IU1VVRDZkRDJETE9iSGt4cnAxNVJCNmJrZ052ajRFYWZGRjlQSFFuSXFHTlVQS0Rld3VZVnBLdVVRai14SVdXbzNHR096Ykw4OTc2c1BFNkhpV3o2VXpQc1EzMlVvSzJTMXdrVVkwWnJBd0RqRVZMYnpzd0RfdXhua2dVX2Fab2FYa29PLVlpX2I0?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "Canal 13"
+    },
+    {
+     "titulo": "Ley de 40 horas: ¿Cuándo se reducirá nuevamente la jornada laboral?",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmJ4WUp2SjZPRmhzUlVERHVLWTZRTUxFeV9LVVNwWXJZVWxCbkE4U1lKODBKTWhTRjd4X2lZZlZVdmljY3NEenpMYWt6TmFBWlJpOFRuZUhJdWg4X0YzNDFfOWx2U1JFbFY3Xy04YktMQWkzdlljM3dqem0xZWNZTDdDWS1mTk1EVFY4U1BuOEVsRGpyaU5CQkh3UEE4M3V3dlE?oc=5",
+     "fecha": "2026-11-15T08:00:00Z",
+     "medio": "CNN Chile"
+    },
+    {
+     "titulo": "Sindicato Sandvik Chile Nº 2 concreta acuerdo en negociación colectiva: La unidad y la organización sindical permitieron avanzar en mejores condiciones para los trabajadores",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNN3pieGlrbWZCbWsydmEzU2hIM2RiVTZuRnI4TDRQbHRVTGJoUE5PS3UtZWpzVTlkbllYNUU0VG93NjROUHlpWVM0QUNQaV9IcVB5MWRFY2JmMzM4RWVqN0ZSVzdKQ3RNZV9ZeGdxenBvR0dOMjJiNV9IeUhYVmt2SnB2OHRUS2d4STU2bVdSeDZiOFJ2eG53Sjg2YVJIeUkybENBY2RWSU01bWV2dVJXM1VKZHdFTkxMa193c1FOR3JHM2JteUxyT2ZBUHlsSkhlM0lHWUFmQlQ3dUhhTnFoUkMzOTVrdTQ5TWlxYkJka2dDMTdra2YzYU43cmJtRF9OZFk4bXZkN3FhcFo0VkZwaDYwQWxPUnp2aVlXUnFQRTc5bm90MUNEckh2ck9PQzR3T2hEZ2JPZUxNaF82X28wNjFjb19pVEpqTXNGMWpNcGE?oc=5",
+     "fecha": "2026-11-11T08:00:00Z",
+     "medio": "Confederación de Trabajadores del Cobre"
     },
     {
      "titulo": "Ley de 40 horas en Chile: cuándo es la próxima reducción en la jornada laboral y qué trabajadores quedan excluidos",
@@ -426,58 +456,28 @@
      "medio": "EL PAÍS"
     },
     {
-     "titulo": "Kast quiere modificar la ley de 40 horas y flexibilizar los contratos de trabajo por turno",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObmxfdTFvbkFqNzFBbFo1ZXF2SGRFR0VkOUFsTjVzUkZrXzlMMTk0bTVLdTd2TEwzSkRsMTVxMmU2NmdGTzFlZ1prUFBiTGdoWktES1VWZzdBaWFuTmJaeWFqYmhGMnFMVHhBYkFRbHBQZU5ERE1DWGMxd1VDUllZRlEwRXJIWUsxMzlCeXc5MFd6VUF1LVM2TVNobW1MaE82dlVxcl9CeGhha296N29YNDE3VjgtT2lYNTFFbHNiT3JOZjhEUUZnOTVPc9IB3wFBVV95cUxOUWtERVpjUm9YWVg4VjRKNG9YRnFvRDk0VU5QQ0djWVNXWFNjcGMwVi1zWGpqaHc0VUdqajFyclFPNHNJS3hzMkoxendMUDFBM1Q1TFNlNnlKa3BmN2JUYzRCWTZXMWF6d2hzejZhZGdIVG1QQjRLUC1MaEx4N3BoT3BVcEg5WEtBcTNaVlZjdVFfRWpNQUZsUXFucDdWXzVDZXU2VzZ2dUhHNm9CbmZIZkluejR1bnRrS3I0YUttR2EzamY2REVWcFpaSlhWd0lObGw5Y3hNOWFMWWs3c0JB?oc=5",
-     "fecha": "2026-06-25T07:00:00Z",
-     "medio": "EL PAÍS"
+     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmpWX2VtdkduRjNmQWFqbHZkb3htcUJuSGhjVHZOaVVNUmdIeTl3TGk4bGRicHdFQThoZ2MxR29TTHF5ZlY0R2lUd0lTWlNUTmFtckR6NEx2bXVRM3ZIcDdQOGRSRVRBRW55UkRnQmU4X3k4UHZjdlhiN3Z1MmpnRGdfVkFjaElpU28xNjlWWjc4LWthQ0lORW9tUThfdHlERF9iaW92aVVXX2xmNWh4b0RudHhIT0NDV2w3TzgtYWNBWWx2UnhFMFo2cmJmS194Z2pqYXQtaUZGbUdRTFN3OEJOc3hzUkM0OENGRzc0YWlBUm1XZzZR?oc=5",
+     "fecha": "2026-11-10T08:00:00Z",
+     "medio": "Revista Logistec"
     },
     {
-     "titulo": "Ley de 40 horas en Chile: cómo y a quiénes beneficia la nueva reducción de la jornada laboral a 42 horas",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbkFKaS1IWS1BSm9LWXBvUXIwQWYxc1hHc0tmRTNpR3JYU09TOTVfUnpBM29SaEh2bzdGTGNTY2MyRV9kWHlYVnBhU1JPeTNhdWo2RjF1MzY5UTRpMkV1RFAzcVVsRDFYRW5NNjRacldVRUxTekQ2S2lhWHdycjlqZUpnS3o3VU45UVV2bGpSTGhSREZaTFoxRS1ndEk5LS10dFp3NWpnWkFJSFZUS0lyTUN2czc4azB3SV9SM0ctS1AzSHFkZnBTM3Ixb1lsc2N4d1YwcnhzSEVMQi1S0gHwAUFVX3lxTE1FVjhOWm41eXNFeFdXSWpaYUMtbUlLb1hBRWFsdEFnVHAzVnA4aTJqQ2tna3lDX0VJSlNoTWNzRGJ2TUxQMk1XM3BhU1U0OWU4SmpXcFJQR3JRcnhnbjFHQmVheWlseElpd3hvSFRJeFg0Q3JXc0Yxb0FUekpLQkJEQ3ozRE1XME1tMWhMT0xZWWNXZFE4cW80dTFNclYzNnZTSEtQUkhKMWZ1UjRJSFU5OFhEZXl2czNGVTRNZ1lWN2pRWlIxOGpMNGZxU0k1cVNvaVV6Rmp1dDlHUGpBTnE0bGZza3lUYktnQTA5dThWNg?oc=5",
-     "fecha": "2026-04-21T07:00:00Z",
-     "medio": "EL PAÍS"
+     "titulo": "Ley 40 Horas: cuándo será la próxima reducción y qué pasa con el artículo 22 del Código del Trabajo",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS0RvYnQzUUxvNUJxdXoyRFN6X2VvLWh6UUVMbVhrU0lfTXZRRUNtdV96RVM5UEdUQ3hyckdKeEV2UzVtRnZIR2ZaYTNjeFVlUXRZZklpZFdsVEFlcXU4TDBTX1ZkRU15MEZyQ2pHUGxlUWhidnpOSmtlZjduM3E2cWp5bjhrXzJiQjRDcDUxOTVPWHNPMXdYRmMwWDVKYVI0TGRoN0VfcjRwXzJMN0Z1eHFBbUNaQkx2QjRxQnc3dF8yYzVjRVJEUW13aXBpNktLdnZJaEZYUjNjTmdT?oc=5",
+     "fecha": "2026-11-10T08:00:00Z",
+     "medio": "Chilevisión"
     },
     {
-     "titulo": "Ley de 40 horas: Contraloría excluye el tiempo de colación de la jornada de los trabajadores públicos regidos por el Código del Trabajo",
-     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM3RlZUZhQkttWGM2azVWcFozazM5OWJFQzlEdENjTFM3NElvVkdoN0dmYVhZMnAxNFM5RklCOEUyX1VSTFNxQlFGNUxGc3dBUTA2Qjg1ODhlZG9RYnZMSGI2cTU3SXZxaWNHYmFMdkRrYVVidk5GcEZqTVRXdERRdTlRTDg1QmNud2NXT2xrU0JuUE9XZWcyV0pSTmg1ekZiZV9XT1d2WndLQnBkMG1VRVVyRWJILWRvREJQeG1pZDBGM1dkUHAwNjRZeVJlSGdVZzdiRkx2bFh2ckQ1ZmpYYXpnOXBNeTROZ2FCc2NMWXFOOFpaVmoyaExSREJJZ1FtRXc?oc=5",
-     "fecha": "2026-04-20T07:00:00Z",
-     "medio": "- CIPER Chile"
+     "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "BioBioChile"
     },
     {
-     "titulo": "Ley de 40 horas en Chile: Este es el grupo de trabajadores que no tendrá reducción de la jornada laboral este 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUVlqYVF6aEVPTkZyOUE0dDNVQldvVk9vak1PcEprekRQN19EODBDTzVpTUhwZndJN2p0dko1X1g2bHI3V25YWVI1aGZDVkZNcDFKcUlUM0VHTDh1RFJVTEI3VlBxa2JidXpBZ0k4M205S2hpanJ1ZU1rUGtSTVJrRkwtbW5WSUx1QXd2ZzhfWkN0MkJzWVhGM25FcVd0Y1V6ckF0N0ZDRDJmS2x0bUJfR1dSRE9UejAwWm1NNzlmM2EtQ2hVZHo2U0pHLTBQWWNkcDJ6clZDZEdnSWp2X0dnVnpYUdIB9wFBVV95cUxNby1KQ2JvZXdBNFdDbi1YNUQtdkVGVGFKWGNwcHFmdFdUZ3ZHSWNBYVhHVmhfcUJNSHRBRG5mMWFoYXNBWFdObXlTLUhJOElPQ1M5b0JhTXB0d21aNFU1RnRiVlh1d2pldjc5eDJLOEVncGNEdTd1YWNFbjlMc0ZSNUYzUEttbTJ6VmlqS0l4OTZQS3Q3akR3MkNMTEh4aDZDVlc1bG9ZbzRnN1FHT2puTmlBeW5jZjBGLUtvNWxEQ05pMmdlN2s4cjNwUHF5QlFkY2Jaa2U1MDRYNGdtUV91WjVvOTZBa0FvVVdCYzRINzdOdE8yMEhB?oc=5",
-     "fecha": "2026-03-18T07:00:00Z",
-     "medio": "ADN Radio"
-    },
-    {
-     "titulo": "Dirección del Trabajo analiza efectos de las leyes de 40 Horas, Karin, salario mínimo y conciliación de la vida personal y laboral",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5ZmVwM1ViV1RoZTRCZkpBYndLM21hTGRwVEZLam9ndWdIWjhKNldWNHlITW9SUzA5NUM0NTRBa1hwbWk4aXljeVJfRHItZGlzLXFrdkE0Qy1tREh3eS1NTFdyUi1CRkU?oc=5",
-     "fecha": "2025-07-15T07:00:00Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Cumplimiento de reducción efectiva de la jornada laboral a un año de la nueva Ley de 40 horas",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LRnlQVEdjQ25saDNmaHdLSTFodk9pdkVMdWZNa2dpZmEzdHBmb2RZZmJYWEhqZXdBMjNGcHgyU3JZYS1oVG01STBUTTVfUWczTktVek1PcE8tb3g0dWx4R1dQNHREeGM?oc=5",
-     "fecha": "2025-07-14T21:58:48Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Brecha Salarial de Género en la Gran Empresa usando Datos Administrativos de la Dirección del Trabajo",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92Q1Z2bUZVWGUwcjFiSS01dXRiMkhHYnhxXzZTcjIwRnlPQ2lmekVzZHhteVdSd2liYXpUMXJzVGVDQndSLWlLREFFT1hXbnFPbUQ2dUQ2WGVwZVdUbFU5VGZIcTh3blE?oc=5",
-     "fecha": "2025-01-15T17:57:43Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Tendencias de la discusión pública sobre negociación colectiva multinivel en Chile, año 2024",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtalVUbVRZMGpweG1OOTJyaFFJVzlsQXZKa1dxTk5JRC0yRW5KNFkzSENsb1FSUklxZTBlUldGOWo5UF9ocW10TGMyaFFCVmFucHJFek8tek5GYXBaNWM0WWNsUjQ0bXc?oc=5",
-     "fecha": "2025-01-15T17:33:27Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Antecedentes históricos sobre la negociación colectiva multinivel en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02U3VVWVZObHE3S095a0VKZkV4blFyWFNHSjZZbTc5U0VMM3pmSk9UMUFiVjhKcHNUbFVGX2t4S21JenpjZ1hPMTFvNV9MZXNwOGVsajNfQ2dRWGR1UERSVVdzUGF6N3M?oc=5",
-     "fecha": "2025-01-15T17:20:30Z",
-     "medio": "Dirección del Trabajo"
+     "titulo": "Las 40 horas en Chile: Conoce las fechas de reducción de jornada laboral y quiénes quedan fuera de la normativa",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWZTNnN0ZEtFeVZNMXIxd0tDbkpOQnBJY2RkS25qbUJNRnFjRzZqMWZQZGNndGNCSGd0TjRsT3hJZDYwbmZMTHI4aWF0VzdxTEc2MFdkY3VidVFzcVpKeEFuUFJtMWxkcVNIa1g5N0R5SVJBWnVkZ3lLTkdpcEk2YkVVNFFLS01xMk9odVZ3SGRVeFR1VWxMLTIzbDFTTEh1dVpkc3hVc0RHNmM5MGF2Uk9WRUViWS04eDZobDhDaWRpNVhwTkF1alJZTDVMRlJ2dFhJS2lwbmpfaVRHbWVILUV3SzNPSDNzNy1IajhB?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "Publimetro"
     }
    ]
   }
