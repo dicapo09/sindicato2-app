@@ -1,15 +1,63 @@
 {
- "actualizado": "2026-12-01T03:11:36Z",
+ "actualizado": "2026-12-01T23:08:23Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
     {
-     "titulo": "Siembra de nubes será una herramienta preventiva permanente, anuncia ministro de SAG",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWThjTkhmOVJnWGtvdGJNcjV3TVM3RS1kYU94RVlsV21WYzF3bjk3dWMzaXd5YXVWQUFBM1JxcWN3Qk94X2toemVlaElZLV9rVFZfNFpxeWhUZDhubTNBeTRESmN1NkF1d1ZaUDZ2TUxuOThJMGs4bHd3R2t4TFZmWjBKWWhYSTZxWlNLdTM0eDdVRDRFQU9ia3lSU3dUQkJDd2JDaWZB?oc=5",
-     "fecha": "2026-12-01T01:52:50Z",
+     "titulo": "Ministro de Agricultura destaca convenio entre INIA y Agroseguros para integrar información científica y agroclimática",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNajEzdHhWNnE5MzZpdGt3UWdsLXBRRnZhVVEyRWo1bEd4Ukt2SmtWMXR4M2ptd2E2cTVtX3pPa1pTVjNTNTNNVkhOLWg0aVFMaEV4Q1huZUdZd0o0TlhNVkJuNFk3bXRfTGxXcERuaWFSTTVMb2VrQm9sY1M4SFEzc0xDNnJzY0lCU3ZqcEVIM0lBcU50OFZlYXA4Xy1RS1hLVnVsekRYM3ZJY2ZIQjVQVDMyZjlfZkVLX0syRlFRcThhTlNiQ3pBV1FkbURlUTJadUlLOHdOYldlVFFCNW9CYVFfYnFfQnRFTnYtTW1VNWpibm8?oc=5",
+     "fecha": "2026-12-01T22:12:48Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Con maquinaria e infraestructura: INDAP impulsa la incorporación de nuevas tecnologías en el Mundo Rural de Vicuña",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc0JyalVFdVZVbE1YNUhxN0h0YTJ4S0xOblRmc2pia2Q0ODVXWTliX2RwSW9Xb3hQM2dNV0tiVHJINVN2TWJEYmhzVVpJbTdEblpuUGctUU03eThEVzVOeVpTdjVvSW1yTnZUbnBMRG94V3liRWRCRUNjZ1lKSmVab3I1OEVmTjVqT2hZSnF5UjY4ck5Pb1B5YmJTWWJHcU5KWTVXcVRLR0RCTGFOcG1wSzg0NmYzWVN1Q3hrWmFrMEZEdjdXbWJvc0xNQ3dOd0oyQ0NrbURDWUxjOUw3dnF0Sw?oc=5",
+     "fecha": "2026-12-01T19:01:12Z",
+     "medio": "Municipalidad de Vicuña"
+    },
+    {
+     "titulo": "Chile proyecta exportar más de 94.000 toneladas de arándanos pese al riesgo de El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGVqcFBIUkVTRjQtLTduLVVKNEhBRWVMWjN3NEJXcmJBQjU5R1ZQb29DcDF1dnpWVjVfNVVuemNfX0F4ZGNLLWVaemlTeG8ycmVQV24weTcxYXBFNExFcnN6RU1kZmV0OHpMTUpNdXg1RFBCaEFhS2tPbzdFQktsQ3NydTNpZkZEdFFvdjJtTVNpSjNaMjNPU2N3SDBNM2ViOFVHb0ViTWlZRVFlT055MkRQN05IRFE3M0JZbzNJTWF2VlR6MkdNdTBKVHprTEJVZ2tN?oc=5",
+     "fecha": "2026-12-01T18:50:07Z",
+     "medio": "AgroLatam"
+    },
+    {
+     "titulo": "Gê de Emiliana: N°7 de Chile y único orgánico del Top 100 de Suckling",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdndEY3lTbVU4T1VrZXV0X0VMLTVXT3F4NGRuSExxcUdsQjZMNWhHcGNlWjJfamJDckFjQ2dsN3FDWmlKSXEtM29VWmx3Wld6bUNiX1JWQ2hfYUJYM3I4U3d2SUdWLWNuRktJVTl4ei16VnhzSmdVWl9qb1c0M0Y5ZXpFRF92ZmJCYTJ0V3dXblM0dDBSU3dydWoybm1oRlBVM25qNU5COXZWUHd6RDhZ?oc=5",
+     "fecha": "2026-12-01T18:39:08Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Industria avellanera y agricultores del sur de Chile reconocen a Jorge Mohr por su trayectoria en el avellano europeo",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRUpMZ3U3YzlpZGV5Y2FMRVJwckxkdEJpSGVBaGZuVWNGZi1aMGZoZ1V2OHhUZVY5QXE5WV9BX0pGRGx2VHhMaVVldEFOWHJHb2dlVThZQUVOQy01cVhxSUVEaEVvRkhueHB0Y0dMTUNSMDFQU1ZfRGJxU3B2Q3pVTTNlYklFbF9YdVRaRnZQT0hlZXk1ZGluamlSOGFWVU5ERkhmX21weVlBSW52LTk0bEUzX3QxR0dDZGNTZ1NqMjZZUG5WSGFVU1FwSDNKVnVHd2Q5ZzhRR21xMXV1VDZYSmVoQ1JRcFBHRkZOY2JjUF81QQ?oc=5",
+     "fecha": "2026-12-01T14:05:14Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Más de 200 personas participan en Feria Tecnológica para la Pequeña Agricultura",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMTlkcERwZG9OWndycWkteFFnUkJxQmwzQXkwYmNkd0xZNnhadnYzeDB1RmFXQ1VSVElheXkyNFNkT2ppYkd1TXJRZlhRUU4xV3BRZFByWFBNdEF4blpUcHVZOUV2VEhyZlpWVjR3RkRHSEp6YmZaZEtvOTE5Z0lxRFNaYnhDdlZaT2JyOTNhMHBWV0FKcnR1MlNOMzFsVUhXekp1T3A2QV9GZzMwdlVralZyMEpLdEozOVFYbzJ5RVROZw?oc=5",
+     "fecha": "2026-12-01T12:10:33Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "El Niño ya pesa en los resultados del retail, el agro y la pesca en Chile, con el arándano bajo seguimiento",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN1JBZ3VBc3p2bnF6d3VPZG15bkg1UWJUS1FPVlB4UGxSaHhlNWpmcy1sa01tQXc4SHVTUVVmX3BGUEU1VE9kTlN5SUNXVm5LOGhjSGdQQUd4WXVwanlhb3NsMGJZaTFPOEViUXIyLXlvWm1FUTlfdklYOE1CSXNyUDI1cVZrSlhLOWV3Q3RiREdFd2doMThueFZvM0dSSnNHa0QtaUpYOEJlRUNvcFpZeHk2NFZvYzBkcFg0cGVkTlRYa3Z5Nko4QncxQzkxTjJCeDVxNm51RkRhamlxWlB5Yzl3?oc=5",
+     "fecha": "2026-12-01T11:56:25Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "SAG destina L200 millones para combatir la sequía y fortalecer la producción agrícola",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOEU4RW9YdkZoSFR1cU1IUVlSNlUyWFpiQVRSNXNaY0loclFHbHVKTnQ0OVRmYnlhQVVZMVpDQWhnckdKYVd4LU0tTjh4aTY0M0JlMm9fZUhnaEdJbm9HMXJicVFDWlZRYUduREc3cy1UcTFHX1RSRjVIeWpSdER5akhTRjZ5OEJSdXBFaVFxSjktcHo4Y3JsQ0s5aWtXOTN2ajRhbzJ6Y0Q?oc=5",
+     "fecha": "2026-12-01T11:46:30Z",
      "medio": "Proceso Digital"
+    },
+    {
+     "titulo": "INDAP y AFIPA impulsan alianza para promover las buenas prácticas agrícolas en la región de Coquimbo",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVN4N2hDc0laVFZ1Q292T3hMUkxBUjF6MlhPX0NYT293blVpQnpjQmFuWFZMSTl3V0p5OXJOYlExSDRoMzQtdnJEUVhsUjBQR1FmU0tYY19ybmNXN3hfM3BkaExnU2hLVF9QZzE0bnpRQ2Y0NE1HenBJcHpETGZPQ0N1dUxDLUdyV0RobV9uLXpESV8tQ1NSamt2Wm5VQUh3akowbHRoXzE2YTFBQk50VmtYbWJnZFRETVgtcE1sanh5cmlWTGtQTkpyMmY?oc=5",
+     "fecha": "2026-12-01T05:09:59Z",
+     "medio": "Radio Montecarlo"
     },
     {
      "titulo": "II Summit de Agricultura Regenerativa: Nestlé Chile e INIA buscan llevar estas prácticas a más productores",
@@ -25,15 +73,9 @@
     },
     {
      "titulo": "La agricultura regenerativa busca recuperar los suelos y cuidar el planeta",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGpsamRCX2haRG00NURfMVRPemFmNlM3d1Q5TkhEbERicnZFVkNRQkxPT0lKaWQxTlBVUG5yOXpWbnFNNXJZWXN4dVEwSmRQRUNNM3J1WFpIbTJNc25TZkFiYzFHOVl2bnBsWjREYkNCeHJmRUdhQzRQcDlhM0ZIb2kzRmZNQXVLcGZXNXMtY3ZXdjlocEdia3lVLXRmbzJ2NFdfR2p3?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1NRQkFmZHRVeldDNXZQWDF6aU9DemRtdnI3eTVOalNjV0djTG44a196aWQ5VE5LRTJwTzI2QTh3UzB0ZWl1em5lOWxUQTRDSzFwaGdUOUdwb0lnNVJ3MFNRdFp3bnpvRl9oaGhPcFZ3NlVGek10WWlFdGVSOVNWSUNlaFZGeWVQN0c5cmJPaVhpTEtScmQ3UGZn?oc=5",
      "fecha": "2026-11-30T22:42:00Z",
-     "medio": "FM Plus"
-    },
-    {
-     "titulo": "INDAP y AFIPA impulsan alianza para promover las buenas prácticas agrícolas en la región de Coquimbo",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTzVOQTV0RENTZXFsYjcwa3hWMjRnZ3M5cHA3OVVpZlN3ckl3NkZ5eV9EY3BWUlRSRTZQM0ZuaGVJOFBKbVlFYVAteGZQMWVrZ3NmVlo5OWtJRHpaYlBsRzRxZVhIZE9DX3NwYlEtTVhxdzFaWkhhNE0ya1JPY1lUUTM0UkNJT0VscmNrRjlKVEtyMzBTTkotQW5Ia2JGOFZCeGFaLWdEcXIxR0t5WENZdk5WY1ZkYk0ybzd1Z3Y5OElWbDBQdmFMSm9aUHZhMmc?oc=5",
-     "fecha": "2026-11-30T22:08:02Z",
-     "medio": "https://agustinafm.cl/"
+     "medio": "Radio Canal 95"
     },
     {
      "titulo": "Comité de Carozos de Frutas de Chile recibe a fruticultores de Extremadura y abre una agenda de cooperación en contraestación",
@@ -52,48 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWkdvZnhwQmpKMl95RkdlMHhEM2g4STRJQmVqeGZuVGdoWVMtVnZKaUJzcUtwc2d2dkx0TG4wRUx4Tk4zd3VQUXNINW5qUjhhdnNKd19wcF9hTE5KTGRZR3o0YXZVVXNZOUp2SlFWbjN6Mlo1Sm1jM2dHWG1EdnBYR3Y1NXJEU0FqWDRkczdrVFFrN3JEQUZZbVlKaWNXWFYtQmxHM05pSFdrYldPV1A4TGVNX0VyVWs?oc=5",
      "fecha": "2026-11-30T18:17:46Z",
      "medio": "Radio America"
-    },
-    {
-     "titulo": "Con maquinaria e infraestructura: INDAP impulsa la incorporación de nuevas tecnologías en el Mundo Rural de Vicuña",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVXhvcVVURkJGZHFsUmFILTRjNEVpNFZTdU54X3E4SVBzanNITnNkU0xDdVNMeS13aEFtYVpCcUdvN2JZTFNyeWZwLVpJd1Z0WllEMUNKdXI1RDhlTmRsN1Y2OVVFR1IyS3lHNUZ5Zm40WFpVZFJqQUliRVhpQXFsZFliTy1WT01zdVBRQWpxSnhVZFhra0RORVF6WEJkektlQUlpWDNZVV9admoyWHYtN0htd05PdldQdndYR2ZRTmZ1UUhwSnAyMUJ1bmpTd1BndFk1Q1NtZV9FTVhGZXpXOV80d29sUQ?oc=5",
-     "fecha": "2026-11-30T17:00:00Z",
-     "medio": "La Serena Online"
-    },
-    {
-     "titulo": "SAG actualiza registros para exportar uva de mesa a Brasil y manzanas a Perú",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUJIQ0VSTmVFSFhXWHBPSnZXY1FBcG9zVlNUY0lncHcwSFBtMGJERGtDeVJKNldwcXBRTzRfN0w1M29QY2p4MW84eFMtZS01bWhvd3phUkxVM0xHaHd4TjZrd3RCMFZ0UlVybU1SMG1ZM2Qwd2JBdG1YMk5FN3VJTllLeU03OW5uWEFGVUFtMTRPYXNQY0J4clNQdG1mdkc0YmNXOWl2N214LWNndklmYmUteUk2YnhMcVZn?oc=5",
-     "fecha": "2026-11-30T16:50:19Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "INDAP cumple 64 años: los desafíos de la agricultura familiar en Chile frente al cambio climático",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVi1WOVZ4SDFtZThWZXFyWEVPa1gyRXU3enVHbmhsd1FEeU5tMGhRdE9IWXVNdS1NVk91bEwtc0lnaWlGSXZMYjV2NHVmVWlXUGV0a19valNWTnVBZjRkZUM4NTZjWTZSb1VuYjhuZDNUN3RpSjBVWXAxbFh0YnJ0LVVHLUVROG9xODh1MlJyYmV3UUdNYkJUOXJOWVJfZGZfN0VsZjBnQzRwOGFpWmt5Wm4za3J4U2FzQzRydlV1UHV6V0QxaWdidkN2UWNlNjVxSUc3SDliZFhUUQ?oc=5",
-     "fecha": "2026-11-30T16:05:59Z",
-     "medio": "Meteored Chile"
-    },
-    {
-     "titulo": "Nestlé Chile impulsa el desafío de escalar la agricultura regenerativa",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOel95NG5tSkwtS2tYd1ExcnYzM0V1TU01S05zZEZ5UEJXazFhOFJTdm81NUJiR0RPQmtLTGVTV0w4bFBJZ0o1Q0dqcC1BUmFsd3lqRUczclNHWGVYRUJLZ0dWSVhMUEtKWEJMMll3cUE2Q28yd1puaDJ5UHc4dnRBWEI3NjF5dG12RUswOGtjM3Q4alZ3ak9zemJtX083c1VrZnlYN21FREw5QmpDWjFJNElsNjBrcExwSGw3S1FsWE1iRVdX?oc=5",
-     "fecha": "2026-11-30T13:44:00Z",
-     "medio": "Diario Lechero"
-    },
-    {
-     "titulo": "Expertos analizaron los desafíos de la agricultura regenerativa en encuentro organizado por Nestlé Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVGJWNHgyOWhTZkhZMTBUNU5YTFljeEdtY3hVYjZuem01Mmt1QWxGX3RXYlBMU3VKa2MzZlhrM1h1WXdEVGRZYjZwbmRlT1FJVlY4b0NtNDNLMUh0V1JrdW90NnpUTTV4TDZSYURhY2hLOGxmZE1GZU1pM24zTWF4cHI4WTRsSkUtcHc4WjZzb3ltbXB2OXJJMUVoUGdVOUM3Q3NYb1Q0cWZEZDJDenYwTE1OS292bnZYVzREZ1BpbzBhcjFoR0tRdE80dkZvb0JyeFpMNzRUNWdRQkJiMC1TT1gtNNIB6AFBVV95cUxNUDd3dkRRVUdBclYyMk9QUXRrb0dKWUl0UWhjTkVRSlJxWFlhc3l4UVJYQk9kTnNIZWM0X1pDTnRoWV9JXzBMNDlkbEx1OFVlLXN0b1d4X1VVcGp0Tk9ZaTFLMlI3YVQ5OHI5alFVZEV4QXVqQjlGbmtkV0JKb2VvTE05NWRnQ2VVaEZtUjUwNVFSZ20zbHdUVlR6S3FSX3ZFcGFUWHNxWXRjUGZmNVBXV2g2aG1pMDI5R0VIOEVNSkdFRDVjYk1uekFuQUpBV2lqb3R1WE1NbC15NDJCcFlNQkpybV9ScDB5?oc=5",
-     "fecha": "2026-11-30T11:41:00Z",
-     "medio": "Mega.cl"
-    },
-    {
-     "titulo": "SAG autoriza subida de ganado a veranadas en San Fabián con foco en la seguridad sanitaria",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRnZBRFQ4QjZTVkN5U29IdUFZdXFzX0lDZVZkbndLWUYyNW5ISkJqRzhweWdkM3hHeUJsSnA4blBueXdqYXNrcEdUNjBQd2JQMnNNV1dpdFZuOHByMG91QzlTSWNxN1ZRb0szNmFyN0wyVlF5ZU1UUE9wN3ZzbDVWQ1Bja3g3MG1mUzM0bENrUkY5QzdNcEV2cVNsNXNnZWs3Tlppa2NGMWkxQlNPR3JyWGtTNUMtQmgtYnh1VzViUkhQYlVrN1M5UWd4bGRQZw?oc=5",
-     "fecha": "2026-11-30T11:28:52Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Universidad de Chile otorga el grado de Doctor Honoris Causa al agroecólogo Miguel Altieri",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHZ0WXhDRnhJX0xxOHVQSTI4M2dHQ1JHcU51RlkxNS1Md2l4bWlWYzdPdVRIc0NYNW1WSlF3NUNiSy12QVFqUXR1bVdmZmdscmVjUXFvNDJpeXB3emw1THRCRFRkRThSNW45MS1GbHZiWDMzY0dTMFRuQVV2SWNhZl9IN1BvUjdtRUhXUEdRbTdwdWE3LTZlc25xREc0dE1sQWJYX3NqSVlmZ2Roc2p3aW9DMFlhTGNFTUtib1RJakcxcTlERjVGMk1namlMUQ?oc=5",
-     "fecha": "2026-11-30T11:08:52Z",
-     "medio": "Portal Agro Chile"
     }
    ]
   },
@@ -102,9 +102,75 @@
    "nombre": "Agro en La Araucanía",
    "items": [
     {
+     "titulo": "Jóvenes de La Araucanía preparan el lanzamiento internacional de su primer videojuego",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNDVaTk44OWNvN1JwMk5nY0d0OENNUjF6QVFRbDBQNlloSGZ3WUt2eGtCaHpHRnFoWmcxM3BueFpNcHdLazM5bGwxZGZFSlVFYXU3aGdnbGZOLVphVEEwbU56ZWl2YXhCYmRILWx3emtsMld0WG5uS3BEdVQyeF95RExKd0RzVklScEE?oc=5",
+     "fecha": "2026-12-01T13:39:36Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Desvinculan a seis funcionarios de la SEREMI de Desarrollo Social de La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3RTNXN2R21IZzg0WEVnN1lfZ21fRDB3bTlnZ3FsNlF2TnlRd1NOSlZabkJXTmlRUktfYzAzYWJNZHNieVFpSS03X045R0FtNmdMc3hpbUI4YnAyeWxkRUthWTJLN0dEQ3o1NTV2Y0xFckU5NDJhdFFPaTEzUnJraVYxTmhvUzBWUkxCakNqRDRZVGFnc3cwRU5pTEwxUQ?oc=5",
+     "fecha": "2026-12-01T13:25:46Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Comerciantes de las cocinerías de la Feria Pinto denuncian más de dos meses sin poder trabajar",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LMElZYVEyN0xlcjczUjlOVVpWLXhUMmJkOVZpRURUTXlTVENHb09fOUpmSHZwR2lHMnJmRnJiYnhqRGdUX2RoZ1pNSlJCS1ZyVno0QkZQR20zS0pnRDNEbzJmdHhUbTY5TkJVZF9PcjUySGd0UkdnUGsxOA?oc=5",
+     "fecha": "2026-12-01T13:19:08Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Mujeres rurales de La Araucanía protagonizaron Gran Txafkintu Regional 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFZlBua0pnZ2VhQkQwRi1lZ1JBeHFWNlhXTTdVUnV4cHA4UVMwY3MtMTQ3VC1hNUV4aDFpejJRN3FVaTc1T184WHMxNE02bG1HamFwZk1OUnluTnNNMDdxMF9iZzNDM3RsQkhlRUNKbzdtR2x2cHl6SWhzMjBXQQ?oc=5",
+     "fecha": "2026-12-01T13:10:24Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Loncoche recibe $166,5 millones para mejorar infraestructura de tres establecimientos educacionales",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXpNUXJEVDJNaWtNeV9HT21xY213blUwNFdTX3h6ZDV4cFphOVdfUTBEdThJQW1jUGNPX1RIall5REQ3MkVMRjM2ZUwtSlc2anYyTDZmZnJ0eFlocFkxdnpzLVBRQVJkRU11VjQtOXVjLTMwaUdNNkdBMS1lNkY3b1RBS0R5S1F3bXZKLV9rekRYRDV3d3lxZkxaRms4aXM?oc=5",
+     "fecha": "2026-12-01T12:40:16Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Productores de papa de La Araucanía exigen restablecer barreras sanitarias ante riesgo de plagas",
+     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHpCTjdHUkRVZ0xwS29OV1ZXUWx4QkdESE1FS09aX1ZxWjlDd1NaTkdpNEFFemYxNDIwM3pfSEhxV1M5bGRCTmR4Y2hLTDJiZUl5Uk1tUEdwS19zS0hTN0VVcGdXUF9UQ01yczU0VzlhQXdsNld3WGd0Rk11M1NtdXNyb1ZreE0yOENHWXdlc1d6X2RmZ3M0SDF0Ty1iRkhhdnBRMUx2eU9PaGhfLWdCejhzRVRBdWxyVUlHV2xVVGxkLTdHMk5NMm5XTkZTc05MRmxzRG9GVU9hTEpGdTVtOTBzWVpPQXBpbk5Oblc4LWhRQ2JF?oc=5",
+     "fecha": "2026-12-01T08:45:01Z",
+     "medio": "Diario Frutícola"
+    },
+    {
+     "titulo": "Estudiantes de Pitrufquén realizaron trámites del Registro Civil y recibieron orientación sobre responsabilidad penal adolescente",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUJZQUhLN3NmV09BVm1neVp2aTdDVEJqYUdiNVFLUHlsQXRBRzY2THJ1SnE3dldNSy0yRjJ0cDBHTlhxZllYdGZzcWJaNFpBOWludk5iRW91WkVHdnpUam9mYUgtME9iVDN0LVFXOVZLRktua1pDVHZXbVZFQ29SamdvSQ?oc=5",
+     "fecha": "2026-12-01T03:07:30Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Andrea Parra defendió su voto a favor de la acusación contra el ministro de Justicia",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlJOdlduR0pEU0tTSDVnMmhKVHo1ckdlUElwN21rTk1mN0RfVjdpSjAzVWloVjBiaWNkVGZOY3VuU2g4RzZMMUd6d25HSFlyQnhQUG8zS2h1ZmlrejA3dWtxS1JCaFRSbEVCWG1Wbmt5VGloejVhZXJHNGI0Z1ViRHp5RkN2N1V0SUptanFB?oc=5",
+     "fecha": "2026-12-01T02:57:28Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Tres diputados de La Araucanía rechazaron acusación constitucional contra ministro Rabat por rebajas de condenas",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONTFkM3RLbElkVHhvVXpSTDdlT1JEVzdCSG5tbWl3WDk5cHhhZUNUWUJDXzNfM1lmOUJ1SE5pcEktaVNZSkRSSGVvUDJ2WkxQMUtYY3gxZ2p3S2NyWjNhNWh6dmcxdDJpRkx1Z05wLVk3d1V6NnJXcWRXQlRhVnlFdmM5Wmhhdw?oc=5",
+     "fecha": "2026-12-01T02:52:28Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Fundación Karün cuestiona abstenciones en acusación contra Rabat: “Frente al abuso infantil no hay neutralidad posible”",
+     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zNG52djhEQTV0MzJqMFNsNThlaW5zWmtYX2d1V1hrZVVVYzRIeENVQmZfU3NMYlc1czJfc3cwQnRrT1pOcDc0NWlRd2ZyZzdmdEE1emNqN0dxSUU4Q0Ewc1Vuc3V5alhGbkxKX2p4M0ZSZnV1bFNr?oc=5",
+     "fecha": "2026-12-01T02:37:26Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Gestiones ante Hacienda buscan destrabar proyectos habitacionales para 206 familias de Gorbea y Pitrufquén",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktQNFo4VUtLM3hSUUNLZ1ZOTHpXVy10NFlfenczLWxyVVIxcDhaSmpiejU4S3dRQjhyVVFvU1VlQldfc1JfWkZJVURxZ29qMjdjTXFBMmlqUVBtNUZtcVBnVjdOb081Q3FaVkZ2Um5oSUt0emY0NmoyMkVsbjh6MA?oc=5",
+     "fecha": "2026-12-01T02:37:26Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
      "titulo": "MUJERES RURALES DE LA ARAUCANÍA PROTAGONIZAN EL GRAN TXAFKINTU REGIONAL PARA PRESERVAR SEMILLAS Y TRADICIONES",
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdWtBbjFfX05RQjhEUVBOSHZCMVRNT1NOOWtPbXRtalBtcndiNUV6aV9tR3ZVcnFsWlhmSTFfU2wtaXFYWUdfRC1NaWZVUHo3SDFhQ3ZTODRrVGIxQllUckpYTEpDbTQzalQ2QUY2cFI2dTFFRlVnbml2QWFTeVhva1EtaVJKVFkwNUtqNXRBbmcwajd2dTVSQ0dKNXlLRkpqMlNmQl9ueXlNWWVVeWpSQWcyYXdYaHAzY2I3VjZFWTBIWVhqYXl3NGZIeXI3aEpEa093ZXZpOEVZUmlHRXhFeVM0bjlfVnlkQ1E?oc=5",
-     "fecha": "2026-12-01T00:17:21Z",
+     "fecha": "2026-12-01T00:20:06Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
@@ -114,81 +180,15 @@
      "medio": "Las Noticias de Malleco | Region de la Araucania"
     },
     {
-     "titulo": "Agricultores de Malleco alertan por nuevos costos en cosechas ante cambios al Código de Comercio",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2p0Z2tqZ2cwMHNFYVYtbG1JU2dnS2JhTi1lS1BadlBOWU80R3JzVldXcnJCakdnTVA5U3g4Nk1Yamd3SlRNa2RnbXF2cS1GVFR2X0xSc0U2cXQwR1MzMktNM1dLS1hLWnVpazFRTEFfZm95YnFnb1MxQ1hPaVBKSW9rMkNxWlhHT3NBYkRtRlVocXR6Ny1adXgyT2FNWVB5WF8xNjNqSDZaRWtVVV9wTjhtMEJMYUpERWhhTjdR?oc=5",
-     "fecha": "2026-11-30T12:30:47Z",
-     "medio": "Diario Tiempo21"
-    },
-    {
      "titulo": "AVANZA EL PROYECTO DEL MERCADO CONCENTRADOR EN PADRE LAS CASAS TRAS ASEGURAR RECURSOS EN EL PRESUPUESTO 2027",
      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUE9UbnBUc240YTEwSmhtb1M1ZHl4clJ0b2hvU2t3MFVCTUNUY05lT2pxSURKWUdpSVBXTlFnbC1nX1ZleURJQjFxc2xfQTRoWlFlZnpYWHRDV05IOHNEdUoyNlo4Y2VtUHNIaFBmQWR3MUxvbkNXbUJEYlFTR1FMdjBvNEdfXzhhU05fRlVkeERmUW8yeERVRWNBRHd6bHI3YTlIOWFzTDZRbndLYnd6ejI4eEl5OGI1Qmg5Qm5QbGh2Qnd3YVFZOWl4WFFyMi1HM3hnVVRYZm11Qzh2aW5IdHI2UzY2VFlO?oc=5",
      "fecha": "2026-11-29T22:00:53Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "LA ARAUCANÍA PIERDE MÁS DE 5.600 EMPLEOS EN UN AÑO CON EL COMERCIO Y LA AGRICULTURA A LA CABEZA",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDFRN2RraTBoVkd0YkpKem1iLXp2MHlOSmVjWDB6T05xVU9Jc1JRYjZiRGF2RmNNRjkwdFp0Qmh2Qm81QlNMRGpfbVlESWYzdzRQNk5FLWFHSmtndGVvV3ZjQWk4bDFDd2lvaTZrYWFhY2QzRm5IM2VBVE9EVnVnWGJSZHF4RUhBNGR2eklxSk9NaTZveEU2UXBINllrblpDSWs2MHJQTW5ULTY1bFlJYWMzTlNVZ1YtMERLbmZYaDFzZ2JidWlVQkVyNXBCaGd6UDAtWG9ncw?oc=5",
-     "fecha": "2026-11-29T00:18:14Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "Senador Becker lleva a BancoEstado las urgencias del agro: buscan destrabar créditos para agricultores de La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWFFFWmY0TDIxTnc0d1BIbjl2NmxBVWE5bWIwNExoSnR1ZWlqZ2N3TzJpTXdERzUtZ3dKTFZSWUVRWmx6RDhSa3hrTTlXazk2WnM3Vm9FQ3hOZmxRMm9LamUxNGJvQy15RzZRLWpYVm1PRC02a2pfcDZmLUVOME5yajVrTVBlWUhzd1hLSjhwTGlHSHZROE45OHFKdXZYM2NWOG5nLUhUYW5hZjZhV2lHR3RLMHNScDV4amhGMnV1RXZObXlyaWVWTGJoc2ZzZHM0eHNTUjhmbTl2RTdnUV9pSlhCM1NMMjlDNG5VR2t3?oc=5",
-     "fecha": "2026-11-27T11:38:01Z",
-     "medio": "lavozdepucon"
-    },
-    {
-     "titulo": "Agricultores de Malleco hacen un llamado a delegado presidencial de la Araucanía por hechos terroristas: “no ha estado a la altura”",
-     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZkVmWDJOdmp3eG56Q2loc1VtdFRFS2VFUmVkMF9HUDhsUFJNQWhWMlZNaE9XWms5SmRydUdJSzY5eEVNVjR0cGNTWXgxdTlDR3RGRFpEaU9MQkg0NnE3aHhUQlpLMVYzOU01cFJhZm1TOVNEbTRqcENYLTlZZDk0dkdRUEYzaS1YNlpNN2tDOUd3NGQ3dmVFdEplU2E0bUp4Q0xDZXdRT2hUSHhVUzRLd054Q0VPMWkzRkNSdEJmcVBsTmllYjVGYjhnYXF1WDc1Wk9ZWHRSdzZBSXFCLXFYQzJqanBpOTJFa1BVRzJLZTFyaU0?oc=5",
-     "fecha": "2026-11-27T08:37:13Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "En Expo SOFO 2026: PTI Araucanía Frutícola de CORFO y SOFO cerraron el segundo año del programa con ciclo de charlas técnicas para agricultores – TemucoDiario.cl",
-     "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOElENXNLRTdjdkhwNm9JaE0wVk9zeDExNFQzS3pTQ3ZaamZibU14N3BrQXdObFhuT0FocGVxTTZWQW1iNHAzaFUwMXZsSzVFLVZ6WlZNMlFydVhsNUg5NlBVZW1GYXowUDRYUzFGZUkzNzlEMlNIbDhwY09mTkxNaWRjVVliOGlHWGcwS3ZhdkRVdGZTSHpZclE0eDRPemJuRnB2eXc4TTFZUUZhN0FaQzdsUXVpWkwwUFRqV0I4bmJtTkpUSXB5VVRPdk0zT2J6bnZYRGRXLWppYVFBdGVUd2JSNU1nemJLamJxRXU1NzZVbTdJbXNIMU9xbF9tX05TZ1R5djd6Z1BWdw?oc=5",
-     "fecha": "2026-11-26T20:06:33Z",
-     "medio": "TemucoDiario.cl"
-    },
-    {
-     "titulo": "Fin de la Remolacha: Iansa cierra producción local y La Araucania suma nueva incertidumbre",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3hUd0dEUUVBUnZ3bm9LQ24yVUxBTms1ZGdZRVlvT2VENmlrRVhvTFU0Yi1zMzJUYzBjVW1XSWVsTFM3OFJ3djdFTjY5MkJfSXlUcWhveENic2l3MDdaYm1uaXRSS3VIc3FHY3RqUnlKTUN4WjgydHREWUVkWG1jV0l2Yl9IRjB1cUR2cWxDMTBDdUNRcmtxOG1SbF9RN3dDYlVYaTZlQUpNLXVzRXVidmpaaHFfek5fV2dibmJxVXdsS3c?oc=5",
-     "fecha": "2026-11-26T15:50:38Z",
-     "medio": "TemucoDiario.cl"
-    },
-    {
-     "titulo": "La Araucanía: Subtel y Claro inauguran primera conexión 5G en la localidad cordillerana de Liucura",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDhhSHd0RWVuTnkwQ2hoTVN0azdCd0l3MjgyMFRuZHRmYTBjZVhJRFVlR0V2YlBIU3dzNHZ6V0l1LS10a1VYRkNTU0h3ZDN3QXprT1VGNmZadDd4bTUyMmFha280d2JQZ0tQSmRzSWpEYzlBaTgwOE1zamV6U18wR3A4VGJkZGpSMFAxekdjNDI4T0xEQUdRZGhNbnoxN29fQU95MXVhNU40emZfbTJtMFg4YXNPYWN3emVmSDVsOXd6UQ?oc=5",
-     "fecha": "2026-11-26T15:21:21Z",
-     "medio": "Subsecretaría de Telecomunicaciones de Chile - SUBTEL"
-    },
-    {
-     "titulo": "FOSIS elegirá la más deliciosa galleta de Navidad de La Araucania",
-     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjN4WGZYVmotekJCZUVXcWZLN2NMMVJ4c18ydWlPNE5ibWJWM2xTWkRrQUhfcGhjUW9ma3lyUDhCUy1DYUphTlVzU0ZIU19jVUs5YzdoMEpkV3Q5emkzZkJpTkxTYnRoVW1xSnJUSDljby1hdmNMWEpNTElzU2k4ZGJqTDhpQjRTd041TE40TDgyNlRRNnJIMUVyaFNFMVhOVUEw?oc=5",
-     "fecha": "2026-11-26T10:55:25Z",
-     "medio": "TemucoDiario.cl"
-    },
-    {
-     "titulo": "Seremi Agricultura anuncia la suspensión de las quemas agrícolas y forestales en La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS1dVUkRqdGxRc2tQcTRRYkZRRTYtWHZHeVd1bjJ5QncxSVFRc0VBNHpwR3JSbEhiQ1RUMTZpdFR2UG1nSl9kTWRFVGdydXFhMkplaUg4S0R3YXZYTXY4OXMzT3pfWEtkMnFfTzR4cGpCZjJrbTRkZWZ3MERNM2Jrc1NUajJCalBuOHBfUE5HanBxWFY3VE5odm95eTVRZ0E4Y2MyN25Ca1NWdXlFbWc3cEx0QnVzYk5IbVN1N2lxX2I?oc=5",
-     "fecha": "2026-11-26T09:15:43Z",
-     "medio": "Radio Temuco"
-    },
-    {
-     "titulo": "La Araucanía destaca entre las regiones más lectoras de Chile: 68,7% leyó al menos un libro al año",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdHN4RGVLUWV6Z3RaQUVrR3gzRFJ0bGR4aVRvWFVSanpoNVdHczg5aXpSLXZqY3RHWXF0X2NyaHh5MDVCTFpyVVZ0d0pPZ0VTYTNLMTZ0V0EwcVhpcVo5S0RqcWY4NzRFX3lDTURuTnMxV29oVzZMSHhLSkdCXzVNc0s2VXo3VXFKT21EekZodFgtN3czUFZrUFZlNW8wSGNrOXlUREdXT0l2TmVhNFRmSFBMV192aVFoUEQwbUhQZTEyTVgxcHljNEotRQ?oc=5",
-     "fecha": "2026-11-26T05:14:53Z",
-     "medio": "TemucoDiario.cl"
-    },
-    {
-     "titulo": "La Araucanía suspende las quemas agrícolas y forestales por riesgo de incendios",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0g0ZzJJdjdmd181UHNoVnVZbENaNDQxNVljWktPdVpVMmdhaE0yOThhV2VZNkxLTzZRVjR6YTFYazRBY3VfQmtlYy1KbEtWbEZzNXJWQXV2dHRFS3RmVUFadEVvZFROS19IRk03dzFNX00zUENvWEhaVXpmUW14eC12Rl9iSHdaRGhBc2FERHZOZw?oc=5",
-     "fecha": "2026-11-26T00:57:47Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "FUNDACIÓN INTEGRA RECUERDA QUE ESTE VIERNES 27 DE NOVIEMBRE FINALIZA LA POSTULACIÓN A SALAS CUNA Y JARDINES INFANTILES PARA 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbURPREQzNDN6RlM1T0Y0b21wYVJIbXVCcWwtQmd4ZFAyVFRxbjRFdTFyVUNlWmhWVjVwQTVmVFN6dmRaeFdXVnJGSlVyWWVFb2luaS1lU3RfcXNzZE9BempCZWZ5TnRtUUhmbXFfX0FJd0NVRjVNcG5MbnU4NVF1SDRfTHJMLWJpMVBIMHpZeExJbjdUdmEtVjdQZng1dTNpTTdKYUo4QUxGZC1QWFdYdHVLMlVFeUZQMFZVT09IOHFhUXVmcTJLZ05Sb09ucmE4SDlSQ3pPb2E3bmdnb3J6ZTltbGtQczIyMzl1cjVoTDFpa3R3MUhWWTV1Unc4LURwUElR?oc=5",
-     "fecha": "2026-11-25T19:33:35Z",
+     "titulo": "AGRICULTORES DE MALLECO ADVIERTEN IMPACTO ECONÓMICO POR CAMBIOS AL CÓDIGO DE COMERCIO Y RECHAZAN COSTOS POR TIEMPOS DE ESPERA",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdlpzcUJfcERTUFpMNEVta0xfdXc5dU9wTktZVXYwdVNQMXktVmF4T2hVdHB5a24tMmU3d1NaVndIMTR1VDA3WGRJS04xdVEzLV9YcDFGSW1iUFNKTEt6RWN4NlJkWmJfOXdrM2RUbEdOTXZ4Vk5pb09ZMzR3TzhTWnBhMkh0ZXk2YW96YWhXbEU5NXNXY1ZfYkRvbURiNkdKVGk3OWp0c3N4bzR0ZHFsVGNmTjJhdnV5cFVHSXlkNFdDRnRXY3FaTmVvNUg4bk5wN1NsenFzNllZWnFPZVNSV2sycHpUcEVoQzhpUE1MYWIyYlBhQkcyQ1MxOVdqTGM?oc=5",
+     "fecha": "2026-11-28T18:19:08Z",
      "medio": "Araucanía Noticias Temuco"
     }
    ]
@@ -252,16 +252,16 @@
      "medio": "CNN Chile"
     },
     {
-     "titulo": "Ministro Campos respalda visas temporales para migrantes en el agro: “Chile necesita esa mano de obra extranjera”",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUENYWHgyaEZPMV9TRmtDamJoQ1lOUXJibHlpMzZaazd5cTZBUGpHMllFMmY3amhPbHZXbHBPMFJpU2lLaU5FYnVvN0VaNlZpSUlUOWR4VDV5bEI2eUxQS2l0R1Z4aFMtU3ItNXlYblFSMFRJcTNoNVJBN1c0OEtEemtRSDBUeUJRZmppTGhMT3poZ083Q0w2TW0tSUxQbF92ZmR2TXF4aDdoTUJ4My1NWUgyOENSZHpKSjVNSDlkSXhOcGQzNzNyZzhRY1FHVUNrY1FZcV82SnY?oc=5",
-     "fecha": "2026-06-25T07:00:00Z",
-     "medio": "CNN Chile"
-    },
-    {
      "titulo": "Ministro Campos respalda visa temporal para migrantes en el agro: \"Chile necesita esa mano de obra\"",
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUzFhNWVtcEdhNHR0eU5Ba1A1RHZUSDlZZW0wU3drMmhjX2poOWJFdml1eVhFRjg5SEpLSHFLNEVVeFkzS21EMk5paUdUVTVsYlRwLVRuTDdMcWJ5MFV3S2hrV0QycGRJaG9XZWNhR1MyR1JWSENxYXNYckFJVFNDc3hXcVV0WC0wVHNUTXRjS09kR0RZV09wM2cweUFnRXNwT1VHZ2EwanFQczl2RWlBVDgwTm9pcUlsQmZBajlsSkZ4Y2w1QlZvaDUyeFJkcFFsaWVVZnNkUHJPeUZLZXlKMEJLcTItNnJ3UXExbGdIVS1yZ0d2aVln?oc=5",
      "fecha": "2026-06-25T07:00:00Z",
      "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Ministro Campos respalda visas temporales para migrantes en el agro: “Chile necesita esa mano de obra extranjera”",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUENYWHgyaEZPMV9TRmtDamJoQ1lOUXJibHlpMzZaazd5cTZBUGpHMllFMmY3amhPbHZXbHBPMFJpU2lLaU5FYnVvN0VaNlZpSUlUOWR4VDV5bEI2eUxQS2l0R1Z4aFMtU3ItNXlYblFSMFRJcTNoNVJBN1c0OEtEemtRSDBUeUJRZmppTGhMT3poZ083Q0w2TW0tSUxQbF92ZmR2TXF4aDdoTUJ4My1NWUgyOENSZHpKSjVNSDlkSXhOcGQzNzNyZzhRY1FHVUNrY1FZcV82SnY?oc=5",
+     "fecha": "2026-06-25T07:00:00Z",
+     "medio": "CNN Chile"
     },
     {
      "titulo": "DT aclara aplicación de Ley de 40 horas a trabajadores agrícolas y fija límites diferenciados",
@@ -348,16 +348,16 @@
      "medio": "Siempre En La Noticia"
     },
     {
-     "titulo": "Murió Dolores Huerta, pionera del movimiento sindical e ícono de los derechos civiles latinos en Estados Unidos",
-     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXFCX3J3S1pVMHlBMktXRmxIM3pPd1Y5X04xVXRfcWFnSFI0dnY3QnhXLTVyWVBCMkJ1eDQxd2VrN252TjAyNEt0a1JmXzU2UUUyUG56enRhUS11OGdOek4yR3k1LUFMWXl5bzdzS1lfc21RMHVSd2pnR2lONWo4MW41TjNBeXRESV9MZXp1SzlrMUU3Ql9CN1dKLWFTTkptRTg0bk40SVRkMkM0WmxRTzRpamNVTGpIblc1UnZHck91c0gwMEdnVzZta1FnSVJYcDJmT2RaR3pGT1R4MHp0UlJFYUZyRERJV1pNNUtZZXNJWHPSAY4CQVVfeXFMTjZFMXp0TmZRUkNaSEVfVHVMa1h2ODh5Z3RLb1ZqVmxPS0Q4M202cENSZHd0R3NFT0lCcC1VLWgwaWd6TjJ6SldGRHczeUJ6WEZRV1p5cFZnWm1UYkpPXzhiZU1KbUxVWU5nX3RqOWZlTjRaemFFY0lZcjVYLUNSS1JMV0RqYmdrU0J6clFGa0VpeXlDNDdYVk44OTBtTlJjUzUyRXBFb3lZZWNLUHotbzZ4LVhuZzM2b2JCeHNhU2txd1BfWVlYRmVCTmN0S2VpTlRyUHNvNXhJVHpLcnBUa3AzbXNzNHBrS1V5cEw4OTktVU5sU2wtSFJZbXNqNnQ3X05pVnB5MEp6R19mTHJn?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "Muere Dolores Huerta, líder que denunció abusos de César Chávez",
      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWVGeUtxMG4zaUtka1lhaHI1QnV6OVphTG5jVlZYeVBQeWNXOUZDWDVVSDNqUWI3MHphRFd0eWhpcl9YLWc0WC1CbC13Rllkd3BROEE5UV9CR3hvQ0JPRDFSTmNOWEh5SXpuZHFJdlpJWnNyU1R6bHV2Njl2YXVfZ1FjNGhRQnVpbzdGS21yR2NMbXctVTNCTEhvRWxOc0ZDdktScG0yaw?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
      "medio": "Acento 21"
+    },
+    {
+     "titulo": "Murió Dolores Huerta, pionera del movimiento sindical e ícono de los derechos civiles latinos en Estados Unidos",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXFCX3J3S1pVMHlBMktXRmxIM3pPd1Y5X04xVXRfcWFnSFI0dnY3QnhXLTVyWVBCMkJ1eDQxd2VrN252TjAyNEt0a1JmXzU2UUUyUG56enRhUS11OGdOek4yR3k1LUFMWXl5bzdzS1lfc21RMHVSd2pnR2lONWo4MW41TjNBeXRESV9MZXp1SzlrMUU3Ql9CN1dKLWFTTkptRTg0bk40SVRkMkM0WmxRTzRpamNVTGpIblc1UnZHck91c0gwMEdnVzZta1FnSVJYcDJmT2RaR3pGT1R4MHp0UlJFYUZyRERJV1pNNUtZZXNJWHPSAY4CQVVfeXFMTjZFMXp0TmZRUkNaSEVfVHVMa1h2ODh5Z3RLb1ZqVmxPS0Q4M202cENSZHd0R3NFT0lCcC1VLWgwaWd6TjJ6SldGRHczeUJ6WEZRV1p5cFZnWm1UYkpPXzhiZU1KbUxVWU5nX3RqOWZlTjRaemFFY0lZcjVYLUNSS1JMV0RqYmdrU0J6clFGa0VpeXlDNDdYVk44OTBtTlJjUzUyRXBFb3lZZWNLUHotbzZ4LVhuZzM2b2JCeHNhU2txd1BfWVlYRmVCTmN0S2VpTlRyUHNvNXhJVHpLcnBUa3AzbXNzNHBrS1V5cEw4OTktVU5sU2wtSFJZbXNqNnQ3X05pVnB5MEp6R19mTHJn?oc=5",
+     "fecha": "2026-10-28T07:00:00Z",
+     "medio": "Infobae"
     },
     {
      "titulo": "Murió Dolores Huerta, la líder sindical icónica que acuñó 'Sí se puede' y cofundó la UFW, a los 96 años",
@@ -390,6 +390,12 @@
    "nombre": "Leyes laborales",
    "items": [
     {
+     "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
+     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
+     "fecha": "2026-11-30T21:16:41Z",
+     "medio": "anef chile"
+    },
+    {
      "titulo": "Propinas en Chile: ¿Quién decide cómo se reparten, qué descuentos están prohibidos y cuál es el plazo para pagarlas?",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMzY2UW1oMjBNSks0LWRaQXVfR3ZhSEZqY2NmUWxoZUtGS0RILUtuTHljMjIwYk9ickFDeEtELTVBWS1qc1dCei1hQmpIQWVvZjFOTVJkMUxhWDRNdmU0LXdzT2NrQ1lBZWZfWEJybUFDRzlQVWpQZzFzUlNoLXRjbFdmT0pjVm0yNHlKTWVOQmx1Y0Myb0tTR21qb3dlekc2VnZ6TFNXODFvUnRaWFNBT3ZCSjVuUkUtZ2g3Ym81WkZoaUl0UXNkTg?oc=5",
      "fecha": "2026-11-28T10:47:27Z",
@@ -400,6 +406,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcGI2bEVyVW1EZ3BhWUtFekJCNk1ubTF1bGdyQjg0QWhjeGtQSmRMV2FkcjhvTEtRaGdaRGJxV0VvdmxaQzFHZmlueXdTa2RvQ1FabzM3WUt5ZWJIdHIzMExBb2Y5TFBRZ0RCckw5SDUtb3dzREVhU3ZfQXVEdlBiWlhOVXhJbDVKSmh6WFd4bWdfLVA1Wk92RkNHOTJ1Qy1B?oc=5",
      "fecha": "2026-11-27T23:51:11Z",
      "medio": "El Pingüino"
+    },
+    {
+     "titulo": "Santander cierra negociación colectiva: entre nuevas medidas dará $ 1,6 millones para congelar óvulos y $ 2,9 para fertilización asistida",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaFdGTDlUdXNJUXpIcEFGX1RuNzBJTDU2THRIZEdHQWZxM0pvYzRFVUYtbVFzSDYwSkJVeUE3ZXcySGthVGRiUXpKRUNYbzM2THhIaDAwOVo3ZWVRaXhWSVJBdjRJbTFaZHJIb21Qai1TR0hCNVVva1pYWTZjbnE2ZlAwZ0ptdDJ1RTFIckRCNDBEUEVBbVFqVjVTajlhaWVETVRQN1NkdTF2OFlOTmc?oc=5",
+     "fecha": "2026-11-26T14:40:00Z",
+     "medio": "Diario Financiero"
     },
     {
      "titulo": "Santander Chile cierra negociación colectiva con foco en conciliación de la vida familiar y laboral, vivienda y educación",
@@ -424,6 +436,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGd1Zks2b3E1N3RvX3RmeHJsN2JQakZQdFU5ZmhFN2dDTUIzaEhicTlCak45dDBSTHRIYmZPQ1pGT3JuVDByQi02cGJNQ2tGamdTQVNNclYyN2JBSDRSTGNVQVM5M1RhTHVVeHFKd2FZUlVIMHNJOS1NMzdmdEtNVVN2eFVReS12c1JudEJwT004cnZQUEZQcTVqZjlFbXdBUjZ3d18wTUEzaTRjcG84dVpUQUdyeFB3RVdva2tzQ1NwT2JUZ0lNWnNUMENpLXhiVTRN?oc=5",
      "fecha": "2026-11-19T08:00:00Z",
      "medio": "Publimetro"
+    },
+    {
+     "titulo": "Ley de 40 horas: ¿A quiénes aplica la próxima disminución de la jornada laboral?",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHI3V3FSQ0JFSHdTZHFmeThEaHYwZW9ndkZ4NFQ4eWJvTE9Wd1RWWTl4X25zeTVsd2ZDVHpqNTFvN3dBemdDdURtOEJyZWFwSmlFSW44bHZwVkVFMUU1OTB4RUF3VHhEUTdPSjUta0Z2QlViZmQwSHcyZWowdU13VE9DNjRLaWliUkc4bEFuVVJmTG11djIxZXY1Vk4yOTRDbkdub2M3SUNXUkRDUUU0WUllZTB6OXRZdDBGZEkwekNCWk9kU1U2djliRktTNzkxUW52UkhDSFpsMkNDR0dtTVI0VEF4RWlkSWx4c19B0gHzAUFVX3lxTE9id2o1ZzR6b0V0SzFkVnNicjlKUjhJcTRub0pkY1ZlbUw4ai16Y05PbHdQV01yWmp3SWtIZktGLTh2SmNTc2tOV0lDZlhKQ042QUtWZXByWmM3V1VTVGUyR3lQcDhzWDE2MGI3cmxmQkJfWjJwQkhhLXNyamdIV1NadDdONTJjMldPTXhXUXVOYWtacjhFRFV4aGhzTHFTb1VodVVuYnFHclJLTU40dzhLRU9XMWhRckdGbkxEZ05zdkpCR0pUbEtNM3M0alRoVjdkSGNPNG93RUlRaVd2bDIta1E2a211Q2loY1loXzl4NkdWWQ?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
+     "medio": "Meganoticias"
     },
     {
      "titulo": "Ley de 40 horas en Chile: ¿Cuándo será la próxima reducción de la jornada laboral?",
@@ -460,24 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmpWX2VtdkduRjNmQWFqbHZkb3htcUJuSGhjVHZOaVVNUmdIeTl3TGk4bGRicHdFQThoZ2MxR29TTHF5ZlY0R2lUd0lTWlNUTmFtckR6NEx2bXVRM3ZIcDdQOGRSRVRBRW55UkRnQmU4X3k4UHZjdlhiN3Z1MmpnRGdfVkFjaElpU28xNjlWWjc4LWthQ0lORW9tUThfdHlERF9iaW92aVVXX2xmNWh4b0RudHhIT0NDV2w3TzgtYWNBWWx2UnhFMFo2cmJmS194Z2pqYXQtaUZGbUdRTFN3OEJOc3hzUkM0OENGRzc0YWlBUm1XZzZR?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Ley 40 Horas: cuándo será la próxima reducción y qué pasa con el artículo 22 del Código del Trabajo",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS0RvYnQzUUxvNUJxdXoyRFN6X2VvLWh6UUVMbVhrU0lfTXZRRUNtdV96RVM5UEdUQ3hyckdKeEV2UzVtRnZIR2ZaYTNjeFVlUXRZZklpZFdsVEFlcXU4TDBTX1ZkRU15MEZyQ2pHUGxlUWhidnpOSmtlZjduM3E2cWp5bjhrXzJiQjRDcDUxOTVPWHNPMXdYRmMwWDVKYVI0TGRoN0VfcjRwXzJMN0Z1eHFBbUNaQkx2QjRxQnc3dF8yYzVjRVJEUW13aXBpNktLdnZJaEZYUjNjTmdT?oc=5",
-     "fecha": "2026-11-10T08:00:00Z",
-     "medio": "Chilevisión"
-    },
-    {
-     "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Las 40 horas en Chile: Conoce las fechas de reducción de jornada laboral y quiénes quedan fuera de la normativa",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWZTNnN0ZEtFeVZNMXIxd0tDbkpOQnBJY2RkS25qbUJNRnFjRzZqMWZQZGNndGNCSGd0TjRsT3hJZDYwbmZMTHI4aWF0VzdxTEc2MFdkY3VidVFzcVpKeEFuUFJtMWxkcVNIa1g5N0R5SVJBWnVkZ3lLTkdpcEk2YkVVNFFLS01xMk9odVZ3SGRVeFR1VWxMLTIzbDFTTEh1dVpkc3hVc0RHNmM5MGF2Uk9WRUViWS04eDZobDhDaWRpNVhwTkF1alJZTDVMRlJ2dFhJS2lwbmpfaVRHbWVILUV3SzNPSDNzNy1IajhB?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "Publimetro"
     }
    ]
   }
