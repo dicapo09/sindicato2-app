@@ -1,16 +1,10 @@
 {
- "actualizado": "2026-12-02T22:00:49Z",
+ "actualizado": "2026-12-03T21:50:58Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
-    {
-     "titulo": "Ministerio de Salud presenta proyectos de inversión 2026-2030 para fortalecer la atención oncológica en la red pública del país",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQckhya2FlR3IwUENPNy1ELVVyNm5ZSWYwX3JPWlFRcTMyN3V0aktnQVJRclRRZ0Q0V0RENGJKYlhZa0NrS21pejJ6NXFiQUFVSEpfV3RfN2JoYk1oNnd1NlluMWVVVWcxVElfcldvLXJ5Zmk5bzRrcUFpZE9iX1pFNUFFakNHenpFazM4U3h0a19EQmc5QTRERGxkVkxfeS1PQUw3QmlwVTlyTHZYZHNNU1QzS3Q0eHFubGhNTEl0ZWxOZWxsMnlLcnNnUGFjREg2VEtwUjNRVkQyOWg0R05lbnhBYzM?oc=5",
-     "fecha": "2026-08-31T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
-    },
     {
      "titulo": "Presidente Kast encabeza firma de acuerdo de colaboración entre el Minsal y Caja Los Andes para atender a 50 mil casos en lista de espera No GES",
      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb2RtcUpseExxQkdVNHlNZkI3Q1NJVUFLN2d3b3lQNVR3M1FNVkVQUFBUbDF4MFdZZy1nZHl6U3dLOF9CelJZRWtRQ3VnN053SktXR3ZGTG9DZHFpcFM0YnJVdVpoMWo0RDBHREFlZnZiVkhBM2Z4TUZCLUV2bjc2Mmk0SC16cjhaRHlhRC11V2N6OG5DMFZmbjBxMFYwY2pKN1NyWDJtOXk3NjVGTkRQaWxzNVpDMWttVTJBZkJ6LVdLbzRKWjQ2TEZGZ0p2dWdiYTgwUkJleEl3VGxiMElzQjNIUEViYWVtdUE2UGNRNkpHZ014M3o1dTVBUQ?oc=5",
@@ -39,12 +33,6 @@
      "titulo": "Ministerios de Salud y Seguridad Pública firman convenio que agiliza procedimientos policiales en servicios de urgencia de la red pública",
      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYk9FWDVXWjYxWnEtOEJGMUlzZkl0eWJNUVZoUUlybXNtRUVZMmZ6aEM2ck9Cb04tUnBjMDNQcUhsaGN2cUdOZWhvek1zMU5jNmNHUUR6NHdXeTF6Z3ZDWF9TQ0l1akIyZUFzdjZ5ODZnYXRCRlN4NWVRZ0xlbVp6ZkxNTHhWOF84Q1VuQUhqQlFsQmpmWmNVNzFUbW82SUVYcm15eTZXX0RzWUlrbXljZnIxaTdKeG1CTVZ6VG5UcWkxcDlXdnlSYzVtRFNBUUNrQ1dhV1RQR0ctU3EzbFowZGNWREY2RWFlMjBOVmJtWW1RUQ?oc=5",
      "fecha": "2026-05-11T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "MINSAL reduce el ajuste fiscal solicitado por Hacienda con foco en eficiencia y gestión, sin afectar la atención de pacientes",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMmpDNnJJOHJQUzNJOUwyWFI5aWY4SFFzSmlPblhpMTdjdUZQTGRtZDByckZMLU0yWVBRazB1NmlYcHUyNndfSEd3T3FiRnpsVDgtY2lzZnF4NVVoS1M3UWJCQWJSNzlpQkstX3c1UUVzZ0VFN0o1bzlQZmFWUmprVzZKVXFpMjUxdU1nMXUxd1UydlZ2SlBSRDhhRmtJWlVpaUtUMUhXTzh2Z2RPb3FhUzJmSEVONEFBR3IwcGt6QVFPWG1HeDhzbzVXMDRxaVpUckRCcGlVek5nRkhZSjlyQw?oc=5",
-     "fecha": "2026-05-04T07:00:00Z",
      "medio": "Ministerio de Salud de Chile"
     },
     {
@@ -78,6 +66,12 @@
      "medio": "Ministerio de Salud de Chile"
     },
     {
+     "titulo": "Colmed Santiago alerta problemas con insumos y suspensión de cirugías: las consecuencias de la falta de presupuesto que afecta a los hospitales del sector público",
+     "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNU0Q2NHYtUXpPX3JrSHVCbExWR3FpaW8ta0JFN3dmTXA3Y2w0WkpRVm5UMk5IRE92MExyVzdtUEpDZVpaTDdlbTRidHdMeUFDNjBCLTNjS2xKdW9XNW1sZkVHT25jbXhLeDIzeUdQZ3ZpVGJLZV9kaFFZYmYyanhncXVkX1ZHWXloZ2lMbFhSeVRRaVg5V1dVSlYyM2t2YzgyV1hCdmpldUktLTB2VFgxNHBKYVZVQlBFb21xdlJMZ0ZkMTd2YlROeW04QUhhV3pvUlp0RzlETjNPZ1JXT0gwcjk2R3pfdHN2YXFRN1I1WHRQRGpPQUhxVE1mdTZwaGtFYnJnb2oxeHJVdWo0MDRQVEcxRkFlU205NWQxZkkwRQ?oc=5",
+     "fecha": "2025-11-12T08:00:00Z",
+     "medio": "Colegio Médico Santiago"
+    },
+    {
      "titulo": "Día Mundial de la Alimentación: Minsal presenta herramienta digital para monitorear el estado nutricional de la población",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYlVNQmxid3JFdjRFRUIyOWM1NHNFTkZhckhvcU5salJZcWgxYWozUnoydk9jM0d5RE8zLU54dmhWaUItMjB3RjNaRUotR2FvSjNQODc2eVFtaFEzS2FlcTRnWXU0VVNqbXJxNjJfOVZVenNyWFJXWmlrc1o2X296djF6OE1uQ1BtRjV0WFRsRnBkMXFYNlJoMUQ2YjNkclB2SjB4dEwwbFptUGdCdFZndElJSE4zSThSMmViNmZObkFpeW01Ymd1VEhLclA5YXA2VHJoRS1jVU53Z2c?oc=5",
      "fecha": "2025-10-16T07:00:00Z",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT21DcU52Mll1UXB5Vk1uZWliSVhPRW94Z0g2aTJnbGRPeU9SLWNkNXdYVzVFMGlQcUx4ekNDWjlFR1Roc1RUMHpac0kxZDJ6a3NLRjVzWkZzRzlRWXBPR2g2X2kxbVAwR0k5WlFSTE1yRUJQdTEtZ2UtRzFITHNHeG0zYXFhZU5qcU9QUm9hc0RSWWJkcXNQZXdJbUh6bFJXY3VxZlpMWDM2TnQtakhaaGdidFpNTzBQZEU1dUN2WGVvdmhnaU5EQQ?oc=5",
      "fecha": "2025-10-01T07:00:00Z",
      "medio": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación"
+    },
+    {
+     "titulo": "El mal crónico de las listas de espera",
+     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SUzY5ODQ2d2RnSjdNRF9wckE4dlVrWnZObTZSZTd1NUlTSGt6bkgxdzlMZXdqbGtTQVgwVXBTdnoyOGg4alRRTnctZ1FvYlRHNGRGSlFxWGR2RlpGOWx0VDhUdHlFck1ESW5EbnlEZVNmMC1l?oc=5",
+     "fecha": "2025-06-25T07:00:00Z",
+     "medio": "Pontificia Universidad Católica de Chile"
     }
    ]
   },
@@ -102,94 +102,94 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
-     "titulo": "ANEF Biobío catastra 92 desvinculaciones en 13 servicios públicos y advierte que cifra podría aumentar",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3JMb3Q3RWlXdWd1SUhaeE96SC1DNHZ4bDVjblFERWI1SEpySEwwb25wQU9VY3Z6WkpIMHdNTi1CZlFvYVg5LUdoOS1uVWFBa2JabDJNM1cteU0wRlhnWkF5UkJLOVNRNVUyR1BWaFhva3dRSDFNZzVMZlB5a3JpOGFna1lXQzZoUnJMYTRnVjZUYmExR3JPb09oMTVKZw?oc=5",
-     "fecha": "2026-12-02T20:48:51Z",
-     "medio": "Diario Concepción"
-    },
-    {
-     "titulo": "ANEF y AFO se manifiestan frente al Ministerio de Agricultura por despidos arbitrarios en la Oficina de Estudios y Políticas Agrícolas",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZDJYZzFlYjc1dVBzMWF3Z2xFV1g4V1Z0aWs1T0tOdUg0d21aY1VTRWp1VmRjRGs1YXVIaW1kcnN2R05kZzBaUENtNDdIcnA3aXRZcWE3MVpMZ2JOMW5OR2JIaFlTdTFJdEIzaFZNakdSck1KZDd5d09NWl9XLW90T2JMYzV2Tm5VRmp1TTZNTVZIdDUyd3FkYkdqTGYzQVV1RS1WSmN4RVBkMXAydllKNXBRM2lhT2FTLXk1S2ZfdGxMX1c0YkhMdzd1dUpqeVEzX0NKZUt0a0d5bUFZaG52ckhOODRmUQ?oc=5",
-     "fecha": "2026-12-02T20:48:42Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "Anef Aysén denuncia 30 despidos en servicios públicos y alerta por reducción de equipos técnicos",
-     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUkswLWFaRkhmWGFScElYRlFaa05MRktBQ20yZEVCSzZaMzFhZXhMTnV1TU1lQkV5cUJBU0FWZUkwRXhJMDI5Tm1hanJjc0pac3doYVY0N2F0eVBaSEtGUnI2NXBudjY0WmtFN2EtTi1xLUJVSTR1RUt4YjR2LXo3NEdtMGdMRTAtNUJSQmx6aHVSMUJMNVpUdUhUQUxrR1gtWTdhRnFiZ3JkdHZHVzVTR3kyNzN0dGdiN1FGQlZHWHo1VzFScUpXbVhZNUpPci04NXlKYndYS1NfV3JNRk5mSFdRcFhpRnRkem94SnhNZw?oc=5",
-     "fecha": "2026-12-02T20:19:00Z",
-     "medio": "Diario Regional Aysén"
-    },
-    {
-     "titulo": "Molina reconoce a 14 profesores y asistentes de la educación que se acogen a retiro",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVWxVS0JtemVaUnJqRl9GZ0syaExETVpmNkpBVE02OFVwV2JqWlBoYllCTUY2c1VEUHNXV0dBS3FuQ01xQzVsQjU3a3hFQVQtX0gwbEExUTYwdEpWTDQ3Z1FrMDdlRkprVVU3d0IyaXd0M3QydVJEUndXeDFNQnBvYV81LU03WnJBU3dwVzNyYjFxWFFGRFg0Ynh1dkFVQ2ZMM21neFJiNVZUX1l4VTJJLVIxNVdXNzFJdmFZVnkxMERaeXc?oc=5",
-     "fecha": "2026-12-02T20:08:36Z",
-     "medio": "Diario El Centro"
-    },
-    {
-     "titulo": "Anef de Arica denuncia la salida de 44 funcionarios públicos “bien calificados”",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDdKMm1lemhVd05nU1Vjb0tNdmNPdXVLOFlEQ0FlMXdES2ItU09ESWs1ZmpjMHphNDFYSDI2YlVpSS1YN0gtZ3B6OEM1VFlqSTRTZURIWXdIalBJT2NXaWJVVkV5Wl9FVkpQM05rSjdLS3ZvRm55Y3hHd0szdDBYbnh2ZjJudWFJ?oc=5",
-     "fecha": "2026-12-02T14:58:08Z",
-     "medio": "SoyChile.cl"
-    },
-    {
-     "titulo": "ANEF Los Lagos realiza Clínica Jurídica para fortalecer la defensa laboral de dirigentas, dirigentes y el sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS2Q5a003dzFCM0ZVWFB4VEc3cUFhUXkyb1g2NzFnTTFXMllBSHdFeU9hYzYzN2tSNnktekJGYUUzUzlNa3RScC1JU3RIZllHQzB5M2k4THJLZ0M5dTBKdDljcWx0U3I2Y3NQeUxNUHBPNjh0b2Q0eWswRUFsT0NDLVo2X2YwcnNvUHBUcnNVM2REdjBoQk44X1hXQW95NXN4NDAtNlQ2bFF3dnlkTThNWld4ZFhMU2F5ZUFCTXZyTXE4b0l5Ynl0V1J3VDR5NHZQZlE?oc=5",
-     "fecha": "2026-12-02T14:48:30Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "ANEF Antofagasta se reúne con la delegada presidencial por 23 despidos en la región",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjNpOTdOR0dZdWNJV1lKQjBJSk1vTUhLVFQ1WkZmVGtaWHczb25aRG1rR0R1MWJjaWQ1MUdIN1pNLUNjUEd2a3J6bzdSN0ZMaXJaVXF4MXpkTEJtMU1JVTlVeWl3UHBhQU5Rb1Q4TGRnSlBZdmJzbUNIT01IWUx1VUM5MENIcU80RnVtS2ZjaFFNOWpPLW9ybVk3TDVIWkNSVFE?oc=5",
-     "fecha": "2026-12-02T14:23:11Z",
+     "titulo": "ANEF y ANDIME rechazan 145 desvinculaciones en el Ministerio de Educación y exigen fundamentos a las autoridades",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTNIMnFxQy1rQm9ncGZHZkNacXRYZFpmMy1QY29DRHlEaDRYZ0VUeEJhTzRFZEZUVVNLWmtDSVBjLWQ5bjlnMXdYMEM0R1pmMXVNYVNaWmJNZm1RdmdLQ3BCX2lMMFJscHNtMFgwSDVMVU1ETWtqTlFwOTZodE5hYmNMWGt4NExQSlNHYUNBUVFCbzk2ZWs0aGxsUUdFSWFBUDdid1BFYVFlcXliUXVrYW4xVmdpUjNjVHctVjljVUowYi1NeG1NYw?oc=5",
+     "fecha": "2026-12-03T21:22:43Z",
      "medio": "anef chile"
     },
     {
      "titulo": "ANEF y organizaciones de la Mesa del Sector Público firman acuerdo con el gobierno por reajuste salarial y materias laborales",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVBxaDVzUmR5UHh3UjdjRXVxVVdNa0RiZjJNM3ZFSjdWZGZQRW13YlM4YmVaVTVHejI3UldiWUlmOENzdVVHb2JqSGdaYUNNSnVENEtMMHliR2d0QW9aU3luUnFUbE9IQ2d1clZjR2IwclVHcmczZG5IUGVUaXAtbS1XamdSbWNoWG9SdzMxbnlVcGRobDlLaEw3ckY1M1hoM2FzMmRER3NzOW94VE50cjlkOEhZRXU5VTY1SHU4X0hWanR3bktlZWxkTDVjQ3VFTlZ5UDFYNnIzUQ?oc=5",
-     "fecha": "2026-12-02T14:07:46Z",
+     "fecha": "2026-12-03T20:29:27Z",
      "medio": "anef chile"
     },
     {
-     "titulo": "ANEF Atacama se reúne con socias y socios de ANFUSEM por los despidos en SernamEG",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnpzeWg2Z3Bfcjh1dFpNYW00QXJvWHQycE5kMnVkMTN5QWs1MEk1WkF6QTFZaWc0Zmt6YktkaDNfZlBkZ1hUMEhrTDVKRG1HRXZKWGdoMDFDbjF2cERpOFRoZG9CUFZnbHpubVY4WUYtMUE0Skc3eHMzcGVKX0R0N2liZDF1cFRwTEZLREUzRlBwaUpVN2JfQkZTcjVTQzNQYUVkZEc0WGE4Zw?oc=5",
-     "fecha": "2026-12-02T14:02:24Z",
+     "titulo": "Diputados, ANFUMMA y ANEF denuncian despidos masivos en el Ministerio del Medio Ambiente",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVDdRZkNBeEtlTjczcC1hd0NDYklLMTk2SThDckM2bk4xTEFxUkFMTVJna2V4a3Nya1dfNzJRNUoyUGRDelpUT2FrOFBkV284NXVMMmZZRW5Uc0p2YURmcTdXRzhyMlIxQ09Kcl9tdjVESFlUZkZkZ25aek1qbVBrU0lLN25ZS0FsY2RKb1I1cjN5QUplU0J3Uk5IWUpYN3NoQ2c0LVIzaw?oc=5",
+     "fecha": "2026-12-03T20:21:50Z",
      "medio": "anef chile"
     },
     {
-     "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
-     "fecha": "2026-12-02T05:43:57Z",
+     "titulo": "Gremios del Mineduc rechazan desvinculación de 145 funcionarios y exigen fundamentar las decisiones",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdEhMdGpWV1g3aFJNeld1ekJxUXN0QXBwdWNrRjlkYXI3dEoySG14LThyTk9jZXJaNk1jMlpIUG1sOXZFZ3h2YmdQS0Fxd2dRc1dtNnVqeXVNSDh4aVAta2p0MTBjRndEd3FrdGNzT19pVFVmWER1eU5uNEd4aFBYbHNfeEhwY2hpSDFXX005a1A1TDFmTmQ4ZEZ0SzZHM1ozOG01c3BXTGVIbWJjUVo2QXhjY0dLNHFidXg1ZUQ0ZUR6Q2UxWGRvZjhQcGN6YUdX?oc=5",
+     "fecha": "2026-12-03T19:47:54Z",
+     "medio": "Universidad de Chile"
+    },
+    {
+     "titulo": "Histórico presidente de ANEF Raúl de la Puente recibe reconocimiento de ANDFUD por su compromiso con la lucha sindical y los DDHH",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaUc0MzBTOTF6UzZpVHQ4ZVhiUnF6bmZLSkJzY1pmR2l2WjRTY1lKZjFNUTZ4Yi1rQ2JPcWM0LUdwaDNoMS0xQkIyZEEzbnRYOWRkWXo4QU11azNBWGhreWprUHN4SmtJQlJJZGJFSzNiNGxuS1RmTmc2Tm1BaEpLWmh5Q1VaVDJwRS1oYk9LSkpoVlRwZEJpNGc5dDk3Zk0xdEZmR2Z5a01RcXp6ZF85dnoxd05QaXpuMzhQYnVlMzV6SjNWWUFRR1dtTFF6aFBTbnVVY20zZ0JNWm9lZUhv?oc=5",
+     "fecha": "2026-12-03T19:12:05Z",
      "medio": "anef chile"
     },
     {
-     "titulo": "ANEF Magallanes realizó banderazo en defensa de la función pública y el derecho al trabajo",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRi0xNHFjZjBuUUtWNEV3Z3RQaU9iVFVCbjFPMUpLSnNzM2k0WW5DS3ZTQlpTYTlEZ1lWdjRCU0treF9ETHM5U3Z5TmhJeU5oVXVqZ1lybFNjSVlVSkJ5aHM1REdTRGZsd3MtZDFKUDBXVVpEUkZSLWJ6VGhmUTVxaTBQMXFZSHB4UzhVWlBqUUYyTDFYTUVxTS1Dc21sbExFSXh6QllubEJVUWs?oc=5",
-     "fecha": "2026-12-02T05:43:51Z",
+     "titulo": "ANEF Tarapacá participó en COSOC de Tesorería y gestiona capacitación sobre convenios de pago y retiro de basura",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY1c1aVVHYjZaWEFxRnNiYUxlbzltV1FZUGRNMFlOOU1iYXk1T3Rfc0VVc2Y2eHZSaFE0ek91UFpxTl91UHlrZWpiQjVPTnJnd1ZpajBiNzRYbkV1MUhJU1V5cVRaRmNoTjFuMWZ4Q3h3OFY5QkxKS2lmbXJzOUs2ZTAzRUtrNTl6dExIdzZkWWRLRENNeTdicjYxbm1vWVBlT2Z0YVU0YU9PejBsd0JzMHJEVnVncTlicWhYNWZqT2ZNTm8tRnFGMg?oc=5",
+     "fecha": "2026-12-03T19:11:44Z",
      "medio": "anef chile"
     },
     {
-     "titulo": "En Educación no sobra nadie: ANEF Biobío rechaza despidos arbitrarios",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNTJMX0ozMVNNQXplT1E5UGgya1AwZHBJUmtWVW9wVHJCZ09oZ2w1NHBvXzk5V0NkRkFVZmI0emVyckx6NlRvYnNMeGlLSm53VXR4NFJpTFRGdlVQajQwcFFYZ2ljNnF0bGx4MzY0TnRNeFV2OFBLWmtFcEhpaTJnTTFHMmprX3dSdHFKdzln?oc=5",
-     "fecha": "2026-12-02T05:43:50Z",
+     "titulo": "Renuncia directora de Mejor Niñez Los Ríos tras denuncias por maltrato: ANEF respalda a funcionarios y exige revisión de despidos",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc3VsUHk3X3ZPTmpKVjBVYUdwYWlBazQ5Z1NIcE9md0kza0FycVItT0pITmxERzBGRGo5QUlXaTVYdGNFNUlrMWZldEJ4bDBaTnlFLXRtR29zaFJydEtzX3gwaFMyNk0zRi1fMkVuOTFuQnRUdnFOOGswZC1GaFJ5YldUTXB3NkhMeGxhZkc1bE5XcVdUNy03VE8xb2hxSVFuR2p0M0VFWHF4cHI0RV9oZ2l6cl9vOWVVS0h2NkZ4eXNIS0kzbXhRUkxTTEtXVFhSMlpBTHJPcklpclRwRGc?oc=5",
+     "fecha": "2026-12-03T16:22:49Z",
      "medio": "anef chile"
     },
     {
-     "titulo": "Municipio de Molina entregó reconocimiento a 14 profesores y asistentes de la educación que se acogen a retiro",
-     "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPb2Q0NUc4ODFYMHozTU5SMFZxUnJGVVJPTWE2YURBbEZ3VVQ0LUtwZDlQNGVCZmRZby1pcVRScTNFblZxWHNWbGp5LXNDMV93Q3ZmM3Y1TzN6VXhXSWRKRnpmUkx2WUVPd3o3SGduTWtkUkFjUlZCcm9QMTlZZk5ndFN6UFEyZndYam1NbWFjUTM5alJNNlh1c255b2dRMEpIYmsyb2pTbEJtZkR0ZW1wNGV6R1hGZnowVmVPZFI2SklyWS1EaFdEakxHYzRja3I2M3Y2eUg1RXVlQjdMUEtKWE1kMkIzRUxralJxZEhBb0lTRHd0MHdoQ3pUNkpvdjhMUFBBcmZFeDMwQkhocjJ6N2xrRFBoSWM?oc=5",
-     "fecha": "2026-12-01T23:00:39Z",
-     "medio": "VLN Radio"
+     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
+     "fecha": "2026-12-03T15:27:30Z",
+     "medio": "anef chile"
     },
     {
-     "titulo": "Diputado Venegas emplaza a Director Nacional del Trabajo tras alerta de la ANEF por masivas desvinculaciones en sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZFdTeFowazdXTHZQMEQxbXo4TXJxbFZHdWlGYXJQZVlqbDk0TVZpbmlqOGlYbXc4OHdNdHU0LWl1SUs5REF6c1Q1YjhHWS1NRjNJdG9XMW8zaEU0ZjBVWUQzYVZXODUzQ1pJTERIRWhpeFNXMGpwYS1RYlJseXhoUDVlb21BZ1FDaEhSYkFkVFN5ajJ5S2RTQ18xRC16akFRdW1CeHlWSnBIeVVSTzZzNG01T1ZBY3h4TERueEU2X0lxMDFyRUtZcXpveFNsbjRJWlFIRGZxOHFMaDc3RzlJbVBBLWlOOUJocm5JR2NZVDFnUQ?oc=5",
-     "fecha": "2026-12-01T22:38:31Z",
-     "medio": "G5noticias"
+     "titulo": "ANEF Coquimbo apoya a Asociaciones de Trabajadores del Ministerio de las Culturas que exigen reintegro inmediato de Funcionarios del Archivo Regional",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWE5TRG9QUFlpRFoyYkN4eXNxeFF4Yi1tNXJoWXY2eWFaMjF2MVBncWdEWktLX1JoX1YxN19kOFpyUmprU2YzTlBqR1hLWkMwbjZrblAwS0l3akFzVDVxekNBejBkTlhDLWU0OGZCV1VlbTlkNVQ1UFl0N0NtU2VQc0RPckNPWDJhNjBkMDREWUQ3b0F0WW5LR3U5VlpSMldlcllSYU5iYnlpeXZQejlNTEFQbUtVTjRCelM0X0xtcDNra09mUUcta2xjZkFmS3VaVElBQmdCZGdNVnBIdXVJUTlCNnpYSXkyUXdyZXRBTlBZN1hKVktwYktn?oc=5",
+     "fecha": "2026-12-03T14:56:31Z",
+     "medio": "anef chile"
     },
     {
-     "titulo": "Despidos en aumento: ANEF acusa 30 desvinculaciones arbitrarias en la región de Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWnB0cXZqdnotYlNYVS1hdWtsd0RELXRzWTBaWUM1SzU5WnNNenVsRHIyRWN2NHdsc2lkbENWaHU5QkR2LUFQREN4M3JMSGV2RVlvaXBFbF9COWRQRXlqazVGX1Vwd2pGNS1uMHpFM0FmZEZzMUhGdlVDSjlOekpTeFFEM2hoWDFYbUJzYU85VklSWXdrQTBDc3JFdzN4TEdnTndPUnJfd2tmVHZMc3B6UlA0YkpIbHc0ZlRCYzZYS2hCOWxHbER4dnV0ZEhnUjA1ZmpGd2kxcw?oc=5",
-     "fecha": "2026-12-01T21:01:14Z",
-     "medio": "El Divisadero"
+     "titulo": "Asociaciones de trabajadores de Capredena y dirigentes de ANEF se manifiestan en Paseo Bulnes por despidos arbitrarios",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSFBDNmlDQ2tsbTFPRkJjbUtPcHBaU1dFM1p4aGxkb1hxQnBSbnpmOTMwa29IcFN4bFpIWmZKSVZYQmkwTkhzaUw0dUQ1VWYzR1FjazU4THg3YXdnS21NaThBdjRDT2tHOTl3ZFZUeDd0OV9wME9GSk11Y2RKd1Vvbk1IRG1PTGc2X3BPSWYtZlZ0YmwtWmVOY29VaGNfZjV3YnlGQXRBMXpUZktOZm45MHp0c2pqREJuUFJTemt3YTlJWmVmLXdoTHBILTduSGJw?oc=5",
+     "fecha": "2026-12-03T14:02:06Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "ANEF anuncia movilizaciones por despidos en el sector público: En qué está la mesa de diálogo y cuáles son las fechas clave",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXpuYlFUNzVXbE9vcmU5THlDWXlSeWFsT1RTU1A2U09qSzZHSjFwX3lTQlFoVnFuRzlOYmpZV056TnRyMERwLWdxUkF1WXEzSjFVU2RGNEZnMVdDQ0lRRVpBaW50blpBYnU0TVlNcDA3OHd2NGNIRmpsek1jUG16TmZEbEdsemdSNEUyNkJHMTRnVHBWVEN6N2tuYzBwc3luUXg1RUlzNkFzdnJIQXVNampydGJMT21QOXR2Q0FpSEZ5RktlSGx5Yw?oc=5",
+     "fecha": "2026-12-03T11:11:43Z",
+     "medio": "El Observatodo"
+    },
+    {
+     "titulo": "Boulemane: detectan la tala de cedros y abren una investigación",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkNmU3lWTmVadElWMW1nQTNVaFhMMHNuajB1ejlraFgtWU1NZ3hMMEpLd1YwSFE2VEtzcWQ4bDV0ODBVMzZpdTVBRG5PaDRrVGF0Um1LUlp3X3dWMV9oVTlVWXNaQW5iaVI3S2NxaEpQMTdiWk5lWVptNlNoMUxkelVLMldlTXU0MUE3YzhXbFlaY0k?oc=5",
+     "fecha": "2026-12-03T08:44:00Z",
+     "medio": "Yabiladi.com"
+    },
+    {
+     "titulo": "Asistentes de la educación: reducción no altera el feriado",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjNHUmdwb0JmV3ROc3NBeTQxeU9aMkVPX0hYM1piXy1zT184RV8tN2FkQU5RSFVwSEhRcUNrbzI1cnRhdVJqNzI0UFdGaFVaVnNRM2k4X3BTb1hQNW5iRlVSeWZORTUxVDZDYWVnYXJ5Q0xjSGFZeGVTc2tOa0RZNnVxN1EwakU5M3NJczJHcw?oc=5",
+     "fecha": "2026-12-03T03:32:53Z",
+     "medio": "veredictum.cl"
+    },
+    {
+     "titulo": "ANEF Atacama advierte que los recortes y despidos afectarán el acceso a la justicia y a los derechos humanos",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVBtSlJyamp1ZXBNMWVrYjBtc0dNNEJtRkNKMVJKbC1YUlFBdGlydGUtSkd4dUZiUDJhRXZfVkozMnQ3VndyLUphUUJKTzI3REpzSXBOQ2hwR2xJSmdMamtuSmNtZ2g3Nnh5U0gtbDRWU2ZyM0NNR2VsM0dLRmgxd2prYVJKRmZ6bDNYSk9nbV9ubzVHMUNVMkJNNy02MkZxUjJwQmdBRWJFREF1cFZ0Nk93REU5NDM4SklPZkNfWFBCQWs?oc=5",
+     "fecha": "2026-12-03T01:35:00Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "ANEF y AFO se manifiestan frente al Ministerio de Agricultura por despidos arbitrarios en la Oficina de Estudios y Políticas Agrícolas",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZDJYZzFlYjc1dVBzMWF3Z2xFV1g4V1Z0aWs1T0tOdUg0d21aY1VTRWp1VmRjRGs1YXVIaW1kcnN2R05kZzBaUENtNDdIcnA3aXRZcWE3MVpMZ2JOMW5OR2JIaFlTdTFJdEIzaFZNakdSck1KZDd5d09NWl9XLW90T2JMYzV2Tm5VRmp1TTZNTVZIdDUyd3FkYkdqTGYzQVV1RS1WSmN4RVBkMXAydllKNXBRM2lhT2FTLXk1S2ZfdGxMX1c0YkhMdzd1dUpqeVEzX0NKZUt0a0d5bUFZaG52ckhOODRmUQ?oc=5",
+     "fecha": "2026-12-02T20:53:42Z",
+     "medio": "anef chile"
     }
    ]
   },
@@ -198,22 +198,70 @@
    "nombre": "Sector público",
    "items": [
     {
-     "titulo": "Coahuila: aplicó Sefirc 118 sanciones administrativas a funcionarios públicos durante el 2018",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVG1OUDFBVXBsaFFqRXZSVUlYWkduLXI4NHZ4eEpyTDBUVHFSdjdjbF9ON0pUMjlGTUpuZjhqMG9SQl9qRG9QWkVXUmpPUXZJcUR1dE5JVmFGVzhNenpUdWxKaTVnckFNbWU5dDVTbTFRSmR4WDlweXNhdEhLdWNnZVRPTFlHcXJTRlIyMlIzYWRxSjBYMFl2a0FZTk1mMGJqamtpSGgwcE5CbFBjQnRpcUJwRVJaSDBZWlp2ME1qVDBYcm1fSW9JZGJvX3hydnBjRGx3ZQ?oc=5",
+     "titulo": "Funcionarios públicos de Coquimbo, Maule y La Araucanía se capacitan en Evaluación Ambiental Estratégica integrando la adaptación al cambio climático",
+     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbkZienpGUl9QVWhqcEx0YmtSQkxmd05tZzdmQlZmNksxbGtxS0M4NUlCcGgwbE1YWWdoLVZSR1d5NDhrelVkaWVpLUdOR2JtOTE4Q1c3VUh1a3NzdE5YRVJhR3VTcHhYX1djcXhCZFczZFRaWTAtVWVIYVZ3UnZPRUxsTEFPT1JGM1lMRTFyM1M4V3NGVkM0NGcxak9fcnlkRkdrMXpMenJvVjlmMUVQOWZaejc3b1BveThqM2l3QUIxNjJUOG9LN1JZSFRLRnhxTEpNdXBjTFVRajJFQ25CcWwxVy1hV3NCVS00TWQ1Yy15NGMzQ01UdVFoOFA?oc=5",
+     "fecha": "2026-12-03T19:19:24Z",
+     "medio": "MMA – Ministerio del Medio Ambiente"
+    },
+    {
+     "titulo": "¿Impunidad? Sólo 7 funcionarios públicos fueron destituidos en Puebla durante 2025",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcF9CeVJBZUgySmpGc0RwaFNyMWhsdUdNQTdVcEhpMHIzaFlIUmNDR2hIclRnM3I5bV9VX3NRVzFYaEp3c1RxN0J0aEhjOGtLTGlYeklZNWZxLWRmZ2FONmo4VG1lN0c5NnNybFFycS1NNjBtZVRrYkhQUmxIMkJzbGNvYW83Y3hVNWNGUTYxSmV4c0lTb3YyUi1YOEM0OTdqck53S3UwVzZSZE8zV0N6MXdkTTgtM2lZUWIzQjNLaTFKQTZKck1CeVpYLWbSAdQBQVVfeXFMTWtGWVZUdUNDVXdoRlJaSUJ6eFNJWWhEZ3Y0MUlrdWtOZDlmcnJoc25UMjRrdWQtM3NYWDVGNDNTNnhhUVBZUmw0SVdUTEVkT2REeHVZMnk0V3N5R09UN2xxbkFGNDZGYllYQ0VERFB1bE9ycVNDbDVrT1BhSHR0dEpYZGtaSGJKeDhYMGVCdDI0TjNldUZQTUVyWGI4UGctSHBISmt2WDRXVFR2SF90UWo3eUFIb0hiM3lreDRpdkI4ZmhsaFVZUkstekIxZXJFSGIwYWo?oc=5",
+     "fecha": "2026-12-03T16:43:34Z",
+     "medio": "Puebla Online"
+    },
+    {
+     "titulo": "Gobierno acude al Tribunal Constitucional para impugnar 25 glosas de la Ley de Presupuestos 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMy1nMHBzODBwOVlvMXRmQWFHTVNWN2ppaGR4MDFqeG94ZmIwcWFVQUdSby1KOTRNU3NicmRnSlRVT3hibEMzZTczTWlvd0ZhcHlHV1pmdE04NHhwWVlaOXZpVnhReE5qU010LURKS2VkWVowamRVQXFKYzZqa3pBTW0tX2JSX1B5QWpkckd6YzVnTGpHRFFtdmoySzdKVnhuNUdvM3o1V1lHUGVxaXFVMnh6WFNPcUF2aWxvLXk0Vlg3czg3VTl0ZlV3WWfSAeABQVVfeXFMUFFxWXd6ZDFVMmExeFhOalZyUmlPMjlGcXR1a01zVTZXZHRvM1pDdlZkMUdLYnhIVUVaSWJzaU1DZFdjdDFMZ2hQQm9PMHpyZXV4eEJYWmFSRG9YdFQ1eFliZlprYUF5V1ppVEhnWEJhX0N3eEVEVnVPX2VYNlN5YTlpY25DWUxhN0JHdmJZMzVqejhHYWtHQVpmUVp5aHNfdmNfZHZYWGxsbjZFd1NRX3NWVXRWRVBBa2lvSjdyUzFETUFNTk9zSlNDM1Rrd2M1MGlLUkxsQW1aTWlsSmJiaXI?oc=5",
+     "fecha": "2026-12-03T15:49:29Z",
+     "medio": "ADN Radio"
+    },
+    {
+     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
+     "fecha": "2026-12-03T15:27:30Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "STEPA propone enmiendas a la Ley de Presupuestos de Aragón para acabar con la discriminación del personal interino y dar solución al abuso de temporalidad",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPeGdCY3YxTmZNMmpJbHg2NHBGQzVOeDBNTjFLUzRDQ1dBbVo2Q2kzYlBsZm83OGh5dVVwMTFkTTdzWml5MTFtZF82QUg5ZDc5R0lZem0yamo4T3EtaG1sR2ZCenRjVFpHQ2dTUmFYWFIzb0N3U3RYYS1uU1NwaG9RODlBbmNNZ2NkUkZUZTZiRTVOTGZ2Y0VFY21vdW1aTVlDRDlaV05hR2NfYWpaZmIwbHJfektYSEhRNjk1eWlvQkV4QVFSa2NKLVRfczZwcl9jR2VHTGJKZnZ1c29pd1lVQ0xzMXltYzJTYU1hejFpbm9sSXk2VzBOUGpvcnFHdw?oc=5",
+     "fecha": "2026-12-03T14:56:00Z",
+     "medio": "Law & Trends"
+    },
+    {
+     "titulo": "Gobierno recurre al TC para impugnar 25 glosas de la Ley de Presupuestos 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXVNOVBIbWRBd21FQkl0c3lYX3UzSVcyOXNiOWw0NmhBeElFZ0Yxb3FBX2laclYtOHJOY3d5dmJLX0FnUU5zVkVjczdtREpaenVlVWtzV0dmdlJ5aFFtMHp2azlCQWx4c0djR0V0NFpleHJ5YjN3bVhESlBKWGNqREc3UE1LemhoMGFQZXg1N2EwMVNBRHJ6R25hakUycVc2ZW1uUzVyUQ?oc=5",
+     "fecha": "2026-12-03T13:15:00Z",
+     "medio": "Nuevo Poder"
+    },
+    {
+     "titulo": "Gobierno ingresa proyecto de reajuste del sector público del 4,6%",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbE9ISENfMVdEX0ZNekdEZlVxVnFQZTA3eWFmRDhESTBUa3pmejh2a29laFlPaEk3ZTFLVDdLSGRyMTNkX256UlFpTlF2dWp6N1JobUdqdWxlNThlMHZlSERTYkNCVV9abG8yd2JKdGxlWXMzU0dvN0ItLThZWE5qUE5tdGlzWF9KVVAzWF9PWE9PU3NUN28yRW5LX0JsY1k?oc=5",
+     "fecha": "2026-12-03T12:42:41Z",
+     "medio": "home.doe.cl"
+    },
+    {
+     "titulo": "Autoridad para inspeccionar los sueldos y bonificaciones de los funcionarios públicos.",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT01WWDdacHlNMVMtanVpWXRYOVdzVzAtNVE0RjdSekd3V3NMRi1laER0Q0ZLbUZVcVdTT1VGYzZ0Z0dxWEpqUXdNZWVuOW8tZlJoZ2FYaHV1SjV6ekttTzJQcjQzMzl6WEx1VGN2ajBvMzJEaVBaaldneVJlUk5zaUs3UQ?oc=5",
+     "fecha": "2026-12-03T07:54:18Z",
+     "medio": "Vietnam.vn"
+    },
+    {
+     "titulo": "Coahuila: aplicó Sefirc 118 sanciones administrativas a funcionarios públicos durante el 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGNxN2VXVVBLeDZvdnA1N2p5TVJiMTZuelYySmFvdHZiVmpzbW1mMjEwWWR0NXZYNkdKS2dpeU9jekVaYldreXJoLUhjSnIyYXVwYUpqTU1qSjFyN2JuYXprOVZ6LUFtdmtSOTVqMjhuQWVia3YyNjZLNE5adWdrYk14OE0wVndjMzJvTmZIODE0UGtpU0hrSUJNdWVqaXZyMjgxQjJHOExrTGNEQjZYcmE5blIwLUliVHVES2JRMlU4MEg1VlA3M0dlQjlrOWItMDN6VA?oc=5",
      "fecha": "2026-12-02T21:37:13Z",
      "medio": "vanguardia.com.mx"
+    },
+    {
+     "titulo": "Frigerio destacó la sanción de Ficha Limpia y las nuevas exigencias para los funcionarios públicos",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQV3psc1loc1lCTU9tTEl0YnZPUHpEMDBRaFpXTTVmRjB4dGtTMktLUUVUdkFudmpxSktxTS1wUUhERkpILXpYUG5ZU3pOZ0VLQjVNaUFMbUs5d1VLaGlHRkRseVN2akRxQW9LVlZhM2JnVF8xVmVVNzhRREdUMkNFbjh1MW1CaWhoWTNGZS1uMlB1d0lvTXZlVmtzNTF6aDc1VC1yRnM5VDJ2WXdWMXlRSXBBcHpJVWh6ekRsSlZpYlZ1RGF5SEVVUDBSLVlWcVRlMXdqTnVMc3LSAdIBQVVfeXFMTkk3VldjSDlTRTdWRjljOG5nOXVZSUhPZk9PX3dCVFA4RFVSa0w1S3F4TjN1ZDJVb1Nvc0lXaUp4UkNFNlktTTJMSXMxaUotVjNmUjZJdERLT1M3OXlMdFJGUndSSXFhLU52TDhFOXh1SFkzZEZGNmJMVzU0aWFqVnJRZTd4THFjTzVsdU5zQXAzT2diZFVTYmNFTXdYT0ppbFFtQTk3aTQxeGdhSVhsY19sWHROVlNFRXl2TnFsT1dsWFN2RlF5TUtnMVhBYy1tWDZ3?oc=5",
+     "fecha": "2026-12-02T21:18:01Z",
+     "medio": "Diario El Argentino"
     },
     {
      "titulo": "El PSOE presentará más de 700 enmiendas al proyecto de ley de Presupuestos de Aragón para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbDZUaDlVZld0Yzg4V2tyWVN2a0xnZjJqWXdaMUctRjBlY1BJR01UT01ETUJib1JkRWpYN1FpWlk0M2k2YnZKSHRCdGZpZ1h3OW5jX2xYUG9odlVBT2JWRFNITDlZODMwbzRBWXhGT1Z5ZU5WVkxOLXVyS2NYNkl5TDVJZTRQMTE2Q2JWU1J4SXVuc2RhNU1wNEZzOFctX2VvR1BncWowQ1FXdzZ2NDVDRHZzZ0pQZjRuUEF1R1V1Q1k2YVMwOWxJdnQ2eG0yQQ?oc=5",
      "fecha": "2026-12-02T18:07:39Z",
      "medio": "Europa Press"
-    },
-    {
-     "titulo": "Condenaron por falsedad ideológica e incumplimiento de los deberes de funcionarios públicos a los tres policías por la golpiza a un joven en Rawson, pero no irán a prisión",
-     "enlace": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPT2ZyaVIzZ2FxU0k4dEFxYVhoaEg2OFo0SDI3Z3cxZ0l6NlVoa2JSbEl2bnRhMVVhMWhOZHQyTGxYMzJtN3dKU3NTZDM3R1c4ZG5UYWhhc01uWXMyZnVsVFNKLW5YWmFFYThhdmdNQzA4MFFfSmtzR3FHZk5LajhTVTJOSEhRZEZuNENGMjRRY3VrbDZnQUdPNHREeTBmbThiNlhGOV9jVjFMMFRiZTVBeFFxX3JKZ1FkVTg0d3ZzWktLVFRkYzZfdGN0bHQtRjlMTWFfYjZWZDI4QmRaX3BrX05jeUMzclpPb05EU1dUMWZ2NnVSc0VGVHBocFc0Y2o3bC1sNjZDelNLelk4ZjFvQ0NyZ1FwLWVtMlRtcW1rUmxFRFdmX3l2WUVuRldkWXNWQmxRcnFPMzF3ckJ5bHVreHNmNFk2MXE3MDRJQUZB0gHTAkFVX3lxTE1PZDBZQVZmZ3duX3lNYVB3bFNYekNXVkFmZmEzM1VRSk56b19XaTJqQUJ1WGZxNlJjdk5zekZIQS11M2VpajRjd3dxNkk1RnJXRms5ZnhfX3lKRndjUTI5WGlYeXRiT3dqcDJRVTduYzdaZGRrWE9QVkxiUmhPXzN4ZUZMS3lsOGd4LTNuNDhpOTF6Vi1aOTc3cUxOT2lTQm02NnRjMk5jN2xGek9MRFlSWi1SVk5QQ3oxQkFmbXpmUllCYlVmU0Itdk1jZ1FDc2FER2prTWUwUktONXFVbHJfUi1WTDFfakZIbTdTb3RPbnhwNE9UcmZFaEZEd1lOajREWmc4ZHhmV3RJeGtnSEJFYTFKY1JCTlRDWDlhN3ZnTFRhclRwM2RpNkRBR19scTBMZmliay1jR0hCc1RzZkRldUxfTE9ZWXFlWVRGSDFDVk1hZw?oc=5",
-     "fecha": "2026-12-02T16:46:50Z",
-     "medio": "0264Noticias"
     },
     {
      "titulo": "Aumento salarial para los empleados públicos en Bogotá: esto subirá en 2027",
@@ -238,54 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVpRdFZMYngwaHozTzBPTnNoWjQwbVNVWi1CRFZXYm5tU0UtSmtveDFYcGZDSEFzRUdxTjhUUGJGMFdVT1lCZlZNTnduRTZHN0xrYlR1S0RpTEoyNVV6aGdHdndRc2dTVWg2anMwanloSXM2akFTM2lrSVp5aGMwb3pTdkU?oc=5",
      "fecha": "2026-12-02T13:12:26Z",
      "medio": "El Siglo"
-    },
-    {
-     "titulo": "Los jóvenes funcionarios públicos deben mantenerse activamente conectados con la realidad y eliminar con prontitud los obstáculos que afectan a los ciudadanos y a las empresas.",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdXZCS3M3NmNaNXc3Qk13ZkRKWVhaSU55ZmtKN0pHV04xN0tuNElxNXoxT2JHYWZHRDhGOGYycWRUS0JQRHBzX1kweldOUEQ2MnpmY1dpa2l0cnJxMTBVclliNXotQnd2NFBUSmNSMGNUX0ozNzVTMnpDTEx6eWJqSHBnR1hKMm93bEZfd1BxU19uUDdRaFlRWGstdFQtazFyaDVSVVo0U1g4QS1wUFVJM2dJSXpzdTd0Zl9CS25vOUJlVUJBaHYwV0Fxcw?oc=5",
-     "fecha": "2026-12-02T13:00:43Z",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Los Presupuestos de Cantabria para 2027 superan el primer filtro parlamentario tras fracasar las enmiendas de toda la oposición",
-     "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVF9tTFNLeHk0Y1kzcGpXWTlfaWI2RGEzbW5rVmlxQkRmQU92dnVoOGtseWY3M0h6QUFJRHhPWmdBRVdydFlIS2RETXU1NTdTQ0xWMlpUZDBMb2pvRTVGMWhtcVJBVDd1T2VKTTd0WEZIVS1KVmI4NVRXajVHMm0zeEt0WThtdDdjY1dCUGZqV2d6UEJfSThrTHo0dExfdmxOM2FwN01tVUhVSjJER200MVdtMXhpRHd4Yk9QOWs1T3Vnck5vZmVQYmR6dG5KQ3BIRGliaThROHVqZ2p0M3NYNkYyYUE0ZmxPay1GZTluTzFvVUcyMlZnc2xFOEdVVFQ2SGtjbHhYZFdhOGPSAZACQVVfeXFMTUZqV2NRenFTRUlUNHdqa0YzcVV3ZWpOWGw1MFd3dmlZaEVtOUlIbHI3S0RJVllCMFM0WnF6c2o1dDZtbmZ2UUFYSHBsalBybXNmTEdyaXMtVkJSbkc5UTVBeVdsSFVnQkJCYTA3bUhsRTYybTBkSWpDRFJnM3dBYkExZHg0WDAybXgwczRRY3U0VUhwTTJpZVVnajNReDZmbG4tSF9rb3A0My1JSVZ2YXFTYkFSenJ6T1VxanFkdUFhZmZEc2RvZ2lEZDR2WWRINEZnYms3bGxPajdpZHlWNGJmbEJwenQzRG5oMzZXVjd0d3k0YkdsMnRiVng4QnRKWGwxSEgtSXcwQ2NaeWY0UkQ?oc=5",
-     "fecha": "2026-12-02T12:51:44Z",
-     "medio": "eldiariocantabria.es"
-    },
-    {
-     "titulo": "Canarias – Novedades tributarias para 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1FRZUVhdkV1S0FOUXFuUVZUTTRLN2hsald1bFQtTVRPSy1HZXNuRjktVmFnZXY1amYwaXloUWp1RXBBclI3aktvR3lKSU9tb0QteEJvSDZ3TzJJYXBZdjgzcDVyaXg2dUhHUDRXRWdscnc3WkVzakVkWV81R2RreUtoQUJRa2FaSlpFQVdwUWM?oc=5",
-     "fecha": "2026-12-02T11:54:00Z",
-     "medio": "Cuatrecasas"
-    },
-    {
-     "titulo": "Clasificación salarial para funcionarios públicos que son exmilitares o expolicías y que pasan a ocupar un rango diferente.",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWZNcXphTkh4N1lfVTF5M0Z0dWFpQnJZWDlHNFZCV1NwTExYWU5oOU11WW9jYzM2Tnk1M2VaaGtTVW1zYzNqNFZhTHpGWFVZblU3M29VdTBKZ2twTnFBU2xlUXdldXp4VWt2ZUtvMFB3SnNDd2dsUHVudXVKOVZfOG50azQxSkRjWFJqcEpn?oc=5",
-     "fecha": "2026-12-02T08:30:10Z",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Aproximadamente el 88% de los docentes reciben salarios más bajos que los funcionarios públicos de otros sectores.",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVlZQcHBKLVJYUGJ2bkpuRlZfaDRfaS1RQ1lLSGZneFdKV0piTHVKcl9weGdzbDV5dldlaTdCWTNoclVMbmJkOE54UWU0TzJqM0tPeE5yMlNScDJNUWtqV2xCZ0t2VFFFU21wNFBoN29jTTFaSmJVUDk1LVU2TVR3S0M0NzhqLUxMbVhSM3EwUFhOV00?oc=5",
-     "fecha": "2026-12-02T06:58:45Z",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Mismo trabajo, distinto bolsillo: ¿Por qué los trabajadores a honorarios podrían quedar fuera del reajuste del sector público?",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSHp2bnZjVGxMRHlpeWo0TzBHcklsQjZuZlc4MWJvc1NDOWl2Ri1zN3RwS2xDRUVkRUxhMDZ1Y3VBQlU4eDNpbzdXZU8tWUtNdDVHWURFLVV1X1dFMmhpN3gtbjhXVmw2MXUwdTN6bGJnVFpXYVJ3OG5vWThVYmRjbTd2V0xROTVOcVhhWDI0a2g4c3J5RmtqM1NlSHZfRnpYc3dGZjdrNzRMOVVxXzY0cm1FSVpfVGhFS2lFUnQwYlliQkIwdUVqWQ?oc=5",
-     "fecha": "2026-12-01T23:47:31Z",
-     "medio": "El Observatodo"
-    },
-    {
-     "titulo": "Hacienda inició el análisis del reajuste del sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaDVOYlkxQzlFdmpLc2xKRmNfeFpUM2g2NmxMem50NnFIaEJUa29JckRoazNHSDNjSVVLb2lzYlROQkE0RWFHZ3RMWEtyS3MxSTJPMEpxRkx1X0I1eWh4X2FpSjdtMkdYMTlpS3FDZkdUelBZbHhmdWF4bFdMS2h1cF92M2tBQWtxZFE?oc=5",
-     "fecha": "2026-12-01T23:33:38Z",
-     "medio": "veredictum.cl"
-    },
-    {
-     "titulo": "ASSICA aplaude la Ley de Presupuestos 2027 italiana por sus enmiendas destinadas al crecimiento de la cadena de valor del sector porcino",
-     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbndmRVMwSk1nNG9ScTRLVUZ6SDYyTjBmZ2FEc3l6UWFwZmViLUo3dWJZM3VLY0lwOUt5ZlpUNHpvLTZWaUpJd0VtOFRxeFhRSFp5eWFhUGgzaTk3R2EzdWU5ZW1CSnlHbDA4TVh3UEhvak5aS2tPVXdQa0VwWk4tUHFDbkg3WUVUbVNoTWF4a2JPWi1CbkZyRU1jR3o0U0pHMVQzREtwRlMzNUVRSTBVMDNqc0x1dXRYNTd2cy13b1Iwemp3YVFPN19GYi1XZDFFWXpzREM2UWlFUjVERFZaZHB5eElzb0lUdVl0T01yci00SXRHTDBFb0NTSjdZX2JpVV80M3ZjODBGTGJueEJzLQ?oc=5",
-     "fecha": "2026-12-01T23:00:42Z",
-     "medio": "Eurocarne"
     }
    ]
   },
@@ -294,94 +294,94 @@
    "nombre": "Salud en La Araucanía",
    "items": [
     {
+     "titulo": "Tras más de 20 años de espera, inauguran moderno CESFAM de Huiscapi con inversión superior a $6.326 millones",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WRW5zdVg5YnJvcHJmbHRBZ3gtNExmelJFY2RLWVlBQVJNS2RtOFZnaVJUU3JweTNKREdNNXNEVERtMWJDNElhOER3aDd4RGJXS3k2Mm5reHVPSkpWRFVEMmY5dVFzeEwydG9fWV9nU1p5TndMSHB1a01iVTdOdw?oc=5",
+     "fecha": "2026-12-02T13:00:24Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "AVANZA LA CONSTRUCCIÓN DE LA AVENIDA ALTO COSTANERA PARA CONECTAR SEGUNDA FAJA CON EL NUEVO HOSPITAL DE VILLARRICA",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT3Z4VVhWUE1OSzJ2UkdrWFJ4RHlheXBjX3hNOUhoM190MEFSZW40UW9RSUFEeHRad1E1QTRQN1N3Q0hYZnpGS3UtR1RDZ3V0SEtydjFFU2V0UXVzeU9BSFp0LUZ0bzlscU4xUEI4SHlqbUxBU0RaRXRkY2RVUjUwQzVxQTRyT0E0SkM3cVVYOENJSjJ0RmFuMDF3Qk92Nm9qTlNKQkNVWWNQUUZsOXlJR0RuOW0zUUJVQ3J1Tk1uS3BMSFp5Y1dQUEFXbTctdUtCZVZILWpLZ3VGZHZRMGhlUTh3M2RWNlhxdXdZZXV4RDU?oc=5",
+     "fecha": "2026-11-26T21:17:52Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Con una inversión superior a los $6.326 millones inauguran nuevo CESFAM de Huiscapi que beneficiará a más de 5 mil personas",
+     "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HYloxUkdubVRqX0ZCN3NkdnlUcm1Rd0FxajV5OTdkcW9YS1ZOVTNRWlF1SmlTdHowamdnX3VyOUwxX1Y3bHZYWDEyN2g2NkxJV0xZS2ZoWVNOM1puUGxRR3Z3c3hzUXhzY2JzXzNRdWRnRnpJTktQdTFIZHk?oc=5",
+     "fecha": "2026-11-26T00:01:43Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Perquenco incorpora exámenes para detectar oportunamente cánceres gástrico y colorrectal",
+     "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYalBGN3dzR0Jyb0R2cExvWm85OUpnX2s4NkE1cHY0YTNac21lMzYzR1FEYUlBOTF0RFhibGtDVGZlaVN2aDdXRnBmbXlqQUVHa0ltZFFQTVJMQXlpY3hwd2ZaSFQ0ZGFjU194bUx2UkNWN183X19EWkR3UGo?oc=5",
+     "fecha": "2026-11-23T08:00:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "FINALIZADO EL PARO DE FUNCIONARIOS EN EL CESFAM DE LOS SAUCES, EL ALCALDE GASTÓN MELLA, INFORMA",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVm5uZjhZTVU0dWtwLW84WXlYLU1NUWdrY0h0Xy1sSU1pczd5T2FFUEhiT0h3WHlNZ3JNUndjdHdHYW5yS1Y1Q190T2NlUk1xRmhDdkk1Ui1rY0h2SFZ1OUVLVmFIN2sxRWg0NDhHX3dobTNxdzY0eFZhcGJ4dVpYUHR0bnZLVjFkNFlYWEwwVFBNcXRWa1drVmxKdU9uLXRnVkhUaGR5aUVPTzdEaHNud0FNcW1SNlUzSVNiRUpWdU4zMzky?oc=5",
+     "fecha": "2026-11-19T12:56:40Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Cesfam El Carmen de Temuco sufrió tres robos en una semana y municipio anuncia querella criminal",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUZqUmVhSHB5YjBWcGZtaTVIMDRWTDZTdkJIZ0ZSSHFxUWVGTnVYaHV6TWdzZVN0WkJCMTJMTThNNEhSV2FNVlV4cHRqWUExQlY0X3NVR1NFQ2t2ejhFOVJUd2dBSnpBUGFBLTI4TTdyMjhjS0VCbGFoNHB2QVF4WTRDVEt4dU1mcWZfbDFhdzZCQTg5TlF2RUQ1RFRwRHpNVDF3R1M4V0wxZUdWQmRSRk16WmYtemdRRmhjY2NhLUZtdw?oc=5",
+     "fecha": "2026-11-16T17:27:15Z",
+     "medio": "La Opiñon.cl, Noticias de Temuco y Araucanía"
+    },
+    {
+     "titulo": "Delincuentes han robado tres veces en menos de 10 días en un Cesfam de Temuco",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUHV3a2FlUnN2eHgtVWdaSktoejZpLXNfdE5GU1MxTk5UVTZWb00yclZLUHdhaENNWmF1YWg5Y29GcmpJUjJ5ZVE3TVVyV1Z1RXpuU0JOWGtyZUN2NVJyVzRNMFRkSDFLcVl5cExCSUhRSk9uSFJLLVdMQno1VDF4Z3VlZGdqSEdlZ2VBUXJ0cWZZUTgtaUpLUmNsUWE1SnVwc295SlpHYlhIQnBpYlU2ZEdsV0x4RU03UEFRa0xCNy1FSlZGbHhNTkkzTmpSbEFHZVo3RHFwZWh2SVhRdFozamRGbWhLOUpxUkhvU0ZR0gGMAUFVX3lxTFBCSHF5MF80UmdTS3FHZUhBMnZIMklNVWs5czMzb2NwMDdiZVNSTTZIMFdiMFZJTHgwWDBwNFI1UEl2aEpTYmx0c3ZIQXZxVVBwdkdJVUIzODlKVkpaa2xQX0xtMHF6a0hFRGc2MktoNk5tai04amUxQlVHc0FxZEVGS3ZUdjI5ZWo0Mk1j?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "Cooperativa"
+    },
+    {
+     "titulo": "Delincuentes ingresan a robar al Cesfam Fundo El Carmen de Temuco: denuncian reiterados robos durante el último mes",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdEFXU2hRVktUOEFSN3c3LUI2aEh3bC1uSzktck9mYXI0cGRMYkNRT21YRWkzMDFNQW54WFJvWkpMM2dCOHd6QXZpSURLczFFT3dtWkNkLW84ekUtM3FjU3ZGTGl2bXNKc2JIQzJKbldGYm9vTWdCREZpUFd5S0pUcHlIbFJKYk1GSlJBbmloS1VBUWMxcVY4MmZSVUpWNnlzNEdZT0xlVUdGaV9LRldZRGp4Mi1QZXF0NExZQ0VMMTg0SkR4a00yeUpxMGlFVHZycVk2Mkc1RW4teU5B?oc=5",
+     "fecha": "2026-11-15T17:49:17Z",
+     "medio": "radiouniversal.cl"
+    },
+    {
      "titulo": "Asaltan por tercera vez en una semana Cesfam El Carmen en Temuco",
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMC01ZjVJMW1tZE5ham9VaEtGbTJheVNqRHJIb1VpSkxLMWhMdVJ1ODJObm5selY0RDJ0aHV3YlBvSklOTTFwVjl1RTBvV1l1Q0cxZ2ZUWVBrTkl6cHJFS3Uyenp0X2ZIUENzVFVVQmdkRWdvU3V4aEl5d2xNZ2RXSndYU0JsTlRONENwM1BHSjlha2hmQ1JQaHFWR0Rvb3p6WXRfcEpVUEVtNktFR292UTY0b1d4azhhZFRUMTh3bDF0VGFsZ09tSEd5QzB2aFlFdFkwUXZkZkRfekdoTXdVamdvQQ?oc=5",
      "fecha": "2026-11-15T08:00:00Z",
      "medio": "BioBioChile"
     },
     {
-     "titulo": "Unidad de endoscopía del Cesfam Labranza se posiciona como referente regional en atención primaria",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHZPZmdHTmJQdHRIRWtpZHBqOERRMjdFaVhFbE1yZjlpNWkyY0Z1RVVUTUJ6TnhnSk1VYnVxbmVWMExtY2FRSnVjWnBGNnRYa3o0S21HbDAzejFndHB2ODRCTDBoeG55RTY0TDNONTF3X1E5ODUzTkRuZEFsaUI1bk1rcWpvMi1uVWJ1ZVJlYTd2bGU0UFptQTdzQ2Q4MmM2TkVKamlwLVh2bXItRWN1X1kzSlMzblpKdHRvRjFn?oc=5",
-     "fecha": "2026-08-21T07:00:00Z",
-     "medio": "Municipalidad de Temuco"
+     "titulo": "El Cesfam El Carmen de Temuco sufre un tercer asalto en menos de una semana",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1ZfdDBSNTQxRXBvMjRZYTViQ1pHYTZGaGxsdFFuOHFXc0loX0ZNbE00OWVkbkpWcWtpS1Nad0hQZlhONEpGUTRIVDJuczAyaWM1QXdaZlI2cmpCaklmcERxOE0zQ1RGS28zRk8tZUxNOUs5M2RwQTR0MnVEcURVREFzbXMwdDE4XzNHTzdRWnB3ME1wNmtIdXVJcGMtelllSUU5ejRXdm0wZ2c?oc=5",
+     "fecha": "2026-11-15T08:00:00Z",
+     "medio": "Canal 9 Bío Bío Televisión"
     },
     {
-     "titulo": "Nuevo Cesfam Milano de Temuco recibirá la mitad de usuarios de recinto Amanecer",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRWFpWjdTR1JsemNFaF8xZ1F6UG9vMXF3TC1RM1d3RUlUMkY0MEVNRldHdFI0UUpQSE0tQzE3T1JIX1VaOGZwbzFfY1BvbVpCQ05qY3NqUmN2MnJhX094VVBkUG52QnBFaE9TRHBwMjU5LXJqQU12S281M2c4Y3ZNa3dFSmYzcy1EeDFEOHp0MDktU2ozZGpTTlVnU3ZKMWMwc19yZ2E2dnZ5QUlfTnNRZEFvUVE5OXVpYTVnY1M0NXFSUUhKcV9GaDg5TV90MHU1S0dhZ21oX0RtSVFzbUljR196a3pac20wY1Rucm00bE9xcmpEbDM4NVZNdnBVZ1NnX0lKZlFR?oc=5",
-     "fecha": "2026-08-04T07:00:00Z",
-     "medio": "BioBioChile"
+     "titulo": "Tres robos en una semana afectan al CESFAM El Carmen: farmacia permanecerá cerrada tras destrozos",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWtua3lFbzdxTXVTbU1DLUY0aVo3b3otT0tmYmFRLWhMYk1DQTg5MHdvNngtQzd2ck5FUTI5TjRtcElFRHlWU29XaVltTzFQV3FXWW1OamRtbU5EV21hZXBSRGtvN2JnRldpR2dJcEJWcEUwaWV0QTlqdEZPN1ZRU1NidU1iUQ?oc=5",
+     "fecha": "2026-11-15T08:00:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "Luz verde para el nuevo Cesfam Villa Alegre en el macrosector de Pedro de Valdivia de Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamt4V2tONk4wb1BNazdyNl9DTE5pLWtmR3hYd1ZCSDEyeFk4NkkxYXExMkkzTVJ2cWNpSzhHZzkzNkE1R2ZqM09WbWdRQWFBRHFBd3hEeERGZmRIamtJLU5oM2l3bGdIOU1KdU1TbEstbWlMdTl1NFhycHFYeUt6dU9NNnNmYVhfMi05MFJTWFFCZV9KUFJCNmZ1c0pJRmZRd2gtYVJYaGowYl9wcDNraG9wTDFKZw?oc=5",
-     "fecha": "2026-06-12T07:00:00Z",
-     "medio": "Municipalidad de Temuco"
+     "titulo": "Servicio de Machi Continúa Con Éxito en CESFAM de Pitrufquén: Alta Demanda de Horas de Atención",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVJqNWZvcDdDeTlXVkc5WFhLa3g2Yl93N21XRWhYQldLZGk4TURFMVFZdk5UX0tfZndtckJiWDh0TEdFRW41aVVzWXRvYW5CYkpaRVdQVGF0YWVHS3lNQXY4cUtKbDBXRTZGSWJydTFueEJLRTRhOXROcDU2Tk5jeFBjWTM1SjVvT0J1a2UyMmo2QVAzY213SmdUckItc1IySURqU0VyMUJkeDVYcmhDenNLSkh1TUF6ZFVLN1otNXA3djVFNUE?oc=5",
+     "fecha": "2026-11-12T02:01:03Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "Vecinos y vecinas de Temuco definen identidad visual de nuevo Cesfam Milano y consolidan proyecto con sello participativo – Municipalidad de Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQUtQZFZmUkZZU2JpRjNmQUg5SnRPUjFoVE1OLVNtbFV5MVZCT0Z3V1p4QkVnYzNlS1BoMVkxSVhzSXlQMFlJZm9LUmxEa1k2UW9mZEZYbl8zQThhMGhMTmNPMWFwWk5JNU1EUkxjdUZRWnR4U0c0cE9DLXl0WnQ0VE41bmpJMzN2bkFOcThocHc2a0pjcG9LV294RmFLWTVrUHRmNzFsa1FIN1AtVk9OWGpuZmdKalVCSktFMkZWUDBjMTc1eC1jY0I2NTJ5Q1liOHM0MDU1c1czRmhD?oc=5",
-     "fecha": "2026-06-08T07:00:00Z",
-     "medio": "Municipalidad de Temuco"
+     "titulo": "Nuevo CESFAM Huequén de Angol alcanza un 49% de avance con inversión superior a $15 mil millones",
+     "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12YnROM0FNaXM0d1JlTDQ3Y0FnUVVTaVdOOUdmYUduMkg2Z2U5aDYwYkxjYU1vVVRldHZxRWxxcEZYOThiMDdMZkVOaU5sSTloWnFsXzZKWE8zWjgyZXlQWnRPZ053VUpucmtKbEI3RGJDOG5kTENkUV8xWlQ?oc=5",
+     "fecha": "2026-11-10T13:43:07Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "Temuco inaugura su primera sala de calma en la urgencia del Cesfam Labranza",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHFsQ0J5QkpqWDZMbm5ON0RLRFpmZS1qbW0zamY5NmlFZ0poRXVMV2E1LXMtcFFBU1FYbmFza3pqbHJJeE9ILW5wTGpyM0ppZzB1cjd3QXN5d1NLc1Q3YW5pUjk4UmdrRTZnS3lCUEpCOVNKQ3lOYnB2OElQcXZweFBSaU9GSEUwZnBiSlQ5MkpzYTFOM2xOX0dYS2lraGs?oc=5",
-     "fecha": "2026-06-08T07:00:00Z",
-     "medio": "Municipalidad de Temuco"
+     "titulo": "Trekking interescolar fortalece la participación juvenil y abre espacios de diálogo sobre salud mental en Villarrica",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
+     "fecha": "2026-11-10T08:00:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "Con 68% de avance, nuevo Cesfam Milano incorpora apoyo de la Universidad Autónoma para mejorar la atención en salud – Municipalidad de Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYnBSTUxKTDlxRmhKenU0aDNOX2d2bEVrUzk4TVJ3ZjJmRXVPaW05UnJMb0J3QUlwV2dlNnpJVXZTR056cVZzV1F4S2UwajYtZHh3WEFBcktjUnRsUHdyNDQ2RWxCbnhyZUJrbUhtbE1qTGpHRDFIWDZmLXV0S0tON1VCR3ZzRWpxWXhRalR4TU1seTlpWHZYMExuWF82NFhCX29nVFlLSXhsb0FFNU9xV1pWMGJvSVVHMVFWQ1RZRTd0Uzktb0FKcnpRU1dTVXliTlE?oc=5",
-     "fecha": "2025-12-22T08:00:00Z",
-     "medio": "Municipalidad de Temuco"
-    },
-    {
-     "titulo": "Vitalidad Integrada concluye en Temuco con impacto en personas mayores del Cesfam Villa Alegre – Pedro Pastor Araya",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWHVEajZFaXFGc0pXMzBielZlZW5EblhDZFNRR3hBeTN1ck1vVlhkaW5vWVlJaDNlU1pWQUtHbU9hbHRlNkdKbkpyd2NuZlNwaTZMU3BzSnpBVmlOZk5ZTzROZXYyS3BTQm01Uk1jRzVoY3hLTHg5TGU5cW96SVA0LWozOGtDZUVUd1RHZ2V4c0VCWm9qSFZfQUFqelJZTVI1YTZyVlBsNWM0eEJjUm9fSG16VHZ3LThvWF9QQ1RIdlNBU0JFc011amZqak0xZ3g4Z0tNVVUwR3MweFJ6V1l4Vk93?oc=5",
-     "fecha": "2025-12-16T08:00:00Z",
-     "medio": "Universidad Autónoma de Chile"
-    },
-    {
-     "titulo": "Obras del Centro de Salud Familiar “Milano” ya supera el 50% de avance en el macrosector Amanecer",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMEp4SV9idlZjeUFYemJCWktQQjJ5VHdueW5SejFnWVZVcVM5Z2s0U3A2Q0RncXhGS3pDSFRoTzF2V0dsVlBLUzh5OEhpWkxMMDdaSnU3YVhIcWZDRWZlMGZSMVV5VFQ4RW5mMU9mZExmU3lHTkJsUEQySDJSYTdsRWpZT2VWTEVHOGNsQmYwNjBxTlVvRnQ1YjlVNU9sQXNhOHhjUWdNUThjclNyeXFzZDVGMm9pYllt?oc=5",
-     "fecha": "2025-11-21T08:00:00Z",
-     "medio": "Municipalidad de Temuco"
-    },
-    {
-     "titulo": "Municipalidad de Temuco activa medidas de seguridad y protección tras violento incidente en Cesfam Amanecer",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVVxcVg3U0dZeGpVTzZLYVJtMTJwYmZxcnZFWWhJNU5VTUpsNlNsUkhYWmF6UFBnenZyMkFTeExOTkY4TDZYRVJWdUlhTHZidEtnQlRGclN5T1VjajVES2hsRFRuNDRGOTBvck1pTmZoWE9RYzRqS0FqNGxzZEJBMmFzRlpHUy1hTDEzSWJHQzVBOGp0R3V0dEVvdHVfMXlzVlRlWEVONlZmUXdrNkpCMjNHUTc4SkJUVGg1Ry1MSXpDNnhaWTBBN0lR?oc=5",
-     "fecha": "2025-11-05T08:00:00Z",
-     "medio": "Municipalidad de Temuco"
-    },
-    {
-     "titulo": "Ruka en Cesfam Monseñor Valech de Temuco marca un hito en la integración de saberes ancestrales",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRGlYUExJT2VtdHdPTkZhSWRmNTdUVTNYcXl3XzRpYWlMUUh4ckJhRmF0bXZsemVJQ3lzVm1TZG54T3FCV0Z0b2tVLWU3OWNXekJvbVYzemFCZGZKVFNqb3pDSWtwZUctQWpkT2pyUVNqd2lqamwwMms4cURWNU00My1PNmZsYjIxRUQtN2xDV3RKdUFuN284N25BbmZia29fUWh5UXdrR01LSkZfZnRhdkFMTHBNNGdvcGc?oc=5",
-     "fecha": "2025-10-30T07:00:00Z",
-     "medio": "Municipalidad de Temuco"
-    },
-    {
-     "titulo": "¿Quién era Valentina Fuentes, doctora que fue hallada sin vida en Hospital de Villarrica?",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQXzZnVUNiVGpwajhXSXdpbV9iNG5EanppcE0tWTVudUdrWDhDYXNkQzRkUDlUZzIxRXRCdmdkWlhqVkRjckdnSnJYcHJOYTlaUXhLVHR6TVpvdFFNa0g2RzJyeXY5eXBHZ29iMEVHYUh0MzJCSjd5amh2OU1TbWpaZFhtUE45dWZmN1F0LUg0M2xSSzR4aWI2YVFnSGUxaTh2MlVubkcxOEJ2SHlXX3ZaTjZWZTZpQjVHRWxZZ0Q3ZHM?oc=5",
-     "fecha": "2025-10-28T07:00:00Z",
-     "medio": "Teletrece"
-    },
-    {
-     "titulo": "Anestesióloga fue hallada sin vida al interior del Hospital de Villarrica",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX05wSktISDhVLUlxTFFzSU80Um5KOC1MN3lhSVIycDRYbzdvVHVKekU2YjJlNTRFcW9DVHNUSFB0Y3pHNm1qQkJjRjdxVmhMc3VFSHdLUk9hMk93VkluLXpxQnRfTVJhU3oyU1ZCWFZZYkg4alFyNVNrODR1dlBJV1NTcFl2WnlYMzNZUUdvSFgxUWpJSUx6QTMwNFAxNVlvU25ocmIzd0UtS2V0OWp6MjhSOA?oc=5",
-     "fecha": "2025-10-26T07:00:00Z",
-     "medio": "Teletrece"
-    },
-    {
-     "titulo": "Municipalidad de Temuco y Servicio de Salud Araucanía Sur forman alianza para construir el nuevo Centro Comunitario Pudeto – Municipalidad de Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd0NqTTl3Wnk1emo3YUNxY1JmSE9qb3lfZjBtaXNKYk5DMlF5WEVwZ1I2ckhYY0N2WGM2TVFjYkpnVHJ0QjBKbHVIV2x1cElaUTN6MjJyQnF3MG9aTWEwRjdOXzZVYkl3NmFNS0djM2x6R0hMVFFHTG5UOEh2cEtSUGxQb3VFUFQxcmNQX0xKS1Rnd0p2cTN2R3EtQlhSZUdKcFk2eFpDT21Zc1I4YzhQanJ4d1hGaExMYWJfNy1yNEdDSWM3TjVFdEVmMXBwOHVZOUFFOEtZV3FaRlFTWkE?oc=5",
-     "fecha": "2025-06-26T07:00:00Z",
-     "medio": "Municipalidad de Temuco"
-    },
-    {
-     "titulo": "Odontología UFRO promueve la salud oral en personas mayores beneficiarias del Cesfam Villa Alegre de Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWpKS0VfQS10RVpvUGlINjVQaWZGWXZKbXF3dlRrckh6OWJmTWR6Z0w3eXhKTGkwbGNSRnR4aVVDZF9oeE9mR2ZXbk83dEZ2VlJxb0dxRVFJSG9VV0xTZ1Z3QjJab09mLTl4N19EWl85ZkJOV3lQODl3WU9CQ3FfMGFqLTBWRlhXZXUwWmtRWGNKN3FySWRpaGp6cVE1cGxRUlFzYjRrbHg1TWVSSEl4OXhtNGtDTG4takh5Umt3WU0xcUNyR0JRYUxNQWktY1FUUXFB?oc=5",
-     "fecha": "2025-05-15T07:00:00Z",
-     "medio": "Universidad de La Frontera"
+     "titulo": "Residencia para la Superación realizó taller de salud mental junto a profesionales del CESFAM Miraflores",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGt4RVhTbzB0cGotTjlIRnNVZlA5d0FHMFFKajBYaEhHWkQ3YVU3VGdLQy1XY2VEVzNmcnNoSWZpOFZDYzJtblI4NHdEYlFQX2dpQlVlYk1jdEFsMjFFNTV3eFZlXzZpMU01R1VNUTBhd2VBb09Mblhwajc3S1ZDREFDU2RlVnlBWFI5WHVkUHdncVNtR0JjemZKeUhra29JYmN0ZzdaSVRTRnhjUlYzdHBMS0pfRFhYaEM0TzJZTXRhY3BRelcwWFdXVQ?oc=5",
+     "fecha": "2026-11-05T08:00:00Z",
+     "medio": "Diócesis de Temuco"
     }
    ]
   }
