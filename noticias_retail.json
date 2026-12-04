@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-04T11:18:43Z",
+ "actualizado": "2026-12-04T21:11:22Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Falabella: US$1.100M de capex y 9 de 17 tiendas en 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1NDdVdkcDlmRG5DeGNEMHZaTUJUQ3l3Qzg2TF8zZmNMbjlMNnNZSzFxaVhDU0lyc0lEUlJOWXJLZU5seTQwNF9GdXk2bWE2bGJiNGQwYXRuNVplQzgxTU9kc183RFE4em9Fck9RX05YQ0xueWdSTHVGT1p5T1o4aEZDc1dYMzNqQ1l1VA?oc=5",
+     "fecha": "2026-12-04T18:03:30Z",
+     "medio": "El Ecosistema Startup"
+    },
     {
      "titulo": "Falabella abrirá nuevas tiendas Precio Uno, Tottus y Express en Perú: ¿cuántas serán?",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDA4MDUtNldsRVgzX2ZLLU01U2ljQ2RnajF2UzNHSF83dkpzcnlndXFPVkEtTGhkZHI4S2dmZndTRTV5NU9MdHpfd1BUU2dhR2k1UV9GXzJWTG1XaHlSRVgtMS11UUVNRDFIM0dEdlFCWHJVeW5IS1d4WXRsdkVVZS1adHZaTzRTSG1YVXowZmxTaHJBdzVoRXREY1AyMG1PY1QzdUlRR2NEUXJCSG5qRjdXX1NjYjFD?oc=5",
@@ -12,16 +18,10 @@
      "medio": "Perú Retail"
     },
     {
-     "titulo": "Entre 2008 y 2011 restringieron las ofertas de pollo en Chile y ahora deberán pagar US$67 millones: el fallo contra Walmart y Cencosud",
-     "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU2hWUzZ6NWdSU2RZcFBjNzFhWHQtVEYyeTlwbkhzWURHYkNzeENMZnAxaThyWHpDRWdodFpvLV9pamRDM0pEU0o2YnRQUTVnaGY5Um56dTYwV1NTVVVQTFV3Z0xlS2UtRW13NG8xQnA2OFJnOUFKNFQyZ3pvWm8tWTI4UUJ3eHB1bGViLVY0WWdXODN6UWtlYmFqUDRuWGd6VkVrOGJ1Y2FYS19lT3lvM01KcUtrU3hJM0NPN0FJLVpLbzNkeVl2dEQ2ejQ3ZXNuaExIV0JrODVhaHZNam05ZW1NRUlsVzBncVRZRGRQdnF6UjJOczVFSmc5SWZpRnhVdFFra09oTDdXSEx1WnZ5WWx3?oc=5",
-     "fecha": "2026-11-28T23:25:27Z",
-     "medio": "Canal26"
-    },
-    {
-     "titulo": "Cencosud y Walmart deberán pagar US$67 millones a consumidores por la colusión del pollo",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUhkVy04anU2dnNleGN3cW5JZUxDTUlkbzNUa3lETThrQjlZY1VuTHFTRjhwd1VuU0VUVTJGcnM1SVJqWWNZU0I3WFJKRHNmeXZuaDNZR2tWb19NaFJEV1Z5bFFGN3daX1BSbFJPV1lscEgyV09kVExsclRRYmdqT0N4VTV1d0wxN1hwcVBXaWNVd2dfazExZEdSQVFJc3RYM0N4cnJPcE1zRGVfMG9KNEJrWm5DQWc?oc=5",
-     "fecha": "2026-11-28T16:42:12Z",
-     "medio": "Perú Retail"
+     "titulo": "Retail y Cencosud: mayoría femenina en 100 mayores de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVltUWdmeHRLX1ctODFFNUQyY1hZRmwtMWl5S3otTGp5QnlfY3RhR00zMl9HZGxoekdWMDhSaEREWnBWbTA5STRJLUUyRFlwcWtES2NNVnJmY2FIb3JGb1c4M05HX1NvRnJETk0wSkhSenNsSWFhOVEyMWtUWjlHdTRMOUx6eUQxVlRQaXRwRXpocXc?oc=5",
+     "fecha": "2026-11-30T16:51:48Z",
+     "medio": "El Ecosistema Startup"
     },
     {
      "titulo": "Golpe multimillonario a los supermercados en Chile: condenan a Cencosud y Walmart a indemnizar a los consumidores por cartelizar el precio del pollo",
@@ -42,57 +42,57 @@
      "medio": "Radio Pauta 100.5"
     },
     {
-     "titulo": "Walmart Chile genera 550 empleos con tres nuevos supermercados",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTR5dzRnbi1WcEp2TkIzdkk2WmpKa1YyNEtibTZ3RVpIYjJmR0VzX2xuRXBzdGdfWThXOVRoX3JnaGl5eEh0ejVJUVZUdGl6YnNiMjk5N053cXNfbFViMG0zajVUb18zdVQzWVhrUS1rQjE2TUFHR3FFek84WTJVZmxhWmw1bkg2YjVWQWxJU3BZU19RMGVGd1JB?oc=5",
-     "fecha": "2026-11-18T19:21:46Z",
-     "medio": "Portal Metropolitano"
+     "titulo": "Walmart Chile abrirá convocatoria a proveedores de Valparaíso",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
+     "fecha": "2026-11-27T14:24:30Z",
+     "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Somos la empresa más innovadora del retail y la tercera del país en el ranking Most Innovative Companies 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbHZBaTVRUmtqZzZvcjNTcHk4aUZqRFdoeEgtYVZMVkI2RVFJM205X19BRjVrRUF1dWNtMUtrM0RQck9YNzBJLTRjQlU0em5xbklNaWxwRFhoTkZrSTBicm1TTm1ZVzFURHV4QXdyU0FLb040R0FZU21wcWNtYW1YalhxUnJoc0I1OXd6X1V0bC1uYlNQa2VXam9RRHd6Z2pLaVE3Vy1JTXdfc3lmcHVzaV9HS21qVkVwUGYyX3Z1d3RvcFdMcDVHc0NvRXNXbW4tT0VuUw?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "Walmart Chile"
-    },
-    {
-     "titulo": "Más de 500 empleos generan los tres nuevos supermercados que abrimos en el último mes",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnJvbXdzVlVma3BEY0VpZVBZejl4VTNOdFMzSS1fR0VZdW45SlF6VWxNZEJHSmh3cmU2bllrVU1fdlFKdTVKSVBjTTJmbVU3dy1BWWJVbENHWTJUT0FWektGN0EzNHBWR3RFQXJlY2ppbzRKUGlwQ0lpV25GaGlUdlRnNWNsZkR6RzJXUk13djlvWUg1R1Uya2c0OWtsVmY2RTlvMjIxWTFXZWVsOFVqRmx3dUE?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "Walmart Chile"
-    },
-    {
-     "titulo": "Falabella Retail: perfil de Cristóbal López, nuevo CEO en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MWEVxVUpId1pDN0VETDdKQ3JMTDF0VHJCQU5GckZ5M2Q0ZTljc1NlLWlPLTZDLXBUYzZXcnpBMUpGMG9adEstelBKUkdmeXI5RUJVbzZZMWpPZC0zbGVwVjFKYWZwYVY5cTZXWWZhcmc2SmxjQXBRd1U1UnM?oc=5",
-     "fecha": "2026-10-12T07:00:00Z",
-     "medio": "Ex-ante"
-    },
-    {
-     "titulo": "Falabella nombra a Juan Cristóbal López CEO de su retail en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzNsYTZkQTlGTkhHZDZTaXJKQWpXVWIxZmdBbG15TFNqR2N1cnM5ZTRTa1JuSXBOcmUzZ2dpekFFQnZYRDRHdHBzTlBZdnNkbTRnLWc2eTJnRWhUTFNqVVZqVkhfSkw4Mzlrdkx1V0FSWHh6dm9VTUlDaVBhXzVXRE43WmZkc1NfcVpZd09PZ3FjbXd6UGE2aEE3THY?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
+     "titulo": "Walmart Chile y Copec: hidrógeno verde y 120 camiones",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOME1NVHFnZEg5cjlZd0RaLW5SOG5BS3d0cTRxekZHZkpKM3ZsdnJEODNUMmt6NWRtYmVhVVE3OERIcGhiWEloNlNRdlloUm1KN3h2cDE2V2JqLWRVbzcycmloVHNaMjFaM2IwTFhFV3c2VG9WVWx4eXIwRXFoTG9FS1RldHNwaGpzdVpZ?oc=5",
+     "fecha": "2026-11-26T22:51:23Z",
      "medio": "El Ecosistema Startup"
     },
     {
-     "titulo": "Falabella Retail recurre a ingeniero con dos décadas de experiencia en la empresa para que asuma como CEO en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDFJUDhjNVFmREs0ZzdiaDFWaDRHUlhIcWo4MlZaZ3lwUUVBQTlycDZJT0dMNEJ3N1kzeU9rbmw5c3hjSWhrRDFBMm5tWGNDYWt5ZTlkNDBlMjhfZFFzOEV2dXJSZ1ItVHNOT1k1TzJsaFQ0UTVJc2hwRi1rVUxJNVQ5VUQxdzVUV3lvbF8yV1k0ZGFFcFA2YVA0VS1hOFRKS0RZVzVCeENydms?oc=5",
-     "fecha": "2026-10-06T07:00:00Z",
-     "medio": "Diario Financiero"
+     "titulo": "Junto a Copec mostramos en MAS Pitch cómo la colaboración acelera la descarbonización del retail y la logística",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2ctcFR5OEtCNDc0WTQ3Q0I3dU9FX3VETVNfeVpGWWpRamp2alJpRGVtRmRJSm1UQUh3MHpKc1pTZVNLVDRsaE54b2RJck9TN1M5Q1AyTGVyaHF6cXJZR0JyWjExM09hOVJFam1NWlQySGZsQlZWQmtHTWRIeTNMMi1lSzFRZFo2a0pzTDV4RzdwekZqU3BsWlRPam1wbVBEdzhQbENPVV8xN19JbmtVR2xXS3RlelU4a0tySjVtd3hYLWlpUWVYcjBCY1p4RGt0WmhLbXRIRQ?oc=5",
+     "fecha": "2026-11-26T22:40:23Z",
+     "medio": "Walmart Chile"
     },
     {
-     "titulo": "Una Cumbre de Proveedores para el retail del futuro",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGR4cllsS2I1eHZKTmY2cDV5bXZLR1o5TmM0Sm1SeHQwUTIwZDdCODRXUDhCTVB1bzBseWZDYkJNelhsaHpDaDNxUEE4VHB5ZzJlZGoyZEpLVWFvWDR0Z3Eta3FTdEpxSVN4cXNKVWxBQnNzek13N1h0bXJpRG01X3YwNXJEelk?oc=5",
-     "fecha": "2026-09-30T07:00:00Z",
-     "medio": "www.walmartchile.cl"
+     "titulo": "SMU impulsó el emprendimiento local y conectó a pymes con el retail en EtMday 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZzhOc1RfRkVibE5fV21yVENmRTBPaVhsbTVhc2hvTTJBZ2FRU2RtMmthaHhlNXZHWThrSTYtNjVFWTFIYXo5S0ZqYjBpQ0xhRmNIQ1dxZU5CaTVITi1TcldjcnBmUE5URmtJRnNkaW9mQWQzbHdXRnh3VnpZZVpKMUdoQ05uOXZMck1mWkdWQmhOMC1xcFd3VVJNbjBpZ2gwbDdpYkdVZXZvNGVvTVlFU0xqMGdZZW_SAbwBQVVfeXFMTWVHTU1WWGpsVklTVTJZRGlaYVlVcGJrSHZMYkRIOVJmZm93Rnp2cTNKOEgxbnBpalNRaTV1blRVbzY3Nm1jLUtpQjVWaklJSW02bGs1X0ZRcjdfNkNvcTFKbzQzY0dhRmpTS1YySHB0andyelhrN3pJMjExT0ZDY2JYTWxyWFBPekF2RjMtYVRzamtINFlFc1RSMmFHMnFyYVEwdnNuVDF6S0pyYWhSWlFsX0FXYnBueTZvSlY?oc=5",
+     "fecha": "2026-11-26T19:10:43Z",
+     "medio": "Radio Concierto Chile - Sólo grandes canciones"
     },
     {
-     "titulo": "Annie Walker: “Amo el corazón del retail: encontrar buenos productos y hacerlos grandes”",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVpnclRMZzlueDBGc0JlVVE5T2JoNGw1d2ZQdVBkWF81X25tcW00eGtJRUh5dWJvMjBPWWhQVFU3cHhZRmFMeXlRT01Wd2ZVWnU3TDh1VGM4QUlrSm94S0VqMDR6ZGFPVWtxSHJ1REM0bUl2cEhsSXdlYnZjQUdxZDJCWHRqLTRtRmNhTi1qcmhRSTFIdG5EcmJlZ085V2Z4cUNnbkNYNVV1TV9tRTdpcW9pYw?oc=5",
-     "fecha": "2026-09-30T07:00:00Z",
-     "medio": "www.walmartchile.cl"
+     "titulo": "Walmart Chile inicia la incorporación de las 31 pymes ganadoras del Growth Summit 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObEFuR1NSMjBtMEpZZGlRTnl2dzRoRXNJZnhZejVHQ1dOUE93M05Ha1c5dVRneVhOOEU4OU9zY256ZFNPUkZDbGFNLU5IZW1WX214WmhJak9zeS1OS3VBNjJvRU82d1l6X2Y5N1JvUjFMUW1iQ2YxSVpFWTQ2ck9fVUJBOHRkVDRTMUc2Z2NGSkt5cVhkTkh0ZFpZZ0NOYlNTTGEyaXN1VzJydEtmbkVfem1MdldFelkzYUozcVdtTnQtQQ?oc=5",
+     "fecha": "2026-11-25T11:58:52Z",
+     "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Walmart Connect y Cencosud Media se destacan en el retail media chileno",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUGdlY3JHQUlzU1dOZVVPV3FOUDU5RXZZRFplZzNZX1NoSmFERXB1WDJva21HMTV3UzQ4Z3NObnFYVkZvaDE0OVVxT2g0dTRlcWFOQ2VreWZtWU5LdkR2czlNVGd0TDZRQmUxQU1XTC1WeHBYMUdpeWVyMlJFMURzOEY1aC1VRHRMX3ZGakJEN0VieVVscERRSjdpdnJlZzlXVy12SA?oc=5",
-     "fecha": "2026-09-01T07:00:00Z",
+     "titulo": "Accionistas aprueban fusión de Cencosud Retail en Easy Retail a partir de 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzR4eTFJSmszZlotWTk5SEZTYTVsWUpVSGgxakJsRXlKSS10MlQwQUJHR0pJVm1SLVBrOFBlVTIxS3MyWmZVdW50V29TdllXc1pUWUJxRUNWTnIwZ253UERpN1RHNTY1MzQzMW9CQ0s2bTNKc3dFdzNjR0puZ1VHa0ZNY0NXVlNIMlh1WVR5akprWUpDV1pUUXFaUThYcUhTLUdUbm9wdzBrVTloeWlUdGlVU3VqcVE?oc=5",
+     "fecha": "2026-11-23T12:59:47Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "Cencosud inaugura nuevo Jumbo en Linares y alcanza 61 supermercados en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaS03bm1yRU5JeDdoTVhwRmRpZG5yMXN0WDh4SDZub2kyZFc4RHQyeVA2MW9JR2NkbkdJalFOWTFMVDZ0M3hNWWRMSmgwOGd2TVBFSHUyRGJRelUyZnMxX3V0RTBYdkZUVDVPSWRRMS0tZ0JSOXNwNkR2b0lwUV9GRnRwb0xwMkNFWGRDNmV5NF9yRnJrcVdQeGZodE51OXd5Z2wtTC1GZw?oc=5",
+     "fecha": "2026-11-21T08:00:00Z",
+     "medio": "Chócale"
+    },
+    {
+     "titulo": "Transformamos nuestros supermercados en espacios de bienestar para personas mayores",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOTVjYlowWkFzcHUydWpzTklHVGN6Qkd1QkRsT3VialZyVGJ5TGh2bl9HUmVkMm8yTWhJSmxzLV9FMTFvNE5iNWMzMHFILUxLcXBNdUdEYTU2d3ZraF9NVUNLYnA1VW90UjEzakxld0JOZDVzcnZyVnVRN2RtX2RqWVh2dU9nZmZrRGtUVkE2ZlhMNE4yWlVhZ1hXS0JfU0F4RnJUeTdxVFhYRXZsNXYteEtR?oc=5",
+     "fecha": "2026-11-21T08:00:00Z",
+     "medio": "Walmart Chile"
+    },
+    {
+     "titulo": "Promotor Retail Part Time 20 Hrs / Antofagasta en Eurofirms Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMWowS3otNV9NMGxicXZ2by01dHdObjhOdDVEczVNbnJ0VlRxbng1V0k0RlZkajdPTFg4ZzM4Z1pUVWh1bkNYakdwUVlLRUZ6ajNsVFE1c3c0QjExOTBKOFM1Tm9saHZENWU3RkZXalE3SjdicFR5eWxLYUxEUTdqeTd5VXJfYnZ4c0wza1pZZzliMl9VSDhDMXZUWXVkU0E5enJBQ3gyZ2dSZw?oc=5",
+     "fecha": "2026-11-20T08:00:00Z",
      "medio": "Supermercado Al Día"
     }
    ]
@@ -101,6 +101,12 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Ricardo Aldana Prieto, líder nacional del sindicato petrolero, encabezó el brindis navideño. Estuvieron presentes funcionarios de Pemex, secretarios generales y jefes políticos de las secciones petrol",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRE1sZTlDNWdDWG1kTXZCTHlVN09OdVFlc2NyUXdFclZoYjhxMlBnb3dCWU9UcUpvVTZsVEgtS2F5X1k2bHBYMTVTa1Z5V3dSTC1idHpCbm94V0hnaFpwZXlDOTZ5MWo2dE5uejJxUlotMFdyUmg2NnBJVFgzYVl5d3Z3emExcFVKcWozeHMxZXlBR0wyMHptOC1ybXlnU1RCT1RVcVRrYzBIaFZQdGUxbkJNR0I4ampVcWNYeVNGS2F0bmxrNFo3U1lSVVZPZFUxRFZwWjBNclBZWjVpYlhtc1Bxa1l4NURaSjk2cnRJR2FTYUN4MTNaZk5BaXhwNWNERFp0X241NXE3WWxxaHVrSGR4dDZuLUdFTGVGVWNpQ3ZScnA2MU5OM0Jka2EyWE1QZWNZUUFvM2xBdmRqVkU0N0NlTXJpWkdseWprNkJZV0lsY3fSAdgCQVVfeXFMUC1aLUVVSUd1aDRqQmcyS3NWb3FRSW9Gbjl2Qy1GeE5HU0VwNFlBZF9LOGJsVzBTd0dyc2pfT2Jaa2xxOUNtR0dMOVJZVExhVUVGcnZnS2JoRGV4MXZlbkdnc0N3QjEteG5pajlKVU02Z2tCWFMyZkxCMmowaGxMLWJ2dWVjUzU1TlZGb3ZnanoySnBBOWlaeGZXbGpYamtzYngwMFV0M19jNTRRWWplSFliMGdRZTA4ZWdYNE0wU1JLYS1naU1Sd0pQSnpHVks3U016SDg3VkFWNXRrbGxRZU9qZ1hNalQ0aE0tTE1uamxHTGNsTWFPS1g5UnkydUFFVjdMdG5OeE14SXB1ODVPV01HMEhlTkJSTGxXLWpvQjVsT0xtTFlFT3k1aEkyTWhMbEpEcTB4ZkRVVktWRjZDcnVVODZEQnJvdi1RTmR5alIxNzc1UVZQSUk?oc=5",
+     "fecha": "2026-12-04T12:40:38Z",
+     "medio": "MunicipioSur"
+    },
     {
      "titulo": "Jugadores de Grandes Ligas y el líder de su sindicato prometieron resistir enérgicamente lo que califican como una presión",
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSlV5WGozbTJ3a1FSeG9KbWtIWGtzT0tlNVNPZmFOXzZPdHJCelZ0VWhCSl9GWDZ6QkVNOWJMNThUbHNhdGJ1aVQ5QnczZXg2UXdvaGp4V3VnV0F6U0diVC1YZUdUS043QklSQ0MyTldteW9FaHB0N1ZSSVRyVkU1dGNFMGtwb1FQSjQ1NGluVXFHNGxJOFVveTFELUNVazNTNnZyVFpxd1BnUGNMRjZtWlpuR2F1RGh3MldSWWU5V2ozbDJGaHZLUUVsUEtHVEdVdzhmOWloMTM2RmhDQ21HbndwRERWYkU?oc=5",
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDVCUExhc2UyMGdXX2Zpdy1rZFowcEo1WXhyWDRzTng5WDZMOWNKTzk5S1RwYy1MbHppVkhveEtYU2ljekYyaWc3SW9sRnFodmxBaW4yOF9OOWRpSXVUcUZvNlJEWU90aTNBVV9VYkQtbTF5bThXc3c0eFpaM0oxN1EwVEtyTUtDX0hRa3RXTGJMeUNNN19wMktrTkIyeG1mWk5Ya3lMOGhZZWc?oc=5",
      "fecha": "2026-11-05T08:00:00Z",
      "medio": "La Jornada de Oriente"
-    },
-    {
-     "titulo": "El Sindicato de Inquilinas también ha rechazado atender las demandas d",
-     "enlace": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNMFRkbXZEY0lNaWI5YVotc2FXLVBwQXhwN3pjb2IzbTMzUU5CbEFEQ2pMRzNiNzRfN2VjcGltbUdWaGRrQ1NpWE1iOFZIaXlIVThXcDYycVFxNUI4Q2U3b0p0N1pkMVZnTS1FMl9QYWdnNjFSR0RwTGphTWt4SDM3dGV6djZ3MVpDWmh3Sm1pRWFkYTVNc3p6U3YxTzJrUlZfR0VITEZXZV83TEdKTmV3eDdEVi1zbVhyVmlmbkVwQWZITmVFM09ielRZZDlnb2VlNTRoSHAzZnUxek1hZWFndUh5MzN2TC1OV0tlM3VxbDVEZ0l5eWF4T0wyOFEweERrd0NuZUlaYkRxNWdsYmFldGxhWUl4MUJ3dUtLMnZfV1RncndHb0EycWVwV0JFSWhVTnVtQlhmaUxkbGp5WVE?oc=5",
-     "fecha": "2026-11-05T00:40:55Z",
-     "medio": "Elplural.com"
     }
    ]
   },
@@ -228,22 +228,10 @@
      "medio": "CNN Chile"
     },
     {
-     "titulo": "La hicieron trabajar dos 18 de septiembre seguidos sin feriado irrenunciable: Corte confirmó multa de $1,3 millones a empleador",
-     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVGJKcXVsa1Y3WnluV2piODlaTDV6bWRrUThEZ044UzJVUnp1MzZwbDNYZ3BLWUxKWTBnNVNVeDF5ZHZLeVVSbGxxQ2ZfYnkzVWloLWkwc2tCWWxrMWpqQXNZekN2VWdNZlFCd0VTSkdYVUkybnhGV3N6MVhDUHJTZERFVTRMMjdxbFhTUFlXbmlVdzB0eHozcDFJUVRHcGk3ZmxuY0d0bkk4U1VjQnEteXpFQmg1MmkzcEltWXRwTXlhLVpuZVVRaWdXMUc2YWpjVEpqZmoyaHJEemVSb1djRlc0cGJXUGNHdjQwdmZPaw?oc=5",
-     "fecha": "2026-08-18T07:00:00Z",
-     "medio": "El Desconcierto"
-    },
-    {
      "titulo": "¿Cuándo es el próximo feriado en Chile? Revisa la fecha y quiénes podrán descansar",
      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGZXRnl0XzIwRnNld0pidzVLQi1DY0VNMjNEbjhBU2s2TTlmVGRWcDZXM0lWZTM5MktrSlRweFpua1ROWjc1ZEN5ZVhEeG1SUG1WeUVQLWYzQ3BxTGhiOVp4S0xqd1E4T2NwSklsUDczd1E0cUlEd0lJcG1DemZFSGp1Yzd5SW9DcHVMQnNSTzROeFBhVTZ6eWNaTmZmeUh5T2tjWENhbWN2RU9wVlZwYmp1LVBjTFpkemJ1SGV0dXpTUGRZZTc5b2VtTzhRdWUtSTJHMk5XX2dxUW9Sc1E?oc=5",
      "fecha": "2026-08-04T07:00:00Z",
      "medio": "Radio Agricultura"
-    },
-    {
-     "titulo": "Feriado del 16 de julio en Chile: qué se conmemora, es o no irrenunciable y cómo funcionará el comercio",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnpqQUtTLVlodldtbzZtcXJnNmxhMFZxTDRIeTMyUUl5MFFRODRRLURwTzJ0b1FoNlJqY3d0U2xkUlhfSXBsbmcwQWNTZjdhUVhmSFpDOURVU0dFZ2RhanRudGxOcEZMOUVLWlZ2NXBMZTI3Wl8tUE56M0h6MEprSFpRUWRJSURXSG1mRk9hOWpyODhyOUxTb09MQ193WGsyNlI4SWhVWVZreXlXMnpHMkUzSDZOalFmWkdzSkE4NlgtUU5JNEc5ZGh5djZGLXNNdTdzSlN0ZHMyd9IB7gFBVV95cUxOU1VfWGNyTzJQa28xNFFhcjVPZG4zQkRIWnhDVjlPZkQ4WmFBWVhHdUlfRlVhbmVtb3dETGxMSzRGc0RZVmdiNndIWGplbkpJWW1sbFloSHRGVldBdzZpNVl1S0otOXo3QW9yMlloS1pEanZ3SS0zemxIZm1LWG01dGtqSlY2eW1veXNuZlRaRHZFQ3YxaG9ZaWZ3VUhtbG5PWTN4S1VJM25kSDhmVERENkNjRlM5d2FKN0wxOVFVWnBGSTBRUzlVSElwLWZNWEYwMjI2QXJZd2dKUE9OYzE2emhDcDNMNU1uckdJRzJR?oc=5",
-     "fecha": "2026-07-14T07:00:00Z",
-     "medio": "EL PAÍS"
     },
     {
      "titulo": "¿El 16 de julio es feriado irrenunciable? Revisa qué comercios abrirán y quiénes deberán trabajar",
@@ -286,6 +274,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
      "medio": "CNN Chile"
+    },
+    {
+     "titulo": "¿Se trabaja o es feriado irrenunciable?: Revisa cuándo es el Día del Padre 2026 en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnV6QUpNRThRMjdMZUczVnV0dHprdHpreGtvN3cwZS1leDZBYU16ZFJmWXQ4WlBfUzlNQTNxMkRPMUowbENEY1o2cVpDREtSVGI2cWhjLUUtRkdiTWh3dF9GalY0b1Y5eFA1V0hucE15eGtUNWsxVkQ3anpoTEFGX21DUXhyQm5PeWFEQmt6QkpsOXF2U2dNaDlYYlNBTnl2UVF0V2JNVkZON3JrZm1ySEp2ZE8tWXU5UzY1aVFSVWRtdw?oc=5",
+     "fecha": "2026-06-10T07:00:00Z",
+     "medio": "laopinon.cl"
+    },
+    {
+     "titulo": "Fin al feriado irrenunciable en elecciones: Proyecto es aprobado en la Cámara y avanza en el Congreso",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSGM4cm5MWjZTRE9HNERReDRXbW94T2lJczBlRjN3Um5LRzZ2Y2Y1SEdVTTloTFE5ODBJaUY0Uk1iYnJScFlSeGpacDdiSFZKbjhmNnBGMVBYUWdod3NZcUdzbE10TFd1Y3NETFBMMExHZmYzMFBnRjllX3VHRm5zNzFXd0lDenRsOGNHZE9RSThqblpqMVM5T2xLaW8ycWJGY0o3UEQzOGZYNmM4d0tCa1ZzRjM3ZjVFWVprblhwM2ZvYVlSSG9haXRSU2c2cFJ5OUdFOUY3QmM2dV9TX2RzRnJ30gHnAUFVX3lxTFBBSnVXQXhHMDhuZWc1T2hNX2NHLWVPWklpRWhCbmY5ak5Rb0p2NjhlUkxocXgzdFhybUR6Ylc2YVhmeVM3dG1saEUyaWdnMzRsNjN1UGRtM0hZN2ttbklrdmJkY214ZFlreEF5SGEtNzlYSWhBdjU0V0M2SFRXZkg4WU1MOWpYakNhU1VDVTd3WWVJaHkxRFpYdXRybjNpOTZOZ2JULUxGLVRJWi1sajdVclcwQXpQTkFPOTZmdGdDUHdNVFBTVVdaNG8yOFp1WjVTM1ZhZkNzZUI5RmxKcGRxdk42bEk1dw?oc=5",
+     "fecha": "2026-06-10T07:00:00Z",
+     "medio": "Meganoticias"
     }
    ]
   },
@@ -324,64 +324,64 @@
      "medio": "Prensa Ciudadana"
     },
     {
-     "titulo": "CÁMARA DE COMERCIO DE LA ARAUCANÍA ADVIERTE GRAVE IMPACTO DE LA PARALIZACIÓN DE TRANSPORTE EN EL ABASTECIMIENTO Y EL TURISMO",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObHg5bk55U3FfWW5HVHZpS25wRTVEbFdBNlIxTjFwOFJZRFEyVnIyQmJlQkdNUlNFekdyZC00d0dJeDVGOUlLQWxLRnlIbUc3Q0tvRWRqTkhBNWNxbFNNRHU5cWVwWFRvOXR3QkpEcmwyMnVPTUJhTEtONU80WVNfTDBzb0hZWVlpeGpLVUZYLWRkMzg2dXhpcGwxb1dJUXdobEtyY1BoTGFZTVY2R252VS1TR1ZFWmZHRHZINnBaUnFUQ1VHeDlyMGlXXzN5VDdwX3pfTDRKQloya0R5VUE2YkZWeEQ1bUJUaTZMQmY0TS1IUnNTeklHdzEzUTJOUQ?oc=5",
-     "fecha": "2026-11-12T01:34:55Z",
-     "medio": "Araucanía Noticias Temuco"
+     "titulo": "La Araucanía registra 25 empresas en liquidación: comercio y construcción concentran los casos",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaHVtRHlFLTA2ZlpMRFEtbTNFejV3aDVaR1FlR3JyRW9GOUZFNEtRQ19Qektqa09HbFN1akcteG84V0VDWHkwTlpiVzA4ZXBUZ3k0MXlFeUUzUEZkTDA5NklMOFhKRFVKcnNzejJHbi10WHMzTnE2Xzc0akhhOUhwTEdLbi1heWtoc1B6cHpYNjBHZUhZRWxxYTRqMVF6eThfVlg3S3dUUE45bmFNUi10RGlvNkl6c1ZrSFpOMWZVNjZoVWdDdnc?oc=5",
+     "fecha": "2026-11-30T13:26:43Z",
+     "medio": "Canal Sur Patagonia"
     },
     {
-     "titulo": "Temuco lanza plataforma para denunciar comercio irregular de forma anónima",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTJDSkdLMU9rNDRQNTVHVmN2TS1mbUtHRnlyNGpCcDJ4MmNWaVVxMWJaQVNOYXh1Tzh1clNzSmxJZldLTmZIalFqNU1GR2hoQmJJeVNNLVVoNndBNUdhTFFJTXhvc25Ec1I2aHdOd29NNW5xY0Y1TWtVTmd6aGpOajZEOUJtU19SV29qVTVLaU5famRlT0xoYkZZRdIBoAFBVV95cUxQel9ZSFZiN0hjQ2dBQWhHcFdPN1RiV2lSNUZDS2RkRmZSYkE4S2lld1NMSDFmdDBtUHZ0TkRTdmxlSkNTRkFTSlMxYTFGVWp1eHAtX2ZhaEJ1aU0wdEdZSnBnUzhjQmhxUzdVLWhWLVFMaEktNmdjRTFqQ1BOT1RNNUt6ZTdtT2tiNTNrOGRpREd1M0czbWhnT04zUzBUc1FW?oc=5",
-     "fecha": "2026-11-10T02:52:37Z",
-     "medio": "El diario de la Araucanía"
-    },
-    {
-     "titulo": "En Temuco lanzan plataforma para denunciar a comercio irregular",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHZ3eV85QkRqbXQyam5XcVZuaU5CNjIxV21QblpMNUYzS1Q3N3l2UFR4OVN4OXBnMnEtZEc0TnFkTkgxTXRHMDRRXzk5M3RyQ1JMWkZvMVRQN3BYemsyc0hpVVZGa1lZWm9wYkhfQjNfTkc0R2hoZlVWXzFiNDJFbVhLZThSeDF6VjJWR3B5OTAtUmg5ckxlaXc5TFpQYlVx?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "TemucoDiario.cl"
-    },
-    {
-     "titulo": "SUBREI despliega agenda de comercio exterior en La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGRjV3drbW9tNnhzV1Rienkta0xVWGdfU0hHRDM5R1hSdEFMSlJ4UnRCWld4MDRVMFdOQW1GZVdXVGFWeTYtRnJXc2Mwdkl2by1vbWYxZHJiQU85VW9YNlNybDJtdndNNXdnRGI2dXdfOXBwemd3NDlkdE1nS0oxWXpJQnE0Y2pYRG9Zb2VjMkFULTNYODZzZ3hTakw5WVJDeHN1VW1xLWxSUlgzYWRZZlhEaktTUThoOGhSenAyak5GcTNwTWxwVkNqTTM4QVA0ekE?oc=5",
-     "fecha": "2026-11-04T08:00:00Z",
-     "medio": "Agenda Logística"
-    },
-    {
-     "titulo": "Desempleo en La Araucanía sube a 10,1% y el comercio pierde 14,2% de sus puestos de trabajo",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXNPa093N3NoUkVuMmd2a1BNbHdaRjZKLU52dzVVSTI3a0w0enhUNmVZNUpJemhnc2VfdjZHUjF3NnRlcjdzSkIyY2hDM0lPSEU2VW5UVUpjTlJzZkxqdEMwSWZlVmhvVHFYdmdVOW1YS1dWMFJ3YmFibnc3V0stcC1talFINmU0SUpDZ2VMWlpVXy1oZUJRVmQ3bUNTbWxTY1dGZS1MelFaNDB6ZE5xZnRCcVFJLXRCVHRtNV9hdw?oc=5",
-     "fecha": "2026-10-22T07:00:00Z",
-     "medio": "Universidad Autónoma de Chile"
-    },
-    {
-     "titulo": "ALARMA EN LA ARAUCANÍA POR OCHO MESES DE CAÍDA EN LAS VENTAS DEL COMERCIO Y DESPLOME DE MUEBLES",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS1hNbGZpSjM4emZXRE4tQW50aDByWWQtcU5fMVptRFBHTVpNWDRkOGYxVjBpOTVvS2ZvRkpTYWNldTloZ1JHRmdSWUxnRDM3MkVyRnFMaTgtSWh0SGo1SmhVQ0Z1U2F4YkprUGZ1OVFScHVUbDFzcG1Wd1dRSk15d3dBNVpnY2hvVkhIaDRNQzQwVHd6ZnFIc0l3N3RfenZkRjFGMXlkY1FpYlVwck5qdGM3NWI2d3drQkdwNWlyZXB0NUJMOG9nY0NpRXVXanlCU3piTGl6RQ?oc=5",
-     "fecha": "2026-10-13T07:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "Decomisan 21 toneladas de comercio informal en Temuco entre críticas de organizaciones mapuche",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdEVsbnp1MFBfckRVZlZlS2FoWkhmd091djRMUHdBdU9wYVlvT3V5bHVzMDQzbFVZOVo2WHhIemp5dzg4Ym9xU09pMF9INUVhSlRrRlBSdm9JLUxBcTQ5S0xKMG5zN1Uwc3FYd2twSFU1cm1qV2pvWkFZQXpweExtdzJha0FGRWtoTjdzNUp1dmhrTEdaeC1zOTZiMl9zY2YzT0tuVDBmS285T3l0bDAyQWJid20yTzk1dzJHODhKejJleUk5czdFcFB4Z0pWbmpHSFZudG5zTkZWSDc50gGMAUFVX3lxTFBiR1dybEJEUmJYdzQ5bWhGNmpiU0d3OHE1RlB4dnI4TmZldkctUEhSZ1g3NFl1NmxyWDdmQ28zVnl0VnhldFRRdDdzLXJ5WGJmcnVXckxnVU5tRHgxU25kQWJuTktHXy1OUGN2M2NQZjRaUVhoNnd0cmtFcjFZenR0aHpodEJNdmFBTi1r?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "Cooperativa"
-    },
-    {
-     "titulo": "MÁS DE LA MITAD DEL COMERCIO DE TEMUCO SUFRE DELITOS PESE A LA CAÍDA EN LA VICTIMIZACIÓN",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS003UnZRTlhlUW5aWmNJMGRKQXFuN2sySy1UNjRtMDAwM1NxUmpCUjFrckJyTEN1bzAyNFNQM19RZS1FNnlnVHR0ZkVVblBzQnJPMTFpUUptaVpyNnpibzJ6UXk0UnZoNXBFRlVWQ0hWTjg3c0FHc2tnNnZlU3lHUXlDNk9KWjU5S3M0clFZMDFCZ3NvNFpTeWZ6TGt3WUhzVXhQanpkb05IYlRCdTQ5NEhHSV9JQi1HVWo2N0lfTXF6VU9tN05YM0M3eU9mUQ?oc=5",
-     "fecha": "2026-09-26T07:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "Victimización del comercio baja a 56,6%: Iquique y Temuco lideran los descensos",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3FqX1JuX1FRY2ZvYmxHdE1CYmZuZGU2LTNKU25wb2kxT05EMnJTV3laZEhvTjZySU5wbllKa1M1am5pdHRiX0R5RWw1VmJ1bjE2emMzR2g0WlhwMFE2dkoxM1JXZTJ1bFBRbUlLR1RzRlZsdGNhMUk4R3Z4ZGJJU0gtSFBwNExubGZ3bnY0TEl2WllFRGlud01KMS1SVEdIVWprV3lhN3pHcEsyS3pidEN3?oc=5",
-     "fecha": "2026-09-25T07:00:00Z",
-     "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "CÁMARA DE COMERCIO ADVIERTE QUE LA ARAUCANÍA MANTIENE REZAGO EN VENTAS MINORISTAS Y LLAMA A FORTALECER EL CONSUMO",
-     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZHJhbC1rTjIxdUlHWDg4YU1wS1lzU21BS2F5ckZCYjRsZGs2YjlNdHNJTU1STGhkdFI4Rzkyc2xyQXBfSHhJYzctcjRyVHBsSWdBOWVvN0lxQ29JMGFoX3RxQmw2QlQwamx5MExpYU1Kd1hCTXVseVQtd2d0NmJERHBMazNpSHhjdVg3d25MWV9KMjh5dWVoTmNpN2pXOWNIUXhaWlNkdHl6c3lWaG9mbWFuSHlnOEVWeGlFTnc4aG9vbUNNa3NpNU1IRXNMWjFkUnk5SFU5Q1Y4VGxrb3FEQXRYWVpMNmlwcEpTdVBoRQ?oc=5",
-     "fecha": "2026-09-25T07:00:00Z",
+     "titulo": "LA ARAUCANÍA PIERDE MÁS DE 5.600 TRABAJADORES EN UN AÑO CON CAÍDAS EN COMERCIO, INDUSTRIA Y AGRICULTURA",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQTRXNXRPUFd5WUVDekY1VFJsTkxuc296Q1gzamdISDByeXJhZ2JIaDRwelRUUmFrWVBmNnZnLW5xRnoxWTk1RjhGMktxc09kV3RicmVmdVItZmZvUlVyQmFiRWpXUFhjb0ZHLXI5aHhITmFoazdabkpYX2RWZzM2dEh5Qm5FTGdBQzRBRjFPOTNubExaNGFYOHhyLTVQWFdyUGVLT3pDVnpqcGtlZ0NROWh3NW1zNlVtSVc5Y1gtU3ZvVndkMDAyVThqdlNFYWJCVXdUN3FpakVoRGpUTGhzSQ?oc=5",
+     "fecha": "2026-11-29T00:15:44Z",
      "medio": "araucanianoticias.cl"
+    },
+    {
+     "titulo": "codigo de comercio",
+     "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEb0c2Z1BZRkpoelhSaEVnODBvSm54QzhDdl9JaW1qRG9zdjktUHdlbEl3WWxPNFJ2ay1DOE41QmllMlVSRzF1clBaT0ZJYzh6dGNza2VNNFhxcVYzT0NudA?oc=5",
+     "fecha": "2026-11-28T23:04:00Z",
+     "medio": "araucanianoticias.cl"
+    },
+    {
+     "titulo": "AGRICULTORES DE MALLECO ADVIERTEN IMPACTO ECONÓMICO POR CAMBIOS AL CÓDIGO DE COMERCIO Y RECHAZAN COSTOS POR TIEMPOS DE ESPERA",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdlpzcUJfcERTUFpMNEVta0xfdXc5dU9wTktZVXYwdVNQMXktVmF4T2hVdHB5a24tMmU3d1NaVndIMTR1VDA3WGRJS04xdVEzLV9YcDFGSW1iUFNKTEt6RWN4NlJkWmJfOXdrM2RUbEdOTXZ4Vk5pb09ZMzR3TzhTWnBhMkh0ZXk2YW96YWhXbEU5NXNXY1ZfYkRvbURiNkdKVGk3OWp0c3N4bzR0ZHFsVGNmTjJhdnV5cFVHSXlkNFdDRnRXY3FaTmVvNUg4bk5wN1NsenFzNllZWnFPZVNSV2sycHpUcEVoQzhpUE1MYWIyYlBhQkcyQ1MxOVdqTGM?oc=5",
+     "fecha": "2026-11-28T18:19:08Z",
+     "medio": "araucanianoticias.cl"
+    },
+    {
+     "titulo": "VILLARRICA VIVIRÁ EL 5° MOTORAZO ESTE 5 Y 6 DE DICIEMBRE EN LA COSTANERA",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkpzVTdlUnVEbE41VlVfQVlQWnl0eWNxdXhmYXdUd1NvWjc5XzQwbm96NzNNTDlYbTZoMWU0cTFKWERQeHlRWWltbk11MTNTQ0c5NHBOTXRsWUY5d3pJeFdXbWxLUlRqT0NfYnBKTVZwVHRLYzhuTndCaUg4Qm9RTEFneWtKc2piSS1KOFoxd0k0UWZKSHRoUnpLNmtrSUJrcnJnNVcwcjdZTzhkaGNCZWZZWnhoOG8?oc=5",
+     "fecha": "2026-11-20T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Ventas del comercio regional siguen debilitadas en septiembre con caídas en Biobío y La Araucanía y un avance marginal en Valparaíso",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc2gtVldwMVkwaGZ0V0Vycy1vc0poYTZZU2FWcTJCMWtOY1pSNFU1M1lKT2ZVMTRES0NJU0xHRnp5RWtQR1k1SUV6Q29YeGdmMzh6RzRpTWdPT0h3Mi1pbXRwaHpGYURTOG9zeEFldno3VXZCUjN2cWtQZGUtSWdLWDctVmpDZ0hYdjctQWNibllTdDJUbDY3TmRYVnlSRFdZMEMzbVJXUnZHSGt0bDFxejhjOVUwdmlITXVzd0ZDNDNsaUxCV3lWY3BEOTlDUjBHOVVTUThvOXE5ZEx3ZmQzNm1wUGxMYVVyYXZNM0lGdnJna1BINGVsQkZ3?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "G5noticias"
+    },
+    {
+     "titulo": "Consumo en regiones no repunta: comercio cae con fuerza",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNF82N3lSOUtqREd0UG1xR29WeWJZTGxNSmh5Y005REF5VWwwR1NCVjkzWVoweEtuSkJNTFRaN2J2Vy1Yb1hrZTBEczJNM0l2Y2huX1pfa1ZYN3B5YzdjZWRmQl9fZ3ozeTZyNDJEX0pVWlRaMjRUM2pYdTczejNDRzBR?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "Paislobo Prensa"
+    },
+    {
+     "titulo": "VENTAS PRESENCIALES DEL COMERCIO MINORISTA EN LA ARAUCANÍA CIERRAN EL 2021 CON CRECIMIENTO HISTÓRICO",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMzA1blVrNWJLWDRkSFMyNk5hbWptTGRHYVZTOHZINThxMHQ1cE1JXzhJX2VfYWtUQjk3UHV5QmxaYnpmakRLVld5YjZhcml2bjdpOV9MUFdBcWxzVlFoRlUxZmRYWl9SSWJjSUtQZEdzRGhoVUc5VWFudWo1a1hpM2k2SVBpVXlidHpoWDFYQmlLNlFZWThxZ21EZFREb1hIX3ZhQy16QWI1UHc2cjBZQzMxaDZoSVlfYy1vc2s0bWpraUt6Yk9SY3dLdW55dw?oc=5",
+     "fecha": "2026-11-15T05:14:39Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Cámara de Comercio de La Araucanía advierte riesgos de desabastecimiento por paralización del transporte de carga",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXZlSF93X1JnNE41bVBhcWwzeHZmRExmUHJtS0cwbTZESGg1OEJ6ODV0T0FtV2lheHo5eHlLUlVIMGpLVlNjWmpkRlNHbHFiUDVqNC1vU3REWnBPYk9sRzNKZzFFdzROd2dROUJIcWp6QVdELWViQ0V6U0FFR3BySDh6cm9FR2N1M0hHZG5fN0pmR3hlbFF0ZmF2RlRDSXhTUzJYZEFtMTE0SU45YlNPbmZJLTdHYXdYa18xN3gxNGlMVUV1alY3dzRTemphUQ?oc=5",
+     "fecha": "2026-11-12T08:00:00Z",
+     "medio": "radiouniversal.cl"
+    },
+    {
+     "titulo": "Once becas para certificarse en inteligencia artificial llegan al INSUCO de Temuco",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemVfOVZ5Z1ZXSjF6bkYycjNNcFViSDlfbTZ1TGJCaU9mNm13U2NoUF9TanVoQUhVWTZzM0J2c0lWZ0hocGt0eWFPU2VaZjZ6ejFSUW9oRTRsLUN4VWl1WE1WREl2VUMwSmo0bXdZUG5UTzNLUWNmRWtvaU9GUjNaSzh3?oc=5",
+     "fecha": "2026-11-12T08:00:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   },
@@ -392,8 +392,62 @@
     {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
-     "fecha": "2026-12-02T05:43:57Z",
+     "fecha": "2026-12-04T16:11:12Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmpWX2VtdkduRjNmQWFqbHZkb3htcUJuSGhjVHZOaVVNUmdIeTl3TGk4bGRicHdFQThoZ2MxR29TTHF5ZlY0R2lUd0lTWlNUTmFtckR6NEx2bXVRM3ZIcDdQOGRSRVRBRW55UkRnQmU4X3k4UHZjdlhiN3Z1MmpnRGdfVkFjaElpU28xNjlWWjc4LWthQ0lORW9tUThfdHlERF9iaW92aVVXX2xmNWh4b0RudHhIT0NDV2w3TzgtYWNBWWx2UnhFMFo2cmJmS194Z2pqYXQtaUZGbUdRTFN3OEJOc3hzUkM0OENGRzc0YWlBUm1XZzZR?oc=5",
+     "fecha": "2026-11-30T08:00:00Z",
+     "medio": "Revista Logistec"
+    },
+    {
+     "titulo": "Dirección del Trabajo recuerda normas de protección de trabajadores ante exposición a altas temperaturas: Todas estas medidas deben ser adoptadas oportunamente porque la salud de los trabajadores es l",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ka05ULUQtQzhNZ08yWVRmVzc5NXp1ZmZNN2VBOTBCZWo2MUpsWjlRQWEtQ25xREk5elZ2T1dmbEZFRHpyWDVCRlJGY2lGZTVFUkNMdEJkT0VsQzRpQVBfalhMcGNjOUE?oc=5",
+     "fecha": "2026-11-23T08:00:00Z",
+     "medio": "Dirección del Trabajo"
+    },
+    {
+     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
+     "fecha": "2026-11-21T08:00:00Z",
+     "medio": "El Mostrador"
+    },
+    {
+     "titulo": "Brasil reduce la jornada laboral: Lula establece dos días de descanso sin recortar salarios",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGd1Zks2b3E1N3RvX3RmeHJsN2JQakZQdFU5ZmhFN2dDTUIzaEhicTlCak45dDBSTHRIYmZPQ1pGT3JuVDByQi02cGJNQ2tGamdTQVNNclYyN2JBSDRSTGNVQVM5M1RhTHVVeHFKd2FZUlVIMHNJOS1NMzdmdEtNVVN2eFVReS12c1JudEJwT004cnZQUEZQcTVqZjlFbXdBUjZ3d18wTUEzaTRjcG84dVpUQUdyeFB3RVdva2tzQ1NwT2JUZ0lNWnNUMENpLXhiVTRN?oc=5",
+     "fecha": "2026-11-19T08:00:00Z",
+     "medio": "Publimetro"
+    },
+    {
+     "titulo": "Ley de 40 horas: ¿A quiénes aplica la próxima disminución de la jornada laboral?",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHI3V3FSQ0JFSHdTZHFmeThEaHYwZW9ndkZ4NFQ4eWJvTE9Wd1RWWTl4X25zeTVsd2ZDVHpqNTFvN3dBemdDdURtOEJyZWFwSmlFSW44bHZwVkVFMUU1OTB4RUF3VHhEUTdPSjUta0Z2QlViZmQwSHcyZWowdU13VE9DNjRLaWliUkc4bEFuVVJmTG11djIxZXY1Vk4yOTRDbkdub2M3SUNXUkRDUUU0WUllZTB6OXRZdDBGZEkwekNCWk9kU1U2djliRktTNzkxUW52UkhDSFpsMkNDR0dtTVI0VEF4RWlkSWx4c19B0gHzAUFVX3lxTE9id2o1ZzR6b0V0SzFkVnNicjlKUjhJcTRub0pkY1ZlbUw4ai16Y05PbHdQV01yWmp3SWtIZktGLTh2SmNTc2tOV0lDZlhKQ042QUtWZXByWmM3V1VTVGUyR3lQcDhzWDE2MGI3cmxmQkJfWjJwQkhhLXNyamdIV1NadDdONTJjMldPTXhXUXVOYWtacjhFRFV4aGhzTHFTb1VodVVuYnFHclJLTU40dzhLRU9XMWhRckdGbkxEZ05zdkpCR0pUbEtNM3M0alRoVjdkSGNPNG93RUlRaVd2bDIta1E2a211Q2loY1loXzl4NkdWWQ?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
+     "medio": "Meganoticias"
+    },
+    {
+     "titulo": "Ley de 40 horas en Chile: ¿Cuándo será la próxima reducción de la jornada laboral?",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV85UFBvN2pCM3VER1FHYzc0SEFzTjI5RHg0Y195d21ZWG5wMVFOZkVQX1VkRS1PNUJKTkRjcTZiRDJSUnpDQXBXWFMyQms3NGpKZFB2TXladjBTSVVXTlRYOURhWFJKUGJOM3luYVdKczNpZk1YdUdGbkk4OWhHUndpWnlvU3RkLXMwcFVWMFRuSkNHSUIycHVnWkI5dlMxeVI4VF8zeTdfMnRueVVhYjNaU1k?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "Soy de Osorno"
+    },
+    {
+     "titulo": "Ley 40 Horas: ¿Cuándo será la próxima reducción de la jornada laboral en Chile?",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXpmWVNTa3dsSFFqUHY0MlVXWFdwNXlzenJkeW1Od1p6QTdkYU9IU1VVRDZkRDJETE9iSGt4cnAxNVJCNmJrZ052ajRFYWZGRjlQSFFuSXFHTlVQS0Rld3VZVnBLdVVRai14SVdXbzNHR096Ykw4OTc2c1BFNkhpV3o2VXpQc1EzMlVvSzJTMXdrVVkwWnJBd0RqRVZMYnpzd0RfdXhua2dVX2Fab2FYa29PLVlpX2I0?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "Canal 13"
+    },
+    {
+     "titulo": "Ley de 40 horas: ¿Cuándo se reducirá nuevamente la jornada laboral?",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmJ4WUp2SjZPRmhzUlVERHVLWTZRTUxFeV9LVVNwWXJZVWxCbkE4U1lKODBKTWhTRjd4X2lZZlZVdmljY3NEenpMYWt6TmFBWlJpOFRuZUhJdWg4X0YzNDFfOWx2U1JFbFY3Xy04YktMQWkzdlljM3dqem0xZWNZTDdDWS1mTk1EVFY4U1BuOEVsRGpyaU5CQkh3UEE4M3V3dlE?oc=5",
+     "fecha": "2026-11-15T08:00:00Z",
+     "medio": "CNN Chile"
+    },
+    {
+     "titulo": "Sindicato Sandvik Chile Nº 2 concreta acuerdo en negociación colectiva: La unidad y la organización sindical permitieron avanzar en mejores condiciones para los trabajadores",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNN3pieGlrbWZCbWsydmEzU2hIM2RiVTZuRnI4TDRQbHRVTGJoUE5PS3UtZWpzVTlkbllYNUU0VG93NjROUHlpWVM0QUNQaV9IcVB5MWRFY2JmMzM4RWVqN0ZSVzdKQ3RNZV9ZeGdxenBvR0dOMjJiNV9IeUhYVmt2SnB2OHRUS2d4STU2bVdSeDZiOFJ2eG53Sjg2YVJIeUkybENBY2RWSU01bWV2dVJXM1VKZHdFTkxMa193c1FOR3JHM2JteUxyT2ZBUHlsSkhlM0lHWUFmQlQ3dUhhTnFoUkMzOTVrdTQ5TWlxYkJka2dDMTdra2YzYU43cmJtRF9OZFk4bXZkN3FhcFo0VkZwaDYwQWxPUnp2aVlXUnFQRTc5bm90MUNEckh2ck9PQzR3T2hEZ2JPZUxNaF82X28wNjFjb19pVEpqTXNGMWpNcGE?oc=5",
+     "fecha": "2026-11-11T08:00:00Z",
+     "medio": "Confederación de Trabajadores del Cobre"
     },
     {
      "titulo": "Ley de 40 horas en Chile: cuándo es la próxima reducción en la jornada laboral y qué trabajadores quedan excluidos",
@@ -402,82 +456,28 @@
      "medio": "EL PAÍS"
     },
     {
-     "titulo": "Kast quiere modificar la ley de 40 horas y flexibilizar los contratos de trabajo por turno",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObmxfdTFvbkFqNzFBbFo1ZXF2SGRFR0VkOUFsTjVzUkZrXzlMMTk0bTVLdTd2TEwzSkRsMTVxMmU2NmdGTzFlZ1prUFBiTGdoWktES1VWZzdBaWFuTmJaeWFqYmhGMnFMVHhBYkFRbHBQZU5ERE1DWGMxd1VDUllZRlEwRXJIWUsxMzlCeXc5MFd6VUF1LVM2TVNobW1MaE82dlVxcl9CeGhha296N29YNDE3VjgtT2lYNTFFbHNiT3JOZjhEUUZnOTVPc9IB3wFBVV95cUxOUWtERVpjUm9YWVg4VjRKNG9YRnFvRDk0VU5QQ0djWVNXWFNjcGMwVi1zWGpqaHc0VUdqajFyclFPNHNJS3hzMkoxendMUDFBM1Q1TFNlNnlKa3BmN2JUYzRCWTZXMWF6d2hzejZhZGdIVG1QQjRLUC1MaEx4N3BoT3BVcEg5WEtBcTNaVlZjdVFfRWpNQUZsUXFucDdWXzVDZXU2VzZ2dUhHNm9CbmZIZkluejR1bnRrS3I0YUttR2EzamY2REVWcFpaSlhWd0lObGw5Y3hNOWFMWWs3c0JB?oc=5",
-     "fecha": "2026-06-25T07:00:00Z",
-     "medio": "EL PAÍS"
+     "titulo": "Las 40 horas en Chile: Conoce las fechas de reducción de jornada laboral y quiénes quedan fuera de la normativa",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWZTNnN0ZEtFeVZNMXIxd0tDbkpOQnBJY2RkS25qbUJNRnFjRzZqMWZQZGNndGNCSGd0TjRsT3hJZDYwbmZMTHI4aWF0VzdxTEc2MFdkY3VidVFzcVpKeEFuUFJtMWxkcVNIa1g5N0R5SVJBWnVkZ3lLTkdpcEk2YkVVNFFLS01xMk9odVZ3SGRVeFR1VWxMLTIzbDFTTEh1dVpkc3hVc0RHNmM5MGF2Uk9WRUViWS04eDZobDhDaWRpNVhwTkF1alJZTDVMRlJ2dFhJS2lwbmpfaVRHbWVILUV3SzNPSDNzNy1IajhB?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "Publimetro"
     },
     {
-     "titulo": "Ley de 40 horas en Chile: cómo y a quiénes beneficia la nueva reducción de la jornada laboral a 42 horas",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbkFKaS1IWS1BSm9LWXBvUXIwQWYxc1hHc0tmRTNpR3JYU09TOTVfUnpBM29SaEh2bzdGTGNTY2MyRV9kWHlYVnBhU1JPeTNhdWo2RjF1MzY5UTRpMkV1RFAzcVVsRDFYRW5NNjRacldVRUxTekQ2S2lhWHdycjlqZUpnS3o3VU45UVV2bGpSTGhSREZaTFoxRS1ndEk5LS10dFp3NWpnWkFJSFZUS0lyTUN2czc4azB3SV9SM0ctS1AzSHFkZnBTM3Ixb1lsc2N4d1YwcnhzSEVMQi1S0gHwAUFVX3lxTE1FVjhOWm41eXNFeFdXSWpaYUMtbUlLb1hBRWFsdEFnVHAzVnA4aTJqQ2tna3lDX0VJSlNoTWNzRGJ2TUxQMk1XM3BhU1U0OWU4SmpXcFJQR3JRcnhnbjFHQmVheWlseElpd3hvSFRJeFg0Q3JXc0Yxb0FUekpLQkJEQ3ozRE1XME1tMWhMT0xZWWNXZFE4cW80dTFNclYzNnZTSEtQUkhKMWZ1UjRJSFU5OFhEZXl2czNGVTRNZ1lWN2pRWlIxOGpMNGZxU0k1cVNvaVV6Rmp1dDlHUGpBTnE0bGZza3lUYktnQTA5dThWNg?oc=5",
-     "fecha": "2026-04-21T07:00:00Z",
-     "medio": "EL PAÍS"
+     "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "BioBioChile"
     },
     {
-     "titulo": "Ley de 40 horas: Contraloría excluye el tiempo de colación de la jornada de los trabajadores públicos regidos por el Código del Trabajo",
-     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPM3RlZUZhQkttWGM2azVWcFozazM5OWJFQzlEdENjTFM3NElvVkdoN0dmYVhZMnAxNFM5RklCOEUyX1VSTFNxQlFGNUxGc3dBUTA2Qjg1ODhlZG9RYnZMSGI2cTU3SXZxaWNHYmFMdkRrYVVidk5GcEZqTVRXdERRdTlRTDg1QmNud2NXT2xrU0JuUE9XZWcyV0pSTmg1ekZiZV9XT1d2WndLQnBkMG1VRVVyRWJILWRvREJQeG1pZDBGM1dkUHAwNjRZeVJlSGdVZzdiRkx2bFh2ckQ1ZmpYYXpnOXBNeTROZ2FCc2NMWXFOOFpaVmoyaExSREJJZ1FtRXc?oc=5",
-     "fecha": "2026-04-20T07:00:00Z",
-     "medio": "- CIPER Chile"
-    },
-    {
-     "titulo": "Ley de 40 horas en Chile: Este es el grupo de trabajadores que no tendrá reducción de la jornada laboral este 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUVlqYVF6aEVPTkZyOUE0dDNVQldvVk9vak1PcEprekRQN19EODBDTzVpTUhwZndJN2p0dko1X1g2bHI3V25YWVI1aGZDVkZNcDFKcUlUM0VHTDh1RFJVTEI3VlBxa2JidXpBZ0k4M205S2hpanJ1ZU1rUGtSTVJrRkwtbW5WSUx1QXd2ZzhfWkN0MkJzWVhGM25FcVd0Y1V6ckF0N0ZDRDJmS2x0bUJfR1dSRE9UejAwWm1NNzlmM2EtQ2hVZHo2U0pHLTBQWWNkcDJ6clZDZEdnSWp2X0dnVnpYUdIB9wFBVV95cUxNby1KQ2JvZXdBNFdDbi1YNUQtdkVGVGFKWGNwcHFmdFdUZ3ZHSWNBYVhHVmhfcUJNSHRBRG5mMWFoYXNBWFdObXlTLUhJOElPQ1M5b0JhTXB0d21aNFU1RnRiVlh1d2pldjc5eDJLOEVncGNEdTd1YWNFbjlMc0ZSNUYzUEttbTJ6VmlqS0l4OTZQS3Q3akR3MkNMTEh4aDZDVlc1bG9ZbzRnN1FHT2puTmlBeW5jZjBGLUtvNWxEQ05pMmdlN2s4cjNwUHF5QlFkY2Jaa2U1MDRYNGdtUV91WjVvOTZBa0FvVVdCYzRINzdOdE8yMEhB?oc=5",
-     "fecha": "2026-03-18T07:00:00Z",
+     "titulo": "Gobierno alista ley miscelánea con 10 medidas de adaptabilidad laboral: incluirá contratos por hora y cambios a las 40 horas",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb3NmWWk5bzE3RTNKdHppc3pHSTlSdk5yekI0Rm40cnA0UG9fZDY1aE1SNUhISkhCMjhKQXBkeGRJUWlZX2NrVlpoVnlCTkJxNVpIQU1CbnprQUJtMW0wTjZEcTZGY2FZUkpNdTQ5QkV4LXZJZ3J4T28xODZNQ050dVQxc0tlRFRVOGhtdllvMkpEX0htTXF3Unp2eGVXZDdLTU9DY1ZzWGNXbVpFYkFzZW54bXdOZnhkYnZoU29ZbUdLdXNrbkFsMFBJMnpXbW1YOG4ydmtHNlQyWUQwTEpocWt4WTVJZHJPRVJLSk9NQTTSAYQCQVVfeXFMT3hoUmRjWkNGTzFGVDZzVTlGMFdWY0Rha1kzaHJvclVtVGgtbFl0SGhlNXJmMktpaHFxN0Q3cGVXaHpCeHh1R2xJS1FmSWQ0NElZQUkzX19DM3RCRU02STE5OHZINkR0aHo2QnRBT2MwdkpZak9OSEp5SWZERlUzNkhtckQtWjd4VXFLTHEzRjdxWG5iVnBTXzhLcXg1Y2ViZ0E1SDBVbkFiWGhocG5BQ3lGOE5HeXBCM2FkZVktNHRxMFhYMTU1WlVjNTB5MEFiOUZGUHZKMThsazZvOXVpWURnc2V5bmg3d3dCOTdjY19aVDBURXlSWmJJdWRIR1VlNUtGZFM?oc=5",
+     "fecha": "2026-11-06T08:00:00Z",
      "medio": "ADN Radio"
     },
     {
-     "titulo": "Dirección del Trabajo analiza efectos de las leyes de 40 Horas, Karin, salario mínimo y conciliación de la vida personal y laboral",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5ZmVwM1ViV1RoZTRCZkpBYndLM21hTGRwVEZLam9ndWdIWjhKNldWNHlITW9SUzA5NUM0NTRBa1hwbWk4aXljeVJfRHItZGlzLXFrdkE0Qy1tREh3eS1NTFdyUi1CRkU?oc=5",
-     "fecha": "2025-07-15T07:00:00Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Cumplimiento de reducción efectiva de la jornada laboral a un año de la nueva Ley de 40 horas",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LRnlQVEdjQ25saDNmaHdLSTFodk9pdkVMdWZNa2dpZmEzdHBmb2RZZmJYWEhqZXdBMjNGcHgyU3JZYS1oVG01STBUTTVfUWczTktVek1PcE8tb3g0dWx4R1dQNHREeGM?oc=5",
-     "fecha": "2025-07-14T21:58:48Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Dirección del Trabajo fiscalizará a 464 empresas de la construcción en todo el país",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tZEJMU2h2M1g2OTd4MnYxa2RSYjRGSUNJbDBNNWNMNVpPRzRwQVVyV1JydGNzYkRQdDM4RTlTWTVjNVgzcHNMMkljcDlkNWdCM2pEM200WEhUeEFaQWs1MllEa1NrcTg?oc=5",
-     "fecha": "2025-04-25T07:00:00Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Brecha Salarial de Género en la Gran Empresa usando Datos Administrativos de la Dirección del Trabajo",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92Q1Z2bUZVWGUwcjFiSS01dXRiMkhHYnhxXzZTcjIwRnlPQ2lmekVzZHhteVdSd2liYXpUMXJzVGVDQndSLWlLREFFT1hXbnFPbUQ2dUQ2WGVwZVdUbFU5VGZIcTh3blE?oc=5",
-     "fecha": "2025-01-15T17:57:43Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Tendencias de la discusión pública sobre negociación colectiva multinivel en Chile, año 2024",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtalVUbVRZMGpweG1OOTJyaFFJVzlsQXZKa1dxTk5JRC0yRW5KNFkzSENsb1FSUklxZTBlUldGOWo5UF9ocW10TGMyaFFCVmFucHJFek8tek5GYXBaNWM0WWNsUjQ0bXc?oc=5",
-     "fecha": "2025-01-15T17:33:27Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Antecedentes históricos sobre la negociación colectiva multinivel en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02U3VVWVZObHE3S095a0VKZkV4blFyWFNHSjZZbTc5U0VMM3pmSk9UMUFiVjhKcHNUbFVGX2t4S21JenpjZ1hPMTFvNV9MZXNwOGVsajNfQ2dRWGR1UERSVVdzUGF6N3M?oc=5",
-     "fecha": "2025-01-15T17:20:30Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Los 100 años de la Dirección del Trabajo en Chile - Aporte al Debate Número Especial",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qMXZIY1dKSS1DbjEwZkJPWnc1Sl9TS0JrSFdDUnBPMUx4cE0zUDNKME80Tm5hZHBCRlVpcnN6cDd0QXgzeERJYUk5dm9JVzMyV05FY0xaNjVxdXVZaDlHUWZFVHZYVWM?oc=5",
-     "fecha": "2024-09-30T07:00:00Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Sindicalistas de la banca conocen estudios sobre negociación colectiva multinivel en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTaHktV2VwMlozU3duRFJPaEE0VW9VQlJKOTh3WVdybFczdFF2TFV0NWxTWmRVczg1M05BVFh4LU44My1qU3IwZlkxTGdmOTVIWmh5VHpSQkEtNkJSME5iTFNFc1lhZjg?oc=5",
-     "fecha": "2024-08-06T07:00:00Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Causal de fuerza mayor por el mal tiempo impide el despido o descuento salarial de trabajadores/as que no puedan concurrir a sus labores",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Ukd4QkVKQ0JadW1DMUpYVk5hdFk5Ym1waGc5MV9vOC1NWk5CM0htanhGNDJncl84b2JSRzlOVkF6MlJKTnByaHBVNndfd09GRkVxZXZEWWh6MXc2VlNZNEhydndHV1E?oc=5",
-     "fecha": "2024-06-12T07:00:00Z",
-     "medio": "Dirección del Trabajo"
+     "titulo": "ANEF junto a la Mesa del Sector Público inicia proceso de negociación colectiva de las y los trabajadores del Sector Público",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlFwU19KRVhVQVdRcUlSR3VXdlNOd3c5VzcxMTJZS2lwYmhuVVI3cXh0TkIwWGJPdDBERUM1OG9ieG1TUnhPSnVlRU81eFI4ajNDTGFjZEVMbXc0d3o1ZGJqNUM0cUZnV056OEcyY2NZUjE3QmZLLVlTdTJaaFEwdmNYTDZnVnBjdHRHMXFPcVZKNXYyR0RYVjNBejhtQ1c0amdCOU5lN0lyMXBhWFctNG1telUwWjBFbDFoN1RRVmplNWRDMWtzbmR4VFl4YVVvbjBmZnN1OU0?oc=5",
+     "fecha": "2026-11-05T07:40:01Z",
+     "medio": "anef chile"
     }
    ]
   }
