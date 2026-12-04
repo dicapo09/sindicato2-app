@@ -1,10 +1,28 @@
 {
- "actualizado": "2026-12-03T21:50:57Z",
+ "actualizado": "2026-12-04T11:18:48Z",
  "fuentes": [
   {
    "clave": "banca",
    "nombre": "Banca y finanzas",
    "items": [
+    {
+     "titulo": "Santander cambiará la presentación de información financiera en EEUU tras comprar Webster",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZmVzd3FCMmFkNjAxWEpZNjVRejFydjJzODBOUU93Z2xSQ05TSjEyLW1aQ1A5dVpVUkdHRTBLbUJiejI4RFJPNlBZZmJONEJpc0dGRlpsQkVQQzRteXNmeGZJQmVLQURWZzByZWJ1bEQwNkhOQXRsOE5rcHZ6ejBJQVpIcVljcUFObjIwa3RiaHczaWV2WnpMb1hVU05ySWxkQ3RnU1NLc2EtM0lCRE1HOVN6cUtYemJ6dFpxTFo1bHN2bXVNRTZ1TzhpSHdjWXhkRzJVcDE3aHd3UzJWMzh2YdIB5gFBVV95cUxNcW12WThCQlhzOEE0aHJlMmdsbG90bG1xNldaYTEwNkhPNjU5UHVQUy1yLWtvRFBFcnZZMmFCMmJsUG5nUWxSY3d0dXFhbEtpeUlPRkJxODc3cnB6bUN3NTFubmJLX2wxQlMxYVRSMXktLVVqWUhZWHdUelg4MmpsU3pmSmJteURCbExhV2dMem4wQkJ2a2Z1OGFIT0lTeWxMX2diRnhpa3BRZUYzRFRra1FHTTU3Xy1XbjgxRktMRWRNamRDRDRhOFhveVRQeWRtcFJSVXdTSUtydzVJaXpHMHhLb1hLZw?oc=5",
+     "fecha": "2026-12-04T08:26:15Z",
+     "medio": "Radio Intereconomía"
+    },
+    {
+     "titulo": "La Bancaria advierte sobre una ola de despidos y reducción de sucursales: preocupación por la situación de los bancos Macro y Santander",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcFpUMnY2VHF0WGZCRWsxNjVZbmFaSGl0V0xlX2Jad28yMWxkVEVLWEVQSDR3NWJDX19jZ0xXMDFGd3lRaUNBT2c0RVI0ckZRQnYwRTNhMVdyQnVsZi05NXB1Z2NzWXp0X3A5a1c4MVZLdTYwOW4wVWpNUUNTS2hHRGVBWERCTm00SnlVX2l3Qng3OW9xRDVEQ1g0VnJHcXN1ZkVraG9qcDVyVjhKWXNvYnN2X0JZc3Q0MXZlal9aYVB0dzlXTnVnZFpOMFVMTFRlQl9SeFFpR3RYZlgxNHg3Q1NVVXN0VlJRUWRYT0YybkZvbl9HSEdz?oc=5",
+     "fecha": "2026-12-04T01:21:00Z",
+     "medio": "https://diariolapluma.com.ar/"
+    },
+    {
+     "titulo": "La Asociación Bancaria anunció dos jornadas de protesta en el Santander por despidos y cierre de sucursales",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPME9pNUVTcVI5NVNGcERVMVM4RXJUaEc4aGM1eDNJUFpoZmIxdmpTOXhoN0NtYzFHVHV4bWlKNm0wbllTZDlmdEtqNFBkSi1XSzN6YnZKd1pad3dJODIxQ1QyX28xZnozdm9HZzliQjJtQ2kxSW9LX3cwUDdZaGhwVzMzdnluTlI2bW96V2VKT2EzTmhZazZDUENLa0dyc1Zidm9jT3hxZm1aczRRbjRKZzRxOTMtN29KeTRHNmpYRllFbllVbXVzT1U2NDlpMFYyVjQ0TkdWeDZJbWVnZnhr0gHkAUFVX3lxTE81OGF0LUo4RlZQak5QR1FpX2R6b1JZOWVvcFhKUWRKdTNua0FBX3lWenpXZ2loRXhEMU83TDNPcHFueEF3aFJkZExDWkJ0WjdDZEt2UHFGbFB3SGZuV2pWMGVMdHJTWm1EMmpRdGdoYTZCeF9HcTctREJQeVBzOWlaQ3FFSDFncEdETzk5bjdLcEpBdDdlLUN4M3V0TEZpOWdMOV9zYXBKQkJiYkdsa08xYVVnTlNkRC1TN180SDBhakM3SllvWC1lMFg4NWZ3bEFNaVBldDR6czlTXzBHb1hjY1cwRA?oc=5",
+     "fecha": "2026-11-26T13:49:00Z",
+     "medio": "Ambito"
+    },
     {
      "titulo": "Santander Chile logra su mejor resultado en la evaluación de sostenibilidad de S&P Global",
      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDBOamsxY0h4ck0zNG4wWUk1Z2dhT3RtLVI5VnFrZy1QYTZwWEZ4XzBaWTI0X184M1hlelVNUkUxWkU2YnV2RG1HM3NHQmhmWXNKS3JiZXlpd1lzQlFXemVLY2I3NWx1b3IybmRBanFPcjl2T2xnNS1HZ2hGdXI3bFlIWloxbzEwalg3aThBWFo5ZWZvUFp0d0JlU2hTUmRvZHVEdFUtTktLdUpyemxlS1JEaUQzQWNxTlRKWUp0MHBGMUpBOC1oVFdodjFxazJ5M3hJVjlBcnlRUTlnX2ttam9MWGdpazFMSHJMYzhsMXdyRlVfcGc?oc=5",
@@ -12,88 +30,70 @@
      "medio": "Banco Santander"
     },
     {
-     "titulo": "Banca gana más de US$ 4.400 millones a septiembre y Banco de Chile lidera el ranking de utilidades seguido de Santander y BCI",
-     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmxKb1pBMThBM0kxMWxBRjNYVnBRQzFHMndLa1B4UzJwZUx3Qkl5bnFKazNFbzNZZkpLUUoxQ2VJVE10dkZJb3JEbTZpR3prdlEtYzMwMkpKUi1UaHktdkppTEl5N3ZJbTZuajdwNjlieW1lRjk3T3o4VHpOWFZpOXJrR2JhRUR4dFdNV1NiSkFSOEMwZFE?oc=5",
-     "fecha": "2026-11-02T08:00:00Z",
-     "medio": "CNN Chile"
+     "titulo": "Diez años del concepto que revolucionó la oficina bancaria",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2lkVjVKZjRGS3MweVFpRV9kWW9TSWxtOHI5MGY0LUZQSHppT0M2bUJROFp1MG5aRC1UYUV0cmpNOFN4M29VU2kzTkMxcTRSYnQ2Rm83Y3Q5X2ItSGZMTUN3ekVfbE4ydUE0SjBsczBvdUphTTBNQk5KdXJOQXc3SFlWOXBweHVrRmxPdGhCWlE1SUxYSVluOFpwNlN5NWY0OVpSQg?oc=5",
+     "fecha": "2026-11-24T08:00:00Z",
+     "medio": "EL PAÍS"
     },
     {
-     "titulo": "10 años de Santander WorkCafé: la innovación chilena que transformó la experiencia bancaria en el mundo",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZUgxZEJmTG1xaGM0Q0dOSFEtSVl4V0dSUXZ6THN3YVhjNm15dnFqb2pLQ3dMRHA0WE40YzlENDZBcEd1NHBjZVBuRUxEcTgtWDl4SnVKMXItX0V5Z2Q1cDRyQ3JzQ2t5QjZsaVBGb3NKOXhxMUwzOE1BUl9nd3kzbGg0LThPOXFyLXNzbWdES0lQWWptdldIV01ZUExMTXBHSVY4V2NWTWFTSC1Vdk1rQkhySkEyVVhaVmdIVk9nVC1IYW1tOHVFak9aM1Z6QnFVc0FJd1c4WEp4NEN0OWx2YkIzRmtVZ09VT1lwMHBZSkQwZw?oc=5",
-     "fecha": "2026-09-30T07:00:00Z",
-     "medio": "Banco Santander Chile"
+     "titulo": "Santander y BBVA ganan la batalla en Latinoamérica a JPMorgan y Citi",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDRhUjNPalV0RHFFYWRkRGhlRURVTUtvYVpaSElMZzNhbEM0Qnp2OWRxMWE4VUFTNEszVEZWTWpZOFdpMEFLbFNQX294dFlkbjFOc1pSRTNUTXpteERQcV9qTUQzcG9QY3hRMkYtS09oVWFUMUdYRnZFRmFFRkdEMlR2bjdSYkpVMWhGVFFNUWN4bjRnWkRkWFhtYzB5bTZRRmhTdjZGM1l4NHRYVUxLdzJTONIBswFBVV95cUxNUFZUQlVUTHMwZFdvUG1uY1BYTFBWS1B2QnBCZW5kV3pGdl9tMVY3TE11SGNIVjZHNlBEeHcyTkF5VUE4Vi02U3dleFlYdi1SR2ZHbWdneGI1TUxuS0UtNE1NTW9YV0dmQzRrNkdkZ3E2N3Zza19wNWE0RGgzM1hOSVpTU0Myd0c5VnpyMThHVkZlTWFSY2dNM2VyajJDR05CUHRZNU9jVnNvV1RVb0gtdG1hbw?oc=5",
+     "fecha": "2026-11-23T08:00:00Z",
+     "medio": "Expansión"
     },
     {
-     "titulo": "Nicolás Trajtman, gerente de banca empresas de Santander Chile: “Las firmas están dispuestas a invertir, se ve un cambio”",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNand4dmp0VjRWZEpCNUJIZVY2Q2pnbHFZeWRSODBzNWRJT1dqUjYzU2ozLUVIeGd4QTF3LTF2a25SdkF1VXhzWkg5RVBuRW9pa2JjanNwZndaYmJBc2JOYUU4ZHpEQXJERXB6aUlQc0U4VVdmekVTMmhBS0ZNeUI2dVp1WDR3OGZyZXM3eDdMdlF5S29seWZvMlU1Y1NSa0lkc2ttQWlmak5iOE0zQjBuQnlhRFJReDZEbG84Z2pyM01EMXl2MjZIb2M5M1ltTGxfOUtKeWU1eFQ5V243RWxiWTllb2YwRTBEZ1JjdlNB0gGPAkFVX3lxTE0wT1cyMXJ0ZVJuZDJvTGJpcG5xQUhQcVgzUUZEc1Fmb29xNlZlUl96bHl2bUFBXzJGV1p0a1F4UHBlNW93RlJKV1pRN3Q2OWhIcjBrWUpMeTU1VjdpS28xcHVueDc3VjFVcTdENHNkV2hiOXRYWEM2OWljOEJxcXp0UXBRMjFyVXJnNThIQVpXOXNlSndWUXJDcGVNbWF2X3plaXJoWHNHV3hiaTVMeklNOFczbzQyUThkSnM4bmZkZmgwNnR1T0VjS3NOMmRMYzRJcUNMOHZmZGdHcFVZSUZwTEcyT1RLOE9WTEVlVzduVGlLOU5RUFhKV0M0blVONGVCUDY3ZW5mQkF6XzZGS1k?oc=5",
-     "fecha": "2026-09-15T07:00:00Z",
+     "titulo": "¿Y si el banco fuera también una cafetería? La idea que el Santander lanzó hace diez años y ya triunfa en ocho países",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVXo2TjV5QVZkQi1qVUlTTEVXRU0xbVQxX2I1ZzdIZ1J2SGRuSWdxbGk5Zk9uMTYzbEkwU2dWWTIxc2lRTEdYb0hJWTdIdzdKMzI0LXVmbHhRc3R1d3JEUDFTOXg5QW9SZVBnOFg1M3BTT0FvcnJRQklEYUVqa01JZHowcWdrX1ZwRDktR1h0Wkk2NEUxODJxZnJ2akx3YUJEdjU2VjJmOU4wNzJRN0F2V1U2dEdpQ0RsNnF1Z0hLT2drV3pObW1UVVlmTDZ2UdIB0wFBVV95cUxNMEUtM0JHQURNQVMxbWp3ekZLbXVEX1dvMWptSm43clIyNWN2MXB6ZUNmRlkyN2JzejBNM2xNOWZ1OUFxUGFweHB6RFhkQmlkNFRpaFJmaXp0ODdhUGltb08zNVR3RDh6Zks5eHZvaE5hTnVOczZDRy1mQnZjaXY4QURZS2JtZVRIOXRBWWhyVmx1LVh0TzJqVUJUV08ycHdQSHBTc3YxVGNweVhpZ09aU1dXZ3N2YkJRWDVkdGJ1X0FkdC00ZXV4OTVZRlB0WjNpaTJr?oc=5",
+     "fecha": "2026-11-23T04:55:00Z",
+     "medio": "La Vanguardia"
+    },
+    {
+     "titulo": "Bci se suma al recambio generacional de la banca: Eugenio von Chrismar dejará gerencia general y lo reemplaza Gerardo Spoerer",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN25FdmNETFdnX2hQbGtXS1E0ZldFUW1TVXRIUE0xZllHOTJhT2ZjZVJCTnVLQVBZU1dXR2Q3aTVfWU5Mbk5WSmEyLUdiYUxpVTBzYjM1SmFFZ3FiZzdBZTR0SjIzdDR5WVRHQWVPQVFwYkFEVkJ3Umg0eUliTUpsMUdCR0ZMYkZzbWQ2WWxuQnFsNy01RnZkVHRrUjNWVEU4SW1lZk9RUU1FUThUZWUwc0Y2WkZsNU5xVkJIeXNrYzVjbmRDRHlEd05n0gHrAUFVX3lxTFBPQ014SHBkRmVIUE9vV0ZIb2tPYS1qamotam9ySEJpRUpCQmNla3NfMjh3bXkxeUV4U1U5U2FaX3drRnZfLUJkbTMzejd3V1FYZGhsYjFKOEIzTnhqNnNNc0NfYnhvd1ZBQVFVS09weGdiUnZBcm9DYU1GbXQ0Z1VWN2JkWFNVYU1yaWh0OERIamh5U3RvYjgzTDVOSkc5RW13NU1jWWZpYldZODlsUnkzanQ3anJTVmFEdHBWTU1yR1hEZW5sRDMzcm0zbTNWS2hmTnBCSDFOMWhqYklfeGFiV3N1djNONDVLcFk?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
      "medio": "La Tercera"
     },
     {
-     "titulo": "¿Por qué Banco de Chile constituyó $ 50 mil millones en provisiones adicionales en el primer semestre?",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZmtCeFktc1ZDWENGZm9ITXYxRlNxSFIwNWxqX2x2a0FHLTV2cnZwZzRLWUVWRl9ENGJ5MGpaYjRRRndmU2xsMFFKOVllM0FDMy1BeDdkT3duYWR3QnZVZzkyQUdjb1dZVjNmWkxZNWE2QkZNT2QxZGNxZEJFYzkxYnJMM0h6ZWpnUTh5SDZ2TkIzYlRPb3lGWnVaSkI3QTIzUDE4bjZmQ3U?oc=5",
-     "fecha": "2026-08-03T07:00:00Z",
+     "titulo": "Banco de Chile, Bci y BancoEstado entran en la recta final por la compra de Transbank",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHpxY0JKRTduNDI4RWQ5eEtGZGdfUmsyUDBmQjZJMndLZDdUVWdGamVBR0w4cW1Wcy1TTFFjeDFabG8zYnE5SE50bl9MSlQ1RnV5cGdXU2piaDZFVkkxNEJRWHpKcFp0VWNobDNPZlU5cUVMVWkyRTh0Z3Rha01JU3dVbC1yeVBIdDUyYVNNYVlJMTR0akM0czMxb3dTb0drRzM4NFZMQmU2bjkzTUx4RDRIT3htdw?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
      "medio": "Diario Financiero"
     },
     {
-     "titulo": "De una idea innovadora a una nueva manera de hacer banca: los 10 años de Santander WorkCafé",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdGJBZ3ZFeDI1cHVrTjA3amYzSndDemdGTDZsb2UxLUF5T3VUOFd5ZVJHTVNEd1ZvMzRyNEtKVm9LbHZTWWpoMFgxM1l2XzhqT1d5SDI0X2REelhpeEcta09kNHI5WGxkZ1VtMk53RUxieFZfdjliUDlVTnlVWVE2Z2JKdUhhd0tnX1U1NjBnaE1lQUlhbVUtZFNGT1VnTml1NmVYaG41N3Y4akYtd2huN2ZWRlNoVHpYN0E3ajZqYzhiR2xFbXNvWjRHTDRjYVNOY19yMkYwc19vM0ppN25hZmU5ZmxUM0YwcEdVSWVR?oc=5",
-     "fecha": "2026-07-12T07:00:00Z",
-     "medio": "Banco Santander Chile"
+     "titulo": "El Santander lidera la venta de riesgo de crédito en Europa que la banca usa para subir el dividendo y hacer recompras",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMU5Gem4ySks5a25nTlFldWVQR3RCWFZBSnY4SjNYYk1wMTVrdjg4WVdSeVppRTVuWHo5NElyYklBTDlCaUNCcWcxQXBVQ0FrNFhCQVhLZEpIZk9SbkRSaUxmZHFtVFVzdXIybmlmSHoyRk83ckVNMnlSaUVnWW1OSTkyNXZuZmR6elB6MG4wbjFLcVZreDNhU19RY2lYWkQzYzFocDFWZG9SbnprT2UyN3FZRWcxVWtpNkh1a3R3aTU4MGd3M0lnNVRkNlhZYnpCMjFUTFVoZG9ZUjRvNm05QzBoWVdVckFFclhmR2wzRWY4M09tOXpz0gGLAkFVX3lxTE9xV2pheTBJdFVVcUM1dFpQUlkzaW5fS2JhM3dUMHdtYkJKbmRRR2JDMTNlSEVMX0R6TTk5MDVPaXhMNjFhZGRPX2d3MHZWOWRWTkgyZVhiRnRoUFpNY3BwNzB6Y3VJaUg0ODlNZUNScDJmWXRmbnVvV1BqZTFkUEFvbmJzT01pV0NmdGZSbEF1dk1oYVo5NkZyb0pJelFuX1NaaFFVMVltejNmQmdWcU9VTVNtQzBta1BRMFp6dkVVR2RoU21KYnhsaDZUb0hGdHh4dTZZNWoxOUJ6SmU4SnJMOHlhS3NzVmR1dFRPeGs4anQ4OXEta1J6V3lFSmZTalRLak96bTlpNVk0dw?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
+     "medio": "Cinco Días"
     },
     {
-     "titulo": "Cae la red más grande de lavado de dinero del Tren de Aragua: detenido ejecutivo del Banco Santander",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeTg0Wm1wc2R5QkNsc3JVaE5Sek5UeVI1ZlF3YXlHaU1jMHdua21hOXBpOG9RZ2xaanhwVDFwbWt6bl9kYWpzb0hCeTBXNFRWOE9QdmJDcGdITVJqVkFnakpFNEs0WVZyalBBLTZtNElHeGdvMjBiQXA0Xy10TUVxQzU2YkR6anpMb2xvQ1UxdjQ0dElCUlNQS0F5dkYzQ3E5NUNTM3ZBZ2M0NENjOGxiZTZQX1lGV1JhdUpXR21nNm45dW5BRmttYTZiRVJKVHE5Yjlr?oc=5",
-     "fecha": "2026-06-02T07:00:00Z",
-     "medio": "- CIPER Chile"
+     "titulo": "Ni Santander ni BBVA: el banco que está presente en el 45% del territorio de España y domina buena parte del mapa bancario",
+     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcGhHeGR3d2ZqcFByc0ltSlQyZGJyeUNOWW5vVUU0alR2cjlnd2p6RTF0U2txY0lDNWlLUkh1S3doVUh3RXRRNmRoS1plSDlNWjZET3QyV1VGN191eXBrdjItTGEyVmRmN1pGVENCN1NvYTVDaVR3Vk9pcURYZm10RGM5WHRGWl9kSHpBVFNRbEt0aHlrOTRIRnJIb0hBOXFfQWFseWhTLTRvbWpoNUxpb2RaWVRZTC0tSTdtcFAtZU50ckN5RHBVYXcwTVd6TmJHb2cxT3BPNjkyNWdKalBTZkdVNFJtcTJXNTE0aWY0RTZsZ1ZyaTBEYlU2bXRiSUFf0gGbAkFVX3lxTE5CUEpqQW0zYUh0R0E4ZHFPU2ZZUjRzYjZsb2ZwZzlFSFJ3S1cySEVHMENKUjJ2X09pc2pPX2JhRmI0NkFITlJWOThLaG5mVjZNTDBYSkxXcC1QaVNPU19tOUR2STkwRnh1RVJHWG05VkFHNFR0TXFpQnpjMzBoWGpuMXAtN0VqQXBaMlN2V0VMZ1FGa3h3VE5NY2FCWUNlb1liOGc5bW9TV2oyQXMxYTN6Q1h0SGlHTi1GNFJ4OUxmRFJDU1Fxa2lPV3YwdG0zcG5jUnpJVXZscmhmTm5CMHF6TG53U29Hb3ZkSVVTdEJVZFpFWlNURU54ejJGMDcwVzczQkNiUmtheXJRTkYwZWc5cllhN2YtUnpkSms?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "El Cronista"
     },
     {
-     "titulo": "Santander, Mejor Banca Privada para clientes HNW en el mundo",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN0h4YUF4S0xIVDBMVm1zVGVOcEpGaWs5Nm1DUzdYVFdNOXNidzFPUVRlZFl3M2lYSnhGbnlITVNTXzhIVTJhR1JMMUNMQTRqd2dIclhtVUZyYmp2UVVpbEdFeTZGblBFM2hvcjR2M2k3eDlSSUVPem5SUUsxTlo5MzlfWXpUNDljT19pcmtyVTJmMU9WUTY1eUs0LUJSa0QtcnBqRDEwQUEyRHI4Rk5ORUZ0eE1lV19uTHBSSF9VUEoycTFweVZlZlB2REJGUQ?oc=5",
-     "fecha": "2026-03-20T07:00:00Z",
-     "medio": "Banco Santander"
+     "titulo": "Cierre total de bancos este lunes 16 de noviembre: BBVA México, Santander y Banorte entre las entidades sin servicio presencial",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPemd3ZXg3cE9Manp0dHdfd09UWGNEQ3ByMF85bm1rNEFjN1NVcTV5a3NPSmtBSThyb2JNZ0xoQWRyU2NsSkNPMGppTHBZRWZWV09vMGJiSGZlRTNGZW8yVm53cFNZZHFEUDBNWmNWRWNhVmdhSllqZ3dFX3dkSzVNMXg4TFZQN2JTUnU1MTF3cmVxdWFpcWVXVkVCWFBfWDJibEFqYUxaN0wySTFjMlc4MTRCUE9tbEs3QWJjRlcyalg1NjFWaXRWeVVGdERWMGVHUzN0UmMtR1hWdTJ1T3dkTWFxMUs1Q1VoZGVZNE92SzRnWF9Oa1ZYcTVKSVlfSU5Oc2fSAZwCQVVfeXFMUDdHLUc3Y2tDLWN3aGhKaDJldjdJcnFuek54MzZ5cFNJdUpKa1piMlU4T3VYMWxHZmJCYWRta1lxclpCakExYmdUS2tweUJHX05rSEhXeUZZNkV5NXRLeUtkVGZuRjV5NGtuSi1scFdFYXpjNHg0QkFHZ05xbEFlWTZOUC1tY3B2TVlMdnFab0g1bEdEOWc2MGtXemxRaHpfN2R6cEpJcWNWWTlkSnlZT2Z4d1diY2QybGdJN1RDQUo3Tl9hSDVvSkhVcnFEREFWRUhIcVJRdElfby1mTTRDa1NOVWNPeHZ1ZFdVSkd3WC1uVlJzSVVTNjVuX2dEbHpwd1NsOFQ1eWN2MEppTThRS1I5S0I1WEZHTDNmNkU?oc=5",
+     "fecha": "2026-11-13T08:00:00Z",
+     "medio": "El Cronista"
     },
     {
-     "titulo": "Santander simplifica su oferta y elimina la comisión por envío de transferencias internacionales a particulares en app y web",
-     "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNOWQ2OEE1OW9SNi1DQXFIVjhiRkhhVW5CMlR0NVJ5TlB3Y0JVVkdRTjhqQUJURlZKRUttcTQ5QUNDTkJlNm0zQXlYSGhqc3Mxem4wLUVpMUJDTzZnR0VQN1ZYaHlrVjYzc2JSSzE5SGpneWh3aG5kOHVpYWo5VXlmSXE4MVRkOW1heElpVUZnNUdiRGVaLVhER0t2QUc1NEpPQlgtTmstNXFKbU50S1RzY2NsTEF6OU1EbnVmQlFsdjR1ODBXWDRvVUFSdHJfa1dXSi1wMkE1bEllN0hzNnc0eXZOQUdtNy1USTJsT2IxN21CNjFiRzNnU3JRQm04RDJ3cnctQ09ZZElzMC1hLUI1ZnpxZmxtODBLeVBRTDFySGhkcnJV?oc=5",
-     "fecha": "2025-11-25T08:00:00Z",
-     "medio": "Banco Santander"
+     "titulo": "BBVA, Banamex, Santander y HSBC cierran sucursales el lunes 16 de noviembre por feriado: qué bancos sí abren y desde qué horario",
+     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdHNZbFZKSC00Y1FWWVNLUHI4UmNaNkJGNGVZb2UycDVEc1J2Z29kQzUtdUdWeTJSd3A5cVVPSHBkcmt1N2ZMd2xLbTY0dGxaWjE4UG93RnIxbVJJUkx4VnN3c1J6Z2ZNUk1feTVBQXB4bmxXWDFxVkxrVWNjeUllYTVvNGdkZ0Q4RWVnam9JMmRtMVIzSlFmX2k1V05JOGdackU2M1YtOVRsU2lVMW9pY2Flc0lrTFQ2dzVkbFhMZXQ0MHBJZ3NhUzJoSHQ1bHlvU25iQ2VNc19hSVhIQUl5ZXF2bHgzNnAwZlVGRDZ4Y01OZDdJRDRtRXZFSTPSAZcCQVVfeXFMUHViNDg4dG5Ka3JUbS1nMjl0b2VRNHhUUDZ6VDBjNTQ5M2FqU2g0THRIUVcxSWxzVGkxX2JWQzBZNUVWM2hlZ1J3Uk1EajJicEtBMXdMOC1COFdhUWxoY21zWDVTYTd3NDRMRzhhd2FLSG5ZcW94RV9RUzhRSC1Pd09NazVMeFpPLXR0d2RGSGZCWVRXaHlZbXBaTzBjUnJKZXYzZ1ZSa3BncXRtMWllREN2NmtlRzRHcFlsYVdvQmJDd1FxaUVsbVR4UVJuVmNPaGp6bkFVOEJqemJDaDdpSGJOT0xEd2RMUVFvMDAyLVFhUTRYR19vdUtBRGdJUHRTeXJhZTBRdV9rXy0wdFpralF4TF9WUTFN?oc=5",
+     "fecha": "2026-11-11T08:00:00Z",
+     "medio": "Infobae"
     },
     {
-     "titulo": "Santander acelera su estrategia 'data & AI-first’ tras firmar un acuerdo con OpenAI",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeEhHN3dVeGdIazBtbl95VWo5eDBHbzBpVm9QVnk1V1ZVUi1Jek40Z0NfMURDdWNJSDg2NHhwak9mamNubjludFdzY2xiZmt4V1ZTb1FLN1UyLTJ2empqcXZNOEpKXzRIVVpZSi1ycVg0Vkg3WXRlZEhYOVoxYmVXbGViUDNSXzZSRjJhNkN1M0hhbEl0Uk5DOHp3dk4xcERiaVBIVmNCQVlxQWQ3d2l3UlJOeko0Ujg?oc=5",
-     "fecha": "2025-08-12T07:00:00Z",
-     "medio": "Banco Santander"
+     "titulo": "BancoEstado discrepa con el gremio bancario por duración del Fondo Nacional de Vivienda en debate por reforma al mercado de capitales",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1JVQ0FvR1lZNlhsaWJNRHdjaGVmelExdk9FZS1WTXFfSGtJaExaYlJrblRvYUpZVHpzRVRGSk9xWWY0bGpuQUdfV05uLS1RaTEzaXdJZnJWektmZC00c05LLWpXUXNqQ3FWcHpxSWhULUZZWDhGcmxpZW80UHhvdXlaSVhucmNEUkVIT1E4eFJXc0hzaEdReGRLQk51RHJtM0twcFYxMWFCWTBLU0IxSVBWRnotWWUyQ2hZempGTm1UOF9mT2s4MkxmTERNUnpqUEcwa29CS2thNGY3SmozVXc1clliM3ZUaHhQVGtYZGtmYWNNOGFPTU5xZ0JvbEE?oc=5",
+     "fecha": "2026-11-10T08:00:00Z",
+     "medio": "The Clinic"
     },
     {
-     "titulo": "Banco Santander lanza la Tarjeta Platinum® American Express dirigida para clientes de Banca Privada",
-     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNmFLaXFtV00zT21XQTJsRkhzS2s2OUlvbmpUUC12cHQ3WU5YbENuSWppajRtV1l1TzZrMmwtNVBLdmIzZW84UnlxU3luWUFnN19TMzFhbHAxRncyNGJ5Z0RKRDRENks0TzZJdS1NankwZ254aDkwM2dxRGsxT1F5N1pNUWVYUkp0R3dSQ2dMS3UyRm9qYUxSWlhjNnVRbHBsaVBTNVpGUnFQZEJudnVuSUVlSWU5ei1EeXRwblc1WDA4Y3NUQkFBQ29aT3BWZjhjWkt2aTNiTmdFWHF2YXpTSFJ5LWFkZFpPVFIxa0hielFyUjBhMG9Ueg?oc=5",
-     "fecha": "2025-08-01T07:00:00Z",
-     "medio": "Banco Santander Chile"
-    },
-    {
-     "titulo": "Chile avanza hacia una banca más sostenible 90% de los bancos ya integra criterios ambientales y sociales",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZEQtX1BhMHNRM1pFWG1YWFEtUWRRVURXMUFMNjBFSC1BWUZ6eHVvSndfU2lseHhPTE1BYWFTZE1wNnYwX05ITG4tcmZRWW85SDNjejZNdDY1ZTBUMDdiemszdWdDMmhJd2xidHg5SXJoV3h1VzI3dkRTWkd5T29mdEYyaDBvTTh2MVlsTE5uNG5jZC1PM081R3UzbXA5dkpQRXE4aEVmSW9BZXlKZDJqXzVwb0RNR3dnWHJId21ySlppc2ZINVhSalB4TnNXMHY1bGlUM3UtMFVvMldRWEh0RXln?oc=5",
-     "fecha": "2025-06-27T07:00:00Z",
-     "medio": "CAF -banco de desarrollo de América Latina"
-    },
-    {
-     "titulo": "Santander culmina la digitalización de su infraestructura tecnológica en España con la implantación de Gravity",
-     "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVEpzYmxIaFlGTGw5cEZDUWViVXJ5NXR0eWpBb1UyRkh1ZFllY0dQbTNoYThSUVROdHNac3hjcG5LS2docFpDVng5V2NROEpQbFpqWW1mLWJ2SHU1ajZSRDdDNEl6cEtVYXVmdEQ3VEtBZ0t5cXliOGVyaUV1TmxqbDF1N2poU0pvVzNpUlg2RDBTOE4zRG5mZGxaejlFOFl4LVd6TzlXTHdqTUF0WEVlUWVWLUxDZTNMY2xSdkJnTGtsdkdqei1ZUHI1V1N2OTB1WFJ3VDdFMERQU29iQ1VlUDZucUNwd242YzBWVE9OTWQ2MWg0WEFaQ0RybWtrbF9YVElyamFzODFSaFVVR201QkhB?oc=5",
-     "fecha": "2025-06-19T07:00:00Z",
-     "medio": "Banco Santander"
-    },
-    {
-     "titulo": "Euromoney: Santander Chile se consolida como Mejor Banca Privada del país para el segmento de Ultra High Net Worth",
-     "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPanRHRjdHTUhzTU95V3IxOUNqWjFiR25YODQ1WkprVS1Hc2xQVmJyV2Y0VHJic2lkdnBUbFAtV0FDdkpLNThVa0w2ME8zWktwdFZ6blBxc2I3N1RRM2FrczBfcWVEcDNuR2k1MGdmMkNYUkJsYVlteVFzZ0YtQzRMeHAyYndOajFVazVkYjlOd2VILXFMM3FTSVN3LXVjdXF0Q0dUYjNfVl9VMGlwdWxDRkZoLXhOVGwxMDRIaXdJQmhMdGNiYTVQc184WGhYSlo0X2JSNzlmcUVsMHJ1X19HWldYTkpJV3hfbll1S01jY2tMc2VGOUc1RldxRVJHQkRaRFpIM2M0X3NGeTRkSDZJMDhhTnpNQQ?oc=5",
-     "fecha": "2025-03-28T07:00:00Z",
-     "medio": "Banco Santander Chile"
-    },
-    {
-     "titulo": "Santander, Mejor Banca Privada del Mundo para Clientes Latinoamericanos Internacionales por Euromoney",
-     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMzctM1RFanV0bFFZcTc2X1hlLXFRai1XMjhudVFUWWkyeE11ZzZwTFB5STAwdGZNd0E5ZjcxQVRoTDdWbjg1YUJEQ0xOR3ptb2kyTWpFU1NjY3N2ZTY2Wjg5OXVwdDRyeUFweWNkQlF0Q1R0emU5UGNRQ0t6WTJSRlN6cDYwRUJiZFVOaDc0VmRlblJfMklRdUQzTzhZLXQ2dHFtYzFZMWJFdWN4V1l2UFpqT2txYXcxM01mbHVqa1M1RWxYV1JaT1hUSHQ0TndUOXZJOG1RdWtPM3ItdXdIaGg1MHhFZmk5UXpTQ1ZWU0U1OHA2RFJzaWt6YnprOEpaZ0Y3RQ?oc=5",
-     "fecha": "2025-03-28T07:00:00Z",
-     "medio": "Banco Santander"
+     "titulo": "BBVA, CaixaBank y Santander, los más rentables de Europa hasta 2028",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdi1iMG90dG5lek5rYTYwa2YxWE1ZamZQTmM1WWo5Q1Q0bTJtQkhMYnNMQkJBR2tHMW1xbXZBeW5yc3doUW1xQ2JPT25HT0hOdXBSNTU0elVwaC1KdmlpeEJ3b0F4elB2dzVNcWpjRmRSUmRZSy1DRk1IUEFvMEVoNFg2LTlOcTVRNlVPR0p1MFlBZkcyVGhUYmw4MTFZNWpKcHRQT1BB0gGmAUFVX3lxTFBCVG9ZRGkzcFZveWZPUS1mSVh0b0hCNjNVY0EwS1pjaDBTenlwVmpsUnh6dTFISGNQaTlIQnRFMkpEczR4enZ0YzRndzR0a24wQzJ3SmpUcmhCVUZUUnRDd1NNbndtLVV1SkMzS2tmRF9DYnlrUXliMC1ORjcwVUU0TWJXZFhHb1VaNDg5SUt6OFVBb1Q5eHZkOExhR0ZNOFYxM1hGZHc?oc=5",
+     "fecha": "2026-11-08T08:00:00Z",
+     "medio": "Expansión"
     }
    ]
   },
@@ -108,6 +108,12 @@
      "medio": "La Tercera"
     },
     {
+     "titulo": "Tasa de Cambio BCV 04 de diciembre de 2026: 935,4819 Bs/USD (+0,127%)",
+     "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92Q0p5ZlVycFZucFZ3ZGJCNWI0cGZCYW1JcFdCaWpJSDNiaWo5Q01XMGtoTVVwMkFudlhyU2I1OHBuWVlQUVBOekcwbG5ZZGxZWDBNUUVUd01MS29xeGRjSzJnZWVVM3VNenQwN0JYemFvemM?oc=5",
+     "fecha": "2026-12-03T20:51:46Z",
+     "medio": "Finanzas Digital"
+    },
+    {
      "titulo": "¿Cuándo vuelve a decidir la tasa el Banco Central? Las dos fechas que hay que mirar en diciembre",
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzZQYUJieE5TZTN1MklCZUJfMVJ6cW44amJvY1B0MDI3anpWYTE1SF9uZGpEWGxMb19ldWI4RHlrTm9IWHdHMUxlSGIzd2lDSzZXQ25RLVBmOXBfcXBCNkw0RVdPc1pnZ19CV2I0TjVwd0l3ZE1LbUZXQTdnMTJsWm5yODUtWHR3LUJaTGZfcTNJLWhsd2VsYVR3VVFqalUyZ0dZcHpLSWdpVEpLMmpuaGw0X2RMV3hmZTh5aWdQX0pwUXc?oc=5",
      "fecha": "2026-12-03T16:40:00Z",
@@ -120,16 +126,34 @@
      "medio": "La Tercera"
     },
     {
+     "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este jueves 3 de diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdm0yZUpTd1hyWU5KaW5nOFV3enB5eFNTdmdPY2lJa1RpTkpyaHVXLU1oR1JsNUVsRlgzNjBDbDU0azdQd2ZjaGRvZkdQbmxBZFJNc0dhY1NSVF9DSWpiTnhjbzg1MmxXSGlwRHdzR1JweDhZakZJeF9GV25SNldKa21rNVd5QS1DZ2NobG1BZHRkbGNndzRKSzVBcTgtcW9FVFhIMERaOTBobUE3RmJHbUlOOU5DVGt4VEZqV3lkOWxwU25USDNsbjJ3?oc=5",
+     "fecha": "2026-12-03T14:26:00Z",
+     "medio": "La Nación"
+    },
+    {
+     "titulo": "Precio del dólar baja hoy en Perú: Así cerró el tipo de cambio este 2 de diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3RuRzAyS3BXbjhReDJGdUdhNno2LVN6elpWTU9QbUtYRV9sWmhOUzBxZWkzbHJqWFVxR3NOY3dGVHZMOHB4RmFwZjRPMGRpbGdmNURhNERIQngzRVdYcWRGVlYtMDNMZFZkbUVXZVJfZmxNVnAwX2ZqVU5qZHJyazlseTB5VFJuLTFRbGhQeEVEVGNEY2x6SFJhV084YlZDQ3RJTTE4MUJNaGZ5UWN3M9IBywFBVV95cUxQbFFKMXJXNV92eEFoZko2bC1icEQzb3JVOW1uVEd6RHc0Nlk4TmdxSkZZd0taMWZMTVlxT01abGxLdUNWTllTQzdKUllpVk9YWW1HSHFpbzdwWEt4aWtOLS1Ya0p5WWN4VHNMRUV1bjVHMWVzU2VpRjF2SjZFeHhmVm4tVVZLa3ROMDl3cjBrT1RjX1NJTGlUNDA3U2RHeEJzRktvWnowSk5kRjJkb1laRlh2M2M3T2NjV2dxSzhQRWNZejNERFZMQk5maw?oc=5",
+     "fecha": "2026-12-02T19:19:00Z",
+     "medio": "Infobae"
+    },
+    {
+     "titulo": "Banco Central mantiene su tasa en 5.50 %: el petróleo baja a US$83 y la inflación volvería a la meta",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXlmNmdqV3J5UGIxMTFnLUg1alNHckI1dmEzLW9ZYXpDRzM2em5OU0RTRVVSV2hkdUhsNmw4RjJIdjFPX3h5aHZ2U0c5NS1lVjZKNzVQZUZPQ3Bwc2xuVjVkanNySVBTdTJwNXg5alBkMjdWVnQ1THdZX3o0aE5zYS1vbTV6aEhRQTlFQjE1b011alo3eGh6YndkODg1bjg?oc=5",
+     "fecha": "2026-12-01T15:08:00Z",
+     "medio": "Revista Mercado"
+    },
+    {
      "titulo": "“Le falta más calle al Banco Central”: Tomás Izquierdo por decisión de mantener la tasa de interés",
      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVVI4QXpVbUxHTm41U3pTMlNvRzRjNXl3XzJVdnZGNEladGc0ZzRfV1BEdm5hX3JqZ2R1czFYUTBZNXJmNnFCamNqSWppa2YzM2s0N3RQLU9VU0JfYThEVGx6eWdYVHNfRFdmazI2OWxXR1N2Mm5IZkJCMXJEU0E3Mk40bFdxa0VVd2kyTEhyVGNYOVMzTG9rczhtNjBHTmJ5cVFJemt2MXZ2bFJBenBsRjc4MTFPSEZxb3NlY2pDWURNY0R6anNOeXRmUmpUejVjTGRTcXZmMUVFbVB4Rl9HVtIB6AFBVV95cUxQQ190RkNtSEpmQ0EyTll6OFFOX1VXMG01Mm02YmVrX3ZlaWRwZUVpQWRCZnFVQ0dYMFY0UWo2dHZBN3UzUDl5WU41Vms0c0pqVGdVS05SWTJ5UnY4NUkxNU9yNTltZVJkYlJBMEJyUS1HclJtWlFYNTVFUGJTSU5PcFhKSjc0VXczbWZGd1BsQ0dYU3BPSjdnZWprWnF0WUIxUjhrQUc1N1JJbmQ4aU9yRVhyMlNRWmNtZFlHbFpHbmlnSEdVVXZPZVlDQnVyOEpEdDU2ZE1OM1pEX0dweEtWZGV4OHRZYWY0?oc=5",
      "fecha": "2026-12-01T14:42:42Z",
      "medio": "Infinita"
     },
     {
-     "titulo": "Estudiantes del Liceo Eleuterio Ramírez de Osorno ganan concurso nacional del Banco Central",
-     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNHoxYVc3bUtwS3ZDbEJTX21wNDYxUHFkSmlPOVBoNWd0Y1ZLMjlUSF82dG1BY1hoQ1p0YVM5VElVbmt4aUZScnVSbmVDOHJnel91LWp6dWtmZ2Fma3BtQTRxdld2Y0FzcU1sSl9zU3d4WmFPWUlNRjZzbDFLcmFNN3ZB?oc=5",
-     "fecha": "2026-11-30T22:05:00Z",
-     "medio": "Paislobo Prensa"
+     "titulo": "El Banco de Japón se encamina a subir la tasa de interés a un nuevo máximo en más de 30 años",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOEFPbDI1d2xwd2s0bEFtdkg2c3JxNVYtRWFmWG90WHFYY2N4M1ZPMmFjOFRKd2tvZ3ltLUtkMGdaMUV5Tko4bEhqNDZjZDJNRnhOemxKdXNSTTNRZ0VObTlKSWVfM1czUEFueEFTM0xuRmJnUlFBNTNyUWQzMEpzVDVmczVORzQ1emVkTklZSHdjMVIwempQdWZnNUFuRC1udGFXSzU2Q3BoNWtHczRaWlVoOHJybGZN0gG-AUFVX3lxTE83THZnX0QxZndFaGMxaUwxZ1F2eGFXaUczMzNfQWxZeE1MM1FabGNxaEhRb1lzYlY1THlMUnRJMGwybnFoOUQxc0hONGh3aS1fLWNFdmE4UkZHcFJWQmhlVkY3VlV6WEZFWGpKMnBnVDdDMnZBM3dOZERycklYTXlfd1lyTUlVWTVHSGtObU1veHFQS2dwdWZPMHFIWnJPQXY2UV92MlFlMkxjN3NSNnljM2d5SzE4cWpkeTNlWEE?oc=5",
+     "fecha": "2026-11-30T17:06:00Z",
+     "medio": "Ambito"
     },
     {
      "titulo": "Banco Central se encamina a cumplir un año sin mover la tasa y el mercado se divide sobre su próximo paso",
@@ -152,7 +176,7 @@
     {
      "titulo": "Impasse: Costa recalca autonomía ante sugerencia del biministro Mas de que el Banco Central podría bajar la tasa de interés",
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYTBlTmZiTEdTV0hQTjdpME1ENF9Ua29GNFlxUGdMQWgxbkgxNm93US1tMjVUQ2VwZWFXQU1OUGRQdjF1MTdPOHNncTJINnV5Z3NRaS1CcGZTaVhZb1lWY2E5T29vUmxsNHVqSENlMkhPRHFEUDc3VHVQdlpuVGdnWEZqLTB6ZUpQbl9EaFJESkJRMFBWVTFLV0JtdXJLUWRPaDlhdHNJRFhZZ3R2VnhJcjZfNDhVUHFsQThnazBmTW1rcjJPLWZWM2t4b29NNXdTMjFHQVB5b29PNjYzUzY5S194YTN2Mmt0ZHRRb3pYMkE?oc=5",
-     "fecha": "2026-11-25T16:02:20Z",
+     "fecha": "2026-11-25T08:00:00Z",
      "medio": "The Clinic"
     },
     {
@@ -166,30 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVWZhTERJYkhKNVpUTHhkU1Y2dDJ6NVlNX29PbnV6MkRPNDdFVGoxakJpYWpGTmxFV096a0RXWDFCZENLbklHUTE0U2Y5MW9ZNDBENU40cmh3OW1qR2pUWVNZMFg2ZzQ2TmxMbHpSV1lVSGFUeFVDc014THZhUl8tVkVPWFlJM2M2Rk8xaGVBcF90cHBxeENfSDdFYlo2ZUhXaE5HbnJGZVNLSEJuRTFXb0Q3b19TdGhJNGhUSUJjSDE1X3J4MTdFOVFUUEdNTlJ6RkZzMVZsZHVzZFlMQlpQaVVaazEyWUdaOWV2dmRkZkxCOE5sX2ZydFg2akNVY3hKNzgtNWhSOEg?oc=5",
      "fecha": "2026-11-23T20:57:10Z",
      "medio": "The Clinic"
-    },
-    {
-     "titulo": "Biministro Mas sostiene que existe espacio para que el Banco Central avance hacia una tasa expansiva",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWI5c0tJWUEwVmxwRXJkWWhxd3JFNldVYWVHOHc5TkpfaU9Hci1QVlpiQy1vNEJ5OVhaRTg5Qjl3NkFWbjNEUVB0Y3JzeXZlRDZrNjVUMDgtdmo1SEtqbzFGMU1jRWNQZUQ3UF9sc2plTzhyb3B2THp1MXZkazZEWVpVVHFOZGtYRjdFakVGOW9Na2lpeEE0ZFpTLUk2Z056dzZKNHlKeHliV0FtYVllTmtUTGhLSmI2NHhxZUR1a21mdUc4VG04cVU4U2M1QTFPck5F0gH0AUFVX3lxTE9mNlRYbWtma0JZZTdtOGx6VVpWTUpGaTVTZ2s4RTQ5Q0NPcTEyaklEM3lseUpXWXYzU1hDTVBYN1VQbGNaRzVfUEZNekVpLW1mMHM2aE15a3djNHRXT0lEMHl0dzRhM0NvX2lHcVNDQXdHVmFSQ3BmTDQ1bHgwSXVRUk1zQ2puU2hETmlHT1poTkJVRHdHMHhueEczekI1ZEF2R3NtNEJlNmY5TDM3Z0RhLVZ0dEU3WGh3ZmQ0WTVpbGZGU0k0V2d5TkszMGd5bHJGZG0wWG5wTjVIRmQ4UmM3amNicGZOZ2MzTkxrcURCNTJxYjI?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "La Tercera"
-    },
-    {
-     "titulo": "Banco Central advierte que las familias pagan cada vez menos mientras las tasas de EEUU tensionan la economía",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb051aFlwbVNQa3B6TGFxRmRheDZOanZoTmU1cWw3YjUtb2R4VTMtZVBIOGFaTVFIeG8yWV85Z0lKbU90YkpWQnh0THEwTk5KR0ZTcjVpNXBIa3NPOE5haHlZaC1XcWwyYzlkT1BBclV6SmlwN09vRzZWSGNOZV9GNWo0LVA3R2xVdjJ1dkhVYUg1NmtDWTRfZERtQUtIVGpmaERIb0pxdzVoUWtBaGlBdHVkNTJwamZoX2lueWVnMkJYaUxmZW5HNW9mNmd2a2F0ZkxheDF5UzlscVk2MWc?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "💵 El Banco Central de la República informó que las tasas de cambio para la compra y venta del Dólar Estadounidense para este 14 de noviembre de 2026, son de RD$60.3636/US$ y RD$60.8132/US$, respectiva",
-     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnd3JqX3pjd2pibFdYZlhtdllManpGcDAxX0VFbExOaGJTMTkwZzFOc0JTNUZYY0lNVkR1MUk4U2ZZbzZMRG5SME1NdlhFbmUwbnc?oc=5",
-     "fecha": "2026-11-14T08:00:00Z",
-     "medio": "Instagram"
-    },
-    {
-     "titulo": "IPC: inflación anual podría alcanzar el 4,8% y economistas anticipan aumento de la tasa de interés",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2d0bmFWbzYzYVBsWk82UldONnNKN2I1WFlrQzZmN3BOSlotRkVCVWpBY0VwaUQ4UzNZOFA2cTI4cF90eE95am9SMlN5S1E5R2JucURWRklhaEFUaWlJamJVVnVUTlo1VHBPc1JjT1drQnlBb3k0VXRyODFMSURBN04tNE9QcldleXZ4YjlmOHQ3LXZTR3FuVlJqUzB1bjdCLUczQ3lRLXRLbkkxUUJUSUZtU2ZhQWFwamFMNnNWYU5WMUhUTVNXdWVOVQ?oc=5",
-     "fecha": "2026-11-06T08:00:00Z",
-     "medio": "Universidad de Chile"
     }
    ]
   },
@@ -252,12 +252,6 @@
      "medio": "Capital-Riesgo.es"
     },
     {
-     "titulo": "Empleados bancarios: cuánto cobrarán en julio 2026 tras el nuevo acuerdo paritario",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2w0NDNxdjd3emNZakpSeHU2QzdfOTJEeXdBMjBxREF4NDQwMFl1X0hhYmpNYzhleFBNX2E0Ujc0WW5HRUN0MVl1ZjV1aTNOU0tUUzlqS0RvLU5iZkxqdFM3YjFOT2M0NFJNTUtNWnN1WHdFeFUwUHptYXBHN3ZzeS1USHU4eVRVVFBJWU5nUGtJX3dlUG9Mc0M1WUxfOU42Z0ZRVFpyUkFDSVNPYXhMTkJlWjFIUzBiVFRNVHZhVkY5U0950gHfAUFVX3lxTE1MUFJscm1MQkpnNGxoU09mZnpMQkxFRFM1ZlNjR3FKOXJycGVTd2ZlMWEzSEh6Mld0VDhreWtQQWMxeWhIUW41U2c1SWlOaTBiLUdnSlVuZFVDQ2x6d01pTVVaTEI2YWMwNi1MY1FESlIwSXkteFlCekJjOTJkeVRkbUhEYjl2ZUNyYlo2QnBpMHY5Zzh0VWFwc2dnU2R3VHM0TGJ6aWlKX2taRUphNl92RllMSllhbEVBcnRtaXppZzNqVk1DN05JSDIwdDRxdEtmWVVnNmMzRmR5V19KdW8?oc=5",
-     "fecha": "2026-06-17T07:00:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "El sindicato bancario rumano insta al director general de UniCredit a poner fin a la «purga sistemática» de los trabajadores trasladados",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdEZ0RlRDYVFxVGRZYVl1VnFBN1lLWXBYM0JMdnpZQ1FoaEZNU1VTb1l6SEFiNWdYZFNZNTRlR0dZbWJKbFpvN3hVSEc1ZUhaOHRxTlBNNGY1ckxjOExLeTVBQ0tHSHV4NVMzY0VScGFGZVdyNGlWVXR2TGN0Y1Jjc3k2UnFpV2F6QmhwRTQ5djRzMEJRUTF1cVRXOEU2UXlNVzhMdl9YcUZuczYyUTg2aVc1T3NHRUdMVHQwR2lXMlI5eUJPM0E?oc=5",
      "fecha": "2026-05-28T14:44:05Z",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOSXFTTFdVSmhmNmdKTG1LWHpKSDVVSTJ4dU9naFFzY3MtcG1uUVFKX21DSlAxQzBzM1dtN3kzamJ2UDdudUUyV2REcHF3TERNUkdoVU8zRU84bmdqX1ItWWRSdl85WC05M2xsd24tdHp4UVdfNzBWamlYSkdMaTdPMUNkMjRHUzFiUlJJam5XUVI1Qmx1T1R3LWloeGZvdjFkd3RsQWczdks1TGVVNS1GZ3VjQURkNTZuQjRISjRaTzVlVHV4OFFJZWtSUDZzNlppTnZvTENRbm5vUWkwZmpLRUVMbWFGTUpJWHlGSHJzTUhCMUxRRkwtcmRPUnplRkp5aU01RlFWblBoVGRkSi1GMlJNQdIB_gFBVV95cUxQbXlBUXlXdW1ycTFBQm43dU5jNVpKTmM4RHNMd29yV01vZXJIN3l6S183elJUUExxdVRia3FaSnd3UVJ4aTd4cmlzY2xQQ1ZwdmlPVHNjSmJfQlBwdHN0bi14LTVWNkJJVXZrc1I4bl9tNlNPNHVVT3ZDMHRrZm1zVEtIUUIwdnFwMXRaRHZvelRnOTJUbWk4STYtTHRQOWlWWktxNGZHZGc1ZGp6RUozMzB0aXJLM0V3M2U3Ym1oMzVlR2NwTWQ0SFVCSmM0OVdRV3JzR1o5dy1fU0M1a19JNVJ3RTEzZ1hlblJtQ0RUVWZGam1qakpVNFVpdDg0dw?oc=5",
      "fecha": "2026-02-23T08:00:00Z",
      "medio": "El Economista"
+    },
+    {
+     "titulo": "Cuánto cobrará un empleado bancario en febrero, tras el último acuerdo paritario",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQclVTRWZPWkJiNUpNLWZpNXVJVTNTN0ZvNDJNTzE0XzF3bEtFRXRZTjQ5MWJnTjdoTjUzbmI0T01TUjg3cXV4UmxvZGY1c3ZnU19PNFdfMllORzZyaU90MWFLRXVwbGItZ2hNUS1fajZPNnhVUy03U1JTSEEtdE5HcGpMekxXc2tONkpPTWFORG1fa1NFNW9TQmVXY0RkaVY1eE1FVm1KVUlxYUp6a1V3S0l6NUd3WFp4SktMTm1Ld0VQd9IB3AFBVV95cUxONGtZU3hyTFYwVC1JZlV5aFBkc2Utc0tzOXplcTZHeS11QnNDRWxlNkZQdS16b1J6WGNtbnVfRTExWDktOU5QajJuRVlPSl92ODJ6VnFhdkxRRkVkM000WWo4U042TkU5TXF3c1RxbWlNRVVLMU5XLVI1bmNUdzc1eDRlNjVCQ2RCajRjeDY2UE9DUFVMZVU4dEVrU28wbEdtMF94RUVBUG5fVFliR1JWbmszSVp2NzJaUlluLTBDc2VIZHJBVFpBblBCMllIVUdockdsVDNDYmltWEpS?oc=5",
+     "fecha": "2026-02-13T08:00:00Z",
+     "medio": "Infobae"
     }
    ]
   },
@@ -298,12 +298,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-12-02T05:43:57Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "Dirección del Trabajo recuerda normas de protección de trabajadores ante exposición a altas temperaturas: Todas estas medidas deben ser adoptadas oportunamente porque la salud de los trabajadores es l",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ka05ULUQtQzhNZ08yWVRmVzc5NXp1ZmZNN2VBOTBCZWo2MUpsWjlRQWEtQ25xREk5elZ2T1dmbEZFRHpyWDVCRlJGY2lGZTVFUkNMdEJkT0VsQzRpQVBfalhMcGNjOUE?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Ley de 40 horas en Chile: cuándo es la próxima reducción en la jornada laboral y qué trabajadores quedan excluidos",
@@ -348,10 +342,10 @@
      "medio": "Dirección del Trabajo"
     },
     {
-     "titulo": "Sello 40 horas: Conoce las recomendaciones sobre su uso y aplicación en los procesos de compras públicas",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTEZ5aTZZUUtzVEtuR3RnTHVrYmpUekxXRnptNUtYMEVjYkttOGFyWWtnYllUc3FiQllpRkJMdnd1V1BuTmRaQ1BtLWJXRXNURnN4UTROVGhaLTc5S2VqQ1h1NWpfWDBxTmNERjl4ZnkyM1d2MDV2b2ptVFA5UXI4MWJCWURPZjJlTGRzMm5YS0JLSHZLUTFXV1hSb1k5bTVxZXAzeXVzc1VWaEZoOVFjdUxoOUg4WjlMdnpwSVphNXlldHl2ZnhodW9ud1N1U01wMFE2c3Vn?oc=5",
-     "fecha": "2025-02-28T08:00:00Z",
-     "medio": "ChileCompra"
+     "titulo": "Dirección del Trabajo fiscalizará a 464 empresas de la construcción en todo el país",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tZEJMU2h2M1g2OTd4MnYxa2RSYjRGSUNJbDBNNWNMNVpPRzRwQVVyV1JydGNzYkRQdDM4RTlTWTVjNVgzcHNMMkljcDlkNWdCM2pEM200WEhUeEFaQWs1MllEa1NrcTg?oc=5",
+     "fecha": "2025-04-25T07:00:00Z",
+     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Brecha Salarial de Género en la Gran Empresa usando Datos Administrativos de la Dirección del Trabajo",
@@ -381,6 +375,12 @@
      "titulo": "Sindicalistas de la banca conocen estudios sobre negociación colectiva multinivel en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTaHktV2VwMlozU3duRFJPaEE0VW9VQlJKOTh3WVdybFczdFF2TFV0NWxTWmRVczg1M05BVFh4LU44My1qU3IwZlkxTGdmOTVIWmh5VHpSQkEtNkJSME5iTFNFc1lhZjg?oc=5",
      "fecha": "2024-08-06T07:00:00Z",
+     "medio": "Dirección del Trabajo"
+    },
+    {
+     "titulo": "Causal de fuerza mayor por el mal tiempo impide el despido o descuento salarial de trabajadores/as que no puedan concurrir a sus labores",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Ukd4QkVKQ0JadW1DMUpYVk5hdFk5Ym1waGc5MV9vOC1NWk5CM0htanhGNDJncl84b2JSRzlOVkF6MlJKTnByaHBVNndfd09GRkVxZXZEWWh6MXc2VlNZNEhydndHV1E?oc=5",
+     "fecha": "2024-06-12T07:00:00Z",
      "medio": "Dirección del Trabajo"
     }
    ]

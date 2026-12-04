@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-03T21:51:00Z",
+ "actualizado": "2026-12-04T11:18:52Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "«Viene la temporada y no se prevé nada»: fuertes críticas a la gestión turística de la Intendencia de San José",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVUkzUndNNHZwaTM0OXdId21jR3J2aWc3bU5RbFpPM0FEcmVOWVl5TDN4U0RJdXdUSzVUUjdZcC1kTzB2cmZmXzZzN3VKZDIwTTlpWmpOT2lsWnJvWUtGaHdPZDgzdFBfUkVQNzhsSGctWkFLb1NfdkljVF9USmZFQ1VvaGkwejFxNndQdlA5Q0J0ampRT2thVnhOMm5NMzhaeGdxU2VfQWxvWEVDa2FsbGxEb3ppa0d3WUU2cnUwdk9OdTZkSTVqd1NiSXRPcmxTZnNfc2ttVmUxN2RDNi0wUA?oc=5",
+     "fecha": "2026-12-03T21:48:22Z",
+     "medio": "San José Ahora"
+    },
     {
      "titulo": "Santa Marta presenta estrategia turística para la temporada de fin de año",
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVdrVmlXejA0a3NpbFRqSUVNcExMODFwaFozQUdoUmk0cDRFNjAzdmNfVE9JSnljbkNKUkl2SkdnUjhsbUh2OUNNU19MenVmQ2E4MlREaW1IUG9VVzJFb3VXbmdlNFZtUkNSTFVfVFp2UGdGREhMczRTd2Y1akdxaU54aW9SUW9lTWtMWmdJRVJCNXlMalJ4ZnNVNGthV0ZrVzF5SnpUZzVqQXktSTRHbHNPb21Mdw?oc=5",
@@ -18,16 +24,16 @@
      "medio": "Revista Códigos"
     },
     {
+     "titulo": "Colombia fortalece conectividad aérea para temporada turística de fin de año con más de 1.567 vuelos semanales",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcFRmQUQxZGk5MC10TUxwRDYtcENVVDFHWV9TNzFDejBSMzd4S3J2T3FmOTcya1I1N2NHU2lpc1VrR0ZweU5JVGZwV2I5LURsTGMwTUZ1d01GMjF6b2lTYnpOSGVkTGpEOHhxbVMwWDVlU1hpcmFCcHI4RjVoS2tsZkFQaTNBSUxwY1poSzhmdllTNTRxV1ZZZjFrNENqRHdDOVM5bng3R1M3OWQxbnNXeWlYd21lN0tLLTNJTlFlbTdzdGphZ2hIVlVoMjRXb0twcW13VDFB?oc=5",
+     "fecha": "2026-12-03T15:23:00Z",
+     "medio": "BusinessCol.com"
+    },
+    {
      "titulo": "SERNATUR MAGALLANES BUSCA IMPULSAR LA CONECTIVIDAD AÉREA CON BRASIL Y FORTALECER EL TURISMO INVERNAL",
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkdJUU5NSTMzSVlPYlZCUDYwMzZHa09nektXY2hiUUtXOW9WMnZ1NEpGR0RHSDVwbm92ZFljVS1ZUllibXFZc0Rld0xLMUxKVWRBbzFXTGpoYnhPaVZvVzNmalVrTlBNTm9TTFBnelBTWFBncXZCRXVMZXA3NmdZbWlJM0tFYUlXOTljNXN5LUtBanVBNERuNEt2SjdVWnNwai16bFVNTjM0UjZ5bXVKLVNNWTk0QQ?oc=5",
      "fecha": "2026-12-03T13:45:00Z",
      "medio": "Radio Polar"
-    },
-    {
-     "titulo": "Viaja Fest: Biobío será anfitrión de feria de turismo que reunirá a destinos de todo Chile y Argentina",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSl9wazhLYmt0NXExd2RxNDNiLXZTTldWeDE4Sm9Qa3lXbjVFZjRWSS1jUUc4aU15bGE4akpmWlNqbkdmd1prTHNPQUlNXy05WFVlOUYxZU5iSDJBbFJnZUpvOUFRam82eFNXaEZxLU1Bd3UzdUdWX05sS0dSNUh5RkpRREM0VjN0S2FER3Jhd2NiMmMxckJFS0E4NmR4c1FQYTZvTUlUcDV1Wk4zY3VYS2hSV3hCTmZhS3ZaMXloTFlxUVkzY1dKYmhn?oc=5",
-     "fecha": "2026-12-02T22:35:05Z",
-     "medio": "Sabes.cl"
     },
     {
      "titulo": "Sernatur y BID lanzan Avanza Turismo: nueva plataforma gratuita para medir y fortalecer la competitividad de las empresas turísticas del país",
@@ -36,16 +42,22 @@
      "medio": "Servicio Nacional de Turismo - Sernatur"
     },
     {
-     "titulo": "Sernatur lanza plataforma gratuita Avanza Turismo: conoce cómo acceder y cuáles son sus beneficios",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc21CN3owcVBFSElCQUZiTTZjTWlMeWJUMVE2cXVuNmhPN2ZxVUt4N2Z0WkRVdXExdFZBRUQ0bWFHMGliQzdRSWlNcy1oeURqVU1EZzhlSVJlN2pkN1FoRDAzMUYydkdURHhpVGRmMGh6WWpKRF9mdk9JcWJtN19lNWdiNjhWbzUtakVQV3VneFFtYkQzdmhNS3QzenJMYXozZUp4U2xpa003M1NGOU44SVZEN0dmNS13Y0NQV2NrbEN0UHlEQ0FfLUE0ejhBRVAwTVdwLWpLZ05JcGJpbFE?oc=5",
-     "fecha": "2026-12-02T17:30:48Z",
-     "medio": "Radio Pauta 100.5"
+     "titulo": "Se presentó el Plan Verano para garantizar una temporada turística segura",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUxRbzU3b3U2cTVLVURuX1dzcWtMOFM0eGZYakVaWnp4VlJBd3hnLU54ZlFjNmYxaUUyR1hZeWtKMnhiRHZldDBGb21sc2phSHJKVVkzcDI2ZHY2WjNkci1HZTZEbm5GY0kzNXJTUXBWejJsOTRhVWc0Sko2WHUyV1pGRnQwYlhzclNBc0xON2diNzhxMEJVeDA4SS16YzFyY1QyTjNKZklwLXRTYjg3SlR0c3V2TXMzU1pVaXJMZ0Q?oc=5",
+     "fecha": "2026-12-02T14:34:00Z",
+     "medio": "Radio Continental"
     },
     {
      "titulo": "Copiapó obtiene la Distinción de Municipalidad Turística 2026 y fortalece su compromiso con el desarrollo del turismo",
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVWlPa05vd2tEb1NLc1JNQ1k3ZEw2bEtyTjRqU3FUMjFFSnU4V0w1clR0Z1JiWnd1bWRBbDdMbVBQTTlIUXRfdXdFNkhvejMzSzUzSkR1X2VZbXA2U2psS3JOODdnQWZaWUNGZU4tQll0SGZqXzBPbHdNZlpmVmhBNFVKUHFwUFZrckRSeFg1TDRpbUdSb1FSWFRYVGZnR29BRlBZOG1vZnZDS2c2X1hxSnpTNEFHczZjRnEtaGo1Ui1CNk5aMU92VXc2N2p2TzZfTEl0M3BhQUZ5UGZ0TW9FNzB2WXF3dHpQMGFQVmZlbw?oc=5",
      "fecha": "2026-12-02T14:22:29Z",
      "medio": "RadioGennesis"
+    },
+    {
+     "titulo": "Ciudad Ho Chi Minh conecta los flujos turísticos con diversos espacios festivos",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWlScEJQUWxMSkJEYmRkQ3Eyd1ZHRk1xVDhhaFhwVXF4M1BINXNhY2lBcVpHTzE4OEZvb0xhWUNyOW5Rc1RqZGJ3Y25XR3hMMW84RHAzeGxxcUdjNXpEUGVHS1gyUkM4TVpwNEpXRHZkLUdmS0ZYcjQ0UGQ4STVsaERXSzJWdW9jQlpwQm5RaHMtajRGNGpHci1lTnpFZXdncmc1d0N5TTNxb0ZLdE1LTzRMaTAxLXhKSXVPaw?oc=5",
+     "fecha": "2026-12-02T07:52:22Z",
+     "medio": "Vietnam+ (VietnamPlus)"
     },
     {
      "titulo": "TURISMO DESPEGA EN MAGALLANES BUSCA AMPLIAR LA OFERTA TURÍSTICA DE LAS CUATRO PROVINCIAS",
@@ -66,34 +78,22 @@
      "medio": "Tiempo Sur"
     },
     {
-     "titulo": "Sernatur impulsa la diversificación de la oferta turística de Antofagasta en Cumbre Regional de Turismo",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFpDelJSVmQ1bDdxQ2tORGZPN25wa2VXa0c1OEM4TWZuNGstUU9HbEo2RXE2VVFUYmNrVnVtNVBOajVlaE5YWjR4X2drNl8teUV0SFI3QTMzWVhHS0FRMGZDM2ZiQTgxVTRBSUhiU29fOVZCd1FRdjJJaXQwai1BTzdtaHRyc2tRY2JJWG9Cald1TEtIZjJfN2c2M3ZMRXNMNXNmaE4ybGhDMlk4Mi1IV3pEUm4xei1UTjFiOW1JZ1AydDRjenB1Yw?oc=5",
-     "fecha": "2026-11-30T14:58:58Z",
-     "medio": "Prensa Eventos"
+     "titulo": "Calvià cierra temporada turística: menos visitantes, precios récord y hoteles abiertos todo el año",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbDc1UW1zaGpUWWNWdzdhRUZYRWNoei12T2pqUHZWczJ1MWNyd1FJaUZoekRlSzVYeU9KX3lPRVVYSGtQRjhrV2NrSU1kendGV1B6bFIzYmxGQzZoZkp0ODYtd2VadjV5dDZKSUU0RlZQQ1YwZmZJLTlnWFlZV3dQc0xncWtiX1gxQVIxNTF3ZGNOOUtkV3BCZTFUUWM5Y1plNUFhUF9kLWljZ1lRUTdhWVBPZXF1NU9mM0pia2N2ajU1dkZqMElWd3lSeDZqbGo1RXFVMHJwS2JGbjJqTVNsUElqT2szV0xs0gHuAUFVX3lxTE1oTFFnQkJkaUNVQmEzc2Fnck5HRWpPbzZ4RThTamVfaWpULWQwRk9MUGozeDZkejMwTE9jRWFEY3UtWk1iaDdkWmdjRHJJalVfNHBZQ3VuX0xzdng4QUlldTdsVHB3YjFyMFQ5WUJVMEg4RlhrTEJHRGlwQUJ6MjBqU0ZEdXI2X0RnajBldU1XZWs0REdPS0d5OWlHRlJOU0RHT3psdWtHT25wNUNnODFDTW1Ia0lud2xNZUZGakZ2dFdoa0FNdU1XXzBFSm4zV1E4elEyY0ppMjk4LUhld1JjWHdPSmxSNHRHN2k0cEE?oc=5",
+     "fecha": "2026-12-01T16:32:33Z",
+     "medio": "Fibwi Diario"
     },
     {
-     "titulo": "Chile busca impulsar el turismo en áreas protegidas con modelo de Nueva Zelanda",
-     "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZUUFnQ3VnWTNiY25UTEhHcklDSnRHMkFqcHZrZTd1Z2pjVFlFbmdtN05KSmx1TmhURkMxX21YXzhmdnppcVNsVXR1N3pHeHpr?oc=5",
-     "fecha": "2026-11-30T14:03:22Z",
-     "medio": "Portal Metropolitano"
+     "titulo": "Bloqueos ponen en riesgo la temporada alta del turismo en Bolivia",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlY3THpqbGc0LUh3SklSa1lQd3MxeTJfNlBwTTgyckc1NEJhaktfU0ZxV2ZCY0FpWi01R2Q3VVRVY1pzREg0bnNmc21kdzBuRWszR21LbG5JMWNhajJYMjNqeGFsaVYwaFY0WUZ1ZHlBMm5fb1I1cUlsRk9nVUo1TDJIblJGSWlRUzRLRWNMYWx6VmE5MjJneVFCR1RLeF9rUk1FWHIxYld6WXNDalFLNEVRbw?oc=5",
+     "fecha": "2026-12-01T16:10:45Z",
+     "medio": "Red Uno"
     },
     {
-     "titulo": "Turismo cultural en Croacia: gasto y temporada turística",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHRwdDAxRDMxRWtieDNVamN6cFhoaWJtS2NzaXJNNUpDNzlGcWxJcVlhUkpBVDdsdmZucnVOLWhpMV9tRzlQUXFjbVc0Sk9pYnpYUFFjZXl2X1RhTWFiZWNuTVJueFhLeFpfeTZxSEpHUGhnQnlVc3NLLUFwdFUwd1ZzcGhtTnNMUVBqWFB4UGdQbkFqR3lCaHoxbF9TYzVsYzJSazZXRXJMNkhFcUNUSHFQWndDcVVI?oc=5",
-     "fecha": "2026-11-30T13:26:15Z",
-     "medio": "KarloBag.eu"
-    },
-    {
-     "titulo": "Subsecretaría de Turismo e INACAP: Presentan plan para capacitar a 10 mil trabajadores y fortalecer la hospitalidad turística al 2030 – Chef & Hotel",
-     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLWh5cHNPMzdPTm43SC1nWG56LUJuWWxrR1FJZTd4T3Jidk9yNjEwQXA5UG8yMUd4MnZ4Vk16cW55c0lMdG5wZ1dnTjQ4cXV1b0duMTQtRnMzQ3hkYlFERm5Ud1ZFM1gxOWZEdFNxbHktNlJOOGlaV0tPclBwVWtXNWhwT21DSENOUmNXRTB4Z2Ztd0VPa0V5elBEVkdpVlVBOE91RFA4U0pyaHFOZjJvdkZfRGpkcnVjdmNvN1lhYTBNVkVzb3Jrd3JlVy1ESXItLU5pbW5aVEYyVnJEWlE1VlUtd0YxdDlkM3B4MldBelJzTkNUb2JTSHVB?oc=5",
-     "fecha": "2026-11-30T13:02:19Z",
-     "medio": "Chef & Hotel"
-    },
-    {
-     "titulo": "Turismo en Quang Ninh: Generando un nuevo impulso en la temporada de fin de año.",
-     "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WS2I1REhfSndxSDEzZ2FUZnlCYjgybVNwOGRDanJpVkt4dHVUVE5QWURTNkppa09OcndxWDdZaDAyVGJpQmpQcWYwOVFPSEpnRXFB?oc=5",
-     "fecha": "2026-11-30T04:21:48Z",
-     "medio": "شبكة تواصل الإخبارية"
+     "titulo": "El turismo bonaerense en alerta de cara a la temporada de verano 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOUV2WDh1YnQ3Yy1QZzIxT24xUkpGQzJ1NXNoejc1MXdRQ1J3SFJnR2U5OG1pY0Z3YWlURDVaal9kMXQxdXpCYkN1U25KU1Y0azJaeVFvOVY1Q2tSMExmLVZhR01sN0hsSk50UTV6VGFhNUJJeWRPMHBXNzlRWmx3RmFjU0JXUENSLTRlUnFFc1lSLU1WNEVpZ0VVanRwWXRwTzFiVTRQdGh4X1g3TFE?oc=5",
+     "fecha": "2026-11-30T19:23:00Z",
+     "medio": "Página|12"
     }
    ]
   },
@@ -141,7 +141,7 @@
      "titulo": "Villarrica tuvo su cueca más larga de Chile y elevó los pañuelos en Lican Ray",
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm1OcWxuLXlXa1lxckpYOGdiek1QeHFsLVRtZGxLZFc5TXZVaFhZWWpyM25jQ0lLM215cG9QU0tlb0MwU1pfZzVrX01TelNyLXhzSk1Nc3pCUFFibVM3cTFYZEl5bEw1cEE1SkZMWUpsNlhjWi1aSWVGd3QwQVVqdUZ0b0RDYWRxUHBrcGVQMEhFNHlpcWI1MjA3REtqY3JjOWlsVGpJWWZ5UXdqOWR3TDh1bUhNdlhxLTA4?oc=5",
      "fecha": "2022-09-26T07:00:00Z",
-     "medio": "araucanianoticias.cl"
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "Fiscalía indaga denuncias cruzadas de comuneros de Licán Ray y un agricultor tras violento incidente",
@@ -270,10 +270,10 @@
      "medio": "elrancahuaso.cl"
     },
     {
-     "titulo": "De construcción a hotelería: estos son los sectores en los que más puestos de trabajo se perderían en Colombia",
-     "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMkRPYkVDdWVsNEM2RlFrRzRwWjhwNTd6eHpQM3o1aElTMU1ET3V1MmdPY1F3UlRzWlJZXy1KS181WWw4NC0wRHgyRGpDQnRsU3VqLTVDckJTS05LandsT0hTRG8wZUhHMllFek1TU2N0ZEtUYVNUc21NVW9Sam4xTkI0SEhWQ1BIeEU1SlE3YWRfNEhjZV9uRzFQQW1jR000amZyVFg2Zm12cVFYN3lVMTBxV0R3STJreW1PZFhsS0ZGRXhCSE4tR3p2ZjBGMXVDMFRLZmVHaHpJdWxyZWlDVmZPTjBLY1dSUWVaR214THpEVkk4eTFUV1llT0xQam1SWE9Sc0JNZlM4U3dvRzVKY1JKWWdpOHdt0gGsAkFVX3lxTFBrajB1d2dQaldYRjZzZUIwVXRMeU9Sb0EzSS1FVmk5YngyWHc4TUc4WnBjY3RlR0hndVVKNHpmRFc5WWZaYVU4aGVQT0FfQUlDN2tFd2ZUT0h3dmdVd2dWY1dReHdDa2JnbjVLWHJqUnJrWjRHd0FnN0hPZGFBZTdsczBRZ2x1SnhJakJvRXlScjdUZWpsemEwX0hXdW1IczVPaUhsb1VPS0R0Q05VSHRlQXMyekNzQlB1Z0hvSWE5ZEtyNElwMG9qSGVXVTIwbzAwQkptWl9GMkhBcGx0THVla3lzaV9KYlRDSUlzSjNsbUdEblIwenk0dXJBbmxNZzRRYVdqaDdfd0ZhUE1qaGVuNEkxMEN3bkNrZ2VUUTRaVDFtM2JncGJzZ1AwVw?oc=5",
-     "fecha": "2026-01-20T08:00:00Z",
-     "medio": "AS Colombia"
+     "titulo": "Con más de 3.500 trabajadores: NovaAndino da el puntapié a sus operaciones de litio",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRnNIMHJPdzRfbnRVZ1dDWmZqVU1SWmtwOEhqRndWSkRmQVRoQnZ6eHJWOXVyM3o0OWRQM3BxY1NOZHVpRlVsWDNkME1xTU1uQ2dCTGxlRFpiaDlKbFpLeGRKZ0Nzb3pUaFVlSHB0UTNtYTNRUjI0YWg3TFMwSVYzOTFRaXRIVkliRU5EdV9vR2xkRFdqRjhqVXpfZGlvdURsRTdRbWp3YXB5UDRpeVVVY1NCQzNLaGhjdnRQODBRQlZVcEhKODhwd1RnckVBOHlVV2NUUE9yTWZRX1ZIeUtGaUw2Q2NpekotcDBEWGdNUDE5WHFWNnI4?oc=5",
+     "fecha": "2025-12-30T08:00:00Z",
+     "medio": "BioBioChile"
     },
     {
      "titulo": "Año Nuevo 2026: ¿Qué estará abierto el 1 de enero?",
@@ -330,10 +330,10 @@
      "medio": "La Izquierda Diario Chile"
     },
     {
-     "titulo": "Banco de Chile cierra contrato colectivo con sindicato de Promarket",
-     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTW5WZllzYm4tUXVNNzBGLVpiZktBbFdKQ3JfY3U5N2lOdHlTbklBc3ZMa0VDTGV6bi00YlZZZUJ1YnBCbEg5ekt6YVkwemZ2QXRfbFN6UjdsTHA3YjV1OGNOYXNvYnB1RlEtTjRQQm0wTjBpRExHQzB5Z3VvajVVYnUyR0Zmb1dtZU9GMFJodDFKMU5o0gG2AUFVX3lxTE12c3duNmIzY092cU9VN3FoeXVuc0czaXVjM0dfTlY2d1dhX05wNExkOEdIVk5ncHlMdUdqS1doRGR6VmlUV0pndkFMRTJiZ2ZWOTd5cTRIZlBScXQ1RXJwN1JKRDZ6OF94QWJWR3VOTFFMVjRDYno2UXlSeUhhS0Zma253TjluNXpiRTBIbjY0N2dhNFJweWV6eTRnM0ZEZDY2Yk9xcExEQUtxM2dSbEdJM0FhVUJR?oc=5",
-     "fecha": "2017-11-10T08:00:00Z",
-     "medio": "La Tercera"
+     "titulo": "Presidenta del sindicato del hotel Terrado Suites cumplió dos días de huelga de hambre en Iquique",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0FmUXpfOE9RSzRrS0xKSnpsa2ZxeG82YlNKUXZnNUZaenN6LUdBQjZxazlER2pfYWtscDlsV3BKbnNMNU1UY2RDSjdvY1JmUUw5b09QZ1dpdTlfYlRWeHR4QmNZUFFfR0FuVWMtd0Y1Uml4X18xM0hxZDhRcjEzUTFkdG1PWHdkdV93TnpKaTFkU3VXM3o3cmFxR0F2Vjk5WWZYMXdpMjVLTmtPYVVpZzNXUmR6Q1VIU1hSUXJ6YXNhZDVHSkNNR1JNckVQNFlzcVVPZVVmVzNyUUhnakxtVGVDVTNwbUFmUm5NcGhiUjBXRHc?oc=5",
+     "fecha": "2015-03-22T07:00:00Z",
+     "medio": "SoyChile.cl"
     },
     {
      "titulo": "Trabajadores de Hotel Diego de Almagro deponen su huelga",
@@ -358,12 +358,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-12-02T05:43:57Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "Dirección del Trabajo recuerda normas de protección de trabajadores ante exposición a altas temperaturas: Todas estas medidas deben ser adoptadas oportunamente porque la salud de los trabajadores es l",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ka05ULUQtQzhNZ08yWVRmVzc5NXp1ZmZNN2VBOTBCZWo2MUpsWjlRQWEtQ25xREk5elZ2T1dmbEZFRHpyWDVCRlJGY2lGZTVFUkNMdEJkT0VsQzRpQVBfalhMcGNjOUE?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Ley de 40 horas en Chile: cuándo es la próxima reducción en la jornada laboral y qué trabajadores quedan excluidos",
@@ -408,10 +402,10 @@
      "medio": "Dirección del Trabajo"
     },
     {
-     "titulo": "Sello 40 horas: Conoce las recomendaciones sobre su uso y aplicación en los procesos de compras públicas",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTEZ5aTZZUUtzVEtuR3RnTHVrYmpUekxXRnptNUtYMEVjYkttOGFyWWtnYllUc3FiQllpRkJMdnd1V1BuTmRaQ1BtLWJXRXNURnN4UTROVGhaLTc5S2VqQ1h1NWpfWDBxTmNERjl4ZnkyM1d2MDV2b2ptVFA5UXI4MWJCWURPZjJlTGRzMm5YS0JLSHZLUTFXV1hSb1k5bTVxZXAzeXVzc1VWaEZoOVFjdUxoOUg4WjlMdnpwSVphNXlldHl2ZnhodW9ud1N1U01wMFE2c3Vn?oc=5",
-     "fecha": "2025-02-28T08:00:00Z",
-     "medio": "ChileCompra"
+     "titulo": "Dirección del Trabajo fiscalizará a 464 empresas de la construcción en todo el país",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tZEJMU2h2M1g2OTd4MnYxa2RSYjRGSUNJbDBNNWNMNVpPRzRwQVVyV1JydGNzYkRQdDM4RTlTWTVjNVgzcHNMMkljcDlkNWdCM2pEM200WEhUeEFaQWs1MllEa1NrcTg?oc=5",
+     "fecha": "2025-04-25T07:00:00Z",
+     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Brecha Salarial de Género en la Gran Empresa usando Datos Administrativos de la Dirección del Trabajo",
@@ -441,6 +435,12 @@
      "titulo": "Sindicalistas de la banca conocen estudios sobre negociación colectiva multinivel en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTaHktV2VwMlozU3duRFJPaEE0VW9VQlJKOTh3WVdybFczdFF2TFV0NWxTWmRVczg1M05BVFh4LU44My1qU3IwZlkxTGdmOTVIWmh5VHpSQkEtNkJSME5iTFNFc1lhZjg?oc=5",
      "fecha": "2024-08-06T07:00:00Z",
+     "medio": "Dirección del Trabajo"
+    },
+    {
+     "titulo": "Causal de fuerza mayor por el mal tiempo impide el despido o descuento salarial de trabajadores/as que no puedan concurrir a sus labores",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Ukd4QkVKQ0JadW1DMUpYVk5hdFk5Ym1waGc5MV9vOC1NWk5CM0htanhGNDJncl84b2JSRzlOVkF6MlJKTnByaHBVNndfd09GRkVxZXZEWWh6MXc2VlNZNEhydndHV1E?oc=5",
+     "fecha": "2024-06-12T07:00:00Z",
      "medio": "Dirección del Trabajo"
     }
    ]
