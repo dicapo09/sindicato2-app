@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-05T03:49:15Z",
+ "actualizado": "2026-12-05T13:44:09Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Gualeguaychú abrirá la temporada turística 2026/2027 con música y carnaval",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWJrWUlRZFBXYk55WXpxVGV5SDU0dl9HUW1GaWlXajlLRllmaXVfOUdMVnFWMUx3OE5yT1dZYmg5Q09OLVg0Ry1HVG9SZzlZZnZrYTZVR0RGVWhPVVo2TWZ4bkVyNExYd3g2cTRXOHlTQjRSTG53WHpPdFYzdkh4TDRwQW9UU1hDd0NPajdubHhmcFZMU3RzS0o2LUZ6VHAwaWNHUTBYNUJWXzBEcV9FaXJB?oc=5",
+     "fecha": "2026-12-05T11:01:10Z",
+     "medio": "gualeguaychu.gov.ar"
+    },
+    {
+     "titulo": "Turismo en Chile: cifras y proyecciones para el verano 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3EzbzRoWS05dDA4Nk9KM0pFTlp0eHVTS1FnM1dSY1N6OHFBQUNCQTQ0MnM0UDN0cDN5MDR2S0JLMHkyOVhEVmI1cmhmUDJvRngyYVgzZlpnY1h1ZTFuWlVTSmN1QjZ5MU96cGNWWURuMVliZFdLWHIzdkpVQ3ItYjdJSmEwZ1BHQXhadmw0Q1VpZlhMU3VzSWJ2dDNhRXFRUlVlc1BwdHN2eGRRSVFDNk5qUmVZSGNQa1dMM05YekljdmhhaHRfck9UQ3ZvXzA?oc=5",
+     "fecha": "2026-12-05T10:02:11Z",
+     "medio": "El Mostrador"
+    },
     {
      "titulo": "Viajes familiares en temporada alta: recomendaciones para evitar precios elevados",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcElNaHhvYkN6VDM0d1lieXUwVk1uS01PWG04WUNzT2J2TWZvLVQyV1R5MS16MGgxY2FibldTYkFmbHRIczU5enFmMktxNHBkaHRtcENvbHEzVDVwV0tiRGw2WDh6WHEtcEFGV0FlV0NCZFpHOURIcy1QZFJpWjVUWG9VNjFOZG1UWVdTcWtPRUVsN3EtVzlYdFAxaXBwTF9qRjVDdGZzcDE3UVd0WVdnV044LXNPbHlFYlo2TUxaa3NRWlNac1Y0?oc=5",
@@ -54,22 +66,16 @@
      "medio": "Servicio Nacional de Turismo - Sernatur"
     },
     {
-     "titulo": "Sernatur lanza plataforma gratuita Avanza Turismo: conoce cómo acceder y cuáles son sus beneficios",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc21CN3owcVBFSElCQUZiTTZjTWlMeWJUMVE2cXVuNmhPN2ZxVUt4N2Z0WkRVdXExdFZBRUQ0bWFHMGliQzdRSWlNcy1oeURqVU1EZzhlSVJlN2pkN1FoRDAzMUYydkdURHhpVGRmMGh6WWpKRF9mdk9JcWJtN19lNWdiNjhWbzUtakVQV3VneFFtYkQzdmhNS3QzenJMYXozZUp4U2xpa003M1NGOU44SVZEN0dmNS13Y0NQV2NrbEN0UHlEQ0FfLUE0ejhBRVAwTVdwLWpLZ05JcGJpbFE?oc=5",
-     "fecha": "2026-12-02T17:30:48Z",
-     "medio": "Radio Pauta 100.5"
-    },
-    {
-     "titulo": "Copiapó obtiene la Distinción de Municipalidad Turística 2026 y fortalece su compromiso con el desarrollo del turismo",
-     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQanFuTndqNkhZdVhZbkkwWVBCNXNuVmxBWWQtOVBnVVBYRTZOV0NhODFBQU1HM1FncXFTc2V1TTBJbmZuWXRZUjhfbjFSNUxMTTlzNjhJdXd4LU91d09DQk1DM0Jad2lzZHpwaEJCS3ZoQXlaYzV5QkNNNmRtV2Q0RFZSUUJZNVhENTNuSmZJbWdqLTEwdXI3anF1N3NicERSSjExVmJpbFN2Rk5NcHBETnh0VFNzWmplVUw5R2xFblJ0Z1JCeHQwZ3FMeVQ?oc=5",
-     "fecha": "2026-12-02T10:53:00Z",
-     "medio": "Radio Atacama"
-    },
-    {
      "titulo": "Turismo en Chile pierde casi 59 mil empleos fuera del verano y enfrenta el desafío de sostener la actividad todo el año",
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ2dvcS0yVExQOUxHbGMwMUJVSGpONFFaanZDdVI5WDRMQzhHVHFzQlBzUVNsOVlCVmVzazdsRm9tOHBPTjUwMjdFT09PNGNzdDlwbEpnakFOZ1RCR1g3UjNuS3F0T2VkU1psMmJ2SmVDQ2cycDJKa0oyTkplV2R3S0hqSEpueUFPMkpSWFJBR3FVeWFlQnRsYm40UjR2clFuNlFmRk1Sc1VYZ1dIQk9mTENFN2dwWV9kSlcwSmx4cmVBNUtBcWJfM0NGdDlJNktTMzdmWmxPdElTU1BqR3lRS2pacUFVUGI4U3RZ0gH_AUFVX3lxTFAwRWJrdUc5REdKYkZPa2QyTzBJYVdsTnA5ZXQtbC1SMDNEcmltWXdCT2F6RV8tT3FUR1NBVU9xdzdKN0VXOEpzNEZyN3lxNHB3NnYwSW5LVHlMYk1iM1dFT21LRVd6bTc4OWlGak81QWpaQUFycDZyaHFPdlVEaVFrcWZYcEZWTmUzaGwwZ2R4Zmd3cWhMbHp5YW9Cd1Q0OURiQ05xRExvaVV2Zk1udkpyVm5HQmVnMWNwSDlRUVh0X1VMSFNJRlVrYTFNRmtQd1NRLUVmazBMcnNyOUZLUTcyMXhXRTJHUUFTM3BkVDV2V0pRZVNPb21hOTc4eGhLWQ?oc=5",
      "fecha": "2026-12-01T22:23:18Z",
      "medio": "ADN Radio"
+    },
+    {
+     "titulo": "Copiapó obtiene la Distinción de Municipalidad Turística 2026 y fortalece su compromiso con el desarrollo del turismo",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb2F1cHdLMXJkem5aY0lFTV9haHI4Zm1uQ0pta0VhVGo5MDVfSVBoMUxNZDVLTExkNHduUHNsTHlzN1FvenRRajVpdWZhVlBiWUJReTZpWUZod2c4bnJfaTUxYjgwX3BVdWM1a2tFcFRYdTRNWW5OT21SNVZMc3Bjc1JxRUpjNEdVei1ubVVrZzNxVG1HX2xpNkl6MVFjbldEOFlxd0hEMDQzX2J6R05nZGxjQlZLN1doTXdUbTBSeGQ4LWFWR2EtZTd0Q3FQTFVRelpXY05PNkhFN0xhQ29wWXJMVzdLVzBiSlFWQ01JZw?oc=5",
+     "fecha": "2026-12-01T19:58:09Z",
+     "medio": "Municipalidad de Copiapó"
     },
     {
      "titulo": "Sernatur impulsa la diversificación de la oferta turística de Antofagasta en Cumbre Regional de Turismo",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTHRwdDAxRDMxRWtieDNVamN6cFhoaWJtS2NzaXJNNUpDNzlGcWxJcVlhUkpBVDdsdmZucnVOLWhpMV9tRzlQUXFjbVc0Sk9pYnpYUFFjZXl2X1RhTWFiZWNuTVJueFhLeFpfeTZxSEpHUGhnQnlVc3NLLUFwdFUwd1ZzcGhtTnNMUVBqWFB4UGdQbkFqR3lCaHoxbF9TYzVsYzJSazZXRXJMNkhFcUNUSHFQWndDcVVI?oc=5",
      "fecha": "2026-11-30T13:26:15Z",
      "medio": "KarloBag.eu"
-    },
-    {
-     "titulo": "Subsecretaría de Turismo e INACAP: Presentan plan para capacitar a 10 mil trabajadores y fortalecer la hospitalidad turística al 2030 – Chef & Hotel",
-     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLWh5cHNPMzdPTm43SC1nWG56LUJuWWxrR1FJZTd4T3Jidk9yNjEwQXA5UG8yMUd4MnZ4Vk16cW55c0lMdG5wZ1dnTjQ4cXV1b0duMTQtRnMzQ3hkYlFERm5Ud1ZFM1gxOWZEdFNxbHktNlJOOGlaV0tPclBwVWtXNWhwT21DSENOUmNXRTB4Z2Ztd0VPa0V5elBEVkdpVlVBOE91RFA4U0pyaHFOZjJvdkZfRGpkcnVjdmNvN1lhYTBNVkVzb3Jrd3JlVy1ESXItLU5pbW5aVEYyVnJEWlE1VlUtd0YxdDlkM3B4MldBelJzTkNUb2JTSHVB?oc=5",
-     "fecha": "2026-11-30T13:02:19Z",
-     "medio": "Chef & Hotel"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "lacustre",
    "nombre": "Villarrica y Pucón",
    "items": [
+    {
+     "titulo": "programa activa villarrica",
+     "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sUHB6WlFXNnlGbGxPSUplWkNLVGc1THRJTmJ3QVF5OTctaUN6UGdZU3U0Y0RZc2tSbTVUdklMdXFrRkx3dXE3NVJDNVBJemM1cjlhZmFYQy1XeWhBMWJDcVEyVHpadlI1THhV?oc=5",
+     "fecha": "2026-12-05T09:40:16Z",
+     "medio": "araucanianoticias.cl"
+    },
     {
      "titulo": "VILLARRICA Y LICAN RAY RECIBIRÁN EL 2027 CON MÚSICA Y FUEGOS ARTIFICIALES DE BAJO IMPACTO",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRU9DQ1kzX2xKUTU4OThrcl8yQV9tV0VudlJ2cm9falFkV2tpYXNSMVJoQnVTVEc2SHo1bTdHSHgzVDFSbmtUZUU3QVFzNGNmeFk2Q2xkNVVGTTFHRmU2TU5yakx2aDhlMUJ2T0MtZnFndTFjWnNHVnBoNG92SnF5Y2tEODNuYnpvRXVxdHRvZWJTOW94T3RRcF9CZTRBaG44X3hva0tDeGZPbmwta1dXS0RxSG5RaldrT1B6NnFkSm81SEcwMGI5Y0lubzV2NTA?oc=5",
@@ -168,6 +174,12 @@
      "medio": "araucanianoticias.cl"
     },
     {
+     "titulo": "Más de 400 kayakistas podrían marcar récord en la Segunda Travesía Interregional Lago Calafquén",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTUtNWW1sXzM4REdKZGJUM0kwN25TUnZXWmV2VUpmUHBCTnVqRE1NRVNrQ1h2ZFRrRC1BSkhSS3ZTZ3lvZDhzak8wcVo5OEZFOWNsMGxsVGE4TGk0SjRLZFQtbUZiZEdSY2hpMjM0WHpBN2VDbEp3Q3BaMnlXLXdWcUZ3T195aFJhVGdNdnVFaWx1d3ZmUlhhOFJYRmRIenBUenBfWE9GUEVCMW9fYU5YTEVzUkJObXVLbjN0bTJkYVhnbXBNeDZoWHY5NnpsQjR3V0F3aVhR?oc=5",
+     "fecha": "2026-04-29T07:00:00Z",
+     "medio": "Temuco Televisión"
+    },
+    {
      "titulo": "Qué ver y qué hacer en Lican Ray (o Licanray) | Lago, playas",
      "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82eURqMEhBOXRORUlzZUJzZzZiOG80RUk4N2ppamVTeGhJSVdQMVRINHI3dVVobDdfb0lYTmhYaGZTdUVjLWdIS19xTW5aSk12dllrc1J1WWxuZE1uSFU0NUk1TnYzUUg3ZHRhclhBZlhoR0FR?oc=5",
      "fecha": "2026-04-14T07:00:00Z",
@@ -178,18 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDVSUEZ2eVFGQlRBekhuTVhwNzhUcnpQcGFja1dVQ3N2Mk5WRkpDTFVjeW1oSWx3bFoyaUhTQWlUcGlaU0RLR1AwaXo2a0FJYjM5NXBRVlF3ZmczZGZkem9iWXBMZ3FUeFJXZ3JjcEk0czJhSjdSZXMweWNDaGFscnVITGlMdUlvOHcteVBlSEhFbHhkYlNVbDgyQUxCWXVlWVQtUFVCanFHaG8xODJhRDJpd1JheGJZMXlMOUlvYUVpOE45ZGNmOUJOd3BIdmw4Q3czekU4Y3M?oc=5",
      "fecha": "2025-11-26T08:00:00Z",
      "medio": "La Nación"
-    },
-    {
-     "titulo": "Esta es la mejor época para viajar a Villarrica en Recomendaciones de viajes",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWlMMkJMeUpOY1Qwbi1aM2JHa2NiNk9qajVNRm9vN1FLcFN6aWlXeXNWNHFLU2djcmJlelhZeDJxNXFKdXpIWmpaeVEtWWNmaGFRQ2pIUi14SlJjeG1oejNTWElKR1htVkV1LW9ZOWJiVk55eUVFX0RXMDRWWnRTYkRUYkJkYWwzTWVZb3h5X2Q4NGRzMVI3al9YQThJYzZsTmRNZnhFVTVjallH?oc=5",
-     "fecha": "2025-07-25T07:00:00Z",
-     "medio": "Turismocity Chile"
-    },
-    {
-     "titulo": "Lican Ray vivió exitosa travesía interregional de kayak uniendo La Araucanía y Los Ríos",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ1NxY0FiUkh6VHRrTGFLbU5YOFZyWFB4My1adUZLLWZWbGtwa2lIOUZHaVF1X1NsOHBGbHJZV2ZJZ2tYM2xPdGhvWGVqWXllc09UM2JhRjV5d1pzNXZSdUpqbXc2eXlxa1pselNRQ2ZKLTFZVHBKZkhfc1E5QmJMajJEVjZhb3AyVk1ETUpGYnJhdFZyU0xlbDRqUl9rN3dvZHNra3VoSF9BTGtMMkhiRGRXQklyaGgyWThEMmxVeWhpZjh2UDdz?oc=5",
-     "fecha": "2025-05-26T07:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "hoteleria",
    "nombre": "Hotelería y gastronomía",
    "items": [
+    {
+     "titulo": "SalmonChile y destacados chefs de Les Toques Blanches visitan centro de cultivo de Marine Farm en Puerto Cisnes",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSERoTEhtQ3JPb2VYc0tNaVpQRjBKQUhuRFgzRFBua014NGsweUdNenB6cDJOTXR4aWZPUXEzOTNwdU1wLU5aS05oRDVab2pWRUtZNkJzYjdoeWRBMlEzRS03VmJQcjhRdWNXYzZib2ZsVTh6TDBWb0FpdnBaRWdrcWUzam9YSzlaZkc2ZzJycGVFalZsdTRsN2pPbG45emZXMjlQT2dRT0xOUmU0STFnNnd5ZFdQTVZjdDZQQjRTa0lMMmVTRmJkeTZWLUhMV2Z5d3BVRUdOSXdRNE1m?oc=5",
+     "fecha": "2026-11-19T21:08:28Z",
+     "medio": "SalmonChile"
+    },
     {
      "titulo": "Newrest Chile ofrece trabajo en minería: revisa vacantes, turnos y requisitos para postular",
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG80NGpJU0dyay1mNi1oMERLc2ZxZEEtWW1MUlpQdWFrSE9IQVNoc2pEMDVxNFp6R1ZtS0ZFd0Rzd3ZSOVR4V1BuR3Y3VExiMURDeE1Kc1hmVTVvb1FHZGJNc3pGRWxWcTFncnFsZ2FvWmVfV1dIRGloc01NWlRWLVZMdzB1UzZScHFTWDlfaDlYUmNBb0JvWVk4TW5PbzZCZ01UUmJJRmtGZHFDbFBoRWxB?oc=5",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2pwcWU5VEFNdW5UVG1wN3JmYlFSWURfcDNiaEItWlVERnhieXZieXpybEZIU2F5VmpSS3BhOVl3Wl9TNktoNDVoU0RKR2NrRWFyaXlkblM3NXZEMmtPSWZ1a0FYRDNBNWppQzhfNXNuOGp3UlRyWFNFSExGVlVwemFuaFFBdDgyQzBmRFpUeWViZw?oc=5",
      "fecha": "2025-04-14T07:00:00Z",
      "medio": "GI Español"
-    },
-    {
-     "titulo": "De empleado a magnate gastronómico: cajamarquino triunfa en Chile con 29 locales, incluido uno en zona exclusiva",
-     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM202d0xSSndGeVByaUc0bVZMbHF1RVhtN1Z3UHE2c0hZcFpha0tOWk5ibE5BQXRJaWNtYThNbmlMSEZuM1h6LWNwdFB5cThzc3ZGVkV2N0lHdHllUjVDRTE5UEViNFd3VWFnNExYVUl2Y3RaR1Q5Zk5aT1NQSW5IN2tyQktsS3NGRmVnd2RMaHRsUWJvdGtnNjdkTWQtbG5BUXV1OVFmekRpSnkxVF9UTDFnN1hUWEpoMk5ZRFJkUVVsb1FxUUZsMUZTZHBZaHMwODVLTG0xTXdxQkNhNldzMlo3c2Y4b0VHaldIZlBLbmhJRkRMSG5icdIB_gFBVV95cUxOSkI0WmRFTmpsVXFZRWF0TUhPSmYxVE9aNWFISkt3b29CU3A0TWpEZkFFQVo0WmFmNGFySDVITFdjRkhxVFZJOTlKQ3gwcFhTYkhxU3VBbUJZU24zZEtNOUF0R0V3S3poQWg2dFVTZXNRakRsUGVtcTJjNHgxaGJBRFQwWm01SkVKeGp0UllsSW9XQzRfQ3c2S21uNnNUSnFFbDhHUWZsV0hTdkN0VUU5SGpKNzRuUFBpRXVvY1pRUkppYkp4Vy1aalhOX1lJcHRTd1N2V2xiT0gwUXVBZS1JakxUcnRIVXU2SmljM29QSjZlUElHZWlBYmlHNlR3QQ?oc=5",
-     "fecha": "2025-02-23T08:00:00Z",
-     "medio": "La República"
     }
    ]
   },
@@ -298,12 +298,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZFozSENBVHhOUVlNNW8wdWNmNGdGaTMwTkFMbGhJcHhPb0FxXzg5dGJ3b0ltUzAyTV9LV0dyVlVKNWNKYXZHZGlMVkhFNGxCX0s3ZVVZbVBhV3B1cExPZjJodWp5Qjl3SVdDdjVzSURNNHlSWi1yNUxRNU5aUFMzODFheV94Yk5lSzB6QXRCWU9pSmVrZTlCck5ldGFRNWcxQ1hYYm90YkpDSUJLZWszbFROdEcxSnBsRFhmdjhtR1ljeGl5cVdzajk2WGg0QQ?oc=5",
      "fecha": "2026-11-16T16:26:21Z",
      "medio": "G5noticias"
-    },
-    {
-     "titulo": "Sindicato de camioneros advierte que no permitirá tren con Chile: “no podemos quedarnos sin trabajo”",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONFNvelVGTmJnT3J0NjhjQ3lYa3duMUFMNmZOYlBtV0VKZXN3SzFIUjk3eE9JZkRlRjlCMUlhUXZka05ja1Q4YzBjUmprRmVKUk9Ga1FMQ0h4ZW4xZmtYcXNSalVQRUs0YWJjUWN3VmFlVHIzZGgzMmc3b1NMTDJpVmd6MGNISEc4TUhacF9RVUg5RlMtMk5YYmRYRUM3YVkyTE9ZVVc1QjROYXBpdTVpaW5fM0ZyWV9HbmJheFZsV2pCem5LZW14UmItQjVCcTgycVJfWQ?oc=5",
-     "fecha": "2026-10-20T07:00:00Z",
-     "medio": "Erbol |"
     },
     {
      "titulo": "Este 5 de agosto, en dependencias del Hotel Radisson de Puerto Varas se dio inicio a la celebración del Día Mundial de la Ostra, actividad que reunió a productores, autoridades y representantes de dis",
@@ -372,16 +366,22 @@
      "medio": "La Izquierda Diario Chile"
     },
     {
-     "titulo": "Clima de rebelión en el sindicato de Moyano: asambleas en favor de Aparicio y una fuerte amenaza",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWElLZTh0VkYwMWR3blppRkhtcDc3bkNqNDM3RkVxVERhSVVMcUJLRVZzRHQ1bjJHYkpEbHdzZ1RjNWxtcVNnQjNlZjhIVVl5LUR0UVFEaDNVa3E1VERXUElwM3hIWW9zbUIyeDVJU293R3ZMWFF0Y3c2cTcyN01Fd3RWVUF0TjVuRTB5dTJJYXZObmNfejdDejZ4WlVGWTZ2YzZyRzRTMUV4WkZJd0tVZzF4S1hPMnQ0ZlFMMGNxMUFpd3E4Y282NGJWNjQyMTlBb0RjRUZtb9IB8gFBVV95cUxQWXdmMFFVTXdKNzlRalFDX1hGRGxLVFM3cDRhYjNnQ2Q3d0FCQWw3ZkszRTJ0b05wZ1l2YjhZTGttM2lUaXJhZkstNF96ZmwxMWlZc3doRjdVaHFvUjFhM3owcHJDSDZHNnpLTHdjQWU1emxIWkh0MEttUzV5ajJfVFBKcWxtQnU2QldreUdwWEFlb1hXX1NlUFdBVlBXV0JJTUxFdWI1WkJtYmVnV0x4cDhTT0Rhb2xKUUlFQzBnaUMwTWhabUZjUUVJUUFHY0VUSzl4YnRLSkZCVDFuQ2I0N0FnejNZUkk2bUl5OFlVcko3Zw?oc=5",
-     "fecha": "2025-10-23T07:00:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "La Ronería se coronó el ganador de la decimotercera edición Negroni Week Chile 2025",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUFoVUF3TE4za0JuaWVtWjdUTy13eENqR3N1MjVYUmFPZHd4YjJsVUw5aWM2UTJYMlYwTlpzQUU3SktnQmpFT1Y0UElTOW85MldkcUZ2X0JTaHRTZTFTa21nWjRaOXZ0REREenBDOWxyZG92eEsxWENWejFHYXVXWDVxcGw1bmtkcW1EYmdvOHU0X0pjN1VTSFRDcGRvTTMzaWVCX2wwX2xDWU1URUxYUjFJX01OUVd1?oc=5",
      "fecha": "2025-10-10T07:00:00Z",
      "medio": "Chef & Hotel"
+    },
+    {
+     "titulo": "Hugo Moyano echó a 4 dirigentes del Sindicato de Camioneros en medio de inquietantes versiones",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRDhvYWVuVi12QTRieUhDbkFwaW9yOXJiZUFqTDlxNlVEd2hLeGtreTV5ZUZsNnVHcXBUN3JhblFtNVh1WDNpOFlpTDJlRDdFM2laWFAxdXE4NGFJdXJLcm5uNk1TYlloWENkOGlDaDdWWUNmSFpGT21SbUR3SC1QZF90bW5xdHgwcTBramVPOUVjZVdVQWNhdF81TjRBUkFwNlRWSUswRHlBSFJEQU1xeEFQQ2xVZ3F5RXlfWVYwWV9QdnMwOUN2bkN5c3BILUJ4Nml1V2pJS2t6Z9IB9AFBVV95cUxOQk5BX09SS2VrWGNWaEM1OUl0LVRmWlhjNXlzdGtSWWxvMUtMYm1XbldqZzVxaXc5YXVxSVVfZWxFMjBldGRNd2ZYYlF1a2pVZ3BPM19aTnppMUhabkEyazBrUlhJVmx3Z2s3U2RoOEp2VzlKaHlEOE1vN3g5Wjc0YS1EbW5TSGxkbHZaREJjT2hTMXRzWkJINFY1azNSM3lZNkdVTVpPQ296ZHNmeGRpMy1mRDFiRVFac2Y1ZWxmVDhFUVVnRTFyOXE4UXl0ZGhya3QzRmF0eWZoUDRSXzYyUkM0TVlWcW5Ta0hTaVFNMks5YlVU?oc=5",
+     "fecha": "2025-10-02T07:00:00Z",
+     "medio": "Infobae"
+    },
+    {
+     "titulo": "\"Si ellos tienen 20 años...\": Nigeria se prepara para el Mundial Sub 20 en Chile y se llenó de comentarios",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVdmM2NfcUpab0lmUW9LSlVMLWg1LW9NNkFqajNMMFN2RkV3RTB5UjE2dlJXUmdXcXc3MXlaRFdpV0ZSSFRUNG5VWGRhMmdQY29tSExaYkoxYlQ4TDlaQjVQdzhwb3hva1g3RGNLbnBXMnBsTWlIamNheEVXT1BSOGcxWDZXalIzRkt6b1ZMb1FsOVJHa2lvOENTbnQ1U2xZV25JbTlhSjdJNlZaTXZGWDJB?oc=5",
+     "fecha": "2025-09-25T07:00:00Z",
+     "medio": "Teletrece"
     }
    ]
   },
@@ -400,12 +400,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmpWX2VtdkduRjNmQWFqbHZkb3htcUJuSGhjVHZOaVVNUmdIeTl3TGk4bGRicHdFQThoZ2MxR29TTHF5ZlY0R2lUd0lTWlNUTmFtckR6NEx2bXVRM3ZIcDdQOGRSRVRBRW55UkRnQmU4X3k4UHZjdlhiN3Z1MmpnRGdfVkFjaElpU28xNjlWWjc4LWthQ0lORW9tUThfdHlERF9iaW92aVVXX2xmNWh4b0RudHhIT0NDV2w3TzgtYWNBWWx2UnhFMFo2cmJmS194Z2pqYXQtaUZGbUdRTFN3OEJOc3hzUkM0OENGRzc0YWlBUm1XZzZR?oc=5",
      "fecha": "2026-11-30T08:00:00Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Dirección del Trabajo recuerda normas de protección de trabajadores ante exposición a altas temperaturas: Todas estas medidas deben ser adoptadas oportunamente porque la salud de los trabajadores es l",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ka05ULUQtQzhNZ08yWVRmVzc5NXp1ZmZNN2VBOTBCZWo2MUpsWjlRQWEtQ25xREk5elZ2T1dmbEZFRHpyWDVCRlJGY2lGZTVFUkNMdEJkT0VsQzRpQVBfalhMcGNjOUE?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlFwU19KRVhVQVdRcUlSR3VXdlNOd3c5VzcxMTJZS2lwYmhuVVI3cXh0TkIwWGJPdDBERUM1OG9ieG1TUnhPSnVlRU81eFI4ajNDTGFjZEVMbXc0d3o1ZGJqNUM0cUZnV056OEcyY2NZUjE3QmZLLVlTdTJaaFEwdmNYTDZnVnBjdHRHMXFPcVZKNXYyR0RYVjNBejhtQ1c0amdCOU5lN0lyMXBhWFctNG1telUwWjBFbDFoN1RRVmplNWRDMWtzbmR4VFl4YVVvbjBmZnN1OU0?oc=5",
      "fecha": "2026-11-05T07:40:01Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "BHP ofrece $28 millones por trabajador al Sindicato N°2 de Minera Escondida en propuesta final de negociación colectiva",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkxmM0Y5Y25LcUpDSTc4ODVBY0FhNnRXM2ttcjJxb3RtZVpqZmt2b1ZuV3g2WTZGYXBqVnd1UUFWLW9PMHRCdk5WTkJUdWgtdkVwUWV2bkhIM2QzZU9neDRUazZNbV8yUzJ2Wm5TdDZHVG1xeXVoSUk3dzY2b0RPQnFZRk90N0l6OHRieTVhSWQzT2otV19NOFI0MldXQk4zYVhMVFYyX2ZORW56NDZGQkZvMjRyQzd6Vko0bm5XeXk1dDRYNm1FcGdxUU51UWJPbXZkMGNlTXVTNDlPd1JfdUJ3?oc=5",
+     "fecha": "2026-10-13T07:00:00Z",
+     "medio": "CNN Chile"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T03:49:13Z",
+ "actualizado": "2026-12-05T13:44:07Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -102,16 +102,28 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
-     "titulo": "VIDEO | FENPRUSS denuncia nuevo derrame de agua en el Hospital Regional de Antofagasta que afectó al Laboratorio Clínico",
-     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOFdnTmVld3BuQXNVRkRhSVRjVzJWYXFLd2pESE9sa2VWUzl4cEJSQUpjcDNwR2RwSUlubEs1cUEtVEo3NFVmNWpCV09MbTZlSVhfRjJNUFZ1Z3NMUFVmdkpyMWtGbXVvaVd6ZkRpWjdFN2l6NE15N2JTbWlpVkk0VE0ybld0XzFzbkp2RThrcm1IckxTLU1TWHh2Nl91cHhoTUVBYUJpa1kwdXRMWUNsNlFuUlV6ZTJ6YThKNjVvVHNoaUQzY1RCUEFMb2g1cjkxMmxTWXBUQVlPbnhsNkRVaGktLWY4SzktT1BpZHI4YklPYXV4ekkwMDRMQkxQV2hUWWlGNl81NWdaTnhY?oc=5",
-     "fecha": "2026-12-04T21:02:04Z",
-     "medio": "El Diario de Antofagasta"
+     "titulo": "ANEF cifra en 1.550 las desvinculaciones de funcionarios públicos: Revisa las regiones y ministerios más afectados",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWdMMS1kZTBkakRQWklqdy05Y3ZpNUwxVy1YNWtVbFVoWTJxdERqb09McjJXM09vNEF0NFJ1NnpTNHlYRDZzTU5vdERhVmlWZGxSN2lZOV8wZk1kYjJqblV2aWxRZGVMVUlrV1JkU2d4MHNRUkZwcERSNVBadjVBYzM3ay1jankwUFptWlo5VURyWWh5WFJYNzRIMklCYVV2NGpvNXIyTG1MaGRRcjdCR1FlUTVIU25tY3pQWHVUTW1kdnFzY0UwXw?oc=5",
+     "fecha": "2026-12-05T13:03:29Z",
+     "medio": "El Observatodo"
+    },
+    {
+     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
+     "fecha": "2026-12-05T11:07:49Z",
+     "medio": "anef chile"
     },
     {
      "titulo": "ANEF y organizaciones de la Mesa del Sector Público firman acuerdo con el gobierno por reajuste salarial y materias laborales",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVBxaDVzUmR5UHh3UjdjRXVxVVdNa0RiZjJNM3ZFSjdWZGZQRW13YlM4YmVaVTVHejI3UldiWUlmOENzdVVHb2JqSGdaYUNNSnVENEtMMHliR2d0QW9aU3luUnFUbE9IQ2d1clZjR2IwclVHcmczZG5IUGVUaXAtbS1XamdSbWNoWG9SdzMxbnlVcGRobDlLaEw3ckY1M1hoM2FzMmRER3NzOW94VE50cjlkOEhZRXU5VTY1SHU4X0hWanR3bktlZWxkTDVjQ3VFTlZ5UDFYNnIzUQ?oc=5",
-     "fecha": "2026-12-04T19:38:24Z",
+     "fecha": "2026-12-05T03:15:17Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "VIDEO | FENPRUSS denuncia nuevo derrame de agua en el Hospital Regional de Antofagasta que afectó al Laboratorio Clínico",
+     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOFdnTmVld3BuQXNVRkRhSVRjVzJWYXFLd2pESE9sa2VWUzl4cEJSQUpjcDNwR2RwSUlubEs1cUEtVEo3NFVmNWpCV09MbTZlSVhfRjJNUFZ1Z3NMUFVmdkpyMWtGbXVvaVd6ZkRpWjdFN2l6NE15N2JTbWlpVkk0VE0ybld0XzFzbkp2RThrcm1IckxTLU1TWHh2Nl91cHhoTUVBYUJpa1kwdXRMWUNsNlFuUlV6ZTJ6YThKNjVvVHNoaUQzY1RCUEFMb2g1cjkxMmxTWXBUQVlPbnhsNkRVaGktLWY4SzktT1BpZHI4YklPYXV4ekkwMDRMQkxQV2hUWWlGNl81NWdaTnhY?oc=5",
+     "fecha": "2026-12-04T21:02:04Z",
+     "medio": "El Diario de Antofagasta"
     },
     {
      "titulo": "Crecen denuncias por despidos en sector público: organizaciones sindicales se movilizan en Valparaíso",
@@ -168,12 +180,6 @@
      "medio": "anef chile"
     },
     {
-     "titulo": "ANEF Los Lagos realiza Clínica Jurídica para fortalecer la defensa laboral de dirigentas, dirigentes y el sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS2Q5a003dzFCM0ZVWFB4VEc3cUFhUXkyb1g2NzFnTTFXMllBSHdFeU9hYzYzN2tSNnktekJGYUUzUzlNa3RScC1JU3RIZllHQzB5M2k4THJLZ0M5dTBKdDljcWx0U3I2Y3NQeUxNUHBPNjh0b2Q0eWswRUFsT0NDLVo2X2YwcnNvUHBUcnNVM2REdjBoQk44X1hXQW95NXN4NDAtNlQ2bFF3dnlkTThNWld4ZFhMU2F5ZUFCTXZyTXE4b0l5Ynl0V1J3VDR5NHZQZlE?oc=5",
-     "fecha": "2026-12-04T08:15:51Z",
-     "medio": "anef chile"
-    },
-    {
      "titulo": "Asistentes de la educación: reducción no altera el feriado",
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjNHUmdwb0JmV3ROc3NBeTQxeU9aMkVPX0hYM1piXy1zT184RV8tN2FkQU5RSFVwSEhRcUNrbzI1cnRhdVJqNzI0UFdGaFVaVnNRM2k4X3BTb1hQNW5iRlVSeWZORTUxVDZDYWVnYXJ5Q0xjSGFZeGVTc2tOa0RZNnVxN1EwakU5M3NJczJHcw?oc=5",
      "fecha": "2026-12-04T07:12:44Z",
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTNIMnFxQy1rQm9ncGZHZkNacXRYZFpmMy1QY29DRHlEaDRYZ0VUeEJhTzRFZEZUVVNLWmtDSVBjLWQ5bjlnMXdYMEM0R1pmMXVNYVNaWmJNZm1RdmdLQ3BCX2lMMFJscHNtMFgwSDVMVU1ETWtqTlFwOTZodE5hYmNMWGt4NExQSlNHYUNBUVFCbzk2ZWs0aGxsUUdFSWFBUDdid1BFYVFlcXliUXVrYW4xVmdpUjNjVHctVjljVUowYi1NeG1NYw?oc=5",
      "fecha": "2026-12-03T21:21:51Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "Diputados, ANFUMMA y ANEF denuncian despidos masivos en el Ministerio del Medio Ambiente",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVDdRZkNBeEtlTjczcC1hd0NDYklLMTk2SThDckM2bk4xTEFxUkFMTVJna2V4a3Nya1dfNzJRNUoyUGRDelpUT2FrOFBkV284NXVMMmZZRW5Uc0p2YURmcTdXRzhyMlIxQ09Kcl9tdjVESFlUZkZkZ25aek1qbVBrU0lLN25ZS0FsY2RKb1I1cjN5QUplU0J3Uk5IWUpYN3NoQ2c0LVIzaw?oc=5",
-     "fecha": "2026-12-03T20:21:50Z",
-     "medio": "anef chile"
     }
    ]
   },
@@ -197,6 +197,30 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "ANEF cifra en 1.550 las desvinculaciones de funcionarios públicos: Revisa las regiones y ministerios más afectados",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWdMMS1kZTBkakRQWklqdy05Y3ZpNUwxVy1YNWtVbFVoWTJxdERqb09McjJXM09vNEF0NFJ1NnpTNHlYRDZzTU5vdERhVmlWZGxSN2lZOV8wZk1kYjJqblV2aWxRZGVMVUlrV1JkU2d4MHNRUkZwcERSNVBadjVBYzM3ay1jankwUFptWlo5VURyWWh5WFJYNzRIMklCYVV2NGpvNXIyTG1MaGRRcjdCR1FlUTVIU25tY3pQWHVUTW1kdnFzY0UwXw?oc=5",
+     "fecha": "2026-12-05T13:03:29Z",
+     "medio": "El Observatodo"
+    },
+    {
+     "titulo": "El gobierno fijó el 17 de diciembre como fecha de pago del aguinaldo para funcionarios públicos",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2E5QksyaUY1U2JYVWlOQmpJZWtDMXBPNlN6N0tFTzhUeV91TEcxT3ZBSDJLTEdOQzI4UGtjT1p5bmE2ZHVtbEZPMkFRbEVHeklxX3ZIWHF0eUhiWDNEU2U3TWNDLWtLTDRsdFpJTkFlcFNOaTdSaUhfS3ZGZHFTZVBUN3dEZTRILVYzbV9ZTEtNZnExQU9qdmlFWnlsR19nRnJYaThrNWVQaUhDeTN6Vmpqak80R0N3eVJ2R00ydVF6V3ZadGNVM29FenJwY3psQklUbEpxMTlqR1NqTFFlV09xamJXQQ?oc=5",
+     "fecha": "2026-12-05T12:59:00Z",
+     "medio": "Debate Uruguay"
+    },
+    {
+     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
+     "fecha": "2026-12-05T11:07:49Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "A partir del 1 de diciembre, los funcionarios públicos de nuevo ingreso podrán percibir un salario a partir del nivel 3.",
+     "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DUFZsczFHRnNKOERfTURhMWtXTWZYQ3BKM3BfajhnWGJlVVlpTUVPdGVUakFYNVl3U1FJbnV5MzBzam11c0xaTG9oSDBiOXdOZElj?oc=5",
+     "fecha": "2026-12-05T05:54:21Z",
+     "medio": "شبكة تواصل الإخبارية"
+    },
     {
      "titulo": "Habría funcionarios públicos involucrados: Interponen querella por presunta estafa a vecinos de Bajos de Mena",
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdjUzbVU2TllfbzdPMnRQbnp5OTVWMk4zTm83SFJZcFZaS2Q2YlRzLTE5ZWZpanhlbElYdWxrSThjd0RVRm5IcjR6MkIxVHFIR1NmZHFtb1R1SnZOME40OUkwZklaaV9vX1ZjcnNQb1FXVVAyU3RXc1FrSjhqeXJrVGNnZ1Q5ekRiWHpfcVhsSlNWYjBrY1E3NVRjZkRPc29JWE5iNjFLeG9zTHVfWVNDaG1aNS1reENiN1NKNW01aHR4TVFQbkl0Sl9iZlBjNkRyUGlN?oc=5",
@@ -235,7 +259,7 @@
     },
     {
      "titulo": "Conecta Mayor UC llama a revisar el cese obligatorio de funcionarios públicos a los 75 años",
-     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZW1PSERwcUgwaklHaUpOVmNCMWtNUDAzbGxaQUNOQUZpbGpFZ0RCVGtXWGptUnFKX0w1LVdoSDU3cC1tSUdXaWdFMVhMc3pvempPNURtdUV0NHh2TlV5R050U0JRNlNvaTlJZ3Z6U2FJcmpheTZtQnFYQUtWZDJOSVlqS0FMUEt4c29iX2pEZGliVy1VTVh6bW4zc0dqVFUycHUtZ1JyTzJWWThnQ3RpWC1fOC1La3pOSWVfbFJBUHRFUUtFTURJdWFXOUrSAdIBQVVfeXFMT0hGbU9wT0xDenpuLTF1NnVYaEROV21qOWdGYWM1Z1VRUmQwT1BuNTg3Z21ERmNTZGhFZ00xTE9WTS1MQXZ5b0d3X2RWSXd2RmxNcmxtRUo3eGdMbEFvRkE2YTJlSDlTM3Z5RDZ4M21Ob094RWprMTVMZ1o2ckduYkZxbVRyNmNLOWlhbDBWUDNfSko4QVJYVEVwa1VtakFyOGZzNENCX3lWYjBkUUlCMFgyV3JHNzhMNVlpTVNFQzZvbHRVbFdoUWdTRXNBYzl1aEtR?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSEZtT3BPTEN6em4tMXU2dVhoRE5XbWo5Z0ZhYzVnVVFSZDBPUG41ODdnbURGY1NkaEVnTTFMT1ZNLUxBdnlvR3dfZFZJd3ZGbE1ybG1FSjd4Z0xsQW9GQTZhMmVIOVMzdnlENngzbU5vT3hFamsxNUxnWjZyR25iRnFtVHI2Y0s5aWFsMFZQM19KSjhBUlhURXBrVW1qQXI4ZnM0Q0JfeVZiMGRRSUIwWDJXckc3OEw1WWlNU0VDNm9sdFVsV2hRZ1NFc0FjOXVoS1HSAdIBQVVfeXFMT0hGbU9wT0xDenpuLTF1NnVYaEROV21qOWdGYWM1Z1VRUmQwT1BuNTg3Z21ERmNTZGhFZ00xTE9WTS1MQXZ5b0d3X2RWSXd2RmxNcmxtRUo3eGdMbEFvRkE2YTJlSDlTM3Z5RDZ4M21Ob094RWprMTVMZ1o2ckduYkZxbVRyNmNLOWlhbDBWUDNfSko4QVJYVEVwa1VtakFyOGZzNENCX3lWYjBkUUlCMFgyV3JHNzhMNVlpTVNFQzZvbHRVbFdoUWdTRXNBYzl1aEtR?oc=5",
      "fecha": "2026-12-03T22:42:55Z",
      "medio": "Diario El Pulso"
     },
@@ -252,12 +276,6 @@
      "medio": "ADN Radio"
     },
     {
-     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
-     "fecha": "2026-12-03T15:27:30Z",
-     "medio": "anef chile"
-    },
-    {
      "titulo": "Gobierno recurre al TC para impugnar 25 glosas de la Ley de Presupuestos 2027",
      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLXVNOVBIbWRBd21FQkl0c3lYX3UzSVcyOXNiOWw0NmhBeElFZ0Yxb3FBX2laclYtOHJOY3d5dmJLX0FnUU5zVkVjczdtREpaenVlVWtzV0dmdlJ5aFFtMHp2azlCQWx4c0djR0V0NFpleHJ5YjN3bVhESlBKWGNqREc3UE1LemhoMGFQZXg1N2EwMVNBRHJ6R25hakUycVc2ZW1uUzVyUQ?oc=5",
      "fecha": "2026-12-03T13:15:00Z",
@@ -266,26 +284,8 @@
     {
      "titulo": "Gobierno ingresa proyecto de reajuste del sector público del 4,6%",
      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbE9ISENfMVdEX0ZNekdEZlVxVnFQZTA3eWFmRDhESTBUa3pmejh2a29laFlPaEk3ZTFLVDdLSGRyMTNkX256UlFpTlF2dWp6N1JobUdqdWxlNThlMHZlSERTYkNCVV9abG8yd2JKdGxlWXMzU0dvN0ItLThZWE5qUE5tdGlzWF9KVVAzWF9PWE9PU3NUN28yRW5LX0JsY1k?oc=5",
-     "fecha": "2026-12-03T12:42:41Z",
+     "fecha": "2026-12-03T12:42:47Z",
      "medio": "home.doe.cl"
-    },
-    {
-     "titulo": "Anef de Arica denuncia la salida de 44 funcionarios públicos “bien calificados”",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDdKMm1lemhVd05nU1Vjb0tNdmNPdXVLOFlEQ0FlMXdES2ItU09ESWs1ZmpjMHphNDFYSDI2YlVpSS1YN0gtZ3B6OEM1VFlqSTRTZURIWXdIalBJT2NXaWJVVkV5Wl9FVkpQM05rSjdLS3ZvRm55Y3hHd0szdDBYbnh2ZjJudWFJ?oc=5",
-     "fecha": "2026-12-02T14:58:08Z",
-     "medio": "SoyChile.cl"
-    },
-    {
-     "titulo": "Parlamentarios comunistas presentan indicación de IFE para desempleados en proyecto de reajuste del sector público 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRm15UEN0dW1RSFljc1Z3N0VkVVNCYkllQnBqY2RPTGpPdllBWHFSOUxoM1R3b0xLMEs4VE8wWjl6WFBPZlJMMm1STGJZYW1CaHZLeDl3b1EwdGFlN1pzbmotN19uc0hDZHFMaW5ocWR6QXlZNlVPR1laYWNwbXhZa2ZlRF9EdUFFcHVVckF2Ykh5OU9nQS1oWGVjdElPSXZkb2JTY2NKS0thUXBmOFNldl9iTUt3Qnl2MkhlUFh3dl9ja0h0ZHpvcHdaY2lpMklWelExZGFQZUhCZ1ZmazFR?oc=5",
-     "fecha": "2026-12-02T14:43:22Z",
-     "medio": "Crónica Digital"
-    },
-    {
-     "titulo": "Diputados inician análisis del reajuste del sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVpRdFZMYngwaHozTzBPTnNoWjQwbVNVWi1CRFZXYm5tU0UtSmtveDFYcGZDSEFzRUdxTjhUUGJGMFdVT1lCZlZNTnduRTZHN0xrYlR1S0RpTEoyNVV6aGdHdndRc2dTVWg2anMwanloSXM2akFTM2lrSVp5aGMwb3pTdkU?oc=5",
-     "fecha": "2026-12-02T13:12:26Z",
-     "medio": "El Siglo"
     }
    ]
   },
@@ -304,12 +304,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WRW5zdVg5YnJvcHJmbHRBZ3gtNExmelJFY2RLWVlBQVJNS2RtOFZnaVJUU3JweTNKREdNNXNEVERtMWJDNElhOER3aDd4RGJXS3k2Mm5reHVPSkpWRFVEMmY5dVFzeEwydG9fWV9nU1p5TndMSHB1a01iVTdOdw?oc=5",
      "fecha": "2026-12-02T13:00:24Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Anestesióloga fue encontrada muerta en sector de pabellones del Hospital de Villarrica",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1RpaDhKWnpVTFlPZVAxQzFacXRFMndGOWluWFZEYUpYNFZReVdhUVkteUNKa1ZVY0ZMSTJMSWlja3ZFLTlKaThtMlU1LXBTQlZuSDJnejhTRDMzM1k0aFdFZlNMWmJoanpnYzByRDhOOEZNcmRvLWVmbVg5LTFxR1hoRUllVjA5aDJtODRTbzh0XzRMYmtOUWt3Slhab1BPQmYtTHZlNE1pbGw0ekc4?oc=5",
-     "fecha": "2026-11-28T18:44:05Z",
-     "medio": "elperiodico.cl"
     },
     {
      "titulo": "Con una inversión superior a los $6.326 millones inauguran nuevo CESFAM de Huiscapi que beneficiará a más de 5 mil personas",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Residencia para la Superación realizó taller de salud mental junto a profesionales del CESFAM Miraflores",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGt4RVhTbzB0cGotTjlIRnNVZlA5d0FHMFFKajBYaEhHWkQ3YVU3VGdLQy1XY2VEVzNmcnNoSWZpOFZDYzJtblI4NHdEYlFQX2dpQlVlYk1jdEFsMjFFNTV3eFZlXzZpMU01R1VNUTBhd2VBb09Mblhwajc3S1ZDREFDU2RlVnlBWFI5WHVkUHdncVNtR0JjemZKeUhra29JYmN0ZzdaSVRTRnhjUlYzdHBMS0pfRFhYaEM0TzJZTXRhY3BRelcwWFdXVQ?oc=5",
+     "fecha": "2026-11-05T08:00:00Z",
+     "medio": "Diócesis de Temuco"
     }
    ]
   }
