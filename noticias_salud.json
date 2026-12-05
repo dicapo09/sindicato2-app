@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T13:44:07Z",
+ "actualizado": "2026-12-05T21:59:53Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -102,16 +102,16 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
+     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
+     "fecha": "2026-12-05T20:14:48Z",
+     "medio": "anef chile"
+    },
+    {
      "titulo": "ANEF cifra en 1.550 las desvinculaciones de funcionarios públicos: Revisa las regiones y ministerios más afectados",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWdMMS1kZTBkakRQWklqdy05Y3ZpNUwxVy1YNWtVbFVoWTJxdERqb09McjJXM09vNEF0NFJ1NnpTNHlYRDZzTU5vdERhVmlWZGxSN2lZOV8wZk1kYjJqblV2aWxRZGVMVUlrV1JkU2d4MHNRUkZwcERSNVBadjVBYzM3ay1jankwUFptWlo5VURyWWh5WFJYNzRIMklCYVV2NGpvNXIyTG1MaGRRcjdCR1FlUTVIU25tY3pQWHVUTW1kdnFzY0UwXw?oc=5",
      "fecha": "2026-12-05T13:03:29Z",
      "medio": "El Observatodo"
-    },
-    {
-     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
-     "fecha": "2026-12-05T11:07:49Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "ANEF y organizaciones de la Mesa del Sector Público firman acuerdo con el gobierno por reajuste salarial y materias laborales",
@@ -130,12 +130,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR2pra2FsUnNrbGtiYmdWV3VON2xqVUZWajAwbGtwQU1WQjRJWmFScTlUczV2Z3pzX1R6S2FfWU12aldXdmhBZU55ODJIV3hYY0pnVmFmRldRZWhaR01EcVFnbnBIRDBXNVN2VlRwcW9Sc0VwWHFRWF8ycWZSZFFlOVMydkVhR3BSZmdEbzJFSzhNZW8ydll0N29lTVZXWjc4a1hMSGdCTEVLczNLMHpDRzNKYVNzcFRpNjdKWkRtVnU1eTRGYWJCQVhUQ3hvcjc1M0E?oc=5",
      "fecha": "2026-12-04T19:37:28Z",
      "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "Renuncia de directora subrogante de Mejor Niñez Los Ríos: ANEF respalda a funcionarios y exige revisión de despidos",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc3VsUHk3X3ZPTmpKVjBVYUdwYWlBazQ5Z1NIcE9md0kza0FycVItT0pITmxERzBGRGo5QUlXaTVYdGNFNUlrMWZldEJ4bDBaTnlFLXRtR29zaFJydEtzX3gwaFMyNk0zRi1fMkVuOTFuQnRUdnFOOGswZC1GaFJ5YldUTXB3NkhMeGxhZkc1bE5XcVdUNy03VE8xb2hxSVFuR2p0M0VFWHF4cHI0RV9oZ2l6cl9vOWVVS0h2NkZ4eXNIS0kzbXhRUkxTTEtXVFhSMlpBTHJPcklpclRwRGc?oc=5",
-     "fecha": "2026-12-04T18:33:45Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "«No Más Despidos»: ANEF, CUT y dirigentes gremiales se manifiestan en Valparaíso contra 79 despidos en el sector público",
@@ -180,15 +174,21 @@
      "medio": "anef chile"
     },
     {
-     "titulo": "Asistentes de la educación: reducción no altera el feriado",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjNHUmdwb0JmV3ROc3NBeTQxeU9aMkVPX0hYM1piXy1zT184RV8tN2FkQU5RSFVwSEhRcUNrbzI1cnRhdVJqNzI0UFdGaFVaVnNRM2k4X3BTb1hQNW5iRlVSeWZORTUxVDZDYWVnYXJ5Q0xjSGFZeGVTc2tOa0RZNnVxN1EwakU5M3NJczJHcw?oc=5",
-     "fecha": "2026-12-04T07:12:44Z",
-     "medio": "veredictum.cl"
-    },
-    {
      "titulo": "ANEF y ANDIME rechazan 145 desvinculaciones en el Ministerio de Educación y exigen fundamentos a las autoridades",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTNIMnFxQy1rQm9ncGZHZkNacXRYZFpmMy1QY29DRHlEaDRYZ0VUeEJhTzRFZEZUVVNLWmtDSVBjLWQ5bjlnMXdYMEM0R1pmMXVNYVNaWmJNZm1RdmdLQ3BCX2lMMFJscHNtMFgwSDVMVU1ETWtqTlFwOTZodE5hYmNMWGt4NExQSlNHYUNBUVFCbzk2ZWs0aGxsUUdFSWFBUDdid1BFYVFlcXliUXVrYW4xVmdpUjNjVHctVjljVUowYi1NeG1NYw?oc=5",
      "fecha": "2026-12-03T21:21:51Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "Gremios del Mineduc rechazan desvinculación de 145 funcionarios y exigen fundamentar las decisiones",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdEhMdGpWV1g3aFJNeld1ekJxUXN0QXBwdWNrRjlkYXI3dEoySG14LThyTk9jZXJaNk1jMlpIUG1sOXZFZ3h2YmdQS0Fxd2dRc1dtNnVqeXVNSDh4aVAta2p0MTBjRndEd3FrdGNzT19pVFVmWER1eU5uNEd4aFBYbHNfeEhwY2hpSDFXX005a1A1TDFmTmQ4ZEZ0SzZHM1ozOG01c3BXTGVIbWJjUVo2QXhjY0dLNHFidXg1ZUQ0ZUR6Q2UxWGRvZjhQcGN6YUdX?oc=5",
+     "fecha": "2026-12-03T19:47:54Z",
+     "medio": "Universidad de Chile"
+    },
+    {
+     "titulo": "ANEF Tarapacá participó en COSOC de Tesorería y gestiona capacitación sobre convenios de pago y retiro de basura",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY1c1aVVHYjZaWEFxRnNiYUxlbzltV1FZUGRNMFlOOU1iYXk1T3Rfc0VVc2Y2eHZSaFE0ek91UFpxTl91UHlrZWpiQjVPTnJnd1ZpajBiNzRYbkV1MUhJU1V5cVRaRmNoTjFuMWZ4Q3h3OFY5QkxKS2lmbXJzOUs2ZTAzRUtrNTl6dExIdzZkWWRLRENNeTdicjYxbm1vWVBlT2Z0YVU0YU9PejBsd0JzMHJEVnVncTlicWhYNWZqT2ZNTm8tRnFGMg?oc=5",
+     "fecha": "2026-12-03T19:11:44Z",
      "medio": "anef chile"
     }
    ]
@@ -197,6 +197,12 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
+     "fecha": "2026-12-05T20:14:48Z",
+     "medio": "anef chile"
+    },
     {
      "titulo": "ANEF cifra en 1.550 las desvinculaciones de funcionarios públicos: Revisa las regiones y ministerios más afectados",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWdMMS1kZTBkakRQWklqdy05Y3ZpNUwxVy1YNWtVbFVoWTJxdERqb09McjJXM09vNEF0NFJ1NnpTNHlYRDZzTU5vdERhVmlWZGxSN2lZOV8wZk1kYjJqblV2aWxRZGVMVUlrV1JkU2d4MHNRUkZwcERSNVBadjVBYzM3ay1jankwUFptWlo5VURyWWh5WFJYNzRIMklCYVV2NGpvNXIyTG1MaGRRcjdCR1FlUTVIU25tY3pQWHVUTW1kdnFzY0UwXw?oc=5",
@@ -208,12 +214,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2E5QksyaUY1U2JYVWlOQmpJZWtDMXBPNlN6N0tFTzhUeV91TEcxT3ZBSDJLTEdOQzI4UGtjT1p5bmE2ZHVtbEZPMkFRbEVHeklxX3ZIWHF0eUhiWDNEU2U3TWNDLWtLTDRsdFpJTkFlcFNOaTdSaUhfS3ZGZHFTZVBUN3dEZTRILVYzbV9ZTEtNZnExQU9qdmlFWnlsR19nRnJYaThrNWVQaUhDeTN6Vmpqak80R0N3eVJ2R00ydVF6V3ZadGNVM29FenJwY3psQklUbEpxMTlqR1NqTFFlV09xamJXQQ?oc=5",
      "fecha": "2026-12-05T12:59:00Z",
      "medio": "Debate Uruguay"
-    },
-    {
-     "titulo": "Más de 70 funcionarios públicos despedidos en La Araucanía: ANEF denuncia incertidumbre laboral y falta de justificaciones",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3RmUEFMSDRNN3cwTG4tOHVVRERBVEluVWI3cWUzUHo2S2ZwOXVaVnByRTVVUURWX0ZNR3dPUWZqdHUycVVnV0MzRmlJbVl1ay1vcms3M0hJaW93eTd0cTNmV1gtdDdrSDZsVGc5MDUtSVczZk1IaTcxbmVCTmt4UVJsRmkyek5EMm9KVlBfM3FsZjNzeElLWGpjcE4zcTRuQ3VhYkVydmY0NTBEZllnRGUxOEc2ME9hR1NRZDhkNEFBVGFHcGdwVjJQYzB0TGpXSHlqUQ?oc=5",
-     "fecha": "2026-12-05T11:07:49Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "A partir del 1 de diciembre, los funcionarios públicos de nuevo ingreso podrán percibir un salario a partir del nivel 3.",
@@ -306,6 +306,12 @@
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
+     "titulo": "Anestesióloga fue encontrada muerta en sector de pabellones del Hospital de Villarrica",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1RpaDhKWnpVTFlPZVAxQzFacXRFMndGOWluWFZEYUpYNFZReVdhUVkteUNKa1ZVY0ZMSTJMSWlja3ZFLTlKaThtMlU1LXBTQlZuSDJnejhTRDMzM1k0aFdFZlNMWmJoanpnYzByRDhOOEZNcmRvLWVmbVg5LTFxR1hoRUllVjA5aDJtODRTbzh0XzRMYmtOUWt3Slhab1BPQmYtTHZlNE1pbGw0ekc4?oc=5",
+     "fecha": "2026-11-28T18:44:05Z",
+     "medio": "elperiodico.cl"
+    },
+    {
      "titulo": "Con una inversión superior a los $6.326 millones inauguran nuevo CESFAM de Huiscapi que beneficiará a más de 5 mil personas",
      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HYloxUkdubVRqX0ZCN3NkdnlUcm1Rd0FxajV5OTdkcW9YS1ZOVTNRWlF1SmlTdHowamdnX3VyOUwxX1Y3bHZYWDEyN2g2NkxJV0xZS2ZoWVNOM1puUGxRR3Z3c3hzUXhzY2JzXzNRdWRnRnpJTktQdTFIZHk?oc=5",
      "fecha": "2026-11-25T08:00:00Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Residencia para la Superación realizó taller de salud mental junto a profesionales del CESFAM Miraflores",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGt4RVhTbzB0cGotTjlIRnNVZlA5d0FHMFFKajBYaEhHWkQ3YVU3VGdLQy1XY2VEVzNmcnNoSWZpOFZDYzJtblI4NHdEYlFQX2dpQlVlYk1jdEFsMjFFNTV3eFZlXzZpMU01R1VNUTBhd2VBb09Mblhwajc3S1ZDREFDU2RlVnlBWFI5WHVkUHdncVNtR0JjemZKeUhra29JYmN0ZzdaSVRTRnhjUlYzdHBMS0pfRFhYaEM0TzJZTXRhY3BRelcwWFdXVQ?oc=5",
-     "fecha": "2026-11-05T08:00:00Z",
-     "medio": "Diócesis de Temuco"
     }
    ]
   }

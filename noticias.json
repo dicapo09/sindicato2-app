@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T13:43:50Z",
+ "actualizado": "2026-12-05T21:59:38Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -34,6 +34,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQlBxLWZvZzlvdE56di0yc2k1WWJ2VEF4YS1kZWdRS0x1RWdHS1VfNE9uLUQ1ZjhfaHFMa0xKV3NoQXNvNlBfNWNxc3czMFRhTHU0WVJBU01oR09oRk5oWnBqdDVrZDZ5dmNfZjhDeUZCRmxOMlRzTy1MYWNnUFVuTzJEOXBuWjl4RDZoWTNqaHlhMXR6dTdhN21oZDZDYVRUWWozVjRrRGducHp2WW1SQkNoSU1yUUZ2SE1nT214SE9NNnRNWWxhV3FjdGU4akxmZlVXdE4zMW1pQWs?oc=5",
      "fecha": "2025-10-24T07:00:00Z",
      "medio": "Diario Regional Aysén"
+    },
+    {
+     "titulo": "Minera Pacífico del Sur inicia plan de cierre del relave Confluencia en Alto Mañihuales",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMXhTSGVLNVVyVFQyWmdNTHZWS0c2QVFGTVY3NWxHUmtXNExfY3h3endqUk9BcG5qSWl0MlJmT2NKNm1oNFA3cWtLemY2Ykh0ZURjRTAyRkxUWEt2by13eVRCdms2Y2hwLXpLOHpqQkpxNlV0S2w0MWhyQnVpRGU4a0ZWUUlCTkFXUWF6R2N0dDhWc2xfUVlZMVlIWGY3NmVzS1hSdWdiNHRTckd1OURNdmp2ZkZFV1dqaURJVFd3?oc=5",
+     "fecha": "2025-10-23T07:00:00Z",
+     "medio": "radio45sur.cl"
     },
     {
      "titulo": "Contaminación en Alto Mañihuales: SMA anuncia formulación de cargos contra Minera Pacífico del Sur",
@@ -228,12 +234,6 @@
    "nombre": "Reporte Minero",
    "items": [
     {
-     "titulo": "SONAMI y Gobierno de Atacama acercan educación técnica a demandas de minería regional",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZGNEY3BmTUJJRTZDSms3T2ZpZXNMRzlZR3JjUmVWaFB2bEpMUHZMQ3hIeEFhQlVkb08xOEw3NnltR3JQS2ZtV3lnSmtXWTFrV3VaN3NvODVnQU9RZzRPYjZvWnBvRDFaaWFKUlE0OEJ3cjlvV3ZnNWsxNkdzVUJFZHVTNVUxR2RKdXBkRVhSQUhwY3JvN3RyMUE3b3RodXhsN0s3VjdSNGxVdw?oc=5",
-     "fecha": "2026-12-01T12:11:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
      "titulo": "Senado aprueba reposición de partida de Minería en presupuesto 2027",
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVZIZzF1aGRJcDFwUTd2bzA1c1poYnp0M2ZWVmJjRHRSQkF6SUZPdzdTYzNsT0tsM3JBMDhDQnkzWVd1Nk9yM0xDZHhlTUVqUWhVdllXWl9LVFIzeUNLZ3Z5dGxXbGNrZmViTFltc3AxSm1zMkFNVkFmY2hKRW1HQ29jVnpkblhEMW55V0gza0xGNXJkOVUyUG1WbDNkcXVhS3F4R3NjMVhoUDdMR0loQk9R?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
@@ -316,6 +316,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejdOeHdHZmVCTWctNU96eDluQ2I5RjFSMHJDaG5FLXA4bGlya09QN2lZRVlqbmU5WXZyd1FjVU9NanFRc1BmN283OXpOS09vWkdDVzJXMmZVbFdHUXRpQUZPU25UTUJfWkJnYkVCOG9ZRVgxR2F0a19pQWhrYWJ1SklFc1VreVpMRjJxRmY3d0ZZR2ROZ2UtQURfQ1NOMG85RlNmZXVmNVFoUTZqbWZ2Tk9TOUdadw?oc=5",
      "fecha": "2026-09-02T07:00:00Z",
      "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Glencore reporta ganancias de USD 10.100 millones en primer semestre",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDNqd0dzX2Z0NG1mRnFqTjZJdmlfVGZyNWh1V3A1MHl3T1ptQnZiTEc2RXM3NGk0YWNRdnEwNTRBYlNVdDdySnpKSzZoVG0yVTNaN1NIVGlhMDBJdUU2MkV0dXFvdWdtVFVPYW5Kd3FFcVBrS00zTnAzRmoyaEU4aXBiNzhFU0VvQjhZSTllWHFUbGpaMEJQYkZ0SFNQc2N0Y3UzSXNZVGlZVXZFUGc?oc=5",
+     "fecha": "2026-08-05T07:00:00Z",
+     "medio": "Reporte Minero"
     }
    ]
   },
@@ -366,6 +372,12 @@
      "medio": "Radio Las Nieves"
     },
     {
+     "titulo": "Seremi de Minería de Aysén destaca liderazgo minero",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNTZ5TTQ3aURzOUFQRzNMbEpmMTlEd184aTd6dUQ5WGpvcHJrb21XYm01MUVYTmwtN1NqMDQyNVVFeFhZUWFWaF9uUDNUMHR0YkhIVHlCMGx3dloyVjdDOF9veVl2VXdSUUZSeTNpazhzbUxwSl9qZTZEeWhubzdBQ3ZKOG0teTJWX1V0QVpWY1I1cVJjbWZtQUJkSVZscDdCN2ZaVURMSHB5WmwzSV85OEVuRjduNTVZOXFvQkd0b0t6TVJfQU9TUFl6YTFvU1B0ZDRCMjlTNTlpRUttd1Y5SW1mdWxfZw?oc=5",
+     "fecha": "2026-10-24T07:00:00Z",
+     "medio": "Enfoque Digital TV"
+    },
+    {
      "titulo": "Seremi de Minería de Aysén destaca liderazgo internacional de Chile y oportunidades para impulsar la minería en las regiones",
      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLVBDQnc1MnNWUnRVdHk0TUVITlpLN0dZQ0dDejl4Y1lNUC15X0tydWpyYmR6ZGZIeHB0cVVTTzdYaWIydVpVd0FmNEZPTEhvV1dxaXFVZnZxLWhYQlJ5MDExWG9fZXFFN3N4QjRFbDNvUkRlQWtQVTgzTlNFRi0tZ3JweFdCU25CWGFqeFFKMkJVc3ZBSXRteVFZTmJidzljNVNVTC1ubVc3RURlY1k5VjB3Qk5hSi1GcmRhLVBCX0pWU2ZpUl9qQXFyMGZLOHQ2WW4tLXRLRDhHb2J0bUhQd093cGNDdUdvRHliSnFNUFlpQdIB-gFBVV95cUxQUjFJTGN5WmY2NzFMUlh4cDJHMnJyOUtWNHZ5UGxsWG93dUxjQ0VsTGpGOVdRU25DZ0Iya05SZE1OeTd2NWh3WVhaR0VWRWpxdDRqSjA5X2lOWkpPQWlVcDJ3NDR2QktQSWx6ZGREbWhrUl9XRkhmUzBnWkxJcFJnU3JUM2RpWExxTzBIMERVT003NWdDWVE5QVAyMlpMZWNaU0p2MFl1by1ZQmVQNHNUNlkzcjctdDV2SnBIbjRkalVCS205M3p5eFVKaVp4anQ1aEVlUTl5SnAwSjZEV0pyRC1qUENzYVNxUEF4a3RKQUVLUU9pOGRDVTFR?oc=5",
      "fecha": "2026-10-24T07:00:00Z",
@@ -406,12 +418,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2hrRmY2RTZDanhFUkFoVkNlRWpacjdCWEFUNWJKTFpuaVZPRGhkczFKX0hOZTQ4OTM5ZWlWRTdUd1hSUmNjOEJESFBxWU4xRzlPOUNLYlVadTdybFh6UXpUZG5LTEc5QnQyNW9GOTZWNjJpWngtNElNT01uZnl5ZWpUakpURWxyRlA0WUlkbVEzdzZ3cU9IRkpqa0E0ZF9HZEFobGdRMVBYTFJWWlQtb2V1RkxtLXN3NmFhWHFEN2NIR0JIY1JIRGpvNjNxNGxkS0I1TDBSM2ozUQ?oc=5",
      "fecha": "2026-07-22T07:00:00Z",
      "medio": "Diario Regional Aysén"
-    },
-    {
-     "titulo": "Aysén da el primer paso para impulsar su desarrollo minero con nueva Mesa de Minería y Geología",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNlgxRUJUQUNfZFdLUFNUcVljZHMtV0ZjeEFzTk5JOVdMX1NnM3ZwNjBPQkQxbDduZ1dUSVd5MGtZMElOMHFUMGVvWGo4LXl6cWUyTmFMM1A1ZjBPcGJESXhHN0M0NXN3aXJKT2VWdThfTGhqaUE3SVU2TUJZLUhtMU0tUjF4aENOZEg0YWZYZ0YxbUFDLUl6cmtlNkozWXdfbkhxUE80SEE5T3J5RUhyTUhmNDFWdXVGdms4ZE05aktoamxyY0FULXNFZnNTRWpLR2czYmFkNEVhaVFaWGl1bXE0TlBIWFplWWUtTw?oc=5",
-     "fecha": "2026-07-08T07:00:00Z",
-     "medio": "El Divisadero"
     }
    ]
   },
@@ -421,8 +427,8 @@
    "items": [
     {
      "titulo": "Minera Centinela y Sindicato de Trabajadores N°1 culminan negociación colectiva anticipada",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1Z1bldkWWw1RFhzZ1RHcnhDay01dld6eWpXSThBWW9lXzB4ai1QM2RMcWRtd01tWjZpYmZsM2M1S3VtUXNxR2JHVkNfRHdabDNnOVdGWWpMbmVjX2lhcGd3UTljVWdqM181Q0VYdFVodEVIaFlDUUFkRTgwZkQzc2EyRnMtZy1Gb0R1QWp2RUpPLXR2VXhDdERZV2c?oc=5",
-     "fecha": "2026-11-28T14:41:37Z",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY1AwbUVLUXlCMVl5ZF9LR3ZqZDROQmZFZllYbl9sd2RIWGt1UFVSd1p3aEt2ZmhvQVlGeDZhd08zeTRQd0M3c1ktNlpmQmQ2YV9Cd1JjUWkzV3VFU1NpbXhCZ2loMzh5YVJpZFhBOENvajgzMXE3cUpRT2VjTkp3azNuRENSR20tWmxPdVo3aGlMVXZvX1ozaEVyS0g?oc=5",
+     "fecha": "2026-11-28T14:46:34Z",
      "medio": "SoyChile.cl"
     },
     {
@@ -468,12 +474,6 @@
      "medio": "Cooperativa"
     },
     {
-     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "Notimérica"
-    },
-    {
      "titulo": "Chile: sindicatos de Minera Centinela inician huelga tras negociación colectiva",
      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlBUaWdCbFBqRXlUZE1fak54MU0yQ2xsXzFfSDdMMlY0Tm9QMkliYmVrMXNzcUdXRk5xVUF4YmhGdy00TnkzNVYyUXVsR3B3TXZoMWFVeTlxbnBiLUJXTGZXM3R0VGRoelhQQ2NHR2EybGc2cm9hbXJlYm0wM1hOYzhPVjZQMzFZbkk2M1hmck9pVU9GRHh2Nk1KZTllZw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
@@ -496,6 +496,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLVdJeHdJUHdFVUU3eXNvaU1qOU9LUlVwLVBxTDNaUjR5dE9ueGVCZnY0ZExnTzBHbk9HT0NiWEUyT3ZLQlhkeEY1aTNtU1MtaVc0b2NJenBoang2RUp2Y0dfMUs2OHFReVY5bjYzRHhMZFpZRzY5R3BwWk5kSmdDTnB4MkhMclhvcWxOXzA3dGR5eDZSZ0JvOFZPUmFNMnRmZVM1WE1uLWpCTXl5cTdjMUpISGNFTTB2NFV3WXJDZ01lSnlGUUZjZmlRNlBHd01Md3FScDZtWUg3N1RORG9oWGxiWldPOVBRUUVQWjdURjVaQ2N2UDNvcGN0dWczbkRSOW9JdVRXZjNBeE5mRHFyRzJscy1Rc2dGclpZ?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
      "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
+    },
+    {
+     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmw1Rk1VUUMyMGNtUXMycWFCMlZUbk5VRHI2eEJiR205RVBLdzVvdVlCOVFKWTVBRmVHbGdabGhPbHZYcEUtODU2TXlXb0ZNd0xnc3BiVC1RcWFmVmx3N0JjcjBlMk5oQ1RuOVViRFFOVE93QXotOTZUMzl1RzZnNHpzZkhzTml5TXR5bW5BYklPTDlyaGFGYmdtU1pLLTNwN3ZCQnNEUF8ySHpjRndiUEpQRGV3LS1DTjRWY21fVzdrekNyb0EzTmZEYnhHN09GMlNjRGNGZ0w1TnVtVE5Ndg?oc=5",
+     "fecha": "2026-10-07T07:00:00Z",
+     "medio": "PressDigital"
     },
     {
      "titulo": "Sindicato de Trabajadores de Aramark aprueba la huelga con amplio respaldo",
