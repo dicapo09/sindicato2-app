@@ -1,28 +1,28 @@
 {
  "uf": {
   "valor": 41474.35,
-  "fecha": "2026-12-05T00:00:00Z",
-  "fuente": "boostr"
+  "fecha": "2026-12-05T03:00:00.000Z",
+  "fuente": "mindicador"
  },
  "dolar": {
   "valor": 1026.1,
-  "fecha": "2026-12-04T00:00:00Z",
-  "fuente": "boostr"
+  "fecha": "2026-12-04T03:00:00.000Z",
+  "fuente": "mindicador"
  },
  "euro": {
   "valor": 1109.66,
-  "fecha": "2026-12-04T00:00:00Z",
-  "fuente": "boostr"
+  "fecha": "2026-12-04T03:00:00.000Z",
+  "fuente": "mindicador"
  },
  "utm": {
-  "valor": 72802.0,
-  "fecha": "2026-12-01T00:00:00Z",
-  "fuente": "boostr"
+  "valor": 72802,
+  "fecha": "2026-12-01T03:00:00.000Z",
+  "fuente": "mindicador"
  },
  "libra_cobre": {
-  "valor": 5.49,
-  "fecha": "2026-12-04T00:00:00Z",
-  "fuente": "LME vía Westmetall"
+  "valor": 5.59,
+  "fecha": "2026-12-04T03:00:00.000Z",
+  "fuente": "mindicador"
  },
  "ipc": {
   "valor": 0.5,
@@ -31,12 +31,12 @@
  },
  "oro": {
   "valor": 3795.15,
-  "fecha": "2026-12-05T08:03:46Z",
+  "fecha": "2026-12-05T18:07:47Z",
   "fuente": "gold-api.com"
  },
  "plata": {
   "valor": 46.35,
-  "fecha": "2026-12-05T08:03:45Z",
+  "fecha": "2026-12-05T18:07:46Z",
   "fuente": "gold-api.com"
  },
  "zinc": {
