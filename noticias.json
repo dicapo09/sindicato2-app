@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T21:11:11Z",
+ "actualizado": "2026-12-05T03:49:00Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -234,12 +234,6 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Universidad de Atacama desarrolla tecnologías para recuperar magnesio de salmueras de litio",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUERITk9MZC11ZlJBWkJwajRFVU5ZZzdqVm14d2FuSWt4OWQxdUpQdVY4M2hwM3FZcE54TTBNVldsLXlXQWJ3RmZtNDBoaG1mWm9GOElYOTRncEJOUm9talpXaFRBT3NUZS1mNEk2UXRRak1IRFhQVWZLU1JIczZ6Nmo4NWE3eWJtMGVZVnk1RzZDN1k5bDlDOS1JTTh6U0pEaUVLVjJHRTFadFpKZG40?oc=5",
-     "fecha": "2026-11-24T23:52:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
      "titulo": "Senado aprueba reposición de partida de Minería en presupuesto 2027",
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbVZIZzF1aGRJcDFwUTd2bzA1c1poYnp0M2ZWVmJjRHRSQkF6SUZPdzdTYzNsT0tsM3JBMDhDQnkzWVd1Nk9yM0xDZHhlTUVqUWhVdllXWl9LVFIzeUNLZ3Z5dGxXbGNrZmViTFltc3AxSm1zMkFNVkFmY2hKRW1HQ29jVnpkblhEMW55V0gza0xGNXJkOVUyUG1WbDNkcXVhS3F4R3NjMVhoUDdMR0loQk9R?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
@@ -316,6 +310,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3dKMDRicGtBTHZGTWJ4bWZxZERZOEh4dkZlTEdaMHJ6bXI3YXFzMGtEemFJLW5ad1ZFMTlvTUxfMElINk5pY01XVkhjcEpxU0N1LUphMi1waVNhcW1KYTUxUnJxNEk1czd5Mm84WXlzYnJUNHVEZUNMSWk4ckFoaWZnZDlyNWRpUk10RWNmVEFuZWMzdEdHYllfYldHdlQ5VjB0cER4NTlnemxZb2FaNnNqdlljNjZYeS1aV2c1TkxGcEFm?oc=5",
      "fecha": "2026-09-07T07:00:00Z",
      "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "El reto de valorizar los neumáticos mineros gigantes bajo las metas de la Ley REP",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejdOeHdHZmVCTWctNU96eDluQ2I5RjFSMHJDaG5FLXA4bGlya09QN2lZRVlqbmU5WXZyd1FjVU9NanFRc1BmN283OXpOS09vWkdDVzJXMmZVbFdHUXRpQUZPU25UTUJfWkJnYkVCOG9ZRVgxR2F0a19pQWhrYWJ1SklFc1VreVpMRjJxRmY3d0ZZR2ROZ2UtQURfQ1NOMG85RlNmZXVmNVFoUTZqbWZ2Tk9TOUdadw?oc=5",
+     "fecha": "2026-09-02T07:00:00Z",
+     "medio": "Reporte Minero"
     }
    ]
   },
@@ -328,12 +328,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzF5SlFjdjNSSFBaVEVpcWJkcldZNHFzcUNrSkh4dmFSbXFGTmltdHJwREJUQmdIcXU1aWJKa0pVOFpaWWNjZDdfZGpmRGxmUE5wT0tDMkc3V0NLZ0RKRnhWa2ttVG9ycU0yWk1GX3M2eFRlZlNLUUVob3o0U2Ezc0EwM2ZWa1A3aS1JdlF3STFaNUdYWjY0d1BZaGhBcFg5WXBqQ01vUVJ2ZUNNNzdsanhwZXY?oc=5",
      "fecha": "2026-12-04T02:55:56Z",
      "medio": "El Periodista"
-    },
-    {
-     "titulo": "Liceo de Chile Chico lidera certificación de estudiantes como Monitores de Seguridad Minera en Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTV9DNUlobElxMFI2VzVfOXNyOWZKb2NDWGhDUXhPd2F6Y0MyOW44Q1Y5MXl5eWhOR3luUE9MRFl1U3VPeFdyTVQycjgyVDAwb2lEcGpNTDhlbzVVamhmeGpzZWlPdG5tMWo0dTB6Y0ZpQXNXSWlHUldLQUxPUUdXNVgzR0RLMjZfbC00Rll0UU9sVHRHay15SDRzOFR1Z0Y3aHFoQ0lyQmJfQTR2YmxmM1I5NGoxTVAtemZhYm5oVVZ0WXlKY0lWZ1AxZFp3bTdaanfSAdoBQVVfeXFMTm1HNVFRT0wtRlFDUUhabVdhRlBTRWdMOVItNURYRjc4LTkyNWVlV25oOHRrMVp4Z2Qta216SlEzcVpJX1YzLTdzY0FlQnhiRE42QkxwZWhLbTl1NDByWEp6TFpLcDI3dDZxUXFuRDk2clNUeTF6UVNUVFY5N0FMVFdMc0hkWW1qVjN4Z3ptVEdWREpFbDYwT1B3UFktODEyNzlLTGhoYnQ2WDdwWFZ5aVNmRElkS1VLN291YXZnclVNbE9QdDVHTDBEX0pSMVpiQ3g4SjZxWHFBZWc?oc=5",
-     "fecha": "2026-11-30T22:22:10Z",
-     "medio": "Radio Las Nieves"
     },
     {
      "titulo": "A espaldas de la comunidad avanzan dos proyectos mineros en la comuna de Lago Verde",
@@ -412,6 +406,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2hrRmY2RTZDanhFUkFoVkNlRWpacjdCWEFUNWJKTFpuaVZPRGhkczFKX0hOZTQ4OTM5ZWlWRTdUd1hSUmNjOEJESFBxWU4xRzlPOUNLYlVadTdybFh6UXpUZG5LTEc5QnQyNW9GOTZWNjJpWngtNElNT01uZnl5ZWpUakpURWxyRlA0WUlkbVEzdzZ3cU9IRkpqa0E0ZF9HZEFobGdRMVBYTFJWWlQtb2V1RkxtLXN3NmFhWHFEN2NIR0JIY1JIRGpvNjNxNGxkS0I1TDBSM2ozUQ?oc=5",
      "fecha": "2026-07-22T07:00:00Z",
      "medio": "Diario Regional Aysén"
+    },
+    {
+     "titulo": "Aysén da el primer paso para impulsar su desarrollo minero con nueva Mesa de Minería y Geología",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNlgxRUJUQUNfZFdLUFNUcVljZHMtV0ZjeEFzTk5JOVdMX1NnM3ZwNjBPQkQxbDduZ1dUSVd5MGtZMElOMHFUMGVvWGo4LXl6cWUyTmFMM1A1ZjBPcGJESXhHN0M0NXN3aXJKT2VWdThfTGhqaUE3SVU2TUJZLUhtMU0tUjF4aENOZEg0YWZYZ0YxbUFDLUl6cmtlNkozWXdfbkhxUE80SEE5T3J5RUhyTUhmNDFWdXVGdms4ZE05aktoamxyY0FULXNFZnNTRWpLR2czYmFkNEVhaVFaWGl1bXE0TlBIWFplWWUtTw?oc=5",
+     "fecha": "2026-07-08T07:00:00Z",
+     "medio": "El Divisadero"
     }
    ]
   },
@@ -474,16 +474,16 @@
      "medio": "Rumbo Minero"
     },
     {
-     "titulo": "709 trabajadores de Minera Centinela inician huelga: empresa asegura que producción no se verá afectada",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkI4Y2JmTWc2cDRwd1RFSWpiSnFhaDJFY0h5WmtrbUs5Q096OXRVVVMzdzZzOWNyeF9DdHJqQ0QwVENNMHVhM2QzN3o2ZnRLYXdITS1HWndqdl91bXpiWUpVTkRENDdCVUpLdHhoWkZPZHhKR2x0dHVXT1pNaTJTQlBDWlVNeTJCSlFlSEU3Ri1PeWs5S2hJa3p3VDBvNFJhVEN5dV9n?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "SoyChile.cl"
-    },
-    {
      "titulo": "Sindicatos de Minera Centinela inician huelga y advierten que \"impactará progresivamente\" en la producción de cobre",
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1NSSFV5Q1RYSTN4M3ZLQk1DRTl1eFNoT255QXltMGdsVV90bW1seFhWSmswZ3hOdWs1UGFkVmpkeE5tOHlRY25menBsRnhVQU84Mi1mdE5TekJxU3FwMm9SZUtzWGZlcEFyQjNhN2NKOWU0WUF5aWozbkxONVl4RU5lVGxDbVNsM0ZjdVgzaw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
      "medio": "elciudadano.com"
+    },
+    {
+     "titulo": "709 trabajadores de Minera Centinela inician huelga: empresa asegura que producción no se verá afectada",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkI4Y2JmTWc2cDRwd1RFSWpiSnFhaDJFY0h5WmtrbUs5Q096OXRVVVMzdzZzOWNyeF9DdHJqQ0QwVENNMHVhM2QzN3o2ZnRLYXdITS1HWndqdl91bXpiWUpVTkRENDdCVUpLdHhoWkZPZHhKR2x0dHVXT1pNaTJTQlBDWlVNeTJCSlFlSEU3Ri1PeWs5S2hJa3p3VDBvNFJhVEN5dV9n?oc=5",
+     "fecha": "2026-10-07T07:00:00Z",
+     "medio": "SoyChile.cl"
     },
     {
      "titulo": "Chile. Arranca huelga minera en Centinela de grupo Luksic: Empresa niega igualdad de condiciones para trabajadores que cumplen mismas tareas",
@@ -492,10 +492,10 @@
      "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
     },
     {
-     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmw1Rk1VUUMyMGNtUXMycWFCMlZUbk5VRHI2eEJiR205RVBLdzVvdVlCOVFKWTVBRmVHbGdabGhPbHZYcEUtODU2TXlXb0ZNd0xnc3BiVC1RcWFmVmx3N0JjcjBlMk5oQ1RuOVViRFFOVE93QXotOTZUMzl1RzZnNHpzZkhzTml5TXR5bW5BYklPTDlyaGFGYmdtU1pLLTNwN3ZCQnNEUF8ySHpjRndiUEpQRGV3LS1DTjRWY21fVzdrekNyb0EzTmZEYnhHN09GMlNjRGNGZ0w1TnVtVE5Ndg?oc=5",
+     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
-     "medio": "PressDigital"
+     "medio": "Notimérica"
     },
     {
      "titulo": "Sindicato de Trabajadores de Aramark aprueba la huelga con amplio respaldo",

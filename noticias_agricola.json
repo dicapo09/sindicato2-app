@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-04T21:11:33Z",
+ "actualizado": "2026-12-05T03:49:17Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "El mundo de la ciruela se reúne en Chile: Congreso Mundial IPA, noviembre de 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdkl1Qmducmc1R05NZU1Ydy14LXFpRm5oTHRzVS1MUXZqNHFtd3M3M0NPVmpyZDY0V3Ewa0ZHMzN4Vl9GQnJsVmlUR3hYdUQ3blc1cjJER3puNWY1WG5jTjdZTmNXLTFTWnpKX0NibjF1SHRBb1B0dVFZa2N2TFZNU2VkQmdjajgzY1F5Njk3RDliTDVMWmxMY3NHUWFjUUd1U1A1VF9YMG9PNTFOdzcwZ0dmc2g1UGFIVWpYaDkzNA?oc=5",
+     "fecha": "2026-12-04T21:59:42Z",
+     "medio": "Portal Agro Chile"
+    },
     {
      "titulo": "Agricultura Familiar Campesina avanza en la recuperación y conservación de más de 107 hectáreas de suelos con apoyo de INDAP",
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTnZCa1FxemNsVDFYdkk5TEZDN3d2aGZlTGZBcHpzNUoxRm9aenBMYzdGSDlINjlXZGYwVXh2eXJhWVBLQVhqaEtuMk5JQVViUUdpbjhmeE9TV25tcm1EaE9wQ1dTNkQyc3RhVzdZZjNBaV9QTFVMcHFZWEdkZnVaU1drMzh3aUxEVGVSZkw4VjlLejJWcDExbm9LV05nQXJGRjdZQVNZcVZPWkg0eHFpVmhJSHR6d2JMNkpyRVAxRVZFaVp5ekRQRXVGUVN2WWtOb0hBanhncTZaRDVVRFJCU1lTMHFocmxkSGFORkl6cw?oc=5",
@@ -66,12 +72,6 @@
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "Chile: una nueva ley de transporte amenaza con elevar los costos del agro",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmttZk1TeDdIRzVueGF0cDEtWWRzS2xORXRKUDRIMG1mcmdBZ0J4MGppcjJneHUwdzdITkYwd1E3cWJlZFlVeU8wTlhvbGVjd0wtQ21nTENmd1hWYXc5YUtvR004NTNMNG9zSUd0NGJlb2o1dGhsLXRNdVpsdFBLZnVVSXo1NXgxdzQyUzBzR2JkX2c1eXNyb1N1STB3MlV6Q3cxdDhvQ09mLVNFRkF0X21EUThVaGdMNWgxdlB5SQ?oc=5",
-     "fecha": "2026-12-03T14:04:34Z",
-     "medio": "AgroLatam"
-    },
-    {
      "titulo": "INDAP Ñuble conquista el podio mundial del vino",
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbXFkaER1S3U3VnRNbHJlcUFRWVdSZUQ0VTNxalZsUzhZdUJDZjl5aFJUMnBwNlBuLTZsS0hqUkNhNHJNRnFPRFJlLTFrYmJNY3o3c1RIc2tuM2tsaEZ4NERYVUZfYmFPMWN3VUhMUTA0VUV6TGFPbV81N054b2dOVWVmWWV6dmVfRjJHYjRSTzNWc2k2?oc=5",
      "fecha": "2026-12-03T13:44:40Z",
@@ -102,9 +102,15 @@
    "nombre": "Agro en La Araucanía",
    "items": [
     {
+     "titulo": "EN LA ARAUCANÍA FORTALECEN A LOS EQUIPOS DE EXTENSIONISTAS PARA ELABORAR LOS PROYECTOS DE RIEGO",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOGRsSGIzcUpaWEFYYlo1M20ya25XSG9uMHBBakl2d0NiZHMyMzJROVBXWUFPRzhJc2o4QkpiT0VMaU5NTkZyaHZ1cmlqWHl6bXZvNXB5TGxVZjZHNnRnRVItUkh0M2RyVDVINHo1NXB5emEyM1dqekdfckU1Z0d0ZkNOYzRpTVdaNThnTmJXY3hBQjE5Y3JzdlA0TTh3SFBDc3NPamx0WUQ2ZnlXMWZNc0pUZnQxeHMtV3lyM1ZwZ1J6eDlIZVVGZHExZ3dmU0c3OEZ5ZHFaUQ?oc=5",
+     "fecha": "2026-12-04T22:48:54Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
      "titulo": "AGRICULTORES DE MALLECO ACUSAN A FILIAL DE FERRERO DE CAMBIAR REGLAS Y PONER EN RIESGO PRODUCCIÓN DE AVELLANAS",
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOak1hRjRvNktvUkQ2N2VFR29SV0MtTkV3dUdvdUpKbVpmYy05T3hNRzFkamVZRk9rZmMyZE5DOVdvaDB1MFU1dnprTnBQUXRBc3lNOHdZSDhHWGtDQW13V2lzTWlWRExvbVQ3MDBXWDBMYUZ4VVQ1SFBuTUhtZjdVOVk0azFiSmhnQll2VkZIV1BxMHhteXVVMURhQWVtaFRhbmd3ay0yTXc2cXdEQzRLeWdyQzlCdTBMZWtYSVcxS1pZUGJOb1o0NGFfOF9zUmUyMmVFM1psZnpncGhxTWxtdnBwUjR3UmJtZ05V?oc=5",
-     "fecha": "2026-12-04T19:03:31Z",
+     "fecha": "2026-12-04T19:04:39Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
@@ -133,9 +139,9 @@
     },
     {
      "titulo": "Consorcio Agrícola del Sur advierte que proyecto sobre transporte de carga podría encarecer los alimentos",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXpzMzNhUnlNNWdtZDBUU3ZUamlucG9WTFkwQUpCRW5QY281MVBKUW1xdGxNYnFIM1FvZlI0dHB2VnJzSTlwb2RwYUVqS1RWSWxBb25sWEJ6STBzUHBIWGd4bVVVbXhkUV84Q0ZEa1FDWC1CVkRyVGhacUl4TTY0T1p4Y0U4MlVFRC1nU0t1U3dWVVlscVhjRmxFUDVrZU1faUE?oc=5",
-     "fecha": "2026-12-02T12:58:41Z",
-     "medio": "El diario de la Araucanía"
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUY4QWxsRzBGTTNrWE51VEJKczltN0drR3Ryd28yYmJCZk1WV2NDUUt4b3RzVlhJZDUzektoTGNUZU81ejV6SjBfdEFQTll6RVgxY25nNk8wa241QXdOM1VrOHpXWEFydG9zdFlFMTRFQkdlNXdHZlg0cHhpRzREWFRPZTQ4SWlySURQbg?oc=5",
+     "fecha": "2026-12-02T13:00:24Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "Productores de papa de La Araucanía solicitan instalar barreras sanitarias permanentes para proteger la producción del sur de Chile",
@@ -147,7 +153,7 @@
      "titulo": "MESA DE MUJERES RURALES DE LA ARAUCANÍA CIERRA EL AÑO FORTALECIENDO LA ASOCIATIVIDAD Y LA SEGURIDAD ALIMENTARIA",
      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZC1ZeHkwdzl3Qi16bFc4aEd5LVZNaUZiR3hHaVJ5dGhFNFhDZHcwVklFMXgyeWh2U0FJUC1kV2RieGVYdGhoaGd6eXNFckVFbGZqY0tNR3dDUGtacTJzTmFjRUNZOXBpbGFaX2Z1TUh1UXZuNldFOFgxYVhJQnZza1V0LWhYTEFyeERKd0FkR1ZiRjdKa2tHM2dLRUhMR2swUFpQbnpBTVhLd21rZG94cE9VVGQtZWFZclpsTGdlTGpHRkxOajFzekFKWEdpUkItZDNMQWlLeHVPbzZSb2Y0eTJKYXFmQldTcmxtcA?oc=5",
      "fecha": "2026-12-02T00:03:16Z",
-     "medio": "Araucanía Noticias Temuco"
+     "medio": "araucanianoticias.cl"
     },
     {
      "titulo": "Juntas de Vigilancia celebraron su día en la Araucanía",
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONTFkM3RLbElkVHhvVXpSTDdlT1JEVzdCSG5tbWl3WDk5cHhhZUNUWUJDXzNfM1lmOUJ1SE5pcEktaVNZSkRSSGVvUDJ2WkxQMUtYY3gxZ2p3S2NyWjNhNWh6dmcxdDJpRkx1Z05wLVk3d1V6NnJXcWRXQlRhVnlFdmM5Wmhhdw?oc=5",
      "fecha": "2026-12-01T02:52:28Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Fundación Karün cuestiona abstenciones en acusación contra Rabat: “Frente al abuso infantil no hay neutralidad posible”",
-     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zNG52djhEQTV0MzJqMFNsNThlaW5zWmtYX2d1V1hrZVVVYzRIeENVQmZfU3NMYlc1czJfc3cwQnRrT1pOcDc0NWlRd2ZyZzdmdEE1emNqN0dxSUU4Q0Ewc1Vuc3V5alhGbkxKX2p4M0ZSZnV1bFNr?oc=5",
-     "fecha": "2026-12-01T02:37:26Z",
-     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   },
@@ -206,7 +206,7 @@
     {
      "titulo": "Sifup busca terminar con los “temporeros” en el fútbol chileno: la propuesta que llevó al Congreso",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVTdoZjFGeWtpTEdGV29VNnZmNVg2Mk54MUlVTVJkVmxEeFk1UUFXTTlTb3BWRFlsMXVyRGNmUzc2d1VrcTNfVk5zQXYwaXlCNTlYUU9vdzZLWUlqNUFFZkdGbWtUWE1oaVVpU0FMZ25uSXJDZWdHRGpJcGZJVXZLM0hGZmlxdFlBOWlMVXpiZVhzR25nbEVMTHkybW01cjVZNHRLRGxfeHJ0NmRWd2QzcXo2RmFhRjZJQkZzaW11RkpsSVNkUUhRNWNMY9IB3wFBVV95cUxQZ2R4elByN21IXzFaUUFkWk5RS0JmbEVXUnFkUlVEYU8yVE9WLVZDQngyTTF3RnFHaW9ZYy1Uckx3cEREaEdBbEh0RG1DY0g5eUN0QUpacWpHRUFxZWpFRThFX2ppaFlwUWVPbURLMXNXdFltZng4aW15TUxaZXcxOXI3SjlWSWFTdktmVnctVzliWkxFV3JfNkhLYlliWG40TDM2a2NjemM3cXA1cGZoVGZXalFxRHJ2NkhZdTVWUkc1SnZuczYzNzhHNDRWTWpVUFotbVVObTE1a3pHbVhB?oc=5",
-     "fecha": "2026-11-24T20:09:40Z",
+     "fecha": "2026-11-24T08:00:00Z",
      "medio": "ADN Radio"
     },
     {
@@ -295,9 +295,9 @@
    "items": [
     {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
-     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUHpfWUJxSkUxRV9EYThMd29lbGhmeEpia2lFR1Y4d1JaenZtZ1JUMlFJcGg1YmRUVTZ5dkNsX29KMTY3SVVPeE1pTEgwc0RXeTNqdU5fQThoQWlaZTY0NTBoaXliQVNQOFVuRExpT0dYaHhBbk9zaC01aHpRQ3duWS1OeVh2U2JpTkpvM3RSekVxRGpNYkE?oc=5",
-     "fecha": "2026-11-21T03:05:43Z",
-     "medio": "HolaNews"
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
+     "fecha": "2026-11-20T08:00:00Z",
+     "medio": "Infobae"
     },
     {
      "titulo": "La “huelga de la uva” de California: el hito sindical liderado por Dolores Huerta y trabajadores mexicanos",

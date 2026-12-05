@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T21:11:29Z",
+ "actualizado": "2026-12-05T03:49:13Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -22,12 +22,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZnROck40US05UUhrSnkyaC1ydU9ETU42SmM0WjBWNkhkaUZEaURsb1k3dkpreFk5LVp4a2xWTEUwdndkMzJYSy1EMGxBTllZUmRUdVpNczZ5Q1g0OTRFekFSYWtaRGtLNFVCb3Z1dl9ST2t1dU1ic2xnUXlRQVljU29PaWpFa3A1d3dRNnU5SWFtZG5rZHd1VE51ZUhmUGltSUE1S3V3Z1lTTlBfd2w5NkVWVEYwZUlyWkM4NW51Y1JaSVJ3WHlQZ0VSZE8xMWo5cmd2ZGVIS0hZMk55NlNxa2UtZzlvNUo2eV9vdkZn?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Habría costado $120 millones: La comentada campaña antitabaco del Minsal que desató críticas en redes",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemFncFpZVWJ4Zm1maGRFbkh2S0R4bnNIblpVa3phcVcyVlQzcDlhQzZabVlvaVVOeUV5Mk5nT3M1VlEzSmZZQWNYMmc5VkJFekJhaDRXZlJnUExSQi1EWlowaHNMNDVWUkhONGc5RGlXdlpKQktzbXdmYWJ1d3YxSkltaVJ2WGhTcDVIa3FOM0lyQV82dVNpbkx6bldybjhla1pPaG1rRTA2MHN0a05JMXpJTVd6dnZjNmZRcG92cS03MWFzOTliemN1d1BkRTZmc1dTakJRMFRzbTF2aFE?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "Chilevisión"
     },
     {
      "titulo": "Hospital Las Higueras es el primero en la región y el tercero en Chile con mejor reputación según ranking Merco salud",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLTl2OWd3eDJralNCOFdzRG1CNUJUN2FEbXdJWjZyQVo2SGJ0bWM3UFpqQ2VRalZfaTllak9veDBWU2dSc3VGRlVnV2RSRUMybGVWYzhYOW9JRXdoSDZ4R1RITG5ib0dZZ3lNNnRuYzRhYUQ1V0lNNzR6dDVFOEZIdDN5NTNoS0hWLXFSNGNqRGR3Nm5FVy1ZM0FfT1NjV3I5Qm5wYkVWMA?oc=5",
      "fecha": "2026-08-04T07:00:00Z",
      "medio": "El Informador Chile"
+    },
+    {
+     "titulo": "Minsal publica ranking de hospitales: estos fueron los recintos con mejor desempeño en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSksxNUVUOG56cjFGc2VqNzVhd0gzNkhXS2ltMy0taFItRWRPS0VOVmtqaV8xMVIwOGNhOEY0RnlJSEowTnlTT0FnTlRDUUMySWg0OUhiRzZ0UzBQQW53eHJFNEhxc3luNlR5RHJrdTllZEI0Ym1KOUdwbGtHMmR4SVJVNnVXZDlHaVduQ0tpZnlHRmMtN3pST2FpNFpXRU81d29KRXh2YmtiNFl3YUNVVnMyeWtEb1RhWGd3QmN1MUJRRGZKdnfSAdoBQVVfeXFMUDNmaHFmZm1yS1pYMnZMclZWcGZwS2FPNjEwVTVxYldjUXN4cUt5RktQclRzMUJYVFZINTFGUnd5SE43Uk5ERzFzeVFGRi1SaEVNMjNzbTNDMHFfSTd2Nmw5R0xydE14RkZRUjdPdm9ha2xLWlBIRVM2ckZmV0ltU1p0dzNmWkVVZmhtcndrdnFOemowaTF3VC1oVHduSGVKRFBCMERwVkpaa3h2N1I1bmw2TmNvU0JYV1MtdDVUdFBzWkh5S1FvT0I4YkdrN2xOWXhDZmpFRGt4VEE?oc=5",
+     "fecha": "2026-08-04T07:00:00Z",
+     "medio": "ADN Radio"
     }
    ]
   },
@@ -124,12 +124,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc3VsUHk3X3ZPTmpKVjBVYUdwYWlBazQ5Z1NIcE9md0kza0FycVItT0pITmxERzBGRGo5QUlXaTVYdGNFNUlrMWZldEJ4bDBaTnlFLXRtR29zaFJydEtzX3gwaFMyNk0zRi1fMkVuOTFuQnRUdnFOOGswZC1GaFJ5YldUTXB3NkhMeGxhZkc1bE5XcVdUNy03VE8xb2hxSVFuR2p0M0VFWHF4cHI0RV9oZ2l6cl9vOWVVS0h2NkZ4eXNIS0kzbXhRUkxTTEtXVFhSMlpBTHJPcklpclRwRGc?oc=5",
      "fecha": "2026-12-04T18:33:45Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "ANEF denuncia 79 despidos en servicios públicos de Valparaíso y exige que el Gobierno los revierta",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWhkVmVVVGdTaVJYUndlQmR1Rm56d2lSWDJ6eVA5LVZMSU5VN0s3NklkbG5ScjFiVlVndE9OdjhhY2s3VVI3VU1sNU5GekVWQ0E4aF9oUGF1T3preHdfMEIzZk9OYW1pMUp0aV9qY3J3WkpnVEFOT3JDa0lycHJqeWQ3MkRrUVpMTV93Wk1XOVdjWGlHWXZVTXYtTm1KS3JwOTM4a1hzcnBtU0FR?oc=5",
-     "fecha": "2026-12-04T16:37:24Z",
-     "medio": "SoyChile.cl"
     },
     {
      "titulo": "«No Más Despidos»: ANEF, CUT y dirigentes gremiales se manifiestan en Valparaíso contra 79 despidos en el sector público",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTNIMnFxQy1rQm9ncGZHZkNacXRYZFpmMy1QY29DRHlEaDRYZ0VUeEJhTzRFZEZUVVNLWmtDSVBjLWQ5bjlnMXdYMEM0R1pmMXVNYVNaWmJNZm1RdmdLQ3BCX2lMMFJscHNtMFgwSDVMVU1ETWtqTlFwOTZodE5hYmNMWGt4NExQSlNHYUNBUVFCbzk2ZWs0aGxsUUdFSWFBUDdid1BFYVFlcXliUXVrYW4xVmdpUjNjVHctVjljVUowYi1NeG1NYw?oc=5",
      "fecha": "2026-12-03T21:21:51Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "Diputados, ANFUMMA y ANEF denuncian despidos masivos en el Ministerio del Medio Ambiente",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVDdRZkNBeEtlTjczcC1hd0NDYklLMTk2SThDckM2bk4xTEFxUkFMTVJna2V4a3Nya1dfNzJRNUoyUGRDelpUT2FrOFBkV284NXVMMmZZRW5Uc0p2YURmcTdXRzhyMlIxQ09Kcl9tdjVESFlUZkZkZ25aek1qbVBrU0lLN25ZS0FsY2RKb1I1cjN5QUplU0J3Uk5IWUpYN3NoQ2c0LVIzaw?oc=5",
+     "fecha": "2026-12-03T20:21:50Z",
+     "medio": "anef chile"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "Habría funcionarios públicos involucrados: Interponen querella por presunta estafa a vecinos de Bajos de Mena",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdjUzbVU2TllfbzdPMnRQbnp5OTVWMk4zTm83SFJZcFZaS2Q2YlRzLTE5ZWZpanhlbElYdWxrSThjd0RVRm5IcjR6MkIxVHFIR1NmZHFtb1R1SnZOME40OUkwZklaaV9vX1ZjcnNQb1FXVVAyU3RXc1FrSjhqeXJrVGNnZ1Q5ekRiWHpfcVhsSlNWYjBrY1E3NVRjZkRPc29JWE5iNjFLeG9zTHVfWVNDaG1aNS1reENiN1NKNW01aHR4TVFQbkl0Sl9iZlBjNkRyUGlN?oc=5",
+     "fecha": "2026-12-04T19:27:54Z",
+     "medio": "ContrapoderChile.cl"
+    },
     {
      "titulo": "En el marco de la discusión de reajuste del sector público: Bancada PC e independientes da plazo de una semana al gobierno para que dé respuesta sobre el IFE de emergencia o anuncian que forzarán una ",
      "enlace": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPUTZ2UjhFMWVkR29qTzdsd2RYT2FkbU1CNnBzV2RDM2JScDdJaGE2QTk2MDdUUXowSGVDU0p5U1F1VGJERUhCMDVVVTZZX3dMNWVFNzkzc21iRENhSjg3T1lVekRqMGlZN1VwNTg3MUw2WDAtd2ZpT2VPaHhSRGlFU1RuTzctU1R1aFNzRTZHcDBwODBsX0N6UlVsY2lxRHdROTlGMjR4aXd1WkxYNk1pdUVaU19QOC04N1NQUlRQQk5keHBpVU9OMURSNUxLd1A4aDRvZ1VSdEk5X292ZUt3Z1RlQ09BX3JwZE1tOVBubklxRTdSZjZVTW5nTG10cWpQNVpucWRFcU9qQ1dEbXVGWGpZUGR6UWRyVXFCNU1sMC1JTmpYUTJjc1pjMzZsRjdFRVFkYTRWZlc3SHBrTV9acDQ2ZnpxeVV2NU9GNzdTemR4dw?oc=5",
@@ -208,6 +214,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX0NUVVBUS2lQNG1USmNTTksyY09vdThhM2FmUFpBMk1hUVZfakMweC1sR0U1cTFWMkJxX1hrdlZqU0UyQUx3ZWI3UXVKSThLaVFYeDFtSVBJVS1BTlI1MmhvZlNEZkxsN3U4XzI2aV9IMkdjOTU1RXBmdEpoYndLQVR6Z3k2dGtRY3h0X0xZeVdTM292OUc3Ml93?oc=5",
      "fecha": "2026-12-04T15:13:37Z",
      "medio": "SoyChile.cl"
+    },
+    {
+     "titulo": "Reajuste del sector público: expertos analizan petitorio",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY0M5SGtZOGlOWE0zTXJoQ2RGdGRFQ3FZT3VEaHJ5WHU5WXUtZzZUMlJuNzQ4U3pFNWdBNVRfX3I1dU0xMUs0ejZHbmVQeGEtRVpsWG04dnIyWHhlSVF1Z0dPR3luUW1VdGQxUXJRano2bDkycG5DaC1WblhLLTNaZjBoRTY?oc=5",
+     "fecha": "2026-12-04T13:21:10Z",
+     "medio": "veredictum.cl"
     },
     {
      "titulo": "Buenas calificaciones, pero sin trabajo: La denuncia de la ANEF por las desvinculaciones en Arica.",
@@ -258,12 +270,6 @@
      "medio": "home.doe.cl"
     },
     {
-     "titulo": "Habría funcionarios públicos involucrados: Interponen querella por presunta estafa a vecinos de Bajos de Mena",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdjUzbVU2TllfbzdPMnRQbnp5OTVWMk4zTm83SFJZcFZaS2Q2YlRzLTE5ZWZpanhlbElYdWxrSThjd0RVRm5IcjR6MkIxVHFIR1NmZHFtb1R1SnZOME40OUkwZklaaV9vX1ZjcnNQb1FXVVAyU3RXc1FrSjhqeXJrVGNnZ1Q5ekRiWHpfcVhsSlNWYjBrY1E3NVRjZkRPc29JWE5iNjFLeG9zTHVfWVNDaG1aNS1reENiN1NKNW01aHR4TVFQbkl0Sl9iZlBjNkRyUGlN?oc=5",
-     "fecha": "2026-12-02T17:11:01Z",
-     "medio": "ContrapoderChile.cl"
-    },
-    {
      "titulo": "Anef de Arica denuncia la salida de 44 funcionarios públicos “bien calificados”",
      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONDdKMm1lemhVd05nU1Vjb0tNdmNPdXVLOFlEQ0FlMXdES2ItU09ESWs1ZmpjMHphNDFYSDI2YlVpSS1YN0gtZ3B6OEM1VFlqSTRTZURIWXdIalBJT2NXaWJVVkV5Wl9FVkpQM05rSjdLS3ZvRm55Y3hHd0szdDBYbnh2ZjJudWFJ?oc=5",
      "fecha": "2026-12-02T14:58:08Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVpRdFZMYngwaHozTzBPTnNoWjQwbVNVWi1CRFZXYm5tU0UtSmtveDFYcGZDSEFzRUdxTjhUUGJGMFdVT1lCZlZNTnduRTZHN0xrYlR1S0RpTEoyNVV6aGdHdndRc2dTVWg2anMwanloSXM2akFTM2lrSVp5aGMwb3pTdkU?oc=5",
      "fecha": "2026-12-02T13:12:26Z",
      "medio": "El Siglo"
-    },
-    {
-     "titulo": "Mismo trabajo, distinto bolsillo: ¿Por qué los trabajadores a honorarios podrían quedar fuera del reajuste del sector público?",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSHp2bnZjVGxMRHlpeWo0TzBHcklsQjZuZlc4MWJvc1NDOWl2Ri1zN3RwS2xDRUVkRUxhMDZ1Y3VBQlU4eDNpbzdXZU8tWUtNdDVHWURFLVV1X1dFMmhpN3gtbjhXVmw2MXUwdTN6bGJnVFpXYVJ3OG5vWThVYmRjbTd2V0xROTVOcVhhWDI0a2g4c3J5RmtqM1NlSHZfRnpYc3dGZjdrNzRMOVVxXzY0cm1FSVpfVGhFS2lFUnQwYlliQkIwdUVqWQ?oc=5",
-     "fecha": "2026-12-01T23:47:31Z",
-     "medio": "El Observatodo"
     }
    ]
   },
@@ -304,6 +304,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WRW5zdVg5YnJvcHJmbHRBZ3gtNExmelJFY2RLWVlBQVJNS2RtOFZnaVJUU3JweTNKREdNNXNEVERtMWJDNElhOER3aDd4RGJXS3k2Mm5reHVPSkpWRFVEMmY5dVFzeEwydG9fWV9nU1p5TndMSHB1a01iVTdOdw?oc=5",
      "fecha": "2026-12-02T13:00:24Z",
      "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Anestesióloga fue encontrada muerta en sector de pabellones del Hospital de Villarrica",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1RpaDhKWnpVTFlPZVAxQzFacXRFMndGOWluWFZEYUpYNFZReVdhUVkteUNKa1ZVY0ZMSTJMSWlja3ZFLTlKaThtMlU1LXBTQlZuSDJnejhTRDMzM1k0aFdFZlNMWmJoanpnYzByRDhOOEZNcmRvLWVmbVg5LTFxR1hoRUllVjA5aDJtODRTbzh0XzRMYmtOUWt3Slhab1BPQmYtTHZlNE1pbGw0ekc4?oc=5",
+     "fecha": "2026-11-28T18:44:05Z",
+     "medio": "elperiodico.cl"
     },
     {
      "titulo": "Con una inversión superior a los $6.326 millones inauguran nuevo CESFAM de Huiscapi que beneficiará a más de 5 mil personas",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Residencia para la Superación realizó taller de salud mental junto a profesionales del CESFAM Miraflores",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGt4RVhTbzB0cGotTjlIRnNVZlA5d0FHMFFKajBYaEhHWkQ3YVU3VGdLQy1XY2VEVzNmcnNoSWZpOFZDYzJtblI4NHdEYlFQX2dpQlVlYk1jdEFsMjFFNTV3eFZlXzZpMU01R1VNUTBhd2VBb09Mblhwajc3S1ZDREFDU2RlVnlBWFI5WHVkUHdncVNtR0JjemZKeUhra29JYmN0ZzdaSVRTRnhjUlYzdHBMS0pfRFhYaEM0TzJZTXRhY3BRelcwWFdXVQ?oc=5",
-     "fecha": "2026-11-05T08:00:00Z",
-     "medio": "Diócesis de Temuco"
     }
    ]
   }

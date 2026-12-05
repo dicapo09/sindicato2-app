@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T21:11:22Z",
+ "actualizado": "2026-12-05T03:49:07Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -10,6 +10,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1NDdVdkcDlmRG5DeGNEMHZaTUJUQ3l3Qzg2TF8zZmNMbjlMNnNZSzFxaVhDU0lyc0lEUlJOWXJLZU5seTQwNF9GdXk2bWE2bGJiNGQwYXRuNVplQzgxTU9kc183RFE4em9Fck9RX05YQ0xueWdSTHVGT1p5T1o4aEZDc1dYMzNqQ1l1VA?oc=5",
      "fecha": "2026-12-04T18:03:30Z",
      "medio": "El Ecosistema Startup"
+    },
+    {
+     "titulo": "Supervisor/a de Cajas, PT 20 hrs, sábado domingo, Falabella Punta Arenas en Falabella Retail Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjJ5eTdwRTBNalJXVC1LT09jSjVGSmk1dnBhd3BmYjVqY3RxZFp5Ym1kVERyX1E3ZnFJSEM1b0pEamppUHZtNTAzYldwQjM1enJIVjJ5ekxCRXpTTE5sMm16NVN5d2tIQ1F5QkhKalY0YTBUV3FrUm4tanpYNGpkY0Q5TklfVXBLaWhScUlENF9VdVRsMnBHT2pjR2JJYjRsNWlYMjFaWW5lM1FrLWtyejVqLW55amlKUHpFZXRUV2lwb3FsREFnOE5yY0VOU2k4WnJiQg?oc=5",
+     "fecha": "2026-12-04T03:00:00Z",
+     "medio": "Supermercado Al Día"
     },
     {
      "titulo": "Falabella abrirá nuevas tiendas Precio Uno, Tottus y Express en Perú: ¿cuántas serán?",
@@ -34,12 +40,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
      "fecha": "2026-11-27T17:48:14Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "Colusión de los pollos: quiénes recibirán indemnización de Cencosud y Walmart y cómo se pagará",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTmRvdW1VZHl1MTZwRGp4M3JkN19zaTlRcUczS2lkVXl3RzdHMmlhTTlkc25aTmV1NXRUNmtCbWh2b0RuUTRLUHpJNHE2NTc1UDg0RmhoeEdrVUZoLWtnZEdpS2xBck02NG5GMy0zODRmaUxtRGhvR3l1VTgyOFJJaENNYkxzd0Q4SG8xR3R4VUxvVnpwbUdYQnRxcnhnVXVoaXE1ZDgxMzI1UGxNY01WRDhFemJORm5Hd2JCdUprOW9rSnV6ZFM0bTFYemRZXzVYVGdiS296cDQ5VnhrcXNIZTJFSHZBYzFWbWJNRnZ0eUxvUQ?oc=5",
-     "fecha": "2026-11-27T17:24:37Z",
-     "medio": "Radio Pauta 100.5"
     },
     {
      "titulo": "Walmart Chile abrirá convocatoria a proveedores de Valparaíso",
@@ -294,6 +294,24 @@
    "nombre": "Comercio en La Araucanía",
    "items": [
     {
+     "titulo": "DIPUTADO TOMÁS KAST Y ALCALDES GESTIONAN CAJEROS AUTOMÁTICOS PARA LOCALIDADES RURALES DE LA ARAUCANÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbHYtNDhfb0wtOWMzNlY1LVJ4RmlIazFXd29ERnBlZDBxNTA1aFFmSnRRNHRuWXNEeENPbW81Uk1NcTU3bGhOQlNHNkJRb19GUWtaeVlwTUJzQlJuZFBpdFhGcFFJV29aMHYzVFNieW82TTJzNkx5STlTcXBMLVprYzc2bTFYcnRKTmNrbVY3cEoyUXc3NE0ta25OQWNfb0M5SFlhMFlUWnRkdGZtMzRGOHhnaGtKZ3YwcVpsekZYYmQwbG5jbngySjF5eW1ocXJjRVVYOGNvQlNEcF9FalNZ?oc=5",
+     "fecha": "2026-12-04T23:48:22Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Decathlon abre en Cenco Temuco su primera tienda en La Araucanía y llega a 20 locales en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGNVVjBaUlNzaUxfOWRveEMxY0Q1SF9MOGl5VTkwcVVfdWp4TkdRb19tcHJmaTVIRmFGdmVGdHBta2Flem9XSm1EUFN3dnBYcUNiQ1JIT3Mydk83cE5vVUZ3a2FrVVJfMEd1Y25HYXctbjg1VzkxMVBydEhoZXZoSlNVOGY2Q3pJT0VDRm1VaVo5TEl5S0lOWkEycUhPZ0luR3hvSGtLNldlOWhWYkdUb2c4RTVMU3BkSU9nLXpMN0pGczZCaldlN0ZTTk0?oc=5",
+     "fecha": "2026-12-04T18:12:08Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "MercadoCunco.cl: la plataforma que está transformando el comercio, empleo y turismo en Cunco",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWZWSWw4RWJyZTl0YzY4QkU5R2FCaGZxeUZwdnhyWmR1WDI0cXM4LW5wSDNNaExuYUY2VUZ1SlNZU0cyNTE5bnJMVUU4OHdnRjVEZWVHUkRwQXg1T1dGT3FXQnVYMkRYRUV4bjhOa2pFQVQ1WUFzcG5INXAtVGhZUjV3NFBsZEtaZnRpakU3dw?oc=5",
+     "fecha": "2026-12-04T17:04:58Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
      "titulo": "Mesa Comex: piloto ferroviario conectará el Biobío, Araucanía y Neuquén",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0YyTHdCdXBaVkN3LU9jU3hTMC1QTnJDZkI2VlFVRC1xTGZmNjhSU3pyWE9xakxDV1YxRmJBLVQ1OGpZOUkwdVZGLWJoREpTblBfX3Fxd3puM3ZLVFVMNU91QW93WU9oS3cyM2lnUnNyM2x5d2R2OG95cG12WXZoRU5JcFZIR3V3OVVSQUhwRVRqdGRINkFaSEhvdngta2ZEZy16V3ZHTHhvbWJBMDVxSEFKZEZrcTJsVFhGNU51N0VVc3lnWDcxbGFnQQ?oc=5",
      "fecha": "2026-12-04T08:55:00Z",
@@ -312,12 +330,6 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "CAFÉ DE ESPECIALIDAD, MÚSICA EN VIVO Y JUEGOS INFANTILES GRATUITOS OFRECERÁ BAZARCAFÉ EN TEMUCO",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVl9oQ01KY3FlbmxJX3VtQlV4YTNHbnV6NExLQ1F3SEJTaWRleUxHTjRvQVNXdFA4aUw3Q204QWxQenNDUlFWZElyZUI1cHo3MGpadkJIbEhzXy15QmQxSXRnU2xSaHF0UVZoaWctdTk0czNDZFpoRlJYaHNMTkllMm4xbi04MjhrSzJRbndGQXd1bDdYTFFOb296OUR0NWNLSnRCMjdTbVNEei1LTVBYT2NSQmZGVTE0OGJxbTVyMzBmTUxsVkJnY1A5eEh6anVJeFJ5Z1dn?oc=5",
-     "fecha": "2026-12-02T00:21:32Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
      "titulo": "Estudiantes de Ingeniería Comercial de Temuco conocerán ecosistema de negocios e innovación en Brasil",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUjR1aXFIZDRRcnpoajZTVWR3RzNCUXpaYi1GVHRrVGJOUVBTSlZQVW1TUi04dFZYaTZTM2N5ay1HTU9ZUjdGQVBlM2dfeGRlZnlFVDF0dkV3dWV4OFZsWlJwTG92djRKWjF0Vy1wNUhfWnV3SUNUMlQwX01QMUtGdk95aEMzai1JX2lWb0ZOQW92aUJlaHlrdm5UdFpuX05COF85RWpjZ2k2MU9yUGlKRWIzM3dFNDBwbEF4a21reWM3XzR1V3NOYU80ekFodHVWQWlWM3VuR3BIOHkxUXZRM3QyUV8?oc=5",
      "fecha": "2026-12-01T14:46:14Z",
@@ -330,10 +342,10 @@
      "medio": "Canal Sur Patagonia"
     },
     {
-     "titulo": "LA ARAUCANÍA PIERDE MÁS DE 5.600 TRABAJADORES EN UN AÑO CON CAÍDAS EN COMERCIO, INDUSTRIA Y AGRICULTURA",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQTRXNXRPUFd5WUVDekY1VFJsTkxuc296Q1gzamdISDByeXJhZ2JIaDRwelRUUmFrWVBmNnZnLW5xRnoxWTk1RjhGMktxc09kV3RicmVmdVItZmZvUlVyQmFiRWpXUFhjb0ZHLXI5aHhITmFoazdabkpYX2RWZzM2dEh5Qm5FTGdBQzRBRjFPOTNubExaNGFYOHhyLTVQWFdyUGVLT3pDVnpqcGtlZ0NROWh3NW1zNlVtSVc5Y1gtU3ZvVndkMDAyVThqdlNFYWJCVXdUN3FpakVoRGpUTGhzSQ?oc=5",
-     "fecha": "2026-11-29T00:15:44Z",
-     "medio": "araucanianoticias.cl"
+     "titulo": "LA ARAUCANÍA PIERDE MÁS DE 5.600 EMPLEOS EN UN AÑO CON EL COMERCIO Y LA AGRICULTURA A LA CABEZA",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDFRN2RraTBoVkd0YkpKem1iLXp2MHlOSmVjWDB6T05xVU9Jc1JRYjZiRGF2RmNNRjkwdFp0Qmh2Qm81QlNMRGpfbVlESWYzdzRQNk5FLWFHSmtndGVvV3ZjQWk4bDFDd2lvaTZrYWFhY2QzRm5IM2VBVE9EVnVnWGJSZHF4RUhBNGR2eklxSk9NaTZveEU2UXBINllrblpDSWs2MHJQTW5ULTY1bFlJYWMzTlNVZ1YtMERLbmZYaDFzZ2JidWlVQkVyNXBCaGd6UDAtWG9ncw?oc=5",
+     "fecha": "2026-11-29T00:18:14Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "codigo de comercio",
@@ -369,18 +381,6 @@
      "titulo": "VENTAS PRESENCIALES DEL COMERCIO MINORISTA EN LA ARAUCANÍA CIERRAN EL 2021 CON CRECIMIENTO HISTÓRICO",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMzA1blVrNWJLWDRkSFMyNk5hbWptTGRHYVZTOHZINThxMHQ1cE1JXzhJX2VfYWtUQjk3UHV5QmxaYnpmakRLVld5YjZhcml2bjdpOV9MUFdBcWxzVlFoRlUxZmRYWl9SSWJjSUtQZEdzRGhoVUc5VWFudWo1a1hpM2k2SVBpVXlidHpoWDFYQmlLNlFZWThxZ21EZFREb1hIX3ZhQy16QWI1UHc2cjBZQzMxaDZoSVlfYy1vc2s0bWpraUt6Yk9SY3dLdW55dw?oc=5",
      "fecha": "2026-11-15T05:14:39Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Cámara de Comercio de La Araucanía advierte riesgos de desabastecimiento por paralización del transporte de carga",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXZlSF93X1JnNE41bVBhcWwzeHZmRExmUHJtS0cwbTZESGg1OEJ6ODV0T0FtV2lheHo5eHlLUlVIMGpLVlNjWmpkRlNHbHFiUDVqNC1vU3REWnBPYk9sRzNKZzFFdzROd2dROUJIcWp6QVdELWViQ0V6U0FFR3BySDh6cm9FR2N1M0hHZG5fN0pmR3hlbFF0ZmF2RlRDSXhTUzJYZEFtMTE0SU45YlNPbmZJLTdHYXdYa18xN3gxNGlMVUV1alY3dzRTemphUQ?oc=5",
-     "fecha": "2026-11-12T08:00:00Z",
-     "medio": "radiouniversal.cl"
-    },
-    {
-     "titulo": "Once becas para certificarse en inteligencia artificial llegan al INSUCO de Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemVfOVZ5Z1ZXSjF6bkYycjNNcFViSDlfbTZ1TGJCaU9mNm13U2NoUF9TanVoQUhVWTZzM0J2c0lWZ0hocGt0eWFPU2VaZjZ6ejFSUW9oRTRsLUN4VWl1WE1WREl2VUMwSmo0bXdZUG5UTzNLUWNmRWtvaU9GUjNaSzh3?oc=5",
-     "fecha": "2026-11-12T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
     }
    ]
