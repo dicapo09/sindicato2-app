@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T21:59:50Z",
+ "actualizado": "2026-12-06T03:28:27Z",
  "fuentes": [
   {
    "clave": "forestal",
@@ -72,6 +72,12 @@
      "medio": "BNamericas"
     },
     {
+     "titulo": "¿Quién pagará por la madera destruida? Sector forestal boliviano exige resarcimiento",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT3puUWZUOTFRNzRZWXNoaF9nSUtmOXBta3gtS3lXVDRhbkZzM3Zzc0tQUWNINFQ5Zmo0dVlSVHViMWFDdEktejJmWTVjT1o5QXF0allDc3R2WDZGZ2Q1WkM3ejJRYkdURlJqbFlGVkNkZW1UTDl1WlpuSjZLT3FsLTRuLUF4b1F3YzNmMWtNbkM1bUxINFRwM2xPcXFlcWtDQ2hHaFRwV2pTazZhVkZrYWVQYW1TUmlBS01EZGFTTU02akZMZjFiMm5sdw?oc=5",
+     "fecha": "2026-10-22T07:00:00Z",
+     "medio": "Red Uno"
+    },
+    {
      "titulo": "Sector forestal boliviano reporta pérdidas de $us 100 millones por madera retenida en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUExxM0JMV19KMUNLUFlaNmpaRFBFb3R1V2VSdnJMZU1lRDl1T3Vmc2VsbTBvSDJPNjlyZ1NQS1dJTDRIZFlqOW9FLVR2YTlNZ29uUDkwWTc1bDlzaUVWTUprMDUwcHhLWDNGMUFHRlAtZmdRSGhkS29jN2Y3OHJhRzlabHBoc0RoV2FGSjQ3bmJna3JZTlRoTXhHVWY2aEdHdHplZnJxX1dfQlJxeXc4NktWSVg?oc=5",
      "fecha": "2026-10-21T07:00:00Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeDhXeE92a3FlcGpBY1BFZ1YtM0RMd0xnSkN3RGxEOExyOUh4c0xMZXJueHRnTHNZWUh5dUhjampwdUVxQXpTbnhqTFNVZUZlbnZiaV9lNEhKWWpEdzNwMV90Z2E1NE82XzhSUVVrTlI5aDhERjBQd3dOcHJGZVJpX0FnckhMSkViSk8yS3YxZm93ekduRE4zRXM4ODBCaWNKdTB0eHczMlN4cWItME5xWjlvOFhydW8?oc=5",
      "fecha": "2026-10-21T07:00:00Z",
      "medio": "EL DÍA - Noticias de Bolivia para el mundo"
-    },
-    {
-     "titulo": "Bajo el lema \"Bosques Resilientes\": así será el X Congreso Chileno de Ciencias Forestales",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTNCX1cyX3ZzZTdDdEhaMmxFcUVkeWo1emc0VVFFZGZRRlJLd2hHUlBJbGd0VTFMb1hpOXpLQ2dtOGEtWTlMWUllWl93a0c0dkNMUVFwRGR1MUFIaE9qeXpaZGdDRWgwRGF2a3ZQT3dVd3R2WHFpeUZvczhWaWJ4U3V0NkZ6ekJnNDlKZkFNY04wZmJ2TGUtb3A0OExQdlFBN0k4WVRBNHRsTzBYNGxTazNnQVpHQQ?oc=5",
-     "fecha": "2026-10-16T07:00:00Z",
-     "medio": "Forestal UChile"
     }
    ]
   },
@@ -228,12 +228,6 @@
      "medio": "radiouniversal.cl"
     },
     {
-     "titulo": "LA ARAUCANÍA LIDERA EN INCENDIOS FORESTALES A NIVEL NACIONAL ANTES DE LA LLEGADA DEL VERANO",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNk5mT0JZZF8wTzEwVEdqd2hOU0FydGh2SEVwdW15WWhvdC1zNVplTXhRX0RSd2d4MHcxc3hGTlJnTmhhZ19CNC13dm50eEU1eEl0cnBpa3ZKWTNZSGRMZUtLWjlZT1RIV2tMYTNIS0c3TldwS2NqSEZsU0FsM0d0OFpaaDIxREZOYUd3ZmdvZWNBTGtRclBobEYtRVhDaFQ2WlJsNWdldWF0dEI3RGEyQ0xtSkpuY2UzOFdmUHFUeFNmb0FIaFJiTEZrRHI3SWhUcHc?oc=5",
-     "fecha": "2026-11-29T00:48:14Z",
-     "medio": "araucanianoticias.cl"
-    },
-    {
      "titulo": "Conaf fortalece la detección temprana de incendios forestales en La Araucanía mediante inteligencia artificial",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVVvbXZUUHp6TDN1ZlpxZkNDcW9zaVY4RUJnUXVTNkhiY2dwOF9ZVkpsWDZ0c1JfcFc5eXRzVWRZdGd6bzNjMVF0dHVsTHkwbXZPQWt2ajU3S0QtOGFXWk5PTUlFbFBkV0xJMTE2VTllSDR0TUpBQW4wd09hNi1qbXB1M2hfZU9vUGxmazUzVkJUdmdUdG5yeG56dFI5SW9EblVNR0VfdnRnWWxzS2k0dldFVkhRX3hyUmVicDNsRXR0NFdiSGw2cmxLc1JCcTg?oc=5",
      "fecha": "2026-11-28T18:44:05Z",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUkl5a3B1U3U1LThmLU9iTmlKN1FrdUN1NEpxcGFpUHpIOW1LS3VmeUtuZVQ3S0lHbDlJSEM0ay01bUdhYWVDUmdYS0N4aXl6UHZZYlZRZkFsd3hVTkd6XzRhSE1rVUNEcmZYeUJMZmF2bUFKM1JmSzlrZ3QtaUkwdnlVX3dpM3plUjBINnV0c095Yl9XMzRtM0pKendQRmQ5NWlnXzZDMERKMWtFYjMzaFFGa045a09DUUlaMHFjcVFXSlV4MWUxQnYyU3A3WnBkNjJkajVMdFFZYWRMR2c?oc=5",
      "fecha": "2026-11-19T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Becker exige anticipar los trabajos contra incendios forestales en La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOFk5b29raERUcmYyUTRySmRGSGNhM09KczhVWlFaaXJoanRaUl80QmxlMnJnd0tGME5lTUtCbUxmR1ZOajc5YVFTaEo0ajVka0s2S043cmxvQXJKVlVlODJNcFU4X1RQLXBIZm9UUzBoc2pCVDAtYkV2RXRQcG9TWGZjdG56clc3QW04bjVRRFAwLUE5bnpqLXpHV3BjcmsxNDVZdExpa3dTSlB5a2w4RnE5WC1hM2FXS1ROYmNFRHY?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
+     "medio": "Temuco Televisión"
     }
    ]
   },
@@ -298,12 +298,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkM3RWZ6WXVBRmYzTlVWQ1pfVEpmNWhHN3BOMl9KcDdGd2JCMjRxMTl2eFQ2OXVGRUFrd3JGcnFKZUk5b1g4ZjJMV1d0MzMtenZpUUtDM1h4dDNFd2RrSkRTZDltY0s2NkFaVDA1YkF5azZsVHRhNVlPMUhkaktOdkVsTzRWRzcxd2U2TnlJS19PUXZ6N0lSdnczUVh0czUzaW9JUUIwNVhQMkprZnR2aXhielg0WDhGNDlSejM0TnRvdw?oc=5",
      "fecha": "2026-11-27T17:58:30Z",
      "medio": "UGT Cantabria"
-    },
-    {
-     "titulo": "Chile. En huelga trabajadores de planta Maule de Forestal Río Claro: Luchan por aplicación de IPC en sueldos y mantención de conquistas laborales",
-     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbEZ3ME5GVmw0RGVKa3lNZVFQSWVYeTJNSnctcHlIeVY2MXowRjdoWFZtQW1pYWZMalFfRzNTMzhXTGZkV2dFdldicWJjbkhUQzJRTkFyWDFVWlFJdU5tcDNBRUtPOWFmck9SMHBVaXkyR3RadWVzQy03c0J4LUhsLUdzZnlMbjhwLWxieFZmWDBia2pJTlhNQTJEc2NxZFNpTFBMOGRkZWNjQUhBbFJKYnBfeDkxRTFXTkhzVzcwQ1FPbHVEUndPb1lPMWlwdFUxVHM4bzJsd1UwREI1NVYtZ2tlMjJja3VxdUtDb29pdldaLTNCbXlqM2EzM0NfRG9IbEhSdXJfcjdnQlBE?oc=5",
-     "fecha": "2026-11-24T08:00:00Z",
-     "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
     },
     {
      "titulo": "Muere un trabajador forestal en Amoroto tras recibir el golpe de un árbol durante una limpieza del monte",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVk9obHVYQ0hUcTJZeHZabW91SDBwcGhPb1RjU0dKVTNFUF9RbmU4NDI2VVJNVWdHOWotMkZvemRaclFHYWVwNEZORzdJNGtxXzhoVUQzUjNnQU92NlFpeXhLMmdIMlNTVWFOS3p6ZzRhWUtkTVpOdXJHc3o0ejhFM2F3QXJIUXlZZnJtWm5SdW1lUQ?oc=5",
      "fecha": "2026-06-30T07:00:00Z",
      "medio": "elciudadano.com"
+    },
+    {
+     "titulo": "CSIF exige al Consejo Comarcal de El Bierzo que reconozca la categoría de bombero forestal a sus brigadas",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMnhRaDVXbElMbVptbzBvS21KMExMZDh2bENyRE51dTJpRU5zOHM4bjJlTkpmT1Voblp0a3ZUWENZSFdrWEVaWTI5SEktM2RrTGIwb2lyandtMjJKbGF0VDczR3g2Vzd5WEZkdHFPamJXU3N0VzdLaHFyM3VQNldqbDRwY1FkNnZ4bzJ6LWZ0R250Y2lpTm01UXVPcDZpRno1NV9jVUV0Z0hmc1UtT0RycUVhTFNSbHo3Ui1JUzFMYS1ZTDU5ay1QZ0otbTdlQdIB0wFBVV95cUxPaTl2THdkemg5cTZiWVowWW9IUER1dnRXcG9LZ29kaDV0MldhX0U0Nnk1RzRiVnliWWNJcmxwcVlDTnJfOFBrd3hYODh5X0hxeEdtalMyb0NaMEVxWEk0Z0xPUTlhNDVLZjNSQjdLcGt0T09xV2RYMTI3UzZOLVJyS0hxbDhqYm01Q1laOGdVZDJsQjVac2ZlZi0xbEZwZm5tVEF0TnB5ck92RHVvLVBQeC1FWUl3WWFnem1iV0dfdm1ZZUNGQzJQWHk2VXFnWTc3OUw4?oc=5",
+     "fecha": "2026-06-22T07:00:00Z",
+     "medio": "elDiario.es"
     }
    ]
   },
@@ -400,6 +400,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmpWX2VtdkduRjNmQWFqbHZkb3htcUJuSGhjVHZOaVVNUmdIeTl3TGk4bGRicHdFQThoZ2MxR29TTHF5ZlY0R2lUd0lTWlNUTmFtckR6NEx2bXVRM3ZIcDdQOGRSRVRBRW55UkRnQmU4X3k4UHZjdlhiN3Z1MmpnRGdfVkFjaElpU28xNjlWWjc4LWthQ0lORW9tUThfdHlERF9iaW92aVVXX2xmNWh4b0RudHhIT0NDV2w3TzgtYWNBWWx2UnhFMFo2cmJmS194Z2pqYXQtaUZGbUdRTFN3OEJOc3hzUkM0OENGRzc0YWlBUm1XZzZR?oc=5",
      "fecha": "2026-11-30T08:00:00Z",
      "medio": "Revista Logistec"
+    },
+    {
+     "titulo": "Dirección del Trabajo recuerda normas de protección de trabajadores ante exposición a altas temperaturas: Todas estas medidas deben ser adoptadas oportunamente porque la salud de los trabajadores es l",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ka05ULUQtQzhNZ08yWVRmVzc5NXp1ZmZNN2VBOTBCZWo2MUpsWjlRQWEtQ25xREk5elZ2T1dmbEZFRHpyWDVCRlJGY2lGZTVFUkNMdEJkT0VsQzRpQVBfalhMcGNjOUE?oc=5",
+     "fecha": "2026-11-23T08:00:00Z",
+     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlFwU19KRVhVQVdRcUlSR3VXdlNOd3c5VzcxMTJZS2lwYmhuVVI3cXh0TkIwWGJPdDBERUM1OG9ieG1TUnhPSnVlRU81eFI4ajNDTGFjZEVMbXc0d3o1ZGJqNUM0cUZnV056OEcyY2NZUjE3QmZLLVlTdTJaaFEwdmNYTDZnVnBjdHRHMXFPcVZKNXYyR0RYVjNBejhtQ1c0amdCOU5lN0lyMXBhWFctNG1telUwWjBFbDFoN1RRVmplNWRDMWtzbmR4VFl4YVVvbjBmZnN1OU0?oc=5",
      "fecha": "2026-11-05T07:40:01Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "BHP ofrece $28 millones por trabajador al Sindicato N°2 de Minera Escondida en propuesta final de negociación colectiva",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkxmM0Y5Y25LcUpDSTc4ODVBY0FhNnRXM2ttcjJxb3RtZVpqZmt2b1ZuV3g2WTZGYXBqVnd1UUFWLW9PMHRCdk5WTkJUdWgtdkVwUWV2bkhIM2QzZU9neDRUazZNbV8yUzJ2Wm5TdDZHVG1xeXVoSUk3dzY2b0RPQnFZRk90N0l6OHRieTVhSWQzT2otV19NOFI0MldXQk4zYVhMVFYyX2ZORW56NDZGQkZvMjRyQzd6Vko0bm5XeXk1dDRYNm1FcGdxUU51UWJPbXZkMGNlTXVTNDlPd1JfdUJ3?oc=5",
-     "fecha": "2026-10-13T07:00:00Z",
-     "medio": "CNN Chile"
     }
    ]
   }

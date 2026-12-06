@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T21:59:47Z",
+ "actualizado": "2026-12-06T03:28:24Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -15,12 +15,6 @@
      "titulo": "Supervisor/a de Cajas, PT 20 hrs, sábado domingo, Falabella Punta Arenas en Falabella Retail Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjJ5eTdwRTBNalJXVC1LT09jSjVGSmk1dnBhd3BmYjVqY3RxZFp5Ym1kVERyX1E3ZnFJSEM1b0pEamppUHZtNTAzYldwQjM1enJIVjJ5ekxCRXpTTE5sMm16NVN5d2tIQ1F5QkhKalY0YTBUV3FrUm4tanpYNGpkY0Q5TklfVXBLaWhScUlENF9VdVRsMnBHT2pjR2JJYjRsNWlYMjFaWW5lM1FrLWtyejVqLW55amlKUHpFZXRUV2lwb3FsREFnOE5yY0VOU2k4WnJiQg?oc=5",
      "fecha": "2026-12-04T03:00:00Z",
-     "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "YouTube Shopping llega a Chile con Falabella y Mercado Libre como socios",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMmRmVTFyQUJsRlhVS2FrX05kdVMxS2JXeVN2Q2pBTVNVdlRFWDJ4SUhSbmpkTmZqc3NYNC1HYkl2SHdTcVZBOUdBRklWeEExUFp2c1NXLTBaV2Zya1UzbGlWdFk2cExiZGZnQjZZZjdOQmdjV0Jxc3VMUzNBMGFPUEIxdjFjUURYTDVTN0VWSTB3ZEk3aGM1QW9tWmF6VG11REVkZW5DbDFnbFl3TUk4?oc=5",
-     "fecha": "2026-12-02T20:13:38Z",
      "medio": "Supermercado Al Día"
     },
     {
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEU0N0FQVk9aemlGR05iMWtyeDN2SUIyWDJ0a2drang3a1VvV1lzM2NHLTFKS0ZyTHBKQjFKWnpoR3pSeEJoOWNRYnpMYWRPdmtBblh3cVh4ZVllREoxZ3BBdzdkdjdtakVEZ0pzYUhuckxFQWcyOW03dWVkYnBJbFFNTnBNdlhSSVpWNU1JNU1yZUpXLUUyWTEyaDc4bWxCaW1MX1ctQkVNblg5c2FnadIBtgFBVV95cUxOLVlaR2x2bGxzWnIyVkZvZXUxVWgxNU11UGJNWEZVRE55TU0zM3oyS0pFN2FCcmdxMFJjYTh6OWlDNnZ0cVNFRWdWUXBfVFZlSGVOR1llMmJQQjJZQlU1QU03cElSZjRHb05NY0c0NmVrS3RTWldNaU5PTnBHT0p1NS1kY3R5UDVheVFTd3ZHQTN6YVZrV3M4ME80Y2k5THo5UDl2WU9rS2VuVFdMZDN4WXVEOXRnUQ?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
      "medio": "Meganoticias"
+    },
+    {
+     "titulo": "Walmart Chile genera 550 empleos con tres nuevos supermercados",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTR5dzRnbi1WcEp2TkIzdkk2WmpKa1YyNEtibTZ3RVpIYjJmR0VzX2xuRXBzdGdfWThXOVRoX3JnaGl5eEh0ejVJUVZUdGl6YnNiMjk5N053cXNfbFViMG0zajVUb18zdVQzWVhrUS1rQjE2TUFHR3FFek84WTJVZmxhWmw1bkg2YjVWQWxJU3BZU19RMGVGd1JB?oc=5",
+     "fecha": "2026-11-18T19:21:46Z",
+     "medio": "Portal Metropolitano"
     }
    ]
   },
@@ -258,22 +258,16 @@
      "medio": "AS Chile"
     },
     {
-     "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
-     "fecha": "2026-06-10T07:00:00Z",
-     "medio": "ADN Radio"
-    },
-    {
      "titulo": "Diputados aprueban proyecto que pone fin a un feriado irrenunciable: Cómo afecta la medida a los trabajadores",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3BWWjI3ak5jZzVjMFZ4Y2V4Nk1XcmY5Z1AxZjFPVkh3QmRwZXBITkZfSDRvb1REZmJHOER4YXFQdzhPMVVOTUZYZW5QS2diZ2NWMXJROGR4RTJ0WGVxN1F5MDlwcS1DYUlHZzhQRkVERUR5WC1BNEZUVnlESGtlS3ByRlpiMHhPb2oyUDlOQnhHMURRUEwzRFdRU3Z3N1ZTSWJ4TmVhMHJwTjRkYmN2WG8ySURjdVJTaHBfM2RYdEwyLXVnNzV2aGQ0a1lPMXZJRnpfYTRCZmJlcUlqTTNWdy0ya27SAeoBQVVfeXFMTkNoNXNTa0ZRU3JjYTBlMTVyVTZzd1VlRTI2eFFwalVhdFcyOEdFd29QckViekl4Um8xZU4yLW03WVBuTVdkaDVzSWxVaS1QUGcxcXFWNFZLNnUtTE9OWWJEZ3Nic1JMZXJ2dm5hdzd4dlRHaHZWbEYzS0FhMUJSdjFXQ2VxbjJ3Q3FXNFBWSlZ2ektIRWtJMTRCeklWY25tckgyb1B4bHFqS0J2X3NuOVZCdTVQV2JDWURnbXRFcjZRNV9oVzhkSElGb0tZYmJMUi1WeURfSU9ncXoxSVJneVZrazZsang4NnRB?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
      "medio": "Radio Pudahuel"
     },
     {
-     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
+     "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
-     "medio": "CNN Chile"
+     "medio": "ADN Radio"
     },
     {
      "titulo": "¿Se trabaja o es feriado irrenunciable?: Revisa cuándo es el Día del Padre 2026 en Chile",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSGM4cm5MWjZTRE9HNERReDRXbW94T2lJczBlRjN3Um5LRzZ2Y2Y1SEdVTTloTFE5ODBJaUY0Uk1iYnJScFlSeGpacDdiSFZKbjhmNnBGMVBYUWdod3NZcUdzbE10TFd1Y3NETFBMMExHZmYzMFBnRjllX3VHRm5zNzFXd0lDenRsOGNHZE9RSThqblpqMVM5T2xLaW8ycWJGY0o3UEQzOGZYNmM4d0tCa1ZzRjM3ZjVFWVprblhwM2ZvYVlSSG9haXRSU2c2cFJ5OUdFOUY3QmM2dV9TX2RzRnJ30gHnAUFVX3lxTFBBSnVXQXhHMDhuZWc1T2hNX2NHLWVPWklpRWhCbmY5ak5Rb0p2NjhlUkxocXgzdFhybUR6Ylc2YVhmeVM3dG1saEUyaWdnMzRsNjN1UGRtM0hZN2ttbklrdmJkY214ZFlreEF5SGEtNzlYSWhBdjU0V0M2SFRXZkg4WU1MOWpYakNhU1VDVTd3WWVJaHkxRFpYdXRybjNpOTZOZ2JULUxGLVRJWi1sajdVclcwQXpQTkFPOTZmdGdDUHdNVFBTVVdaNG8yOFp1WjVTM1ZhZkNzZUI5RmxKcGRxdk42bEk1dw?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
      "medio": "Meganoticias"
+    },
+    {
+     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
+     "fecha": "2026-06-10T07:00:00Z",
+     "medio": "CNN Chile"
     }
    ]
   },
@@ -293,6 +293,12 @@
    "clave": "araucania",
    "nombre": "Comercio en La Araucanía",
    "items": [
+    {
+     "titulo": "Municipio retira puestos de comida rápida ilegales tras denuncias por amenazas en el centro de Temuco",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV28wQ1lLdEdsOXc4UTZqdXRJNHRoRC16X2Z5VUUyMjR2dUVlMFdZcnFLcEY4M1pyVmk3MzVBbnh4QzhGb3dqdkNFQUNwc2xDbU5RdW9XREoxZFF3TW1vMC1aVk10dFlaTE9GajRZcWRiMzVoVUlUWV9EYm9PRzFPYXhYMHBTUQ?oc=5",
+     "fecha": "2026-12-05T07:06:40Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
     {
      "titulo": "DIPUTADO TOMÁS KAST Y ALCALDES GESTIONAN CAJEROS AUTOMÁTICOS PARA LOCALIDADES RURALES DE LA ARAUCANÍA",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbHYtNDhfb0wtOWMzNlY1LVJ4RmlIazFXd29ERnBlZDBxNTA1aFFmSnRRNHRuWXNEeENPbW81Uk1NcTU3bGhOQlNHNkJRb19GUWtaeVlwTUJzQlJuZFBpdFhGcFFJV29aMHYzVFNieW82TTJzNkx5STlTcXBMLVprYzc2bTFYcnRKTmNrbVY3cEoyUXc3NE0ta25OQWNfb0M5SFlhMFlUWnRkdGZtMzRGOHhnaGtKZ3YwcVpsekZYYmQwbG5jbngySjF5eW1ocXJjRVVYOGNvQlNEcF9FalNZ?oc=5",
@@ -366,12 +372,6 @@
      "medio": "araucanianoticias.cl"
     },
     {
-     "titulo": "En Expo SOFO 2026: PTI Araucanía Frutícola de CORFO y SOFO cerraron el segundo año del programa con ciclo de charlas técnicas para agricultores – TemucoDiario.cl",
-     "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOElENXNLRTdjdkhwNm9JaE0wVk9zeDExNFQzS3pTQ3ZaamZibU14N3BrQXdObFhuT0FocGVxTTZWQW1iNHAzaFUwMXZsSzVFLVZ6WlZNMlFydVhsNUg5NlBVZW1GYXowUDRYUzFGZUkzNzlEMlNIbDhwY09mTkxNaWRjVVliOGlHWGcwS3ZhdkRVdGZTSHpZclE0eDRPemJuRnB2eXc4TTFZUUZhN0FaQzdsUXVpWkwwUFRqV0I4bmJtTkpUSXB5VVRPdk0zT2J6bnZYRGRXLWppYVFBdGVUd2JSNU1nemJLamJxRXU1NzZVbTdJbXNIMU9xbF9tX05TZ1R5djd6Z1BWdw?oc=5",
-     "fecha": "2026-11-26T20:06:33Z",
-     "medio": "TemucoDiario.cl"
-    },
-    {
      "titulo": "VILLARRICA VIVIRÁ EL 5° MOTORAZO ESTE 5 Y 6 DE DICIEMBRE EN LA COSTANERA",
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkpzVTdlUnVEbE41VlVfQVlQWnl0eWNxdXhmYXdUd1NvWjc5XzQwbm96NzNNTDlYbTZoMWU0cTFKWERQeHlRWWltbk11MTNTQ0c5NHBOTXRsWUY5d3pJeFdXbWxLUlRqT0NfYnBKTVZwVHRLYzhuTndCaUg4Qm9RTEFneWtKc2piSS1KOFoxd0k0UWZKSHRoUnpLNmtrSUJrcnJnNVcwcjdZTzhkaGNCZWZZWnhoOG8?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
@@ -400,6 +400,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmpWX2VtdkduRjNmQWFqbHZkb3htcUJuSGhjVHZOaVVNUmdIeTl3TGk4bGRicHdFQThoZ2MxR29TTHF5ZlY0R2lUd0lTWlNUTmFtckR6NEx2bXVRM3ZIcDdQOGRSRVRBRW55UkRnQmU4X3k4UHZjdlhiN3Z1MmpnRGdfVkFjaElpU28xNjlWWjc4LWthQ0lORW9tUThfdHlERF9iaW92aVVXX2xmNWh4b0RudHhIT0NDV2w3TzgtYWNBWWx2UnhFMFo2cmJmS194Z2pqYXQtaUZGbUdRTFN3OEJOc3hzUkM0OENGRzc0YWlBUm1XZzZR?oc=5",
      "fecha": "2026-11-30T08:00:00Z",
      "medio": "Revista Logistec"
+    },
+    {
+     "titulo": "Dirección del Trabajo recuerda normas de protección de trabajadores ante exposición a altas temperaturas: Todas estas medidas deben ser adoptadas oportunamente porque la salud de los trabajadores es l",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ka05ULUQtQzhNZ08yWVRmVzc5NXp1ZmZNN2VBOTBCZWo2MUpsWjlRQWEtQ25xREk5elZ2T1dmbEZFRHpyWDVCRlJGY2lGZTVFUkNMdEJkT0VsQzRpQVBfalhMcGNjOUE?oc=5",
+     "fecha": "2026-11-23T08:00:00Z",
+     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlFwU19KRVhVQVdRcUlSR3VXdlNOd3c5VzcxMTJZS2lwYmhuVVI3cXh0TkIwWGJPdDBERUM1OG9ieG1TUnhPSnVlRU81eFI4ajNDTGFjZEVMbXc0d3o1ZGJqNUM0cUZnV056OEcyY2NZUjE3QmZLLVlTdTJaaFEwdmNYTDZnVnBjdHRHMXFPcVZKNXYyR0RYVjNBejhtQ1c0amdCOU5lN0lyMXBhWFctNG1telUwWjBFbDFoN1RRVmplNWRDMWtzbmR4VFl4YVVvbjBmZnN1OU0?oc=5",
      "fecha": "2026-11-05T07:40:01Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "BHP ofrece $28 millones por trabajador al Sindicato N°2 de Minera Escondida en propuesta final de negociación colectiva",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkxmM0Y5Y25LcUpDSTc4ODVBY0FhNnRXM2ttcjJxb3RtZVpqZmt2b1ZuV3g2WTZGYXBqVnd1UUFWLW9PMHRCdk5WTkJUdWgtdkVwUWV2bkhIM2QzZU9neDRUazZNbV8yUzJ2Wm5TdDZHVG1xeXVoSUk3dzY2b0RPQnFZRk90N0l6OHRieTVhSWQzT2otV19NOFI0MldXQk4zYVhMVFYyX2ZORW56NDZGQkZvMjRyQzd6Vko0bm5XeXk1dDRYNm1FcGdxUU51UWJPbXZkMGNlTXVTNDlPd1JfdUJ3?oc=5",
-     "fecha": "2026-10-13T07:00:00Z",
-     "medio": "CNN Chile"
     }
    ]
   }

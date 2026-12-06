@@ -1,16 +1,10 @@
 {
- "actualizado": "2026-12-05T21:59:38Z",
+ "actualizado": "2026-12-06T03:28:17Z",
  "fuentes": [
   {
    "clave": "pds",
    "nombre": "Minera Pacífico del Sur",
    "items": [
-    {
-     "titulo": "Justicia obliga a Minera Pacífico del Sur a pagar millonaria deuda por plan de cierre en Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVG9nOEJ5Sk1CbUVIYjhyZWhvS3hPQlNUdDBGdGxVY1g1aXNVdDJpd1M1VlBJVExVcWQxWUNLR3hoVUVGejUyTGZDYmU4cU5JcklXRHlPSGpEazBjaktRU2V4SXpHcjFuOHA4cmwzaFFpdTFKa2JzYkU1X19ES1F1VVpETUJFSFlkRWFFZmJtRWJ1MThwUHZjT0x6NkFfQkhxNHp0RWx6TDJJSkRFZmFjaVNkbGRzTUhEWjZ1Q3pSWmdibzhnNElaNXBSbmxrZVNkREdtNE96SUtWNTBacnhjUlFSNGNvNGtfeTRVbm8yZTFxRWpKbVE?oc=5",
-     "fecha": "2026-05-14T07:00:00Z",
-     "medio": "Diario Regional Aysén"
-    },
     {
      "titulo": "Acusan a SERNAGEOMIN y Minera Pacífico del Sur de retrasar medidas contra la contaminación en Alto Mañihuales",
      "enlace": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQdnRMMURSVTh1bV9kQUdMRnpEVnRoSHdndXRZZXZIX3l2ZzFNVEsySnkzYURQM3BTdDRySENXQUZfS08td0F5TmlfYWd3VkVvSEU1aEtFWGFIWHYydk5GSEo4elpxeXFPQi00Ym5UbGFzWHdCUllKeTVpcU04eElYODh6YjZ0bHZYZmxjNURCX1EzSGVhUEJFTkIwaXZlRzA3Ujg4dlBZZWw0M2RZXzB1SjZaMmVvS085aTRteDRvZVp2akxxOE1aRl9hTDZtYTU3cS1ycEFINGE3Um1hM3pad3JDbjB5VzUxSGk5Tm5EYmtEby1idGxlVEZ6WTBoOW83c3FCck50UHJERU11bnllcUNvWlJNNG4xQVpNUU1mdThLaWU4dzJnMWVxb05ISjVjYkhnQkdHYTlCdS1CT3dsM2NQOFRMTGlWN3JCY1ZqRkVTTk1TbGZiclVaSmptOEFpZWY1NGN0SEI1VGxQMWVtakRtVnZGdw?oc=5",
@@ -252,15 +246,33 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Pequeña minería rechaza aprobación de reforma de patentes sin comisión mixta",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa3A0c1hFU1kxVVJTSmpiYzhoRHlpcFVDWm5XR3FqeUxyQ3R2MkotZU1yQ293UUE0dlphZ1h4WnlWSzhKUWRKS1NjY2FXSmI5NWJmdE9nUFRPRWJMVUxPUWNCNnlmdlNoeXY1N2E1SWNxU3VGZ19iNWEybjd2RDFvbHFaTUdVckhoaGd4MHEwUUlLQlZRRzBYMEZ4RHAwejZkZUJ0ZFY5bjd3MEVvV0FVWl9Rcw?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
+     "titulo": "Codelco contrademanda a Tandem por incumplimientos en transporte de División Salvador",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0xhQkdGbnQtblBlNG5SMVA4cjlNZmZjbFhEN2JjMUtmeExRNGFGLXJ6eWRNU1ZWVUk5NExucDVPcEE4Nk1jcVFDY2FOUHh6WDFyS3JRRE5qVDNweEdqQVVEelpWNk1aNXBGUjdPMzdlQzRhaHNtaV9NRldVcWZMUHhZbXZyVE43a2pSRUx5RUJUY0RQODZTNGpoQUxLTDhVajNIVXhlNFVfdkFSRWk2X0NR?oc=5",
+     "fecha": "2026-11-02T08:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Comin presenta Mina Venus Marta con inversión de US$ 50 millones en Atacama",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjNDNkp0aTVhZVBzeUg2V2ZGRGwtaXUyQ01Dek1Nc1R1X1lHRE5kSnBXVm44eG9RcmVQbXByWlN1ekpyXzdjaFJvNEpLSlA1aWtjelhXN0JxT2Z3M0dwdi1QSHFVMU5hUFpwYlI2NC12WExYS3VCdU1HaVR6Ym5JZkg1cnpzNWlULXJ4OTY2ZjE1dm1RQy02SXdKd2IxUFZ1d0NpX1hjTzZDWlh3SHZkUTBnVDZHZw?oc=5",
+     "fecha": "2026-11-02T08:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "ENAMI preselecciona nueve soluciones tecnológicas para desafíos de innovación en Atacama",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDFoaXk3R3gybnk0V3VTQmc3VUctSnhvNUVTdWRxRnl0WmI3Wk1CMVNZRG1ZYjJtVlVpbFdmMG5ZYVR2aWN4Q3JXSnRyMVd3alNqQWFHbDlsVGpJYXFHNEItT0k3dzk1bGt4VjNpMXZhOU1NU3RLT2REN01YYzY4YzRIdlVZQ2hyYUVLMzNnZGpzZ1l6bGNiOWtfVUc5VDFBNkxwcFhrcjBKZnUwU01famVkSmd0SzQ?oc=5",
+     "fecha": "2026-10-26T07:00:00Z",
      "medio": "Reporte Minero"
     },
     {
      "titulo": "Chile consolida liderazgo en minería: Biministro Mas cierra exitosa gira en Londres",
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3hadXpZY1ZQclZEU1haMFppek51RlU3b2xhaHFPNUowRUhtVW5ZalNGYWlwYTVEWTZpcUFrSHlaWXFlbW5walR6ZlhiUTVCZHN4bXRwM05UQXB6SGdHSzNsZzZ5cnF1MHg1LUEzTjRHZnJBbGFXT2FSeFdPTzd2RC1DTlpjWFNuT3BLSzVtS0tzT2NEdTREWmtvODZvN0ZraGN4Ym1tNlBCamhrdEhtNWROUVhtc2s?oc=5",
      "fecha": "2026-10-21T07:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Ministerio de Minería llama a extremar medidas de seguridad ante nuevo sistema frontal",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXpMcEUwZUJMTnh5M3pON09aTUdRRjFnYzUxd09WLUdhNDN4NkRPUUwyblUwUFdDYUV3bVdNN2JwU3BDZDZPNEdHcTVQLUd0QXp5d3ZtbDVHaE9RRHlVamdWNGFTblcwdDB0c3UtTXAwY1hPUGx1WWZTR1Q3S0Vqb0Z4cFJfSnNXNTZmRlRWZktTT184djlWb2FiNFJEUTNFbHlxa3BXUzd1S1V6R2Nn?oc=5",
+     "fecha": "2026-10-19T07:00:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -294,20 +306,8 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "¡Atención estudiantes! Codelco abre postulaciones para Prácticas de Verano 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSnBIaWswMkZnMnEzS0Qzb0pidTMxMkpjNzJ2bTlqZWkxVEVmSU1nWUstYTJnZlJUeU91NDJIWUhsNFNOSUt0T3dRbW40UFl1aXMyTWtVRFdha0RRckw5VVpLSnczNnFFaFpFMzFsWmc0VS1PMXFuYzVhN0k1TUlkbjh4UXZvNXRXaEFQMldYdjJoQ29SZ0hvZGFXTDM0X1R3UXptV0xKRWV5dlJuR1locDZ5R21fNjVTbmhn?oc=5",
-     "fecha": "2026-09-09T07:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
      "titulo": "Shell Helix refuerza alianza global con Hyundai Motor por cinco años más",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYzI3NDE0SFVsWlJsZ1hGNFJHMWVidy1XMi1TUG1QeDFXQ2U2bzJzb1h0TDVLbGtKc3JtaXRJN25CSFVzakZkMUplWFMxYl9rWFdNNGN3ajl3ZlVsQjBSWElGUVBIZ1IzN2d2MzVxZVYtUzJ4ZkxTUjFFUTZ4T244UXAwbnhJdlNycm43dEEyalJRbVpVTWR2YVdKTDE2RkVlNURYNkZXMTNVWmFSRjBnY3pTYXhzNENh?oc=5",
-     "fecha": "2026-09-07T07:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Tribunal Ambiental aprueba plan de reparación por US$ 20 millones en humedales de Atacama",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3dKMDRicGtBTHZGTWJ4bWZxZERZOEh4dkZlTEdaMHJ6bXI3YXFzMGtEemFJLW5ad1ZFMTlvTUxfMElINk5pY01XVkhjcEpxU0N1LUphMi1waVNhcW1KYTUxUnJxNEk1czd5Mm84WXlzYnJUNHVEZUNMSWk4ckFoaWZnZDlyNWRpUk10RWNmVEFuZWMzdEdHYllfYldHdlQ5VjB0cER4NTlnemxZb2FaNnNqdlljNjZYeS1aV2c1TkxGcEFm?oc=5",
      "fecha": "2026-09-07T07:00:00Z",
      "medio": "Reporte Minero"
     },
@@ -315,12 +315,6 @@
      "titulo": "El reto de valorizar los neumáticos mineros gigantes bajo las metas de la Ley REP",
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejdOeHdHZmVCTWctNU96eDluQ2I5RjFSMHJDaG5FLXA4bGlya09QN2lZRVlqbmU5WXZyd1FjVU9NanFRc1BmN283OXpOS09vWkdDVzJXMmZVbFdHUXRpQUZPU25UTUJfWkJnYkVCOG9ZRVgxR2F0a19pQWhrYWJ1SklFc1VreVpMRjJxRmY3d0ZZR2ROZ2UtQURfQ1NOMG85RlNmZXVmNVFoUTZqbWZ2Tk9TOUdadw?oc=5",
      "fecha": "2026-09-02T07:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Glencore reporta ganancias de USD 10.100 millones en primer semestre",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDNqd0dzX2Z0NG1mRnFqTjZJdmlfVGZyNWh1V3A1MHl3T1ptQnZiTEc2RXM3NGk0YWNRdnEwNTRBYlNVdDdySnpKSzZoVG0yVTNaN1NIVGlhMDBJdUU2MkV0dXFvdWdtVFVPYW5Kd3FFcVBrS00zTnAzRmoyaEU4aXBiNzhFU0VvQjhZSTllWHFUbGpaMEJQYkZ0SFNQc2N0Y3UzSXNZVGlZVXZFUGc?oc=5",
-     "fecha": "2026-08-05T07:00:00Z",
      "medio": "Reporte Minero"
     }
    ]
@@ -427,8 +421,8 @@
    "items": [
     {
      "titulo": "Minera Centinela y Sindicato de Trabajadores N°1 culminan negociación colectiva anticipada",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY1AwbUVLUXlCMVl5ZF9LR3ZqZDROQmZFZllYbl9sd2RIWGt1UFVSd1p3aEt2ZmhvQVlGeDZhd08zeTRQd0M3c1ktNlpmQmQ2YV9Cd1JjUWkzV3VFU1NpbXhCZ2loMzh5YVJpZFhBOENvajgzMXE3cUpRT2VjTkp3azNuRENSR20tWmxPdVo3aGlMVXZvX1ozaEVyS0g?oc=5",
-     "fecha": "2026-11-28T14:46:34Z",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1Z1bldkWWw1RFhzZ1RHcnhDay01dld6eWpXSThBWW9lXzB4ai1QM2RMcWRtd01tWjZpYmZsM2M1S3VtUXNxR2JHVkNfRHdabDNnOVdGWWpMbmVjX2lhcGd3UTljVWdqM181Q0VYdFVodEVIaFlDUUFkRTgwZkQzc2EyRnMtZy1Gb0R1QWp2RUpPLXR2VXhDdERZV2c?oc=5",
+     "fecha": "2026-11-28T14:41:37Z",
      "medio": "SoyChile.cl"
     },
     {
@@ -468,10 +462,10 @@
      "medio": "La Izquierda Diario Chile"
     },
     {
-     "titulo": "Antofagasta: Se hace efectiva huelga tras fracaso de mediación en Minera Centinela",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ25NR2RsWkpMeVB0aUtRbUF5NGtSVUctdnV5Smx6VmxYcndCbDlndDBwTUViQUhlRUJkRXpPWmF6WFktNU9PQzdNTUJsREhuRzUyNTZBX1dmZWhiTFpzUjVoTjVtN1ZmWVFMejQ1eFhEZm5wNHhkUGRHZ0FmUFMzU2hjWDhJS3lpSm5SZngxRXdHaEliNzNEdjdvQWNtWHI3TnpSd1ZsVkM5aUp1SXRmcF9ycGVTTnZrbWxMY05tb0VSM0NQaUtHd2NGZTd2dmxBNlkwLUpidEdJYmNoT2llT1VUcmtXUnY1dUs5NHRR0gGMAUFVX3lxTFBsUVNfWmZPWFdEUklsWTRoQV9QdE1La2J4cXlWRko0bTl2NFprbjAwYzhzX3c5Ym5PUXJ2R0s3OU83MERSc1RSVTd0N2o1OXNhalVTaXRCbThSY050NnZIcEdtRTh0dTNoamZrbDFzX3dZWTFSbkZZRzlDZ3NpbC1vdXkzeFZ2Z3hyTERx?oc=5",
+     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
-     "medio": "Cooperativa"
+     "medio": "Notimérica"
     },
     {
      "titulo": "Chile: sindicatos de Minera Centinela inician huelga tras negociación colectiva",
@@ -498,12 +492,6 @@
      "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
     },
     {
-     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmw1Rk1VUUMyMGNtUXMycWFCMlZUbk5VRHI2eEJiR205RVBLdzVvdVlCOVFKWTVBRmVHbGdabGhPbHZYcEUtODU2TXlXb0ZNd0xnc3BiVC1RcWFmVmx3N0JjcjBlMk5oQ1RuOVViRFFOVE93QXotOTZUMzl1RzZnNHpzZkhzTml5TXR5bW5BYklPTDlyaGFGYmdtU1pLLTNwN3ZCQnNEUF8ySHpjRndiUEpQRGV3LS1DTjRWY21fVzdrekNyb0EzTmZEYnhHN09GMlNjRGNGZ0w1TnVtVE5Ndg?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "PressDigital"
-    },
-    {
      "titulo": "Sindicato de Trabajadores de Aramark aprueba la huelga con amplio respaldo",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFRyV1pweDJPUkJ0X3dQSmlHb1lZbVlOcGlXMlB3Tk1ldWgxRWU3YWJJcldOdTNWM1M5TzhaTzVaYXByekNLZDV6TXQ3ZzRfRk5NQWZNc05mSlNwdlhwYzlFM0VGaUxjczFtVWRDTy00bjlnX1BmVEE5b1BydnRjdmljNkZfa1E2QUJoZEdKMTZuMGl3SkViUUpfZzNnWlg4YWlDM2M1LWxYZVFJWFAxYnhiY2kwbjZyeTlVUGdTQkVyaTd1WWQ5WWp2U09XUQ?oc=5",
      "fecha": "2026-09-02T07:00:00Z",
@@ -514,6 +502,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygJBVV95cUxObDZoYlBoY2hCWTdmeUNkcER6ekJoRXRmMnRSV2p0R1NXYkhMbzRBTm1mSkhSUERrdm1iTVhUcVRuZzFHTlRxTENMcGdMZzF1VGk4SnFGZlo2Yk8yQWFmY1Q4RjQ1Vi1EUW9vcEJzSXVJaEdTemRkOThCdklid2MzWXpqMVkxVFdDYnhqNUVJZ1NlZkEtN3lnUk1VTWQwNE4wd2VlbDFpSDlZeU8yMVY3RTFBYTk1VUhBM0pNMnJnUDFaRGVIcmpVODZSRlFqcEdPMVYyd3ZMTnhncG5JWEpLQXhoY1BQVkZQcTU4WFRaMkFBQ0piNVlfUEpZM2ZnZE5UMm03TmNybGdFbEZiWU94VUxUQ0tNZDFzdGJXbE9UTWVxNVZJc0ZRLWVNSzdKbEZSVFVLaGpTeV9sNjByaEQzMXpxSWlJbTZJb3c?oc=5",
      "fecha": "2026-07-11T07:00:00Z",
      "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
+    },
+    {
+     "titulo": "CANDELARIA LUNDIN MINING ALCANZÓ ACUERDO ANTICIPADO DE NEGOCIACIÓN CON SINDICATOS",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEtoTVhCNk1zZEF1S2QtZENrWUxLQ01iWHV6ZzBOemQ3eDdWZlhGU2pIN1lybFRYQ0RyVXR1dFY2eGx6NlNqdVRTdjJCaVU5bVRod1JVQzdZRUFTaDhlOG9uMmVhZ1dQS21pT2x2WUEwckk2VkxkYlJlTVFEa0prSG5uQXJYOFZoRi15eXIxajZUcmJnUzQ1Z3RtaklhLWota1pja0JHLUFNeTA?oc=5",
+     "fecha": "2025-12-21T08:00:00Z",
+     "medio": "Revista Minera Crisol"
     }
    ]
   }
