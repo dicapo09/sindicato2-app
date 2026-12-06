@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-06T13:55:35Z",
+ "actualizado": "2026-12-06T22:03:33Z",
  "fuentes": [
   {
    "clave": "pds",
    "nombre": "Minera Pacífico del Sur",
    "items": [
+    {
+     "titulo": "Justicia obliga a Minera Pacífico del Sur a pagar millonaria deuda por plan de cierre en Aysén",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTWcwWGh0Tzh3UmljcFVDZjFYdGJuZHBGcGdFSldDTS1yeHFzUTV6YWE5NkZQajVSeHk1RkEwWGN0T0oyMTdHR2NKNXRNcjZLOGNWbnpHS2g0ZkJLOFVMUkdoOEJlS1c1aHA0YkJpMTFXT05UZFhVa0U3czFTNWcxc1QtcFQ0MXRZQ25KbktmWDQ1WHhCeWwtNlRPR3lTVF9MZk92aTlQekljWHdnb1dob2t1R1NmNkR3RGpqOFZNQWtuWl9fX0Q3RW1jaXVfdzUzZV9zbFhqNkgxQVhjbHRjZDEtYkZteWt1?oc=5",
+     "fecha": "2026-05-14T07:00:00Z",
+     "medio": "Diario Sostenible"
+    },
     {
      "titulo": "Acusan a SERNAGEOMIN y Minera Pacífico del Sur de retrasar medidas contra la contaminación en Alto Mañihuales",
      "enlace": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQdnRMMURSVTh1bV9kQUdMRnpEVnRoSHdndXRZZXZIX3l2ZzFNVEsySnkzYURQM3BTdDRySENXQUZfS08td0F5TmlfYWd3VkVvSEU1aEtFWGFIWHYydk5GSEo4elpxeXFPQi00Ym5UbGFzWHdCUllKeTVpcU04eElYODh6YjZ0bHZYZmxjNURCX1EzSGVhUEJFTkIwaXZlRzA3Ujg4dlBZZWw0M2RZXzB1SjZaMmVvS085aTRteDRvZVp2akxxOE1aRl9hTDZtYTU3cS1ycEFINGE3Um1hM3pad3JDbjB5VzUxSGk5Tm5EYmtEby1idGxlVEZ6WTBoOW83c3FCck50UHJERU11bnllcUNvWlJNNG4xQVpNUU1mdThLaWU4dzJnMWVxb05ISjVjYkhnQkdHYTlCdS1CT3dsM2NQOFRMTGlWN3JCY1ZqRkVTTk1TbGZiclVaSmptOEFpZWY1NGN0SEI1VGxQMWVtakRtVnZGdw?oc=5",
@@ -22,12 +28,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNYjY0cThFVnZEQWNvVFo0MU5hUWVFeVdTdEs4ajVsTFE1ZzNwajlNS2hWWmxXbV9rR3ZxbFNqUXNmc1NFaG40V1RzRVZMa1pKUmpKZTFpelNkcjNKT25lakJOUS1nV2F2NDhFZmRRSEZDYkxNRVloT1BncTNqdlNMMENLRjV0cW9uMTByeVhCa2xyN0c4T1p1UE9VYVphUUpoU2pCTWhiaEJscUx1M3ZlOWd6VDZxWUtlSzE1SURTMTk1LS1VUXZDaVlwSkhqYV9YSmVnMWVGVXNDelNVSmRPU3NqZDNpYVJtbThCNlg3Tk1fZEI0MjJjQkJONEFJM1NVTjlVUy1hek5CY2pocEpaWWxDZy0xUHo5cHQyZmwxV0NQY2lsbktJUjRRRXRnZw?oc=5",
      "fecha": "2026-04-10T07:00:00Z",
      "medio": "El Divisadero"
-    },
-    {
-     "titulo": "Minera Pacífico del Sur comienza cierre de deposito de relaves en Alto Mañihuales",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQlBxLWZvZzlvdE56di0yc2k1WWJ2VEF4YS1kZWdRS0x1RWdHS1VfNE9uLUQ1ZjhfaHFMa0xKV3NoQXNvNlBfNWNxc3czMFRhTHU0WVJBU01oR09oRk5oWnBqdDVrZDZ5dmNfZjhDeUZCRmxOMlRzTy1MYWNnUFVuTzJEOXBuWjl4RDZoWTNqaHlhMXR6dTdhN21oZDZDYVRUWWozVjRrRGducHp2WW1SQkNoSU1yUUZ2SE1nT214SE9NNnRNWWxhV3FjdGU4akxmZlVXdE4zMW1pQWs?oc=5",
-     "fecha": "2025-10-24T07:00:00Z",
-     "medio": "Diario Regional Aysén"
     },
     {
      "titulo": "Minera Pacífico del Sur inicia plan de cierre del relave Confluencia en Alto Mañihuales",
@@ -58,12 +58,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONkdGeXU4X0NiaEV0Vm1TbGRrRG1fOWx3TmtQeWkxcVlUQzB4RWtybnlUc1RKbVhHUmR3STc5V0E5Q3FGN0QtT2tOdUZjQkZxSGZyLVBNZ19jN3prU2IzOUR6c3N3NDY3N1EwX1JCbnE2bXQ4SkFjbXpBbE9xUUJWbTlKYnlLN3gySVp0aWRoY2xGTWwzVVQ3NDZ3TWlVRTJCa21HMjNMek9ZdXFaZ2Nyc3FFSkw3ZnNua3NTanVDRW14eENTdXNaVjYyT2hjcWhUd2ZrX3VxNUN5cWJkVlhTSnFtVzViZDBIbDJv?oc=5",
      "fecha": "2023-12-15T08:00:00Z",
      "medio": "Superintendencia Del Medio Ambiente"
-    },
-    {
-     "titulo": "Sociedad Minera Pacífico del Sur busca posicionarse en nuevos mercados",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYjBNSTFEcXN4ak1RSmptUk1ZSVJoRWtIYm1oek90eFdueXR4bGVldEhReVNlRlZ2TzVRSF9BaVNFQXloWXpNb1ZtV19hWEgtQzR3VElzXzRuWTg0SEU5TlJ0NEc0VG00WDlUNktqaEtsT2pQZzVPLUMtRHdXV1dLZFl0dy1MYS1pdGVWNVdfSVpBb2xQNHlNOEd2bUdWZXJMN1JYNlNJM2JzQkdHdVpGcXJRbGFZTk9DeEhqUzVfeDhVSUFvb3d1MUdXVWhNSGoxVFNZ?oc=5",
-     "fecha": "2021-07-28T07:00:00Z",
-     "medio": "Diario Regional Aysén"
     }
    ]
   },
@@ -174,6 +168,12 @@
      "medio": "Minería Chilena"
     },
     {
+     "titulo": "¿Cuánto aporta Novandino Litio a Chile? Estas son las cifras a septiembre de este año",
+     "enlace": "https://www.mch.cl/cuanto-aporta-novandino-litio-a-chile-estas-son-las-cifras-a-septiembre-de-este-ano/",
+     "fecha": "2026-12-04T13:00:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
      "titulo": "Los factores que explican el incremento de la cartera de inversión minera a US$111.149 millones",
      "enlace": "https://www.mch.cl/los-factores-que-explican-el-incremento-de-la-cartera-de-inversion-minera-a-us111-149-millones/",
      "fecha": "2026-12-04T12:55:00Z",
@@ -204,6 +204,12 @@
      "medio": "Minería Chilena"
     },
     {
+     "titulo": "Cena de la Cámara Minera de Chile destaca la minería regional y el potencial de Chile y Perú",
+     "enlace": "https://www.mch.cl/cena-de-la-camara-minera-de-chile-destaca-la-mineria-regional-y-el-potencial-de-chile-y-peru/",
+     "fecha": "2026-12-04T12:33:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
      "titulo": "Seminario releva desafíos del ecosistema para instalación de capacidades de innovación de OEMs mineros en Chile",
      "enlace": "https://www.mch.cl/seminario-releva-desafios-del-ecosistema-para-instalacion-de-capacidades-de-innovacion-de-oems-mineros-en-chile/",
      "fecha": "2026-12-04T12:30:43Z",
@@ -213,18 +219,6 @@
      "titulo": "Iniciativa evaluará la utilización de neumáticos mineros fuera de uso en mezclas asfálticas",
      "enlace": "https://www.mch.cl/iniciativa-evaluara-la-utilizacion-de-neumaticos-mineros-fuera-de-uso-en-mezclas-asfalticas/",
      "fecha": "2026-12-04T12:25:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Ingresa al SEIA planta para tratar y reutilizar las aguas servidas de Mejillones para la producción de amoníaco verde",
-     "enlace": "https://www.mch.cl/ingresa-al-seia-planta-para-tratar-y-reutilizar-las-aguas-servidas-de-mejillones-para-la-produccion-de-amoniaco-verde/",
-     "fecha": "2026-12-04T12:20:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Antofagasta Minerals apoya la formación práctica de jóvenes técnicos del Choapa",
-     "enlace": "https://www.mch.cl/antofagasta-minerals-apoya-la-formacion-practica-de-jovenes-tecnicos-del-choapa/",
-     "fecha": "2026-12-04T12:10:00Z",
      "medio": "Minería Chilena"
     }
    ]
@@ -258,15 +252,33 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Pequeña minería rechaza aprobación de reforma de patentes sin comisión mixta",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa3A0c1hFU1kxVVJTSmpiYzhoRHlpcFVDWm5XR3FqeUxyQ3R2MkotZU1yQ293UUE0dlphZ1h4WnlWSzhKUWRKS1NjY2FXSmI5NWJmdE9nUFRPRWJMVUxPUWNCNnlmdlNoeXY1N2E1SWNxU3VGZ19iNWEybjd2RDFvbHFaTUdVckhoaGd4MHEwUUlLQlZRRzBYMEZ4RHAwejZkZUJ0ZFY5bjd3MEVvV0FVWl9Rcw?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
+     "titulo": "Codelco contrademanda a Tandem por incumplimientos en transporte de División Salvador",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0xhQkdGbnQtblBlNG5SMVA4cjlNZmZjbFhEN2JjMUtmeExRNGFGLXJ6eWRNU1ZWVUk5NExucDVPcEE4Nk1jcVFDY2FOUHh6WDFyS3JRRE5qVDNweEdqQVVEelpWNk1aNXBGUjdPMzdlQzRhaHNtaV9NRldVcWZMUHhZbXZyVE43a2pSRUx5RUJUY0RQODZTNGpoQUxLTDhVajNIVXhlNFVfdkFSRWk2X0NR?oc=5",
+     "fecha": "2026-11-02T08:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Comin presenta Mina Venus Marta con inversión de US$ 50 millones en Atacama",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWjNDNkp0aTVhZVBzeUg2V2ZGRGwtaXUyQ01Dek1Nc1R1X1lHRE5kSnBXVm44eG9RcmVQbXByWlN1ekpyXzdjaFJvNEpLSlA1aWtjelhXN0JxT2Z3M0dwdi1QSHFVMU5hUFpwYlI2NC12WExYS3VCdU1HaVR6Ym5JZkg1cnpzNWlULXJ4OTY2ZjE1dm1RQy02SXdKd2IxUFZ1d0NpX1hjTzZDWlh3SHZkUTBnVDZHZw?oc=5",
+     "fecha": "2026-11-02T08:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "ENAMI preselecciona nueve soluciones tecnológicas para desafíos de innovación en Atacama",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDFoaXk3R3gybnk0V3VTQmc3VUctSnhvNUVTdWRxRnl0WmI3Wk1CMVNZRG1ZYjJtVlVpbFdmMG5ZYVR2aWN4Q3JXSnRyMVd3alNqQWFHbDlsVGpJYXFHNEItT0k3dzk1bGt4VjNpMXZhOU1NU3RLT2REN01YYzY4YzRIdlVZQ2hyYUVLMzNnZGpzZ1l6bGNiOWtfVUc5VDFBNkxwcFhrcjBKZnUwU01famVkSmd0SzQ?oc=5",
+     "fecha": "2026-10-26T07:00:00Z",
      "medio": "Reporte Minero"
     },
     {
      "titulo": "Chile consolida liderazgo en minería: Biministro Mas cierra exitosa gira en Londres",
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3hadXpZY1ZQclZEU1haMFppek51RlU3b2xhaHFPNUowRUhtVW5ZalNGYWlwYTVEWTZpcUFrSHlaWXFlbW5walR6ZlhiUTVCZHN4bXRwM05UQXB6SGdHSzNsZzZ5cnF1MHg1LUEzTjRHZnJBbGFXT2FSeFdPTzd2RC1DTlpjWFNuT3BLSzVtS0tzT2NEdTREWmtvODZvN0ZraGN4Ym1tNlBCamhrdEhtNWROUVhtc2s?oc=5",
      "fecha": "2026-10-21T07:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Ministerio de Minería llama a extremar medidas de seguridad ante nuevo sistema frontal",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXpMcEUwZUJMTnh5M3pON09aTUdRRjFnYzUxd09WLUdhNDN4NkRPUUwyblUwUFdDYUV3bVdNN2JwU3BDZDZPNEdHcTVQLUd0QXp5d3ZtbDVHaE9RRHlVamdWNGFTblcwdDB0c3UtTXAwY1hPUGx1WWZTR1Q3S0Vqb0Z4cFJfSnNXNTZmRlRWZktTT184djlWb2FiNFJEUTNFbHlxa3BXUzd1S1V6R2Nn?oc=5",
+     "fecha": "2026-10-19T07:00:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -304,24 +316,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYzI3NDE0SFVsWlJsZ1hGNFJHMWVidy1XMi1TUG1QeDFXQ2U2bzJzb1h0TDVLbGtKc3JtaXRJN25CSFVzakZkMUplWFMxYl9rWFdNNGN3ajl3ZlVsQjBSWElGUVBIZ1IzN2d2MzVxZVYtUzJ4ZkxTUjFFUTZ4T244UXAwbnhJdlNycm43dEEyalJRbVpVTWR2YVdKTDE2RkVlNURYNkZXMTNVWmFSRjBnY3pTYXhzNENh?oc=5",
      "fecha": "2026-09-07T07:00:00Z",
      "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Tribunal Ambiental aprueba plan de reparación por US$ 20 millones en humedales de Atacama",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3dKMDRicGtBTHZGTWJ4bWZxZERZOEh4dkZlTEdaMHJ6bXI3YXFzMGtEemFJLW5ad1ZFMTlvTUxfMElINk5pY01XVkhjcEpxU0N1LUphMi1waVNhcW1KYTUxUnJxNEk1czd5Mm84WXlzYnJUNHVEZUNMSWk4ckFoaWZnZDlyNWRpUk10RWNmVEFuZWMzdEdHYllfYldHdlQ5VjB0cER4NTlnemxZb2FaNnNqdlljNjZYeS1aV2c1TkxGcEFm?oc=5",
-     "fecha": "2026-09-07T07:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "El reto de valorizar los neumáticos mineros gigantes bajo las metas de la Ley REP",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejdOeHdHZmVCTWctNU96eDluQ2I5RjFSMHJDaG5FLXA4bGlya09QN2lZRVlqbmU5WXZyd1FjVU9NanFRc1BmN283OXpOS09vWkdDVzJXMmZVbFdHUXRpQUZPU25UTUJfWkJnYkVCOG9ZRVgxR2F0a19pQWhrYWJ1SklFc1VreVpMRjJxRmY3d0ZZR2ROZ2UtQURfQ1NOMG85RlNmZXVmNVFoUTZqbWZ2Tk9TOUdadw?oc=5",
-     "fecha": "2026-09-02T07:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Glencore reporta ganancias de USD 10.100 millones en primer semestre",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDNqd0dzX2Z0NG1mRnFqTjZJdmlfVGZyNWh1V3A1MHl3T1ptQnZiTEc2RXM3NGk0YWNRdnEwNTRBYlNVdDdySnpKSzZoVG0yVTNaN1NIVGlhMDBJdUU2MkV0dXFvdWdtVFVPYW5Kd3FFcVBrS00zTnAzRmoyaEU4aXBiNzhFU0VvQjhZSTllWHFUbGpaMEJQYkZ0SFNQc2N0Y3UzSXNZVGlZVXZFUGc?oc=5",
-     "fecha": "2026-08-05T07:00:00Z",
-     "medio": "Reporte Minero"
     }
    ]
   },
@@ -352,12 +346,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVGg0WkRSOVo1dG5rcGNGZC1MOENBb0NjcVlZek9Tek5mdGdJSFpJUWtGUmFqZkx0M2VwcTNRZUlQSnVmbU12UFlrUUJ3M0g4YUota1VQV1hRTmxNSUxBa2JyNThjb1Via3JKS3ktZUlrVUwtNjJ3d3dubVNmT05xVkxRN1Q5R1ZITzhzaENPazZiSUROSnV2ZmxDWTF0TlpvakhvVS1GcEpEQXU4Q05EU1MzMFJvRFRuRktpYjg0a3pYNzJaSkw4V0JyTjVqeU1SbExmQ2dn?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "Fundación Terram"
-    },
-    {
-     "titulo": "Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZIRFEtb3Bqc0pXOWJ3WWxwcVpxaW5UMWNNSU9zeGliZWh6TW1JTDhaUWR4T1RwVm0zMExnU09yQ1NUd3ZFZEpMMmRBRWhXQzNQRTZ6anVqcG5xZHlCMFVLRmpaNGlacTBqYldpRWRLYS1ZYVFQUUJZampEbjk1cEh0c1ZXWGxXVTI0cWVHODJadEVKVEU5MV9wdGVnM0pyVlpkazZhRW1KLV82MmU0R0RnSUNNZDJJTUx4b0ZKS0kyaXl2WWtVajdYbFgzdmhHN2lXZEFxMA?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "El Desconcierto"
     },
     {
      "titulo": "Director nacional de Sernageomin visita Aysén para reforzar fiscalización y seguridad minera",
@@ -417,6 +405,12 @@
      "titulo": "Estudiantes de Aysén podrán formarse por primera vez como monitores de seguridad minera",
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3dCeVFtSklnMVFnR01PR3ZCMjJnSThRTTktd3RGUHVSQ0dkRWhSYVlrY0YzVC1LZ0ZiR3JpZl9jNkxnMmNjekxrRDZQMEo5YXBCT3BKVk1TanY2S1ZQdmxFbnMzTjd5WDBmVFliNGFTRlRZMmpySlFuUzBJZmxDN1NGLUdmNjhpNlBXbzJkOWRGbHhIOUZuSnp3N3B2aGdpZHF0NjN0R3RVTTBlWG1wZk1ad01YdWJTelhNZ1MzWVpKV0dSNGxCMDZUdkd6ZUZUWUlidVJBaWNpaXpxU3dDVlV0Zw?oc=5",
      "fecha": "2026-09-22T07:00:00Z",
+     "medio": "Diario Regional Aysén"
+    },
+    {
+     "titulo": "Abren convocatoria a cursos gratuitos de minería en línea para personas de Aysén",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2hrRmY2RTZDanhFUkFoVkNlRWpacjdCWEFUNWJKTFpuaVZPRGhkczFKX0hOZTQ4OTM5ZWlWRTdUd1hSUmNjOEJESFBxWU4xRzlPOUNLYlVadTdybFh6UXpUZG5LTEc5QnQyNW9GOTZWNjJpWngtNElNT01uZnl5ZWpUakpURWxyRlA0WUlkbVEzdzZ3cU9IRkpqa0E0ZF9HZEFobGdRMVBYTFJWWlQtb2V1RkxtLXN3NmFhWHFEN2NIR0JIY1JIRGpvNjNxNGxkS0I1TDBSM2ozUQ?oc=5",
+     "fecha": "2026-07-22T07:00:00Z",
      "medio": "Diario Regional Aysén"
     }
    ]

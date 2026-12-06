@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:55:47Z",
+ "actualizado": "2026-12-06T22:03:45Z",
  "fuentes": [
   {
    "clave": "forestal",
@@ -10,6 +10,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaGxrM3pUclh2WmQ1NUFzSkp1d1FIRll1NUZPLWk1ZTdEbGpYZ3RFV21rUjlzY3E1VUlxRExpQ0lrUVl3ak4xZXdnQ0ZJY2VIUGVWQS01TmlaS292cmpGOWp3ZnkwdDZCZVVOa1J1NE5NeWExb2FVRnhaZk8yX0NudEo0UjhidTVQQ2M0THpZSnpOUThoa2E4OUY5VlAzd1JSM2NOa0FnQjJHR0Z0TlNTNWpqalBocHFWTmFDemRYMV82dWpEV2FtdW9LbWtlUERtUVRScWdoaVM4SGNHOWMyVnJ2dU43U0dkNW5EOEd1NFNraDUxaGF4VXNuTEN1QnZvd0VDNFl1eWVWTEE3V21mVER3UlRuX3JDVXl1OQ?oc=5",
      "fecha": "2026-12-06T10:25:26Z",
      "medio": "La Tercera"
+    },
+    {
+     "titulo": "Incendio forestal en Paine: Senapred activa Alerta Roja por emergencia en Lomas del Águila",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFBBbGgzRlBYMlZlOUdiLXhxZFRZOW1tZGJhTlNXVzVMeVk4cm90TzRJbFFFcWlyWVMxUnBYaEdTMHhnXzl6YS1ibmo5RWtFZldTR2taR3hfeGp0SmZveThUWWg1YVktc2NVZlF3MnJNbHRlSkcwUjFlZFFMLTZFUGhULVJoZnd2a3pzeHVFRmt2WGJmODZPNTFoWXhmWWNCZFUxOFh6eVMxMWY4cTdTazJlZDI2OVFWNVVmcGxvUkY1Q3ptb3B6UlA5TE0?oc=5",
+     "fecha": "2026-12-05T22:25:26Z",
+     "medio": "Epicentro Chile"
     },
     {
      "titulo": "Víctima fue baleada 10 veces: indagan muerte de hombre en sector Forestal Alto de Viña del Mar",
@@ -42,16 +48,16 @@
      "medio": "Canal 9 Bío Bío Televisión"
     },
     {
-     "titulo": "CMPC vende sus operaciones forestales en Argentina por 170 millones de dólares",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWFEblJ1WlcyWmtQdmQ2ZG9maGx6NGdFR1RKN3IxVHVveFE1YTduX0podXlzYTAwX0xCTTBMbVBwenhUcWh3TldSTFJwTUxKV21KZHhVeHZSRXpLdTRXc0p3OGJrTzh3ZjRrX2JNRkRXWVYwRUhoNlBiamgySnlIbHBUN0ZrMXFNeXUzX0NrMWtiTHdoX25OVzRR0gGfAUFVX3lxTE1sVzR3VThtbXpKS0drYVF0bW9uOFdEME9QM3lNOWNRVC1kZEVVMHVwbmFJeGNGa2dRRHVfaGk3UFBpemdCeDJvZ3FwT1hNTlhFS3l4TnNUWjV0Umxid09qMFY0ck5fSnBfODZLR25keWNvM3RnSkVDTHU5Y2l6YlVCXy1VNC1VMmQySi1Vc21CN0RPYWZsUm9YOEoyUkhBbw?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "América Económica"
-    },
-    {
      "titulo": "En medio de complejo momento para sector forestal se realizará la versión 2026 de la Expocorma",
      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMWlkaUhzd05qYjBoU3dxdWFHTkVtUDR6TG9ZTlpkTkNEam5vTWZOMk1JRFR0djhqajJYMjEyeFRHZVhIQUtYZExuUVU2TU1ZaGlIN2tVR2xVb2VZanIwSTFQdmhJd016Uk9ZdlNDTU9QeEh3b2cxMGQ1bFdHRU9uSjQwQkNyTlpjWkR6V1RuakFtWm4wbXVTejYxdFdNOTVRTzIycnhVSU1COUMwd1lZSjNjTk5wU0RpN19KMUhqME9xdXR3SENsQVNWU3d2UTdoZXRNZjlTYVozeWd6Z1o0YTUxdG9SQzNqQ1lEWWg2cUFOWW9QUzFCbklfYmdhSEVIRms1eWFB?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "BioBioChile"
+    },
+    {
+     "titulo": "CMPC vende sus operaciones forestales en Argentina por 170 millones de dólares",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWFEblJ1WlcyWmtQdmQ2ZG9maGx6NGdFR1RKN3IxVHVveFE1YTduX0podXlzYTAwX0xCTTBMbVBwenhUcWh3TldSTFJwTUxKV21KZHhVeHZSRXpLdTRXc0p3OGJrTzh3ZjRrX2JNRkRXWVYwRUhoNlBiamgySnlIbHBUN0ZrMXFNeXUzX0NrMWtiTHdoX25OVzRR0gGfAUFVX3lxTE1sVzR3VThtbXpKS0drYVF0bW9uOFdEME9QM3lNOWNRVC1kZEVVMHVwbmFJeGNGa2dRRHVfaGk3UFBpemdCeDJvZ3FwT1hNTlhFS3l4TnNUWjV0Umxid09qMFY0ck5fSnBfODZLR25keWNvM3RnSkVDTHU5Y2l6YlVCXy1VNC1VMmQySi1Vc21CN0RPYWZsUm9YOEoyUkhBbw?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
+     "medio": "América Económica"
     },
     {
      "titulo": "ExpoCorma 2026 reunirá a la industria forestal en torno a la innovación, tecnología y nuevos desafíos del sector",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT3puUWZUOTFRNzRZWXNoaF9nSUtmOXBta3gtS3lXVDRhbkZzM3Zzc0tQUWNINFQ5Zmo0dVlSVHViMWFDdEktejJmWTVjT1o5QXF0allDc3R2WDZGZ2Q1WkM3ejJRYkdURlJqbFlGVkNkZW1UTDl1WlpuSjZLT3FsLTRuLUF4b1F3YzNmMWtNbkM1bUxINFRwM2xPcXFlcWtDQ2hHaFRwV2pTazZhVkZrYWVQYW1TUmlBS01EZGFTTU02akZMZjFiMm5sdw?oc=5",
      "fecha": "2026-10-22T07:00:00Z",
      "medio": "Red Uno"
-    },
-    {
-     "titulo": "Sector forestal boliviano reporta pérdidas de $us 100 millones por madera retenida en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUExxM0JMV19KMUNLUFlaNmpaRFBFb3R1V2VSdnJMZU1lRDl1T3Vmc2VsbTBvSDJPNjlyZ1NQS1dJTDRIZFlqOW9FLVR2YTlNZ29uUDkwWTc1bDlzaUVWTUprMDUwcHhLWDNGMUFHRlAtZmdRSGhkS29jN2Y3OHJhRzlabHBoc0RoV2FGSjQ3bmJna3JZTlRoTXhHVWY2aEdHdHplZnJxX1dfQlJxeXc4NktWSVg?oc=5",
-     "fecha": "2026-10-21T07:00:00Z",
-     "medio": "eju.tv"
     }
    ]
   },
@@ -258,16 +258,16 @@
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "Encapuchados armados asaltan a trabajador forestal en Angol y roban $31 millones en especies",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNam1MMlE0cGFlUDVaTTVsRmlzTjVxMnBjWE0tekdHR0JoMzhBTk9xZFl0SzdEOUVIVV94ZFhtQkhLcGdZUllqa21YN0VaV25SSFIxRExFMWdBWm5CSEhiTVNoU3plUWVLVlZJREV5Z1NKcGdaaUJMWGpJVFhwZHZlRlBCRXU5LVc1VHZ5WVpsNnplTkFUYUVoSXhGNWFIMjZuVW90aUl1WWVKdlVld3VnSDZvLWZiMDg?oc=5",
-     "fecha": "2026-11-22T08:00:00Z",
-     "medio": "Diario Tiempo21"
-    },
-    {
      "titulo": "TRES ENCAPUCHADOS ARMADOS ASALTAN A TRABAJADOR FORESTAL EN ANGOL Y ESCAPAN CON BOTÍN DE $31 MILLONES",
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOE9KeTduYnlEanhOZmtvV2xiTmdtSHN4UkUyRUstR3lzYmJxNWN0c0hfTDRXOTExS1ota2F2WW9rSGdlQ3JPY0RCdDRjdzd2blRsMmxZZ29IY21GLWpsR3pSMFB1djhWaV93UGRQdjI0c00yOGJBU21RbFozSDBaemNfcERhUWJfYkE5QTB2dkt4ckJna0NSMG1NT2lxRU11MThZanFXMWJKal9pdlgwQUV5WXdTNXlaekc3Y3VyYjlBQzhPRjVBeGVsUTRVLWhsVEwtZWRCbkxzelVl?oc=5",
      "fecha": "2026-11-22T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Encapuchados armados asaltan a trabajador forestal en Angol y roban $31 millones en especies",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNam1MMlE0cGFlUDVaTTVsRmlzTjVxMnBjWE0tekdHR0JoMzhBTk9xZFl0SzdEOUVIVV94ZFhtQkhLcGdZUllqa21YN0VaV25SSFIxRExFMWdBWm5CSEhiTVNoU3plUWVLVlZJREV5Z1NKcGdaaUJMWGpJVFhwZHZlRlBCRXU5LVc1VHZ5WVpsNnplTkFUYUVoSXhGNWFIMjZuVW90aUl1WWVKdlVld3VnSDZvLWZiMDg?oc=5",
+     "fecha": "2026-11-22T08:00:00Z",
+     "medio": "Diario Tiempo21"
     },
     {
      "titulo": "LEY DE INCENDIOS BAJO AMENAZA: REGIONALISTAS VERDES EXIGEN NO CEDER ANTE PRESIONES FORESTALES",

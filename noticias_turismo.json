@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-06T13:55:53Z",
+ "actualizado": "2026-12-06T22:03:52Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Cancún y el Caribe Mexicano proyectan recibir cerca de dos millones de turistas durante la temporada invernal 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaE93aWRKQVV2c1RPbnJIcGlPclhHRUN4VDJNNkdZcksyUDNfOG0wZ25ocG9Cc2JqMHNJS1ZDX2FHa1dXcTY3dTdQZ1FnTlhMZmRLZVo4RUp6dk1YNkl6NVUxeGRWTTNFb1ZqMFFiUC1sNlFDNENQRXN0eUw3VlE5eE1kbXZhcm1mUXZ6VVhMUExVWDk1XzY5N1h0NHhmSW1OY2JpYTRNWUs1WGRneHhFcFNIdzFHWFBMQlROM0VrMndvMlVLbEs1Uk8zQW9CRmZ6LUd3?oc=5",
+     "fecha": "2026-12-06T07:39:54Z",
+     "medio": "laconexion.cl"
+    },
     {
      "titulo": "Sernatur y BID lanzan plataforma gratuita para empresas turísticas",
      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDBpUGJnQTdaanhyMmkxelNIaHpYM09ab2dTaUVKQW1wM2hqVWlrQ3IwSlI2QUJmc1Z5WnpLTG43bE15LWNvazRFbGF3bm91TWROeUdLWk5vcjFzdld0X2tPVG5SR0VKN1hwc0JQUE83blQxTmlKdHREOEJaekt6bkpHQ3pGcGpnNkcxbUd2bkhWbHV6NkNDVVBiUW9pT2c?oc=5",
@@ -36,28 +42,10 @@
      "medio": "Clarin.com"
     },
     {
-     "titulo": "Costa Rica se consolida como epicentro del turismo sostenible y la aventura natural en América Latina",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeF9PWVRDQjBZQmZFSVc5TnMwQk5CdU9LQTZSMHJSczViZno5aHNPWGt6emc2NVJvblppUGc0Q0o4UXdSQmpmZmxwaVpvX3NUUVdBaXFVTXhhczJ5V05ySzRnak81T2FUbFpVczgtaDJWZUFkNVFkTTlmT2RLcG5oSW1Bd2d4R1lJQzJXd08wNEhDQzVkQzBQb2RyVnRoVzlEUGQ5NzFiQXBqZGREc20zbVFOeHpPaVZDTEIxeEdoZ3pJdw?oc=5",
-     "fecha": "2026-12-04T00:33:47Z",
-     "medio": "laconexion.cl"
-    },
-    {
      "titulo": "Chile se prepara para una nueva temporada de verano con más de 26 millones de viajes internos y hasta 2,2 millones de turistas internacionales",
      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbXpjekQ3ajJtUHhFdFIwamZ2RTlyOUlxNEo5Ymt0SlpMNTRwQXpqa05LQUZ0UTU0bnFlOV8yeTRLRE9lU2ZEOG02UlRRNWhpYmRxQjZJZHRHWVR2SGMwYVhLb1RhYjk1OVVZYk1XMXBxT1RTZlBRNElKNDhSVV9EdnZtMm9sVHhiV2FNZ2RLekthekhGeXJNbEQtazdjSWtDZkQwZ2x4eXZHVkNzS1lsdmgyRGMzaEMzVVJGUVRkUl8?oc=5",
      "fecha": "2026-12-03T20:26:00Z",
      "medio": "https://tiempodenoticias.cl/"
-    },
-    {
-     "titulo": "SERNATUR MAGALLANES BUSCA IMPULSAR LA CONECTIVIDAD AÉREA CON BRASIL Y FORTALECER EL TURISMO INVERNAL",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkdJUU5NSTMzSVlPYlZCUDYwMzZHa09nektXY2hiUUtXOW9WMnZ1NEpGR0RHSDVwbm92ZFljVS1ZUllibXFZc0Rld0xLMUxKVWRBbzFXTGpoYnhPaVZvVzNmalVrTlBNTm9TTFBnelBTWFBncXZCRXVMZXA3NmdZbWlJM0tFYUlXOTljNXN5LUtBanVBNERuNEt2SjdVWnNwai16bFVNTjM0UjZ5bXVKLVNNWTk0QQ?oc=5",
-     "fecha": "2026-12-03T13:45:00Z",
-     "medio": "Radio Polar"
-    },
-    {
-     "titulo": "Viaja Fest: Biobío será anfitrión de feria de turismo que reunirá a destinos de todo Chile y Argentina",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSl9wazhLYmt0NXExd2RxNDNiLXZTTldWeDE4Sm9Qa3lXbjVFZjRWSS1jUUc4aU15bGE4akpmWlNqbkdmd1prTHNPQUlNXy05WFVlOUYxZU5iSDJBbFJnZUpvOUFRam82eFNXaEZxLU1Bd3UzdUdWX05sS0dSNUh5RkpRREM0VjN0S2FER3Jhd2NiMmMxckJFS0E4NmR4c1FQYTZvTUlUcDV1Wk4zY3VYS2hSV3hCTmZhS3ZaMXloTFlxUVkzY1dKYmhn?oc=5",
-     "fecha": "2026-12-02T22:35:05Z",
-     "medio": "Sabes.cl"
     },
     {
      "titulo": "Sernatur y BID lanzan Avanza Turismo: nueva plataforma gratuita para medir y fortalecer la competitividad de las empresas turísticas del país",
@@ -94,6 +82,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZUUFnQ3VnWTNiY25UTEhHcklDSnRHMkFqcHZrZTd1Z2pjVFlFbmdtN05KSmx1TmhURkMxX21YXzhmdnppcVNsVXR1N3pHeHpr?oc=5",
      "fecha": "2026-11-30T14:03:22Z",
      "medio": "Portal Metropolitano"
+    },
+    {
+     "titulo": "Turismo registra una caída de casi 59 mil empleos fuera de la temporada alta y enfrenta el desafío de mantener la actividad todo el año",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc1ZJWURnd29ualRseHZlUjRYd3RhVGFJVWZkQTJIcVlZNnA2RERsSTJYSFFscUhUUjRYSGZad1VMODI1a3RBWFZoX3NpS2t1eFM5Rzh4TG5YMlRmdjE0MGJJN21WeEV0NmpMWHN0RXBJUl8wTFZYRjU3dVFTNGFLdi02RTZ2MDg0ak5PaHI4WnVndGoyWFg5UDNzVVhYd0Vsb1dPVnI3LXlKOWN0LTdRR2pWdExzTlg5VUJSTXp2SVZ0VHhGTXVSNDllaEhZR1M1SWkyVnlrX2dvZnhwVUtaeXUybEdBWm9KazQ3X2NXTTlzOFp5eXhRMWloalZjdw?oc=5",
+     "fecha": "2026-11-28T11:35:58Z",
+     "medio": "G5noticias"
+    },
+    {
+     "titulo": "Accor se suma al desafío de transformar la experiencia turística en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREpZYjVFRUlyVFd4eC1aUENmTDk4STRNY0xtTkw4REZYNmd6dE9PX3B6TWlIOHNHaG1CeE1LUHdEQlFveGViaEZ6S0MyQTJqWFp6YUhkNXhMaTIzQVZsZ19JajlhLUgzM2pXcUVaZ29qWE9FWFVhWS1vUlNua3JlRFZBMTNEZnQ2OTlfYW9QN0JjdVFsRVR5YS1CRUVMNWMwNVMyTF9STmxscjA?oc=5",
+     "fecha": "2026-11-27T21:03:40Z",
+     "medio": "Chef & Hotel"
     }
    ]
   },
@@ -246,6 +246,12 @@
      "medio": "Meganoticias"
     },
     {
+     "titulo": "La fuerza de la cocina chilena",
+     "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MTDJCcWw3ZXBudXY4d1dfNkFMSzJaNGdvWDl4Wm40ZFk5TkhkVUY4ZXNUMEJMOF9mMXdkLUI4MlYxR0ZvTGdoX1dVSW1Wcm1QSDUxVjhPZDJNMHFMMlhXXzY0V2NBMkJzVGtFR0NJcGw?oc=5",
+     "fecha": "2026-04-08T18:24:29Z",
+     "medio": "Chef & Hotel"
+    },
+    {
      "titulo": "Gastronomía y las 42 horas",
      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TQ3ZUTVdQTkloc1N0YVo5QUh4RTlISWJVU3M0eFZWZ0l5WHFBS1c2X1Nwb3FELXNBV2pJX19EclF6WGZRV3JvSWJzU2RnXzhWaEZiREp1ek9QcmJ1b1Z1dEotNzUxV3J5NkNB?oc=5",
      "fecha": "2026-04-08T17:22:26Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYmlpalpGaGlDUFpWaDlGaHkyWF9jXzl3UXhpYlRmX0hZbmJEaUg2SzdiQ2ZtWlIzM2t4ZGRkTHN0djlFVmUyTVhyRGN3RmxlYkRaSW5iVmN3cWNDUDEwSE04dFJOUFdJWFZsbTNwNmRHSVRNbXRFdzRyTWc3ZmNvZEhzLWp6SHNFM3NfcDNPWDNNamt0STd4ZzRYMlQ5d3F0UTJvS0J4dnZvTTJuU2Z4TkhpNkRYVk1PeS1JTmJfaWpBWk1JeG5CUFZPTdIBjAFBVV95cUxNLUJpdkl4M0c2WDFOb01Oa3lfOEdrVDFqSkdka0dUc2pDQ0FrUE9lRlluSWtfYzhvZHpUazJrajdWVHhGaUI3SG9vWXlPOUxfUk9RTEh1alNLOHpIbWVMcDhBQ1pQazVtSXMyZm5FOWliRU42MWFkOFpzVmR5Zld4REppLXI1RVVzbUhYZg?oc=5",
      "fecha": "2025-12-29T08:00:00Z",
      "medio": "Cooperativa"
-    },
-    {
-     "titulo": "Marina del Sol Chillán firma un convenio colectivo con sus empleados por tres años",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2pwcWU5VEFNdW5UVG1wN3JmYlFSWURfcDNiaEItWlVERnhieXZieXpybEZIU2F5VmpSS3BhOVl3Wl9TNktoNDVoU0RKR2NrRWFyaXlkblM3NXZEMmtPSWZ1a0FYRDNBNWppQzhfNXNuOGp3UlRyWFNFSExGVlVwemFuaFFBdDgyQzBmRFpUeWViZw?oc=5",
-     "fecha": "2025-04-14T07:00:00Z",
-     "medio": "GI Español"
     }
    ]
   },
@@ -324,22 +324,10 @@
      "medio": "Instagram"
     },
     {
-     "titulo": "Se abrió una negociación entre el hotel de Salta que debe pagar $100 millones por juicios y sus ex empleados",
-     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnBhWG1ZdGxEeEZ2ZHBnTG1YcXVFWHJvUEo2TTdYN1RkRkFaSkJBQXJEcWFQa3dJdy1OX3hOd1dCTVpqWmpZbzhRRWNfQlRyZnRsWVo3REhDcnE2dnJPWmNvQTlRTlloZkVuREpIcTZQU1d4NzBOa085ZmtNaGp6VUtqdEVSQ2dZNHgxNmhRcWtSWjRwWlR0SkluQWd6U19yeTJidlM0VEU1eU9EMXN2aG5kVkFjRzdVdDNQcG5tOWdOOUFzMnluWkliR01fWjhQNFJ1Wms4TGl6dXdMMHlKR1cybGF4bVXSAYICQVVfeXFMUG1TTjJoMGRlYThYWHdfVWxwTlNyV2hWX1J0cGZDd2FrVFZxcVdGVzRsd3hPMUg0eHRFclBzN2R3RVM4V2gtaDZyY0g0WnJNemZubUZIQl9Oc1NBU082bFRhNDN0MDVKMHMxdFhXVGZhQ01RZkNZVjlwd3lOanJET2tYNVNMN2hHd3RTY3Y3Mk5nZWF4eXQ4RjR2MHBZWmFRVVNFVS1aZjctV1lyNmRnVHZEQXI0S2NIa1FPS3lhdnFLWGRaS0hSeTZEUVVQMXdKMlo5cjNhRTZMUkwyM3FhWFNwdU9yOWNERnNXT1hLOVdkamN0MkJIZzBZWnBMNV9JLWlR?oc=5",
-     "fecha": "2026-07-30T07:00:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "Estafa en Camioneros: Cómo descubrió Hugo Moyano que estaban robando al sindicato",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWUzVGZDdmI3QVdjMjFLNmJ5aDl1VTg5QVVJRWNaUWppNUc3Z2RET3NmQnljT2pNQi1UM05uelR0d1NvT0lfcE9RdDF2VlZJMHhaQlJ2NGg4OXQybDNIMUVvdkEtM001THdTMndBdklTNlBxSFo3dm5CX2hKMkVpZVE4c2llU0VwOVNZNmt4NS1ZVlBUUVl6UVJfZW5kaHgzWGNtSE1lZW5fNDVXR3NCLTRUQXc2VHduTTk1NEcxV2Y5WVdyRUHSAcsBQVVfeXFMTWVMMHpzRndoWlNrVWFsUzBwWE91V2ZPWU5sWWZmRmJLZ1ZhQTY2djRQeENndElDRjBldmdPblNFRFJCUjBGY1FoUGZMaGI1Mk5sYko5T0NydTUtNTl6Ry0xd1d5QXp1a05GVnQ1eGNmbERwQ19fOHVIZ0o1R0o4bElrTFZEbElONENEYkhkTDVSVVV6c1NYaFFjU0JWT1I3bE1TOGVPc2wwRmhScTNvOXppTzZaRDN6ZkozSFlObHZzd1pIYU5Ta3pTSnc?oc=5",
      "fecha": "2026-07-24T07:00:00Z",
      "medio": "Urgente24"
-    },
-    {
-     "titulo": "Sindicato niega que suspensión de jueza esté ligada al caso Hotel Parador",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFA3NVhPdjJxM1Z2Z1ByeTJBRFIwd3IxUWtfS016eVJnSDJqQWJyWklmV3JHMFBENlkxRzRDT0JiX2x2SDVydlVZck1RRDljLTA3NklIb3NROThNdUFxVWI0ZTNrTDBZVmViU3d0TC1BMlhVeGFnc1liZWFpVkxNa0RyTVZRZ3BzOG1TSi02eGhMdkYzYXJxa2VERmlCTDhKQ1p1MEdWTWpPUQ?oc=5",
-     "fecha": "2026-07-20T07:00:00Z",
-     "medio": "Imagen Zacatecas"
     },
     {
      "titulo": "“El viejo hotel Conrad va a cambiar mucho”: trabajadores advierten por impacto laboral tras venta de Enjoy al grupo JHSF",
@@ -382,6 +370,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVdmM2NfcUpab0lmUW9LSlVMLWg1LW9NNkFqajNMMFN2RkV3RTB5UjE2dlJXUmdXcXc3MXlaRFdpV0ZSSFRUNG5VWGRhMmdQY29tSExaYkoxYlQ4TDlaQjVQdzhwb3hva1g3RGNLbnBXMnBsTWlIamNheEVXT1BSOGcxWDZXalIzRkt6b1ZMb1FsOVJHa2lvOENTbnQ1U2xZV25JbTlhSjdJNlZaTXZGWDJB?oc=5",
      "fecha": "2025-09-25T07:00:00Z",
      "medio": "Teletrece"
+    },
+    {
+     "titulo": "Sindicato de Trabajadores N°5 de Chuquicamata celebró 35° aniversario",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV3AwMjFrMVdiNzBqc1kyOFlkWkh4ZkZvUTFyMXNWcW9jQmFJZlc1ZDA0TkZmOE5wSGpKYzRPWGhLaHBvajJHRFBwcmZjV1NEajJQZFVkcFJhN3VfcWtnZDMwc0tsM19xTVM5YXcxT3VYWDZJMGJWT3AyMlU3c1pRMldCZ2pfdTZkQ1hSM2dMX3hjTFhUX1V4OXp0WkJXck84LVFFTg?oc=5",
+     "fecha": "2025-09-21T07:00:00Z",
+     "medio": "SoyChile.cl"
+    },
+    {
+     "titulo": "Hermoso homenaje a Luis María Bonini: gimnasio para futbolistas lleva su nombre",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmVMd1UxQXJRcHgycDVOTGFVSHItaUlydGtTemkxa1hqbXZjYlhuS19mLWhIUFE1VnJ3eUJXRHp6c08yR0loSUxCa0l2dU40TC1ZMklSRzRZdS1pbVdlMkVkWHZNQVZFRVItZGRsZVpxQjVodU1KbHhfUG95YXZ5NXM5TndNVTIyd0I0b0pOcXhDaFNMQjJqTWZfZ3BiODdtQk9LZtIBqgFBVV95cUxPTEVxaWRaQzJGUGM2MDhRZVlqbDdhbjZYMnY2cFhrbk9hNEgxTDlDdnRBQkpRSW1lUXlBU2FTMGRXUVppbjJvYWlkZ2pKdVZ0ektyNTl5djBMS1FSSlZ5NUxZV05wRGRrQ3lTR1dkaGxXc0JzVTQ4SFJ6V29haGxKZFFnSXo5N0RyVXhLeE9NZl9GRVkyYVA4MTliejFPNTR5MVJqWXhGTEFYUQ?oc=5",
+     "fecha": "2025-09-12T07:00:00Z",
+     "medio": "RedGol"
     }
    ]
   },

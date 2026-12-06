@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-06T13:55:39Z",
+ "actualizado": "2026-12-06T22:03:38Z",
  "fuentes": [
   {
    "clave": "subpesca",
    "nombre": "Sernapesca y Subpesca",
    "items": [
+    {
+     "titulo": "Fiscalización aérea detecta 11 embarcaciones ilegales de la Región de Los Lagos en Aysén",
+     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDaTB0UjFadDdHcm9LVkU0Nml0SWZ1d0F6UXctLWt0MDEwVHl0eG9LRndnVFdqdXlob3dabzBoNk51dEpfcDNLTlBNX1pDeUx0bXZnN3I2TDV1Rl9FRDdqeFhyb1A0c2k4TjZac2RLc0l5Q2VVQVE?oc=5",
+     "fecha": "2026-12-06T19:17:20Z",
+     "medio": "Paislobo Prensa"
+    },
+    {
+     "titulo": "Detectan embarcaciones de Los Lagos extrayendo luga roja sin autorización en Aysén",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPblJ5WUZ6ZlhpclZsV3dneV9wTGJpcEtweHRWZENVa28xMzNEYXBmY01IQkQzWS1XVDUxTTlyMzAtMXFIeVByeGdwWXdlSE9zYkVEd0tKT0tpQW54TkIwWVB1blRoQWFsRTFsUXpHd0FzNXNqVl96S0c1RWFvN3AyazFoMnZXUEVLdmxOYW5QWVphMU5ub09UR2g3M2F4b2NNOVBCcVZSTjI2cWlUVXNsd1kwZ3pLMmI5Y1NKVXVmM2xRZjhoTDB6b2liVVI2YXJ6cmRranZtY1doVVF3?oc=5",
+     "fecha": "2026-12-04T21:00:01Z",
+     "medio": "Diario Regional Aysén"
+    },
     {
      "titulo": "Sernapesca e Indespa acercaron los servicios públicos a la comunidad de Islas Huichas en nueva jornada de Gobierno en Terreno",
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQjFfdWNIdFU5SUhlX3pCck56MHg4alo4cV9HOWQxU2pRcnNrSFQzbjRKMHVPTTFSNDlFTmF1TFdXMGNhVmNMMTdXb0VJdXVqUU1fU3l0SHRmN2pIMDZnNjdteGJHNWhwbTFrQUZLSWFKdE93dlg3SjNhSTdhS2dGcDA4aVh1WnJGUUNTNUhxQzhPdTZyYTBwUTFfWEVOb0gtRHV3dDV1WDlEZm50ejR1MUQ2U093aU4zUktoU0dhakY0QUN3TEpfMjl6S3BEcUQ3b2xPMzFZeHF2b1hhZUd2TldWZG5iVVpfeHRoUnpqTVM2MjTSAfsBQVVfeXFMT1o4SU1kclNxLVlEUDRHa0lGOFpqZGtORXJDUkVmWGtpX2xkb21ZZjl5Z3ZjSEFKTExzak5FVUZZZzllYzJsQkt1YzhiZ0c5bDdyUkEyVU5zVjlmMGRYZ1RnSmRvcDBkdHZscFVuVGVWd0MtbFA4UUxOcjk2QS1PU0xnOGF6MGhVQnBOSVZTcWFXZGkyeHlmVnRsa3ZLVHd4bnkyaVdVa2tTZW9DbWc5Vkg1djlSa2s4WWludjE4Tm80UDl0by16VmFHZ09wS19rTFZNM0lmQ0FpNkt1VkFldWVTaFBWMWZjbFRCbERnd1E3S205S21QMmVVNXM?oc=5",
@@ -13,9 +25,9 @@
     },
     {
      "titulo": "Sorprenden a 11 embarcaciones operando ilegalmente en la región de Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oOGx2UTk5a3ZzTUpYWW1TWjYtYzRsQl9qdWFKQkxINVFhQkZ1a1BQLTVBOENJSEk2TW0tWGRpZTVUTGVmamc2ajAxREdMdw?oc=5",
-     "fecha": "2026-12-04T15:14:47Z",
-     "medio": "Radio Revelación FM"
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0pvcnhFd3BRZ1QxT0dSYzdQdDRwRnhDaldyY19acmtqSUhIVVVLdi0zcWdKTGw5M0FkeURmYi1zSVlCN2RfMndILWt4NTI1TmhyX0stRGFUVktXd2kzX0ZSU3JiU3FUekV4SHUtSU5QalhTRW1VczhLZGJEa1ZpQVVReWY0dlRZZDlhbUdmcTJNY0hGd3l2MmctRzNINDFyNUQyYm5SUWt6UHNQ?oc=5",
+     "fecha": "2026-12-04T14:43:11Z",
+     "medio": "Sernapesca"
     },
     {
      "titulo": "Sernapesca incauta 153 sacos de luga roja ilegal en Puerto Natales",
@@ -39,12 +51,6 @@
      "titulo": "Sernapesca Los Ríos destaca alto cumplimiento tras término de veda de la corvina",
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRFVCcWlOVzVzM2FTaExwVmNJMlBZdUhBeDE2ZGt4LW80a3dFSVBDN1QzVWdoV05LcVdlajZrR1RHYVJTWWVJeVEzcEt5c3dNQmRMZnNVeVBBdFgtMWM2MUpGNGxBN3FkUmFpQ2NTcFRrRUtJejZvd25KaVA5QXRSNmUtS2RPNG5JWGJNQmN1SlVIcElMWXNJU0VFcDJGQlJWbUZRVmdISjg4aElqV1czRXY3YU9jSzg?oc=5",
      "fecha": "2026-12-03T19:41:39Z",
-     "medio": "Sernapesca"
-    },
-    {
-     "titulo": "Magallanes: Sorprenden a embarcación con luga roja de origen ilegal",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm1LbXZNNlFSaXpiZFZrbUlyRHVUQ2FQNkVOTmswSVJjNHgyZmpuMGZESHZxUzFwdEppbVJqZVJYYkhjVlZ2SllnUnZkU1pnbEU2UEgzeVhHUnJZWDNrQ2dlNjlhY2o5MUc0X0ZPbWpWejlkY1VDbzA3cXh2X0p4ekVvSHZjNV9GRGpRQ1ZFU3Z6RkJnUG9DZ1VTT01EbXFIOWdaZA?oc=5",
-     "fecha": "2026-12-03T16:00:25Z",
      "medio": "Sernapesca"
     },
     {
@@ -82,12 +88,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1JzdGhlTjlwWlhTWHU1cmRoaF9odmUzUDVMdVVWaVoxMjNFSllya29GRG01cjFwT1l2ZHlZdU53SS1VdVh0ZmpPX3BjUlVTeDJlVU9DcE9qWlNETUpaTktac0VOb0dYMUZNdm51eDk4T2t0VnhaSXc1SU5WZ1dXYy1DaHhlZWhfTXBRYzVuRzJGSnR0Y1Y4U2RqZ0JKdW96N1VrM2VqanVlZVZDZUpJTHNZYVV3N3c?oc=5",
      "fecha": "2026-12-02T15:11:34Z",
      "medio": "Diario Digital El Calbucano"
-    },
-    {
-     "titulo": "Delfín oscuro varó en playa de Taltal: Sernapesca activa protocolo e indaga las causas de su muerte",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS25NeFZvbExYZFRZRnJidDUtdDFZSjFpYWRVakxDenlVcU50NnRNSmt6Z0ZvZ2k1YXNZQ1FhcFJpajZwZ0dTQXpCRDJfek1zSDdMTTVDUlBXS3dCY01pTHlsS3dvRDdidG9OYm9HNnBjblZna0hvQk5Ob3RlWTRWc01kWlpNUVBvRkJPeWpXTFFsUUJlRVdTU0FaZ0NTbnZS?oc=5",
-     "fecha": "2026-12-02T13:11:43Z",
-     "medio": "SoyChile.cl"
     },
     {
      "titulo": "Sernapesca y Universidad de Stanford lanzan herramientas para fortalecer fiscalización pesquera",
@@ -234,6 +234,12 @@
      "medio": "Salmonexpert"
     },
     {
+     "titulo": "Diputado Bernales emplaza públicamente al ministro Quiroz a cumplir compromisos con la salmonicultura",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNVdpUG02bHhpMU9TWkY1aURnVjVrZlBLMGZCUzF3M3Y0ZU83Nkl6eUdEeU5HVktjamY1SS05Mk84ZUg0dy1IdFgxakpBUkR3QlJoZDJVazJjYXhjZ0FsN2piLTJubG01RWJjUzZwWktfT1ZaWFFKc0psRkVQRXhwSXNKd3FJVGZxSERIeHhEWXhFd0VqNVYxLW9abTJONWV3cUl6clFjbndZUDgzaHBQZ3pzb2ZGb2h2TkFvVGxsNlhSeFBzNVdDOWRad0FpajVtSjRpVW9kNWhVbm13Z1hiU2g1ZDYwcUhUS19nN2FzX0ZibWVFUzhUb2p3VERnYzM0bUtIV085WGw?oc=5",
+     "fecha": "2026-11-19T08:00:00Z",
+     "medio": "Salmonexpert"
+    },
+    {
      "titulo": "“La decisión de Noruega de ingresar salmón a Brasil recuerda que los mercados se disputan cada día”",
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT0ctcHVERnlPOUhMdWd0YndVQkRCS0xndzdkNGwxOEZTRWdjbDhoeGQtSXZwWm40ZnpWUllTWHdSNGg5eFRrbWcwUi0wQTJWaDlBcVhOLXJiZl9idkpiMFFENVUySUE0cGphUlRFWVlUZXdLaWNlZ1pNUWtQZWxJRWxoanFuMDRaaXNBZWZ5cnM0WWhVWU1GZDIxNzVSSDdmUThtbmdjYldPVXJyQWp5TWl1aExfSlRFYXhQbmRuU0Y5N1dpTEtxQkJCV0pMbmFqZ3ZGS3A3bG5xejgxWnRfM3FSdkk0N1FwN1lDbmxDMA?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
@@ -250,12 +256,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVZncFRfdHpaOURmbkNidVMyNWN5Vjk2Y1RNSUdEMm9TaEs1TWN5cFhJeGVRTmY1dGFPcUw1dDllb2tpTlAzaERiVncxc2xtSUE4dkpfSVR5SkJWWVFVRHhqWlFXdXBsVk84ek9ka3p2a1B6ZkRDWU5rNzAwMGZWWXhpR1dtTldBa2JsQVhPdFpJQS16ckF3Qm9JMkpYdU5oSExZMzJZdFZ2a3o4bm1WODlnY1Ixc1BqeWc?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "Eventos Seminars",
-     "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YeGZFZUh0TDFKZG82Ny1sRm5vOUN3MHBhaW5PUmxGNFlrN2ZJUlFFTEcyX3BuNjJpak5mTHVpVmlBRnphQU14VDFGU3diX3d4Tlk3MHhsRQ?oc=5",
-     "fecha": "2026-11-16T20:22:58Z",
-     "medio": "Salmonexpert"
     }
    ]
   },
@@ -263,6 +263,12 @@
    "clave": "mundoacuicola",
    "nombre": "Mundo Acuícola",
    "items": [
+    {
+     "titulo": "Dos décadas de innovación acuícola: Bioled celebró 20 años con proyección internacional",
+     "enlace": "https://www.mundoacuicola.cl/new/dos-decadas-de-innovacion-acuicola-bioled-celebro-20-anos-con-proyeccion-internacional/",
+     "fecha": "2026-12-06T16:51:51Z",
+     "medio": "Mundo Acuícola"
+    },
     {
      "titulo": "PolvoTEK aborda desafíos de ventilación industrial y control de polvos en plantas de procesos",
      "enlace": "https://www.mundoacuicola.cl/new/polvotek-aborda-desafios-de-ventilacion-industrial-y-control-de-polvos-en-plantas-de-procesos/",
@@ -315,12 +321,6 @@
      "titulo": "Vehice recibe reconocimiento nacional por su innovación tecnológica",
      "enlace": "https://www.mundoacuicola.cl/new/vehice-recibe-reconocimiento-nacional-por-su-innovacion-tecnologica/",
      "fecha": "2026-12-03T16:00:13Z",
-     "medio": "Mundo Acuícola"
-    },
-    {
-     "titulo": "Vuelve la “Gran Calugada” de pescado frito al Barrio Puerto de Valparaíso",
-     "enlace": "https://www.mundoacuicola.cl/new/vuelve-la-gran-calugada-de-pescado-frito-al-barrio-puerto-de-valparaiso/",
-     "fecha": "2026-12-03T14:00:29Z",
      "medio": "Mundo Acuícola"
     }
    ]
@@ -426,6 +426,18 @@
    "nombre": "Pesca en el sur",
    "items": [
     {
+     "titulo": "Fiscalización aérea detecta 11 embarcaciones ilegales de la Región de Los Lagos en Aysén",
+     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDaTB0UjFadDdHcm9LVkU0Nml0SWZ1d0F6UXctLWt0MDEwVHl0eG9LRndnVFdqdXlob3dabzBoNk51dEpfcDNLTlBNX1pDeUx0bXZnN3I2TDV1Rl9FRDdqeFhyb1A0c2k4TjZac2RLc0l5Q2VVQVE?oc=5",
+     "fecha": "2026-12-06T19:17:20Z",
+     "medio": "Paislobo Prensa"
+    },
+    {
+     "titulo": "GORE y Corfo destinan cerca de $360 millones a tres proyectos para diversificar la producción en el litoral de Aysén",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQkc1UlFCc0Y1dFpuSy0tTzA3WHdMTWV4b1poM3l5eXJ2eDlwaHFWX01YcDZXV1dGYmFOb1AybGZ0YUlUWVBNblV1Y1ZXNTRxOF9xSEJZNThsRmVpa1NKbHNRSkpfREpLMXJmaThMNnpQbjRpa3NmcVhOY2NISU0ySm5Tbzh1YVFnRUM4RkNpLWdPa25nZnk0Mm5iQ3ZDQ2Rkbkg3T1lvbXREaGVIRWozTTFfSllkX0xrX3A2YlNJMFN4b25MNGp4MHFmeTh6ZVFPcFl2dm5OdEN4ZV8yaU9ZRkhEYw?oc=5",
+     "fecha": "2026-12-06T15:45:44Z",
+     "medio": "Radio45Sur.cl"
+    },
+    {
      "titulo": "Magallanes: Río Verde albergó Tercera Sesión anual del Plan Salmón 2050",
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFlJeXRMeU45SHJSb000UXB3RXBrdU12cnU4RXRHX1JncFAtb2NTMklHOGstYUNBcFItVXRsLXRBdElHYkw4UjdmWUNxMDZ4TUljWm5qTXk5Z3RWMlhFOFE5OWlkZ3BfY2phSExOOERPVG9lbEp1LVlBdmpiV296Y2Z5TXdrYzROb1liamQ3ZTZHdjg4?oc=5",
      "fecha": "2026-12-05T13:03:38Z",
@@ -434,7 +446,7 @@
     {
      "titulo": "En aguas de Aysén detectan a 11 naves de Los Lagos extrayendo luga roja sin permiso",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGY1LVI1Y1o3bnlsaEJRRFlSOHFQdWRZZUt3Q2NtN05JSE1pMTRnaUtCcGxEUHZnZ1pINDY1UnQ2dGdGbVFlYldUUk9ua1pBdFpsRHQteHFSNmxrWS1GQUhUM1Z4RGN1azJqVzhYSlFIWTREVFU2MVdmU0tmZXJKRERjT254UzVUSXh6REZBQ3hBQVBYelFXaUhDdjh1MVFuaHBtaUcxWVo3WWV4UmhxNDZ6Y1dQT0J1YXpBMGRSRnhYUWVfMUt3dUdtUV93djg?oc=5",
-     "fecha": "2026-12-05T02:49:37Z",
+     "fecha": "2026-12-05T02:48:45Z",
      "medio": "El Divisadero"
     },
     {
@@ -448,6 +460,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbnpJTmJZdUZvMHlaVlZwR3FhdTd1bkQyOTB3eXJjbUc2NEM1ZDdCZk94TVlKWE14WVpMb3FLRlcxMl9GZG9HNENEVEN0RmNtd01YYnU5SHpMMnpvaUhZc0d1NjFGLWQxbE9oSk0yYVphTTB0TldYM0hpTTFURWkyR1Q1WWVfcHo4TGE4aHI4T2Z1QktDb1o0M3ZhbllsY1ZRQzY1TGJUMHd2MUZrLUE?oc=5",
      "fecha": "2026-12-02T22:15:00Z",
      "medio": "Radio Polar"
+    },
+    {
+     "titulo": "Magallanes fortalece preparación ante Floraciones Algales Nocivas",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVTgwb1ROb2k5MzNIZHJ3aTd1bEI1SjZoYkV3eG5hUkItb05oNjBOaHRmQmFKN1ZkLUllY2ZmZklmbkt3THBibEZPNC0xMkN3OVJSQmdESk5JdmVwT2kwNGhLODBFQ3RNMGR2ZElOUmc4eU1SS1pZTk5OdG9kb1FHbUk4eTcxTTNMRWlRaXJWQTQwaEVlUENSTjdTaGJnSXB2MzVQRC1SM0tqQjQ2ZGJ6cm1NMA?oc=5",
+     "fecha": "2026-12-01T10:00:05Z",
+     "medio": "Aqua.cl"
     },
     {
      "titulo": "Tema del Día: Salmonicultura en Magallanes",
@@ -496,24 +514,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWExRmdtN2dsYXg1SlBLdjhGaExKcHVpTGRkUjRDc3p6VDdrWTJ2eU82M0M1RG1uS2kweTIyM3hLYXZJQzRaRExNMmlFUlJJdjMyR1ppLVpsV1FLa1JUZ2xjdnFvUjFqcmRBQWtzM1prLTJIVjBseldGMS1KYlBVTElLYWtlaGNKbk1NdllDdGZTdzNUOUFINElTelAwV09rYmRubExGWFJfdnYtZ3JfTFZBbEFIUEJPbXBtWGNtTl8teHBNalBOaW1UYy0?oc=5",
      "fecha": "2026-11-28T14:25:05Z",
      "medio": "Canal Sur Patagonia"
-    },
-    {
-     "titulo": "SalmonChile destaca informe de CPC e INACAP que posiciona acuicultura en Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmNJRk94eG5ZQW9kSEkwVUp1UFpycmZwNFE3VGFhYm1OOGs1NlMwX1g2UU9NQ3VnQWpycDVxY3BwRDFRTW1hOERZQ3pTV19wTUg5LUh3SWxsLVd1U2FyeDlhZVM3aElicndvQXlXUnVOMTZSUDI5OTdGS2pScG1YaVpTS2JTWDBYY0gyUUo0cmpIcU1LUnhiSWdlX3pBd2M5WjJvczZLdUpHWk9tMFRZRkVqTUlBY0RzQlRKMVlzVXM0dU5NZVVPcmZtbTBydC03?oc=5",
-     "fecha": "2026-11-27T14:00:00Z",
-     "medio": "Diario Acuícola"
-    },
-    {
-     "titulo": "Consejo del Salmón destaca a la salmonicultura como uno de los motores del próximo ciclo de desarrollo de Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ01rV2E0eW50Qk5ycFYzdnpBSjQzc1NhWU9HdnA0TlZiU2N2NmhWOXBON3ZNQTg4ZHo5SWpqS0NEMnNzUjJOOVRDRHp2c2o2NTBodVdIQUdPUkdfS19LTGg2TEsxbXdkY29kaXVYVE4zaUVfT3hjTWZnQTVGaVQtVzhLVm5RbVVZVDFXRUlmTmFUVmF3bUZjXzZqY3AzMm9uSzVxNmNHQmYzbC1uaW05aGtsOVdJUGdXekxKclkzcHpJVW14MlVqMFFKMnVoajJqZGVFZWJXdEN5bnNXN3c?oc=5",
-     "fecha": "2026-11-27T12:14:46Z",
-     "medio": "Canal Sur Patagonia"
-    },
-    {
-     "titulo": "CORE JUAN MORANO PLANTEA DIVERSIFICAR LA ACUICULTURA EN MAGALLANES Y PROPONE FORTALECER EL APOYO ESTATAL A NUEVOS CULTIVOS MARINOS",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ2FBZWU2ZFNzZEhtdVcyZktROVpqdUp3QTFYOGIyUkVLbE83NzdBVWVvSDdXcXlWRnF6UDdvNnFBZHItajV3UjM3d25UV296REhZaklQQzRCdW1paFBGa1RhYkFoOUx1aHpjWnpuc25ic200M3Jjb0thSXZuR3hqdS1GVTVlSm9YTElBbGNzS0dMME11YkNfSEVoQzJ4WlBkSlh6cjJzYU92WE1VYXhXalVsbWlOaU13Um9vQnZSbjNGbG81TkZQWGp5WlM0ZzItR1RV?oc=5",
-     "fecha": "2026-11-27T00:15:00Z",
-     "medio": "Radio Polar"
     }
    ]
   },
@@ -606,10 +606,10 @@
      "medio": "Telenoche"
     },
     {
-     "titulo": "Sindicato pesquero resolvió aprobar la última propuesta del Poder Ejecutivo para buscar una salida al conflicto",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMDVyb3JtR3NoQXpSeXBTVUZUb0xjOG11a25nYU1UamJpS1FzTWZ1azhLYkxUTDZjSVVKbkYzRVBRMDU2S0Q4OXgyNjVfUXdPUFVqdnJZYUtpZ3E5SElsR0ZjdWNKWkFzS3JKcHdHYjdSZmFKb2Z2UDFXSGZJczNPVGtJd2VoUzYtY1M0dzAtVkRnbkV2ajFkdDdfS2F1OVp4ZUEzRXNhYzBxdUZHLWxhb29QTG9HWUZMYnNuQ2Rua003RmtFcVRpS0RiMVpMODAxd09oeTlnNkpRR1XSAeABQVVfeXFMTzZ3VDFPSlllM2tCNTBSMldrZldFMlpCV3RyejlfMDlwOTFCbnlkR2Z1RUdfV1VwZVIxczJtLWtmYzZaN1JiQ2puWFY3bHpuenQ4NUo1Qi1NN18yX0FIYmFUMWJ4eGM5a09KSkFCMkt3QjdOVnpCdnlQdU1MeVhzaDhSalkxMDM1d2RmTlNPbWlFMlQ1ckZJQVdaajQ3X3VYRGtFSjZOQmhKeXkwTDdsd0tmeUgzR29UV19CdVpDU3hIYUFobVB1WWEwaXdzUW5DeVd0VTU1RWR2ZGpDVG13em8?oc=5",
+     "titulo": "Sindicato pesquero aceptó propuesta del Ministerio de Trabajo y espera respuesta de los empresarios para levantar el conflicto",
+     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHdaVVNBT0pIbTlSWkRmcjBXbU1fWVVvTUF5X19kZ3p4TzJJQ1o5SkxJVUl2eV9qaDk0RS10TkJTc2liTTBMd3lnX2tKSUVyaUpmUUJwckEyZVJXT1hiWG9hUGlleFY4bmlKUjIzSVJuYmN2ejViWVQtcjNwZHpUdllPdWRvMnVQNVBPRnFZOWt3T0lZeWxYV2x6dFlWY3ZmMzd4MlJSRGstXzhKQ3ZTVnloVXNJN1ozelhMV3ZLMW5Gb2JCS2ZWUnNweWxGbDJXc0RLdWdRclFEMVBaa2dEMFdUbzdMZTluMTQ0WE9sOEZlczAyNUVfTtIB_gFBVV95cUxPd194UXU0eDlKRkxCVXpma2dSUDdXS2dkNnhxTHlfRS1CMmQtSVVaTFZrTVFMa0otY2ZMZGhDeGZaRWZGMVdRR2x2MXlWQW10LVUyTWxmYjIwUERPRkhqUGhaOTJ6YWtqVVNZTmxIOWc5eDZfQnlZaWlINEQxVG9rUUF5dzJmTFJaX2tzdDZFbjA2ZmJyblJNQjNwR0hubG1kZWZmSlhSd1hWZ3drRkVZeU0xUmRmUndiTDhhbHRwVTFfWVU5OUZkQWhUUkxuVUFHbUF0MEwtU0I5cHNpNUtxOFROWFVXRWI4ZTVtRHZMc2RYYV9oU1plc09JZ0RjZw?oc=5",
      "fecha": "2025-08-14T07:00:00Z",
-     "medio": "subrayado.com.uy"
+     "medio": "El Observador"
     }
    ]
   }
