@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T03:28:24Z",
+ "actualizado": "2026-12-06T13:55:44Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -22,12 +22,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDA4MDUtNldsRVgzX2ZLLU01U2ljQ2RnajF2UzNHSF83dkpzcnlndXFPVkEtTGhkZHI4S2dmZndTRTV5NU9MdHpfd1BUU2dhR2k1UV9GXzJWTG1XaHlSRVgtMS11UUVNRDFIM0dEdlFCWHJVeW5IS1d4WXRsdkVVZS1adHZaTzRTSG1YVXowZmxTaHJBdzVoRXREY1AyMG1PY1QzdUlRR2NEUXJCSG5qRjdXX1NjYjFD?oc=5",
      "fecha": "2026-12-02T08:00:00Z",
      "medio": "Perú Retail"
-    },
-    {
-     "titulo": "Retail y Cencosud: mayoría femenina en 100 mayores de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVltUWdmeHRLX1ctODFFNUQyY1hZRmwtMWl5S3otTGp5QnlfY3RhR00zMl9HZGxoekdWMDhSaEREWnBWbTA5STRJLUUyRFlwcWtES2NNVnJmY2FIb3JGb1c4M05HX1NvRnJETk0wSkhSenNsSWFhOVEyMWtUWjlHdTRMOUx6eUQxVlRQaXRwRXpocXc?oc=5",
-     "fecha": "2026-11-30T16:51:48Z",
-     "medio": "El Ecosistema Startup"
     },
     {
      "titulo": "Colusión del pollo: condenan a Cencosud y Walmart a indemnizar a consumidores en Chile tras histórico fallo",
@@ -84,16 +78,22 @@
      "medio": "Walmart Chile"
     },
     {
-     "titulo": "Cencosud abre nueva sucursal de Jumbo en Chile: Un robot recorre los pasillos para ayudar a los clientes",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEU0N0FQVk9aemlGR05iMWtyeDN2SUIyWDJ0a2drang3a1VvV1lzM2NHLTFKS0ZyTHBKQjFKWnpoR3pSeEJoOWNRYnpMYWRPdmtBblh3cVh4ZVllREoxZ3BBdzdkdjdtakVEZ0pzYUhuckxFQWcyOW03dWVkYnBJbFFNTnBNdlhSSVpWNU1JNU1yZUpXLUUyWTEyaDc4bWxCaW1MX1ctQkVNblg5c2FnadIBtgFBVV95cUxOLVlaR2x2bGxzWnIyVkZvZXUxVWgxNU11UGJNWEZVRE55TU0zM3oyS0pFN2FCcmdxMFJjYTh6OWlDNnZ0cVNFRWdWUXBfVFZlSGVOR1llMmJQQjJZQlU1QU03cElSZjRHb05NY0c0NmVrS3RTWldNaU5PTnBHT0p1NS1kY3R5UDVheVFTd3ZHQTN6YVZrV3M4ME80Y2k5THo5UDl2WU9rS2VuVFdMZDN4WXVEOXRnUQ?oc=5",
-     "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Meganoticias"
-    },
-    {
      "titulo": "Walmart Chile genera 550 empleos con tres nuevos supermercados",
      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTR5dzRnbi1WcEp2TkIzdkk2WmpKa1YyNEtibTZ3RVpIYjJmR0VzX2xuRXBzdGdfWThXOVRoX3JnaGl5eEh0ejVJUVZUdGl6YnNiMjk5N053cXNfbFViMG0zajVUb18zdVQzWVhrUS1rQjE2TUFHR3FFek84WTJVZmxhWmw1bkg2YjVWQWxJU3BZU19RMGVGd1JB?oc=5",
      "fecha": "2026-11-18T19:21:46Z",
      "medio": "Portal Metropolitano"
+    },
+    {
+     "titulo": "Walmart Chile, primera del retail en ranking de innovación MIC 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWpwdWdLdkRNbzd4U1Jvc215Y1lhb3lMTDVUbF9CbUNYYlZ5Nk1FdERvX0ttOHJQeE1lcW9tcjhESmw2X0NtSmhKdGVxUkxHeV80TXJTcUp2YnBod09rQ1cyRmhlVksxaGN5ZTlEcU9uR0pIMnd6RXBvNU1CUTd5RVZuakJBbUJTd2x4Si1mU1kyb1dxekpUeXNubmc3Rkh2NUM2TFRxMk4tZmR1Y3dJ?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "Walmart Chile y Desafío Levantemos Chile cierran programa que apoyó a 120 emprendedores del Biobío",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUks4cURsSVFmZjdPMUJNeFFLdEhZUjVXeGZVd3dteFpNZGRxVkNId0tvcFZPOGQtLVZPN29ZYTlxY0RoVEVvS1hZdVg1WnA2TTJCbUVpVFNfcEl2VWpicGJEempDeXpISEFLR09IdnJYQ0hGN0xYdUdkbjZmYUhSWEtfYl8weENFTHN1TG5INlF4V2lhSDM1U295QzlUT2duUDlISTBBVEpNZzRieWFvQ29FQnNyUFRTY0NLMHNuTGtySXF2NndranRmemtKSVY3WHc?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
+     "medio": "Supermercado Al Día"
     }
    ]
   },
@@ -229,9 +229,9 @@
     },
     {
      "titulo": "¿El 16 de julio es feriado irrenunciable? Revisa qué comercios abrirán y quiénes deberán trabajar",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVVjOUJSMGVSbmhwWlN0ZmgwSkRaX1FEanUxYlRiQ1Zxd1MyRldWNE1EQ2VyZ2t1OFJhdUs5QTktUl81NHhDY2M0cW1Yc2pYbkxIRmw5TmlHRjVQRnhJVFlQcTYtcDBvQVduVFR6OWpPYnpiQ3NfanFqNTZwbWhrcmYybjlIdmtFcV81N1Vvcm1tbDFfVjdsbTRxSmRnYjI2UlJ0QzBmcHFQMkU1aXZnaHh6WExqYWNJMEhNbWpiSTY1NXhmMGE1Sw?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWxRNGJSS0o4YXVEZFFicUlpbVoxajZwQVJtbUZ0VXFvYTY4TXl0dGtqTEFPT0RWRFZ5QUFxYnJIWHd6N196cFZDbGYwNUdEckRnNVh1N0ZsaW9hdFVnMm9VZXFLNUx6b3RNUkM4dXM1VzlGWkZPalMwbUNrWXZBZ1ZiUnZBdHdMZUpTaXZCVERadF85aGJZZzN5RW9GSElDWVNmbzRoa2Jsd0hSVE5RM3dOa0VzTTN6b2J5RjdrSjkyT2lzWE9V?oc=5",
      "fecha": "2026-07-14T07:00:00Z",
-     "medio": "elmorrocotudo.cl"
+     "medio": "elrancahuaso.cl"
     },
     {
      "titulo": "Día de la Virgen del Carmen: ¿Es feriado irrenunciable este jueves 16 de julio?",
@@ -258,16 +258,16 @@
      "medio": "AS Chile"
     },
     {
-     "titulo": "Diputados aprueban proyecto que pone fin a un feriado irrenunciable: Cómo afecta la medida a los trabajadores",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3BWWjI3ak5jZzVjMFZ4Y2V4Nk1XcmY5Z1AxZjFPVkh3QmRwZXBITkZfSDRvb1REZmJHOER4YXFQdzhPMVVOTUZYZW5QS2diZ2NWMXJROGR4RTJ0WGVxN1F5MDlwcS1DYUlHZzhQRkVERUR5WC1BNEZUVnlESGtlS3ByRlpiMHhPb2oyUDlOQnhHMURRUEwzRFdRU3Z3N1ZTSWJ4TmVhMHJwTjRkYmN2WG8ySURjdVJTaHBfM2RYdEwyLXVnNzV2aGQ0a1lPMXZJRnpfYTRCZmJlcUlqTTNWdy0ya27SAeoBQVVfeXFMTkNoNXNTa0ZRU3JjYTBlMTVyVTZzd1VlRTI2eFFwalVhdFcyOEdFd29QckViekl4Um8xZU4yLW03WVBuTVdkaDVzSWxVaS1QUGcxcXFWNFZLNnUtTE9OWWJEZ3Nic1JMZXJ2dm5hdzd4dlRHaHZWbEYzS0FhMUJSdjFXQ2VxbjJ3Q3FXNFBWSlZ2ektIRWtJMTRCeklWY25tckgyb1B4bHFqS0J2X3NuOVZCdTVQV2JDWURnbXRFcjZRNV9oVzhkSElGb0tZYmJMUi1WeURfSU9ncXoxSVJneVZrazZsang4NnRB?oc=5",
-     "fecha": "2026-06-10T07:00:00Z",
-     "medio": "Radio Pudahuel"
-    },
-    {
      "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
      "medio": "ADN Radio"
+    },
+    {
+     "titulo": "Diputados aprueban proyecto que pone fin a un feriado irrenunciable: Cómo afecta la medida a los trabajadores",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3BWWjI3ak5jZzVjMFZ4Y2V4Nk1XcmY5Z1AxZjFPVkh3QmRwZXBITkZfSDRvb1REZmJHOER4YXFQdzhPMVVOTUZYZW5QS2diZ2NWMXJROGR4RTJ0WGVxN1F5MDlwcS1DYUlHZzhQRkVERUR5WC1BNEZUVnlESGtlS3ByRlpiMHhPb2oyUDlOQnhHMURRUEwzRFdRU3Z3N1ZTSWJ4TmVhMHJwTjRkYmN2WG8ySURjdVJTaHBfM2RYdEwyLXVnNzV2aGQ0a1lPMXZJRnpfYTRCZmJlcUlqTTNWdy0ya27SAeoBQVVfeXFMTkNoNXNTa0ZRU3JjYTBlMTVyVTZzd1VlRTI2eFFwalVhdFcyOEdFd29QckViekl4Um8xZU4yLW03WVBuTVdkaDVzSWxVaS1QUGcxcXFWNFZLNnUtTE9OWWJEZ3Nic1JMZXJ2dm5hdzd4dlRHaHZWbEYzS0FhMUJSdjFXQ2VxbjJ3Q3FXNFBWSlZ2ektIRWtJMTRCeklWY25tckgyb1B4bHFqS0J2X3NuOVZCdTVQV2JDWURnbXRFcjZRNV9oVzhkSElGb0tZYmJMUi1WeURfSU9ncXoxSVJneVZrazZsang4NnRB?oc=5",
+     "fecha": "2026-06-10T07:00:00Z",
+     "medio": "Radio Pudahuel"
     },
     {
      "titulo": "¿Se trabaja o es feriado irrenunciable?: Revisa cuándo es el Día del Padre 2026 en Chile",
@@ -354,22 +354,10 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "codigo de comercio",
-     "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEb0c2Z1BZRkpoelhSaEVnODBvSm54QzhDdl9JaW1qRG9zdjktUHdlbEl3WWxPNFJ2ay1DOE41QmllMlVSRzF1clBaT0ZJYzh6dGNza2VNNFhxcVYzT0NudA?oc=5",
-     "fecha": "2026-11-28T23:04:00Z",
-     "medio": "araucanianoticias.cl"
-    },
-    {
      "titulo": "Temuco se sitúa como una de las ciudades con mayor victimización comercial del país",
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcnBhRFNuOTFmRk80a1UyN0NSQWJ3M1NwRDZIcnRYaDVZa3NGYVlIZkFpZGxDS01nUDN6U3RXVV9QVUFDMDA1Y0piSmFvaEVreGplLUN4M1g0Q0x2OWt2ZVV0b201dnpFS0YySWRJVjJpbnFhbDZBV0RIWEpQRktZT211dmxrQ3dDTjhmSVdTWnZjQWttOVVFMEJ4VmlPNTYtV0wxa2lsa0dOVHM?oc=5",
      "fecha": "2026-11-28T18:44:05Z",
      "medio": "El Periódico"
-    },
-    {
-     "titulo": "AGRICULTORES DE MALLECO ADVIERTEN IMPACTO ECONÓMICO POR CAMBIOS AL CÓDIGO DE COMERCIO Y RECHAZAN COSTOS POR TIEMPOS DE ESPERA",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdlpzcUJfcERTUFpMNEVta0xfdXc5dU9wTktZVXYwdVNQMXktVmF4T2hVdHB5a24tMmU3d1NaVndIMTR1VDA3WGRJS04xdVEzLV9YcDFGSW1iUFNKTEt6RWN4NlJkWmJfOXdrM2RUbEdOTXZ4Vk5pb09ZMzR3TzhTWnBhMkh0ZXk2YW96YWhXbEU5NXNXY1ZfYkRvbURiNkdKVGk3OWp0c3N4bzR0ZHFsVGNmTjJhdnV5cFVHSXlkNFdDRnRXY3FaTmVvNUg4bk5wN1NsenFzNllZWnFPZVNSV2sycHpUcEVoQzhpUE1MYWIyYlBhQkcyQ1MxOVdqTGM?oc=5",
-     "fecha": "2026-11-28T18:19:08Z",
-     "medio": "araucanianoticias.cl"
     },
     {
      "titulo": "VILLARRICA VIVIRÁ EL 5° MOTORAZO ESTE 5 Y 6 DE DICIEMBRE EN LA COSTANERA",
@@ -382,6 +370,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc2gtVldwMVkwaGZ0V0Vycy1vc0poYTZZU2FWcTJCMWtOY1pSNFU1M1lKT2ZVMTRES0NJU0xHRnp5RWtQR1k1SUV6Q29YeGdmMzh6RzRpTWdPT0h3Mi1pbXRwaHpGYURTOG9zeEFldno3VXZCUjN2cWtQZGUtSWdLWDctVmpDZ0hYdjctQWNibllTdDJUbDY3TmRYVnlSRFdZMEMzbVJXUnZHSGt0bDFxejhjOVUwdmlITXVzd0ZDNDNsaUxCV3lWY3BEOTlDUjBHOVVTUThvOXE5ZEx3ZmQzNm1wUGxMYVVyYXZNM0lGdnJna1BINGVsQkZ3?oc=5",
      "fecha": "2026-11-16T08:00:00Z",
      "medio": "G5noticias"
+    },
+    {
+     "titulo": "Consumo en regiones no repunta: comercio cae con fuerza",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNF82N3lSOUtqREd0UG1xR29WeWJZTGxNSmh5Y005REF5VWwwR1NCVjkzWVoweEtuSkJNTFRaN2J2Vy1Yb1hrZTBEczJNM0l2Y2huX1pfa1ZYN3B5YzdjZWRmQl9fZ3ozeTZyNDJEX0pVWlRaMjRUM2pYdTczejNDRzBR?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "Paislobo Prensa"
+    },
+    {
+     "titulo": "VENTAS PRESENCIALES DEL COMERCIO MINORISTA EN LA ARAUCANÍA CIERRAN EL 2021 CON CRECIMIENTO HISTÓRICO",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMzA1blVrNWJLWDRkSFMyNk5hbWptTGRHYVZTOHZINThxMHQ1cE1JXzhJX2VfYWtUQjk3UHV5QmxaYnpmakRLVld5YjZhcml2bjdpOV9MUFdBcWxzVlFoRlUxZmRYWl9SSWJjSUtQZEdzRGhoVUc5VWFudWo1a1hpM2k2SVBpVXlidHpoWDFYQmlLNlFZWThxZ21EZFREb1hIX3ZhQy16QWI1UHc2cjBZQzMxaDZoSVlfYy1vc2s0bWpraUt6Yk9SY3dLdW55dw?oc=5",
+     "fecha": "2026-11-15T05:14:39Z",
+     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   },
@@ -474,10 +474,10 @@
      "medio": "ADN Radio"
     },
     {
-     "titulo": "ANEF junto a la Mesa del Sector Público inicia proceso de negociación colectiva de las y los trabajadores del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlFwU19KRVhVQVdRcUlSR3VXdlNOd3c5VzcxMTJZS2lwYmhuVVI3cXh0TkIwWGJPdDBERUM1OG9ieG1TUnhPSnVlRU81eFI4ajNDTGFjZEVMbXc0d3o1ZGJqNUM0cUZnV056OEcyY2NZUjE3QmZLLVlTdTJaaFEwdmNYTDZnVnBjdHRHMXFPcVZKNXYyR0RYVjNBejhtQ1c0amdCOU5lN0lyMXBhWFctNG1telUwWjBFbDFoN1RRVmplNWRDMWtzbmR4VFl4YVVvbjBmZnN1OU0?oc=5",
-     "fecha": "2026-11-05T07:40:01Z",
-     "medio": "anef chile"
+     "titulo": "BHP ofrece $28 millones por trabajador al Sindicato N°2 de Minera Escondida en propuesta final de negociación colectiva",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkxmM0Y5Y25LcUpDSTc4ODVBY0FhNnRXM2ttcjJxb3RtZVpqZmt2b1ZuV3g2WTZGYXBqVnd1UUFWLW9PMHRCdk5WTkJUdWgtdkVwUWV2bkhIM2QzZU9neDRUazZNbV8yUzJ2Wm5TdDZHVG1xeXVoSUk3dzY2b0RPQnFZRk90N0l6OHRieTVhSWQzT2otV19NOFI0MldXQk4zYVhMVFYyX2ZORW56NDZGQkZvMjRyQzd6Vko0bm5XeXk1dDRYNm1FcGdxUU51UWJPbXZkMGNlTXVTNDlPd1JfdUJ3?oc=5",
+     "fecha": "2026-10-13T07:00:00Z",
+     "medio": "CNN Chile"
     }
    ]
   }
