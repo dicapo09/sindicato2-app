@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-07T03:48:07Z",
+ "actualizado": "2026-12-07T16:14:04Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Cencosud inaugura parque urbano de 31.600 m² mientras avanza en su primer edificio residencial",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVpQUXZ6RFNSdmZJeE15NzRrWFI2bmt1SkJOT1B3QndSM1VkR0VHMjJZd0RjSk9xMDQta2FMZXljeS1HV3pjYzlCTHBpVjY1X0lrc0tJZXA0OTdrQ0FSbEU2UWpOdDRPaTh3RENrUXNBU3R1SUdiZU9peDBybXpHRURfTXlQVkZKNmRPdVhWV0VzWGdwMlBUTXEyeEpUWkY4LUFPekdfNFRnb21CbGRpRHI3eXc0TnNrSE85Ng?oc=5",
+     "fecha": "2026-12-07T14:14:19Z",
+     "medio": "Perú Retail"
+    },
     {
      "titulo": "Falabella: US$1.100M de capex y 9 de 17 tiendas en 2026",
      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1NDdVdkcDlmRG5DeGNEMHZaTUJUQ3l3Qzg2TF8zZmNMbjlMNnNZSzFxaVhDU0lyc0lEUlJOWXJLZU5seTQwNF9GdXk2bWE2bGJiNGQwYXRuNVplQzgxTU9kc183RFE4em9Fck9RX05YQ0xueWdSTHVGT1p5T1o4aEZDc1dYMzNqQ1l1VA?oc=5",
@@ -18,16 +24,16 @@
      "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Colusión del pollo: condenan a Cencosud y Walmart a indemnizar a consumidores en Chile tras histórico fallo",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
-     "fecha": "2026-11-27T17:48:14Z",
-     "medio": "ADN Radio"
-    },
-    {
      "titulo": "Walmart Chile abrirá convocatoria a proveedores de Valparaíso",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
      "fecha": "2026-11-27T14:24:30Z",
      "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "Colusión del pollo: condenan a Cencosud y Walmart a indemnizar a consumidores en Chile tras histórico fallo",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
+     "fecha": "2026-11-27T08:00:00Z",
+     "medio": "ADN Radio"
     },
     {
      "titulo": "Walmart Chile y Copec: hidrógeno verde y 120 camiones",
@@ -54,6 +60,12 @@
      "medio": "Supermercado Al Día"
     },
     {
+     "titulo": "Walmart Chile inicia en Maipú ciclo de tres ferias de bienestar para personas mayores",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYVoyYVM3NmswLVFxSzFnVWp1RFVabHdjTHJOcnFfaU5MMDV5d0NHcG9YX0czX19BTFVPSE5OZFZqOWhpeFRQQXhyZmM2MWJFeE9JeHptbG9SN0d6aHZ6cE1fQ0xMY09DaUlEbFVVR3JDM3pZVUxnd2diM2xnRG1RNmRUOE5CWV9ycWpnc1pTVTB6b3hzNVUtSkE3Z01aRmZUVGk0YjhYZlFFUktiVmNMQmJ2WS1mV3lUdUV1Yk5ZcTQ?oc=5",
+     "fecha": "2026-11-22T15:09:43Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "Cencosud inaugura nuevo Jumbo en Linares y alcanza 61 supermercados en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaS03bm1yRU5JeDdoTVhwRmRpZG5yMXN0WDh4SDZub2kyZFc4RHQyeVA2MW9JR2NkbkdJalFOWTFMVDZ0M3hNWWRMSmgwOGd2TVBFSHUyRGJRelUyZnMxX3V0RTBYdkZUVDVPSWRRMS0tZ0JSOXNwNkR2b0lwUV9GRnRwb0xwMkNFWGRDNmV5NF9yRnJrcVdQeGZodE51OXd5Z2wtTC1GZw?oc=5",
      "fecha": "2026-11-21T08:00:00Z",
@@ -64,12 +76,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOTVjYlowWkFzcHUydWpzTklHVGN6Qkd1QkRsT3VialZyVGJ5TGh2bl9HUmVkMm8yTWhJSmxzLV9FMTFvNE5iNWMzMHFILUxLcXBNdUdEYTU2d3ZraF9NVUNLYnA1VW90UjEzakxld0JOZDVzcnZyVnVRN2RtX2RqWVh2dU9nZmZrRGtUVkE2ZlhMNE4yWlVhZ1hXS0JfU0F4RnJUeTdxVFhYRXZsNXYteEtR?oc=5",
      "fecha": "2026-11-21T08:00:00Z",
      "medio": "Walmart Chile"
-    },
-    {
-     "titulo": "Cencosud abre nueva sucursal de Jumbo en Chile: Un robot recorre los pasillos para ayudar a los clientes",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEU0N0FQVk9aemlGR05iMWtyeDN2SUIyWDJ0a2drang3a1VvV1lzM2NHLTFKS0ZyTHBKQjFKWnpoR3pSeEJoOWNRYnpMYWRPdmtBblh3cVh4ZVllREoxZ3BBdzdkdjdtakVEZ0pzYUhuckxFQWcyOW03dWVkYnBJbFFNTnBNdlhSSVpWNU1JNU1yZUpXLUUyWTEyaDc4bWxCaW1MX1ctQkVNblg5c2FnadIBtgFBVV95cUxOLVlaR2x2bGxzWnIyVkZvZXUxVWgxNU11UGJNWEZVRE55TU0zM3oyS0pFN2FCcmdxMFJjYTh6OWlDNnZ0cVNFRWdWUXBfVFZlSGVOR1llMmJQQjJZQlU1QU03cElSZjRHb05NY0c0NmVrS3RTWldNaU5PTnBHT0p1NS1kY3R5UDVheVFTd3ZHQTN6YVZrV3M4ME80Y2k5THo5UDl2WU9rS2VuVFdMZDN4WXVEOXRnUQ?oc=5",
-     "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Meganoticias"
     },
     {
      "titulo": "Walmart Chile genera 550 empleos con tres nuevos supermercados",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUks4cURsSVFmZjdPMUJNeFFLdEhZUjVXeGZVd3dteFpNZGRxVkNId0tvcFZPOGQtLVZPN29ZYTlxY0RoVEVvS1hZdVg1WnA2TTJCbUVpVFNfcEl2VWpicGJEempDeXpISEFLR09IdnJYQ0hGN0xYdUdkbjZmYUhSWEtfYl8weENFTHN1TG5INlF4V2lhSDM1U295QzlUT2duUDlISTBBVEpNZzRieWFvQ29FQnNyUFRTY0NLMHNuTGtySXF2NndranRmemtKSVY3WHc?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
      "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Retail financiero mejora resultados a septiembre: Banco Falabella eleva 33,1% sus utilidades",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0RjbjBQV2tiZnN3OUkwaFBCQTk1WjdGYTVkUHVVTVl3UkhTVlNSU25KWkluNHBsM3VNU1Jab0NrbUk1dllUbWtycV9HYmpzN1pBbXNUYkhVUUZCLUF5Tms0Z3BsNjNrVWRDUlJWM29fTml4aEY2Vjk1b281RnhRdFpyT21uM3BaeGhIb1ZrMHFrUVZqRnFWNDRJb1FHTmYwWEFjZHJpZlVaQlpscUhERmJTRVgyNXlDT1dUM0xCRVhQV2h5ZFE?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Supermercado Al Día"
     }
    ]
   },
@@ -106,12 +106,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSzRVR3ROZjJpNWpHNnI5TkJDeEt3XzN0bklaQlN2ZHV0QzdnY2pjbWFlQXljUkt5SE5xT3VpRzEzYWt4dHJBRXc5RW9IZ21NazJJTHdzTVV3ZGZuby02cUZhaDJoU1lwN2w5Z0FLanFONDY5eW1rMGtZYUJPTVgxck9IeGw3SHRPUjZXWUVIOGsyVzBJLVhxdTlETHBXUkxhZ21TUDRwR1NJYnJDMWxJOUk4dzMwVS1vVG80Y0lzS3VfYjBTRWtvR3Jmd011YUNsYmtiTXphVERrTm8?oc=5",
      "fecha": "2026-12-05T15:01:00Z",
      "medio": "La Jornada"
-    },
-    {
-     "titulo": "Ricardo Aldana Prieto, líder nacional del sindicato petrolero, encabezó el brindis navideño. Estuvieron presentes funcionarios de Pemex, secretarios generales y jefes políticos de las secciones petrol",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNRE1sZTlDNWdDWG1kTXZCTHlVN09OdVFlc2NyUXdFclZoYjhxMlBnb3dCWU9UcUpvVTZsVEgtS2F5X1k2bHBYMTVTa1Z5V3dSTC1idHpCbm94V0hnaFpwZXlDOTZ5MWo2dE5uejJxUlotMFdyUmg2NnBJVFgzYVl5d3Z3emExcFVKcWozeHMxZXlBR0wyMHptOC1ybXlnU1RCT1RVcVRrYzBIaFZQdGUxbkJNR0I4ampVcWNYeVNGS2F0bmxrNFo3U1lSVVZPZFUxRFZwWjBNclBZWjVpYlhtc1Bxa1l4NURaSjk2cnRJR2FTYUN4MTNaZk5BaXhwNWNERFp0X241NXE3WWxxaHVrSGR4dDZuLUdFTGVGVWNpQ3ZScnA2MU5OM0Jka2EyWE1QZWNZUUFvM2xBdmRqVkU0N0NlTXJpWkdseWprNkJZV0lsY3fSAdgCQVVfeXFMUC1aLUVVSUd1aDRqQmcyS3NWb3FRSW9Gbjl2Qy1GeE5HU0VwNFlBZF9LOGJsVzBTd0dyc2pfT2Jaa2xxOUNtR0dMOVJZVExhVUVGcnZnS2JoRGV4MXZlbkdnc0N3QjEteG5pajlKVU02Z2tCWFMyZkxCMmowaGxMLWJ2dWVjUzU1TlZGb3ZnanoySnBBOWlaeGZXbGpYamtzYngwMFV0M19jNTRRWWplSFliMGdRZTA4ZWdYNE0wU1JLYS1naU1Sd0pQSnpHVks3U016SDg3VkFWNXRrbGxRZU9qZ1hNalQ0aE0tTE1uamxHTGNsTWFPS1g5UnkydUFFVjdMdG5OeE14SXB1ODVPV01HMEhlTkJSTGxXLWpvQjVsT0xtTFlFT3k1aEkyTWhMbEpEcTB4ZkRVVktWRjZDcnVVODZEQnJvdi1RTmR5alIxNzc1UVZQSUk?oc=5",
-     "fecha": "2026-12-04T12:40:38Z",
-     "medio": "MunicipioSur"
     },
     {
      "titulo": "Jugadores de Grandes Ligas y el líder de su sindicato prometieron resistir enérgicamente lo que califican como una presión",
@@ -128,13 +122,13 @@
     {
      "titulo": "Sindicato de trabajadores de la CDMX tiene nuevo líder",
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmswSHpKSXFnd3dxMVhPRkhwZVlqY0FMR3FxUmxkRDJkOXl2Q0g3bGlpM3dmdERHTU5raDI4d1k2U08yejJxUldPc0NwbmlFWTlMYkRfRzZ6RG1NZFFDNm5OUGJVOUl5Q0dDYWdnN3RoeWI2cndrUDBtNDQ1UDd2dFd2ZHhvNTltWkY3d2tqbDdRUHFmMTA2bzM2LTFKMWtxN2pEOERNWkZYZ0E?oc=5",
-     "fecha": "2026-11-29T11:31:03Z",
+     "fecha": "2026-11-29T08:00:00Z",
      "medio": "El Universal"
     },
     {
      "titulo": "Alonso Ortiz, nuevo líder de trabajadores del gobierno de CDMX",
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHhIclhwd092M2xnS3BNTzlJVXR1S0JySFoxVVpCQ1dRVEtsdUd1aUI5dVJCb2Y4LXY5OFlQMWRGMVBCTXNYOGJpUlpLTGpSS3dEc2c2OHdFVkplQmRrRXRqblhTaTlMVzk1QXRxXzJJVTFwZmxUcEF1a2w2ZFRaWHRTNWtfTUNmUE9yZGloc25DVXA4NldsdGh0Q3d1TXd4ZThmZWI1aUtFeUxJaGJIajhQaUlSdw?oc=5",
-     "fecha": "2026-11-28T14:48:00Z",
+     "fecha": "2026-11-28T08:00:00Z",
      "medio": "La Jornada"
     },
     {
@@ -142,6 +136,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVHNBdklkSTNVMlAzbXVyc25LSVF1R3dvSUR4UmVfTXM4LW82NHhuZHRfT3plam9FM0E4Xy1Ga1VJYVEzZllHRHBhWTdfUmtCSmlRaEtYcmdrTTd2V0ptTGlIMmtkMm5NekxPUDctMzk3RkRXSE5ZNlk0YklRVXl6T3c3WjdlLWtIVGJEdWZfU1BiQWIyZl82Mnc1NEJ6ekJ0VGs1aDVsSWpJYlllT01nOGlCbmpVcENkUDRQSTJxZU02clB1d2tLd2xvZUhQSnU3Z2VVa2w4SzBia2laSks1U2JHODZ6Y1M1ZFNjYV84czJkYUtI?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "La Nación"
+    },
+    {
+     "titulo": "Elección sindical clave: los Metrodelegados elegirán hoy su nuevo líder entre tres candidatos y con un resultado imprevisible",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNXlyTjJSTjRWMWYteGRpMW9XV0N3VnFBQktBZk90Z2NFdjdCdjJKN1p3cXpwRjZ2T24yTUctdE43Q3Y4ZmR0WlRkc3ZjbFg1RXlFLU8ybzlVNEFKaHFzVVplU014WXR2cXFfUkR2NFFSQ3hfQnlZbThUQkpPc01uQ0h4NTVXRXo1b1pGTUhrWlljb0RhU09hUEhoVlAzSzZOZ1BlV3FBbEZ0aHI0YlZGZTZqTTBjTTM0TzBQREQxaTVNekRZcF9ZNFN2b3ZjZnlFQl9zN0NNYVBRUDQwTi1tWmF0QlJZdWFtRTJHLUpzLU9LN1FiUlEwOVZoaW9nZ9IBmAJBVV95cUxOOEd0TmRoS20yQTJ1Y2VYa1BPcFZqQmFDS21GTGpkajliMjJIUWRqelVzSnU2QVJhblR2ODF0SVVEdm1ZcTA4TnNFcFJSM1RsMFJIWmh0YUpwdGpjbDl1Skt0ZHhDUDZiQ0g2WWZnQmp4dG40SjFMZzlBVGFoWTE2dkxUY3JhSF9hSEdkSjRIUzhsYi1Iblh3M3ptRWxUcDBYYXJfNG1vS3ppTERGeXFHdkduMVZUZGUtVUZnM1gwdGk5NFVyRlZVYTZfdl9Db2V5VzIwcjNlMHEyejJ4Y2xOYWEtWmNRbDdta3QwUm1MS0NsOU4tazFidWY3SGN1NVpXLVR5ZEJNS01lcURabVFWWGFYaG5qUTVs?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
+     "medio": "Infobae"
     },
     {
      "titulo": "MLB: Líder del Sindicato explota contra Rob Manfred por \"falta de seriedad\" en plena amenaza de lockout",
@@ -197,6 +197,12 @@
    "clave": "comercio",
    "nombre": "Jornada y comercio",
    "items": [
+    {
+     "titulo": "¿Es feriado irrenunciable este martes 8 de diciembre? Esto pasará con los malls, supermercados y tiendas en todo Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWXZUWGRFRVdfaElMT1JMNTJQMDhvUEh0TTh0Njc0X1ppaW9DNnZHT290N3RlMl9lSEw4eTN6ZmlFeU9vUWlONF9vako0eTlCVjFSWlhaUHlWYXNwbGtHb25uMFRLMko1aS1rVWthQlJLS0xRc1FuWkppMEk2QS05a0hMQ3NoWVNKZ0Nmc2tsOE5nZ1pGQmF4UEU0RE9Ub2haN0o2Vm8tSVl3NmZHR01iMTJKSExrMS13R2dVdVhOeUpWYmk5Ni1UcGVkb0l4R3FmMjJzVEQ3cTlIWjY2TG1Z0gHkAUFVX3lxTE5WM2pEbzVJdzYtemRKYmdiM09aY0hveWd4cFVxMjRIQk42eUEwVkdOMGJwWU9zNE52M2l6R25RdGVvdGJ2NWdSeDM3X1R0V1BrbmNJeVNiMmROMHhjTzI2TjJCbWk4ZjNqNWVPSEh0Q1NmRkJlQXRveFNXaE5pUEcwOHYtTzd2bGtiZlozUTl3NGdJZkZyeHhXT094U3ZWamNEcThORVNVMDROV2hwUjhzRkpOQ0pNQ1pUaVhGVThpRnVOLTVNd09GZzZ5UVJ4el9BYmRfT3A1Tk9tNEc3WGRkM3ZuWA?oc=5",
+     "fecha": "2026-12-07T13:16:07Z",
+     "medio": "Futuro Chile"
+    },
     {
      "titulo": "Este lunes 12 de octubre es feriado: ¿Cómo funcionarán el comercio y los supermercados?",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUjlqc0RFd0JRLXlsc0NmRDQ0bjFJRVdjMXFBSUZXZGxMc240S09VajA2Rm14dGtLb1BROEdfZmdyOXhZSXNCUkZaVXhRMUg2TXYzLXJCeFlmV0JoR1A4WVZaX3gyMnR1WXprb2Fjcml5ZEFJY1N3V01FTUl5eGI2bGd4bTRMNnJoYnhXV2NvbW5LWkFjTHY0QWV6M0FJQU1QLW5WRm9kVlFTTkE0TnJzdDNzNktiWHZ4SjR6WVBnQURYWHJhNVNtOXVmbXdrMTJlTTZvbkdLZ244Z0JLTWhDVnpHZ3dJLWc0ZzNjdXNB?oc=5",
@@ -264,10 +270,10 @@
      "medio": "AS Chile"
     },
     {
-     "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
+     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
-     "medio": "ADN Radio"
+     "medio": "CNN Chile"
     },
     {
      "titulo": "Diputados aprueban proyecto que pone fin a un feriado irrenunciable: Cómo afecta la medida a los trabajadores",
@@ -276,16 +282,10 @@
      "medio": "Radio Pudahuel"
     },
     {
-     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
+     "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
-     "medio": "CNN Chile"
-    },
-    {
-     "titulo": "¿Se trabaja o es feriado irrenunciable?: Revisa cuándo es el Día del Padre 2026 en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnV6QUpNRThRMjdMZUczVnV0dHprdHpreGtvN3cwZS1leDZBYU16ZFJmWXQ4WlBfUzlNQTNxMkRPMUowbENEY1o2cVpDREtSVGI2cWhjLUUtRkdiTWh3dF9GalY0b1Y5eFA1V0hucE15eGtUNWsxVkQ3anpoTEFGX21DUXhyQm5PeWFEQmt6QkpsOXF2U2dNaDlYYlNBTnl2UVF0V2JNVkZON3JrZm1ySEp2ZE8tWXU5UzY1aVFSVWRtdw?oc=5",
-     "fecha": "2026-06-10T07:00:00Z",
-     "medio": "laopinon.cl"
+     "medio": "ADN Radio"
     }
    ]
   },
@@ -378,10 +378,10 @@
      "medio": "Paislobo Prensa"
     },
     {
-     "titulo": "VENTAS PRESENCIALES DEL COMERCIO MINORISTA EN LA ARAUCANÍA CIERRAN EL 2021 CON CRECIMIENTO HISTÓRICO",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMzA1blVrNWJLWDRkSFMyNk5hbWptTGRHYVZTOHZINThxMHQ1cE1JXzhJX2VfYWtUQjk3UHV5QmxaYnpmakRLVld5YjZhcml2bjdpOV9MUFdBcWxzVlFoRlUxZmRYWl9SSWJjSUtQZEdzRGhoVUc5VWFudWo1a1hpM2k2SVBpVXlidHpoWDFYQmlLNlFZWThxZ21EZFREb1hIX3ZhQy16QWI1UHc2cjBZQzMxaDZoSVlfYy1vc2s0bWpraUt6Yk9SY3dLdW55dw?oc=5",
-     "fecha": "2026-11-15T05:14:39Z",
-     "medio": "Alerta Noticias Temuco.cl"
+     "titulo": "Cámara de Comercio de La Araucanía advierte riesgos de desabastecimiento por paralización del transporte de carga",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXZlSF93X1JnNE41bVBhcWwzeHZmRExmUHJtS0cwbTZESGg1OEJ6ODV0T0FtV2lheHo5eHlLUlVIMGpLVlNjWmpkRlNHbHFiUDVqNC1vU3REWnBPYk9sRzNKZzFFdzROd2dROUJIcWp6QVdELWViQ0V6U0FFR3BySDh6cm9FR2N1M0hHZG5fN0pmR3hlbFF0ZmF2RlRDSXhTUzJYZEFtMTE0SU45YlNPbmZJLTdHYXdYa18xN3gxNGlMVUV1alY3dzRTemphUQ?oc=5",
+     "fecha": "2026-11-12T08:00:00Z",
+     "medio": "radiouniversal.cl"
     }
    ]
   },
@@ -389,12 +389,6 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
-    {
-     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7 y otras jornadas excepcionales: los cambios comenzarán a regir el 14 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
-     "fecha": "2026-12-06T13:36:36Z",
-     "medio": "Revista Digital Minera REDIMIN"
-    },
     {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb3NmWWk5bzE3RTNKdHppc3pHSTlSdk5yekI0Rm40cnA0UG9fZDY1aE1SNUhISkhCMjhKQXBkeGRJUWlZX2NrVlpoVnlCTkJxNVpIQU1CbnprQUJtMW0wTjZEcTZGY2FZUkpNdTQ5QkV4LXZJZ3J4T28xODZNQ050dVQxc0tlRFRVOGhtdllvMkpEX0htTXF3Unp2eGVXZDdLTU9DY1ZzWGNXbVpFYkFzZW54bXdOZnhkYnZoU29ZbUdLdXNrbkFsMFBJMnpXbW1YOG4ydmtHNlQyWUQwTEpocWt4WTVJZHJPRVJLSk9NQTTSAYQCQVVfeXFMT3hoUmRjWkNGTzFGVDZzVTlGMFdWY0Rha1kzaHJvclVtVGgtbFl0SGhlNXJmMktpaHFxN0Q3cGVXaHpCeHh1R2xJS1FmSWQ0NElZQUkzX19DM3RCRU02STE5OHZINkR0aHo2QnRBT2MwdkpZak9OSEp5SWZERlUzNkhtckQtWjd4VXFLTHEzRjdxWG5iVnBTXzhLcXg1Y2ViZ0E1SDBVbkFiWGhocG5BQ3lGOE5HeXBCM2FkZVktNHRxMFhYMTU1WlVjNTB5MEFiOUZGUHZKMThsazZvOXVpWURnc2V5bmg3d3dCOTdjY19aVDBURXlSWmJJdWRIR1VlNUtGZFM?oc=5",
      "fecha": "2026-11-06T08:00:00Z",
      "medio": "ADN Radio"
+    },
+    {
+     "titulo": "ANEF junto a la Mesa del Sector Público inicia proceso de negociación colectiva de las y los trabajadores del Sector Público",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlFwU19KRVhVQVdRcUlSR3VXdlNOd3c5VzcxMTJZS2lwYmhuVVI3cXh0TkIwWGJPdDBERUM1OG9ieG1TUnhPSnVlRU81eFI4ajNDTGFjZEVMbXc0d3o1ZGJqNUM0cUZnV056OEcyY2NZUjE3QmZLLVlTdTJaaFEwdmNYTDZnVnBjdHRHMXFPcVZKNXYyR0RYVjNBejhtQ1c0amdCOU5lN0lyMXBhWFctNG1telUwWjBFbDFoN1RRVmplNWRDMWtzbmR4VFl4YVVvbjBmZnN1OU0?oc=5",
+     "fecha": "2026-11-05T07:40:01Z",
+     "medio": "anef chile"
     }
    ]
   }
