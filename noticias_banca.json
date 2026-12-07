@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T22:03:48Z",
+ "actualizado": "2026-12-07T03:48:12Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -72,6 +72,12 @@
      "medio": "El Cronista"
     },
     {
+     "titulo": "Robo de $8.500 millones a sucursal del BCI en Concepción se convirtió en el mayor atraco a una entidad bancaria en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0V6OFJsYjMzVG1naFZjSHZWbENVRmVScHZQLXVSenV2RXp2UkhhRmJrSkVNWkxiQl9abEpnSHd1ajIxRWJSdHVTZVk0cU5TY0t5Q0tHdkNmLWczajBGN204S1NXek9oNlctWXlrYmJ4cU8wai01VVdYb2toNkxSTkgwSTg2TERDejJLUHg4enhBRWJWUzZJa2JTYzE1bnhYMVkxLVJSOGpaYmtLTEhN?oc=5",
+     "fecha": "2026-11-12T08:00:00Z",
+     "medio": "Puranoticia.cl"
+    },
+    {
      "titulo": "BancoEstado discrepa con el gremio bancario por duración del Fondo Nacional de Vivienda en debate por reforma al mercado de capitales",
      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1JVQ0FvR1lZNlhsaWJNRHdjaGVmelExdk9FZS1WTXFfSGtJaExaYlJrblRvYUpZVHpzRVRGSk9xWWY0bGpuQUdfV05uLS1RaTEzaXdJZnJWektmZC00c05LLWpXUXNqQ3FWcHpxSWhULUZZWDhGcmxpZW80UHhvdXlaSVhucmNEUkVIT1E4eFJXc0hzaEdReGRLQk51RHJtM0twcFYxMWFCWTBLU0IxSVBWRnotWWUyQ2hZempGTm1UOF9mT2s4MkxmTERNUnpqUEcwa29CS2thNGY3SmozVXc1clliM3ZUaHhQVGtYZGtmYWNNOGFPTU5xZ0JvbEE?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLXlSZ0hBRkxwbUIzdnhrNG5EclJUSmR1U0NWWjZRMV9hajJ2LWVRUDRlbkRzREszSXRpM2cwTmxYNF9wVlhQTUlMMHlUejN3S29qQjhQTUtiVGZrdDJ3Qm5VcEwtSzdBcmR4X1Y4VHVCbEk1MUZkMEFDMFNmSGV6dTBMOUlqVVlEbE90amhn?oc=5",
      "fecha": "2026-11-04T08:00:00Z",
      "medio": "El Ecosistema Startup"
-    },
-    {
-     "titulo": "Banca gana más de US$ 4.400 millones a septiembre y Banco de Chile lidera el ranking de utilidades seguido de Santander y BCI",
-     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmxKb1pBMThBM0kxMWxBRjNYVnBRQzFHMndLa1B4UzJwZUx3Qkl5bnFKazNFbzNZZkpLUUoxQ2VJVE10dkZJb3JEbTZpR3prdlEtYzMwMkpKUi1UaHktdkppTEl5N3ZJbTZuajdwNjlieW1lRjk3T3o4VHpOWFZpOXJrR2JhRUR4dFdNV1NiSkFSOEMwZFE?oc=5",
-     "fecha": "2026-11-02T08:00:00Z",
-     "medio": "CNN Chile"
     }
    ]
   },
@@ -102,16 +102,28 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
-     "titulo": "Tasa del dólar BCV hoy, domingo 6 de diciembre: ¿A cuánto se cotiza el tipo de cambio en Venezuela?",
+     "titulo": "Tasa de Cambio BCV 07 de diciembre de 2026: 936,3518 Bs/USD (+0,093%)",
+     "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9haENUUDl0Z1JlYU9pUHUtZkJES20xSFRzckF6UkdESmY0Tlk5R1B2Vkt4TDFvMWlwQUpLTW0zTnZ0UW43TTBxZHlScTdzRGt1S0M5c2p4QXlhS1Boa1k5MUhFbTlISmhTdENreG0yeG5kZXM?oc=5",
+     "fecha": "2026-12-07T03:36:51Z",
+     "medio": "Finanzas Digital"
+    },
+    {
+     "titulo": "Una tasa de interés que pocos aceptan",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMkc3QURTSG9acG9TQ1U3WEtwM0p1bE1KekRoeXVGUXc1XzEtUzZ6Ny1vX2VDcmNITHFYVnhJVVhYYm5vdFV4aVFuUFVHczlJT09iOHBGQ0cyQ0lhLWlLcVpWVzFsUGJwcmlOS0dSR3E0MWJYbE1jc1VHWkZSbXM1ZDVDcDNock5qWDNkcjgtbDVWQ1cxTklEVG9JekxhcTMzNTZndnlSNnA0TWRVWnNZeUdrVU5zdjlSTGlhVXdoRdIBxAFBVV95cUxONkdVR3ExVGRQQlZlVjYya2stVzRDd0sxMGpyb1lBcU1SSDNDdTZSUmd3X1hnM1hkcmJid0FCOHZPbFFqUjJlcHBCMW1EcWxYUjJwMzRoUE5STzFINkE5eDU4T1haMk1rVVdUdTBFR2tEU3Y0eGpmaE43LUFDSm5vNFpsUzZWMUlpMUFXb0VNdE5VNWVfazA3ZjJNSHpzdTR1TG9PWU5GYWRzSUtSX1ZpWllKT251LUtjS0Z4VXNwZUVzbm1y?oc=5",
+     "fecha": "2026-12-07T03:00:00Z",
+     "medio": "Diario Libre"
+    },
+    {
+     "titulo": "¿Cuál es el precio del dólar BCV hoy, domingo 6 de diciembre?",
      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNTmhWLVpER2hfZW9VSmE3RlZYN1ZVQUhzdV9EQXBIYnhZRy1jRl9sTW9oLWdMZlhKX25PWldoVnlFN2sxd1Y0bzRVRXpCUl8xQUJJYXNLY2dtZ2U1UUpuSE9hdm4waVBudDlkbWV2LVQ3c1ZFNER5Mlo5aTRnSnY5eWhlRWVuZU1rY2tQTWU5NGFMVmo4VFl5M0VVNzdESXI4VFl2Y21paXlMX0xFbFBwZ0hIT2JoWmFiMGFDUGxBVE0xSVB1ZEhPWWNsXzBESk5wd3pyUEx6SVVXZktWdWF3VHdqamNQTnBKdnNibk5ta05rS2tkbFF0b1pB0gGOAkFVX3lxTFBId2JwWVB1dTc5OGR0TklWY3NsdF9pMklCNGl0dDhJa0lqTTBfQmlodmlpOTU4VEdwcUp5dFpCSktBU1lDZW0yNWZvZWxaWVpaRkpuOTVKZ25Id01GR3duNDVLZ1plR2o0Q3J4SmpKNXRmNXJwZzVIRi1yS2w5UlRSY1YyRXd5TnBxbFZWQWs1X0xyNU0xN19LbzVTMlRud1EyUlNTNFhPOWxkM0p5dGZCQjctLVVvMkxLVWl3Uk9xZ1AycW9BX05KLUhGWXJmdUJ5R1VSdTNKZXhneWJmUWg4OFh6R1IwaVdQNU9tRUpKRmdPQjZYUDBYNWtYak03OFU5bmk5ZV80c09ZUEN3Zw?oc=5",
-     "fecha": "2026-12-06T18:33:00Z",
+     "fecha": "2026-12-06T21:54:01Z",
      "medio": "El Comercio Perú"
     },
     {
-     "titulo": "Tasa de Cambio BCV 07 de diciembre de 2026: 936,3518 Bs/USD (+0,093%)",
-     "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9haENUUDl0Z1JlYU9pUHUtZkJES20xSFRzckF6UkdESmY0Tlk5R1B2Vkt4TDFvMWlwQUpLTW0zTnZ0UW43TTBxZHlScTdzRGt1S0M5c2p4QXlhS1Boa1k5MUhFbTlISmhTdENreG0yeG5kZXM?oc=5",
-     "fecha": "2026-12-06T16:50:16Z",
-     "medio": "Finanzas Digital"
+     "titulo": "¿A cómo estará el dólar este domingo 6 de diciembre? Estas son las tasas del Banco Central",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmVpNWFsLU1xaGU2RGdTcnZyZU9FWnF4ZTZLdU01TklqcjhCMVZVTVl6bWFkNTBSSVU0WlB4M2wzUnY2c0x6OTJpZkNDdDhUQUZ2RlBsZ3pjSHpicVJsQS1QZGRyU25QYjFIeTM3WDNORC1oMzlSaXB1ZUFVRW10bTZRZ1FIeEN2bDVJOGJ4d0ZibTItbjFVZWtKQ2Rzd9IBowFBVV95cUxPbmZHTWtEMFM1S3NtX0FHY1htM3lrZU1NQXhhTktBeEhhY3NEMmI5UUJHQzlYYlNGbExTbFpaMGpzdDNBcGJzVnpiN3F0NGxwdlBOckVnSXZEendzQVJ6MHE0ZE1tdUt6ODZ0VENuemlfZnhwOVk5bWNiUkw2ci1Kb2lwQnVUOF9kUW9yQmU2U3dQb3RfdjdnTjlxeWszNUdQLXI4?oc=5",
+     "fecha": "2026-12-06T14:00:00Z",
+     "medio": "Hoy Digital"
     },
     {
      "titulo": "BCRD informa que la variación del IPC de noviembre 2026 fue de 0.49%",
@@ -150,6 +162,12 @@
      "medio": "DUPLOS.CL"
     },
     {
+     "titulo": "José de Gregorio dice que él habría suspendido la acumulación de reservas del Banco Central",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdjhVd0oyei1mUFZnaWJIcWJobEl6V0ZrQXU1NHJjRk1nQVVuc3Vrd1ZhYWFPUWhGZFItTkZQTHhMWWNYaHFPSGZXQ3hWT05XaTZ4MXZJZWU0OVY5V3BlOVEyWlRob0FKNW56blpuclZJVExnRWRWQlBmU3pOVWh6cEVlajVYT29qMURSR3JFWXltb2ctQlBudVZlT0VTcUROOUNQMWNxdjZ6U0pGMnZmS1YwOUszTzRvZG41MlhSOGdVcVd5ZWxvRTlSVGM?oc=5",
+     "fecha": "2026-12-03T15:06:02Z",
+     "medio": "La Tercera"
+    },
+    {
      "titulo": "Banco Central mantiene su tasa en 5.50 %: el petróleo baja a US$83 y la inflación volvería a la meta",
      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXlmNmdqV3J5UGIxMTFnLUg1alNHckI1dmEzLW9ZYXpDRzM2em5OU0RTRVVSV2hkdUhsNmw4RjJIdjFPX3h5aHZ2U0c5NS1lVjZKNzVQZUZPQ3Bwc2xuVjVkanNySVBTdTJwNXg5alBkMjdWVnQ1THdZX3o0aE5zYS1vbTV6aEhRQTlFQjE1b011alo3eGh6YndkODg1bjg?oc=5",
      "fecha": "2026-12-01T15:08:00Z",
@@ -172,24 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWkN5TjRwcVdVa3pkMjJrNzAwcGNwblFmSmJOeV85MkFTSGxwN1o3YTlwYTFJNEtFbHFLZlk4RDYtcWJfWGJOY2ZrUEtibkNQQWF6U0VQRHdRT0xpMlhwTnhvSlJ5SllMSUVuMHdXWVpMRGxwaU9uVHo3UTBvazJCcUlNb3RfeFd3S0wxcEl5YUVGczZabDViZ0stYkNwVTRpVTV3VnFJSExqWVl1RXFPN04wekt2NklsQW1XR2VyV2JxT3RJbTRkLTdkT25JbnVYLTRhS28xdXNWVUQ0eVhBcVgwYTM0THdpMzVNQ3BRaW1LSTc0dHFr0gGSAkFVX3lxTE04dkRGVFVTODR1UHVxMTdKaXE0RzdXbDNIWTJmbG1BTnZrVjlPV0N1OWNhOVBWalQxMkpKR3I4VkZqcUdaNzdISDl5S2VWQzMwRGUxSElRU281a3ZrU2NqUmc2V3BBSGdpQWlUdDg1dXkwMmJsS21mQ1o4NHpybzJKN2pRc3loc3Rld3RkUl9Lamw5Zk40akxONzJrMEFWY2hoaFlMWE9hX25tMEEyalUydFZqZ3p3aWU1YlhLNXUtLTc3UEJWYlU5c1BDSnZfUDNJLTJMa1dlblM5UlB1QmZCZE91djVlUE9CSGlpSW1YZUFheThGT0owVWNwM084Xy1VVmk2d2p5dFhBSHkxWkt5S0E?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "Infobae"
-    },
-    {
-     "titulo": "Vittorio Corbo dice que el Banco Central no debe mover la tasa de interés y tampoco intervenir el mercado cambiario",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQmxMVkVUeG9aWV9XZUNzeUdZRmMwNDFianUyLVF6anJnRGNFcUExeF9NMmZfOGwwWFpmSWNRRDZScGJ0TzdsSm53MU5tMTZtYzRDNzJJaUhIUEx0YjY4X1QwRmM5TExSMTN4QzBOOVdocHdXSEZUYjlGUno4eEcwRFA2amU2SkhLRGpLQ19aV2FCWnI3TDJYaTVoLVV2cURMV3VDVlpZU3NiVEhCeDRXaUlDNVpXZEJoOFZmZzdyRnBJYkRqYkRxSzZvaTdTcEdsNnNHMTRBeWN6dkhZQ252QzJ1RlpYU2RSTHM4OQ?oc=5",
-     "fecha": "2026-11-26T08:00:00Z",
-     "medio": "La Tercera"
-    },
-    {
-     "titulo": "Impasse: Costa recalca autonomía ante sugerencia del biministro Mas de que el Banco Central podría bajar la tasa de interés",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYTBlTmZiTEdTV0hQTjdpME1ENF9Ua29GNFlxUGdMQWgxbkgxNm93US1tMjVUQ2VwZWFXQU1OUGRQdjF1MTdPOHNncTJINnV5Z3NRaS1CcGZTaVhZb1lWY2E5T29vUmxsNHVqSENlMkhPRHFEUDc3VHVQdlpuVGdnWEZqLTB6ZUpQbl9EaFJESkJRMFBWVTFLV0JtdXJLUWRPaDlhdHNJRFhZZ3R2VnhJcjZfNDhVUHFsQThnazBmTW1rcjJPLWZWM2t4b29NNXdTMjFHQVB5b29PNjYzUzY5S194YTN2Mmt0ZHRRb3pYMkE?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
-     "medio": "The Clinic"
-    },
-    {
-     "titulo": "Escenario económico pone presión al Banco Central en decisión sobre la tasa de interés en diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa1J1ZlNlTFpWdF9MczNSZEdZLWV0WnowOXp0OUx5dmJKYmx4c2E5VXNHdnVETWUwbUdZdTBOMHpWNUtMZTc5aGJYTFhBLXdkZVh1d0syLWZrZHQzSWJuNFJWcERKVll5NlBvdHAwSTlKb2J4a00zejZYdTQ2RFB0WmtLR19Zc1Z1ZlNkY3hKSmFmek9zV0ljeVBiT3N3UGljY05xc0ZBVmdhX2l0akJWMm5vVWp2ZTlHYVJHcjFKRnpXR0VDV09DcTJHX0NXVk9aUVRTMHZmb9IB-AFBVV95cUxOR2ZsSDRmcWxlbS1RTGNWbnV6YmxsM05oTmVtN3d0Wi14WmNQdXluTFFtQkJZZ0I3bmpubjV0QVZPM2MzMlhwU1dmVjFfR2VmSjhDZUQwdHBiaE45QVRrTjJjbkFFNXNkby1CRk1xWFRXV2VNWHhKUVJDb0ZWOFJXT0w0bDRmdWVCbnIzd0pFMmQ2QU5WZGFIOVZiV2ZoRFlDM2lTU2xzY2htNFNyN19NWDJzeWxlZHpjXzd1NzhtYjVCblJoZFJYZnVfNjExdl9VVzhUNkpiSTdRSGxEQkxmOTFYMDh0R1BZSUhCOE9lWlg1dkEwbTd6Vw?oc=5",
-     "fecha": "2026-11-24T23:40:00Z",
-     "medio": "La Tercera"
     }
    ]
   },
@@ -294,6 +294,12 @@
    "nombre": "Leyes laborales",
    "items": [
     {
+     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7 y otras jornadas excepcionales: los cambios comenzarán a regir el 14 de diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
+     "fecha": "2026-12-06T13:36:36Z",
+     "medio": "Revista Digital Minera REDIMIN"
+    },
+    {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-12-04T16:11:12Z",
@@ -360,28 +366,22 @@
      "medio": "EL PAÍS"
     },
     {
-     "titulo": "Las 40 horas en Chile: Conoce las fechas de reducción de jornada laboral y quiénes quedan fuera de la normativa",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWZTNnN0ZEtFeVZNMXIxd0tDbkpOQnBJY2RkS25qbUJNRnFjRzZqMWZQZGNndGNCSGd0TjRsT3hJZDYwbmZMTHI4aWF0VzdxTEc2MFdkY3VidVFzcVpKeEFuUFJtMWxkcVNIa1g5N0R5SVJBWnVkZ3lLTkdpcEk2YkVVNFFLS01xMk9odVZ3SGRVeFR1VWxMLTIzbDFTTEh1dVpkc3hVc0RHNmM5MGF2Uk9WRUViWS04eDZobDhDaWRpNVhwTkF1alJZTDVMRlJ2dFhJS2lwbmpfaVRHbWVILUV3SzNPSDNzNy1IajhB?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "Publimetro"
-    },
-    {
      "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
      "fecha": "2026-11-09T08:00:00Z",
      "medio": "BioBioChile"
     },
     {
+     "titulo": "Las 40 horas en Chile: Conoce las fechas de reducción de jornada laboral y quiénes quedan fuera de la normativa",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWZTNnN0ZEtFeVZNMXIxd0tDbkpOQnBJY2RkS25qbUJNRnFjRzZqMWZQZGNndGNCSGd0TjRsT3hJZDYwbmZMTHI4aWF0VzdxTEc2MFdkY3VidVFzcVpKeEFuUFJtMWxkcVNIa1g5N0R5SVJBWnVkZ3lLTkdpcEk2YkVVNFFLS01xMk9odVZ3SGRVeFR1VWxMLTIzbDFTTEh1dVpkc3hVc0RHNmM5MGF2Uk9WRUViWS04eDZobDhDaWRpNVhwTkF1alJZTDVMRlJ2dFhJS2lwbmpfaVRHbWVILUV3SzNPSDNzNy1IajhB?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "Publimetro"
+    },
+    {
      "titulo": "Gobierno alista ley miscelánea con 10 medidas de adaptabilidad laboral: incluirá contratos por hora y cambios a las 40 horas",
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb3NmWWk5bzE3RTNKdHppc3pHSTlSdk5yekI0Rm40cnA0UG9fZDY1aE1SNUhISkhCMjhKQXBkeGRJUWlZX2NrVlpoVnlCTkJxNVpIQU1CbnprQUJtMW0wTjZEcTZGY2FZUkpNdTQ5QkV4LXZJZ3J4T28xODZNQ050dVQxc0tlRFRVOGhtdllvMkpEX0htTXF3Unp2eGVXZDdLTU9DY1ZzWGNXbVpFYkFzZW54bXdOZnhkYnZoU29ZbUdLdXNrbkFsMFBJMnpXbW1YOG4ydmtHNlQyWUQwTEpocWt4WTVJZHJPRVJLSk9NQTTSAYQCQVVfeXFMT3hoUmRjWkNGTzFGVDZzVTlGMFdWY0Rha1kzaHJvclVtVGgtbFl0SGhlNXJmMktpaHFxN0Q3cGVXaHpCeHh1R2xJS1FmSWQ0NElZQUkzX19DM3RCRU02STE5OHZINkR0aHo2QnRBT2MwdkpZak9OSEp5SWZERlUzNkhtckQtWjd4VXFLTHEzRjdxWG5iVnBTXzhLcXg1Y2ViZ0E1SDBVbkFiWGhocG5BQ3lGOE5HeXBCM2FkZVktNHRxMFhYMTU1WlVjNTB5MEFiOUZGUHZKMThsazZvOXVpWURnc2V5bmg3d3dCOTdjY19aVDBURXlSWmJJdWRIR1VlNUtGZFM?oc=5",
      "fecha": "2026-11-06T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "BHP ofrece $28 millones por trabajador al Sindicato N°2 de Minera Escondida en propuesta final de negociación colectiva",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkxmM0Y5Y25LcUpDSTc4ODVBY0FhNnRXM2ttcjJxb3RtZVpqZmt2b1ZuV3g2WTZGYXBqVnd1UUFWLW9PMHRCdk5WTkJUdWgtdkVwUWV2bkhIM2QzZU9neDRUazZNbV8yUzJ2Wm5TdDZHVG1xeXVoSUk3dzY2b0RPQnFZRk90N0l6OHRieTVhSWQzT2otV19NOFI0MldXQk4zYVhMVFYyX2ZORW56NDZGQkZvMjRyQzd6Vko0bm5XeXk1dDRYNm1FcGdxUU51UWJPbXZkMGNlTXVTNDlPd1JfdUJ3?oc=5",
-     "fecha": "2026-10-13T07:00:00Z",
-     "medio": "CNN Chile"
     }
    ]
   }

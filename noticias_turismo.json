@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-06T22:03:52Z",
+ "actualizado": "2026-12-07T03:48:16Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Verano 2027 en Chile: cinco comunas de Valparaíso lideran las preferencias de los viajeros",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2hPUzhEbG9reXFWeFBYSk4za0VRbEdiVXAzcVJCT2ZqVmt3WDZJNVU5cXRKOVpxbTN4S1A4YnI2ejlHTHl2SVhCYWQ5bjd3WnlnYnZTbDhMNHQwWHNEWmExVU1fWWRXSGdQLVhBUmxuSVNGNUpHbGNkZ0F4R3FkRkxFbkZrYWN6VC1vQzRaMFhuYzV5RWVqYjZ4ZDJ3a19wU2NkUXhKVmpnN3B2Qk1HNko4aHlCcmY0ejQ1Q3VQRy1adm54NlE?oc=5",
+     "fecha": "2026-12-07T01:52:25Z",
+     "medio": "El Martutino"
+    },
     {
      "titulo": "Cancún y el Caribe Mexicano proyectan recibir cerca de dos millones de turistas durante la temporada invernal 2026",
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaE93aWRKQVV2c1RPbnJIcGlPclhHRUN4VDJNNkdZcksyUDNfOG0wZ25ocG9Cc2JqMHNJS1ZDX2FHa1dXcTY3dTdQZ1FnTlhMZmRLZVo4RUp6dk1YNkl6NVUxeGRWTTNFb1ZqMFFiUC1sNlFDNENQRXN0eUw3VlE5eE1kbXZhcm1mUXZ6VVhMUExVWDk1XzY5N1h0NHhmSW1OY2JpYTRNWUs1WGRneHhFcFNIdzFHWFBMQlROM0VrMndvMlVLbEs1Uk8zQW9CRmZ6LUd3?oc=5",
@@ -16,12 +22,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDBpUGJnQTdaanhyMmkxelNIaHpYM09ab2dTaUVKQW1wM2hqVWlrQ3IwSlI2QUJmc1Z5WnpLTG43bE15LWNvazRFbGF3bm91TWROeUdLWk5vcjFzdld0X2tPVG5SR0VKN1hwc0JQUE83blQxTmlKdHREOEJaekt6bkpHQ3pGcGpnNkcxbUd2bkhWbHV6NkNDVVBiUW9pT2c?oc=5",
      "fecha": "2026-12-05T22:04:10Z",
      "medio": "Portal Metropolitano"
-    },
-    {
-     "titulo": "Jamaica consolida su recuperación turística rumbo a 2027 con una oferta renovada de cultura, naturaleza y sostenibilidad",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRnlETjRUUUYxeDhrM0hvUTN6dk5DYzhpbGxiZGFDMVVjMk1ZaEt3cnNYekcxeEhPUXdnQ2h6TktzMm1hVkZtcmtNTXRHcXpqdm9KVkhnOXhqVHhtcWtBM1VJYVdlVzJxM2k1ZXZwekRpcE16amcyT3Vhb0l3X0pVbXVNMTZOMGhJZEZ2ZDNRaGd1TDdHZ0poNmtmQmMyQ0ozb29ob3h0UENXdHBwM3AtUDhZd2FBaGZMMlg4dEg3cmFCbXZhLTMxRFNLZjNpM3NNMURDM3JDb3pTdw?oc=5",
-     "fecha": "2026-12-05T20:28:21Z",
-     "medio": "laconexion.cl"
     },
     {
      "titulo": "Chile proyecta 26 millones de viajes internos para el verano 2027",
@@ -60,12 +60,6 @@
      "medio": "Radio Pauta 100.5"
     },
     {
-     "titulo": "Turismo en Chile pierde casi 59 mil empleos fuera del verano y enfrenta el desafío de sostener la actividad todo el año",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ2dvcS0yVExQOUxHbGMwMUJVSGpONFFaanZDdVI5WDRMQzhHVHFzQlBzUVNsOVlCVmVzazdsRm9tOHBPTjUwMjdFT09PNGNzdDlwbEpnakFOZ1RCR1g3UjNuS3F0T2VkU1psMmJ2SmVDQ2cycDJKa0oyTkplV2R3S0hqSEpueUFPMkpSWFJBR3FVeWFlQnRsYm40UjR2clFuNlFmRk1Sc1VYZ1dIQk9mTENFN2dwWV9kSlcwSmx4cmVBNUtBcWJfM0NGdDlJNktTMzdmWmxPdElTU1BqR3lRS2pacUFVUGI4U3RZ0gH_AUFVX3lxTFAwRWJrdUc5REdKYkZPa2QyTzBJYVdsTnA5ZXQtbC1SMDNEcmltWXdCT2F6RV8tT3FUR1NBVU9xdzdKN0VXOEpzNEZyN3lxNHB3NnYwSW5LVHlMYk1iM1dFT21LRVd6bTc4OWlGak81QWpaQUFycDZyaHFPdlVEaVFrcWZYcEZWTmUzaGwwZ2R4Zmd3cWhMbHp5YW9Cd1Q0OURiQ05xRExvaVV2Zk1udkpyVm5HQmVnMWNwSDlRUVh0X1VMSFNJRlVrYTFNRmtQd1NRLUVmazBMcnNyOUZLUTcyMXhXRTJHUUFTM3BkVDV2V0pRZVNPb21hOTc4eGhLWQ?oc=5",
-     "fecha": "2026-12-01T22:23:18Z",
-     "medio": "ADN Radio"
-    },
-    {
      "titulo": "Copiapó obtiene la Distinción de Municipalidad Turística 2026 y fortalece su compromiso con el desarrollo del turismo",
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb2F1cHdLMXJkem5aY0lFTV9haHI4Zm1uQ0pta0VhVGo5MDVfSVBoMUxNZDVLTExkNHduUHNsTHlzN1FvenRRajVpdWZhVlBiWUJReTZpWUZod2c4bnJfaTUxYjgwX3BVdWM1a2tFcFRYdTRNWW5OT21SNVZMc3Bjc1JxRUpjNEdVei1ubVVrZzNxVG1HX2xpNkl6MVFjbldEOFlxd0hEMDQzX2J6R05nZGxjQlZLN1doTXdUbTBSeGQ4LWFWR2EtZTd0Q3FQTFVRelpXY05PNkhFN0xhQ29wWXJMVzdLVzBiSlFWQ01JZw?oc=5",
      "fecha": "2026-12-01T19:58:09Z",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREpZYjVFRUlyVFd4eC1aUENmTDk4STRNY0xtTkw4REZYNmd6dE9PX3B6TWlIOHNHaG1CeE1LUHdEQlFveGViaEZ6S0MyQTJqWFp6YUhkNXhMaTIzQVZsZ19JajlhLUgzM2pXcUVaZ29qWE9FWFVhWS1vUlNua3JlRFZBMTNEZnQ2OTlfYW9QN0JjdVFsRVR5YS1CRUVMNWMwNVMyTF9STmxscjA?oc=5",
      "fecha": "2026-11-27T21:03:40Z",
      "medio": "Chef & Hotel"
+    },
+    {
+     "titulo": "Convocatoria abierta: Curso de SERNATUR en Cambio climático y gestión de riesgos en el turismo",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlhoYXRFdlFhanR6STNZYlA5S0RYTjlxeUdTb1N0OHNaNHotSWU2M2hOMnFQTC1ueEJkVDUwc0RSem5ROE1aRHRQX0ZIdkdiM2lXRTQ0TzdVb3U1U1duSVJJTkVOR1hiRjZEbDhHN0U2ajF2TTZMdzRzUjBfTXpOSlFYLTAydTIxOTNiVHlpeWNKclFpWlM0X184V0VlX1FwdXA2NkE3UEs1Zl9wV1dPTTllUERTS0JlckZqM2JRVGVOSmczeHZKUFNwUXNSeXA2cmdlTVN3?oc=5",
+     "fecha": "2026-11-26T11:24:29Z",
+     "medio": "Tierramarillano"
     }
    ]
   },
@@ -324,16 +324,16 @@
      "medio": "Instagram"
     },
     {
-     "titulo": "Estafa en Camioneros: Cómo descubrió Hugo Moyano que estaban robando al sindicato",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWUzVGZDdmI3QVdjMjFLNmJ5aDl1VTg5QVVJRWNaUWppNUc3Z2RET3NmQnljT2pNQi1UM05uelR0d1NvT0lfcE9RdDF2VlZJMHhaQlJ2NGg4OXQybDNIMUVvdkEtM001THdTMndBdklTNlBxSFo3dm5CX2hKMkVpZVE4c2llU0VwOVNZNmt4NS1ZVlBUUVl6UVJfZW5kaHgzWGNtSE1lZW5fNDVXR3NCLTRUQXc2VHduTTk1NEcxV2Y5WVdyRUHSAcsBQVVfeXFMTWVMMHpzRndoWlNrVWFsUzBwWE91V2ZPWU5sWWZmRmJLZ1ZhQTY2djRQeENndElDRjBldmdPblNFRFJCUjBGY1FoUGZMaGI1Mk5sYko5T0NydTUtNTl6Ry0xd1d5QXp1a05GVnQ1eGNmbERwQ19fOHVIZ0o1R0o4bElrTFZEbElONENEYkhkTDVSVVV6c1NYaFFjU0JWT1I3bE1TOGVPc2wwRmhScTNvOXppTzZaRDN6ZkozSFlObHZzd1pIYU5Ta3pTSnc?oc=5",
-     "fecha": "2026-07-24T07:00:00Z",
-     "medio": "Urgente24"
-    },
-    {
      "titulo": "“El viejo hotel Conrad va a cambiar mucho”: trabajadores advierten por impacto laboral tras venta de Enjoy al grupo JHSF",
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbFQ4OXJwYVZnRW5CY1VpeDAxdVlENVVBRVdERFF1Vnk5el9tZnFFQzEtNk1HZUctcGFVZFZqT1FEMkRkUmx5WjEzREYxUDN2Y1NDQmtUa2w2TzNNYlE3RHZFbmxRVWdEY0hhMkR3d1VpSzZTU0twVzlzTld6amhEVEdtOUFzOXZNMEc3by1KZG9xZ0pUV2UxaHNGTTRYcTU4M19ub3hXeWl3VHFkVzhTV2liejZzVVhsODBQUTl4VHNldDFqQy0xbUxxZHJpTl9Nem1scjlaOHNDVjJERVFZcHZuX2xocmNtcllxSXVOR2J0VWs?oc=5",
      "fecha": "2026-05-19T07:00:00Z",
      "medio": "EL PAÍS Uruguay"
+    },
+    {
+     "titulo": "Cambio de dueños en Enjoy Punta del Este: sindicato reclama diálogo urgente y advierte por la incertidumbre laboral",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdklzMldqWVg5SmRYZ01XeDdGQlNodWx6RjVSRGFWX1o4N1ZUcC1IV3RIblE2WTRVeUt3MmFJdzlDTS1aNlpWV0dla25xVExtMXZ3MUVJdHA0U0o5eWZ5SFJ4SDdwN2VTZE13M0w1UmhvNGp0M1ZKT3FuaDBJQWplNXRjSy1kRXBRTC1qdDV1QzRtT25yaElaYUZxeTZVZU1mQUduRlNZRy1oZTJCTVhwLUdSTEVfTjBZbFVTSkFnQ0I1MDBQdUhNSGRqWmVaaXQyU3ByM1NfOW9GT3oyU0RvNXNLTzZBOUEzOHVwYlAyUVc?oc=5",
+     "fecha": "2026-05-05T21:09:10Z",
+     "medio": "soloazar.com"
     },
     {
      "titulo": "Miles marchan en Chile y acusan \"amenaza\" a derechos sociales bajo el Gobierno de Kast - La Prensa Gráfica",
@@ -389,6 +389,12 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7 y otras jornadas excepcionales: los cambios comenzarán a regir el 14 de diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
+     "fecha": "2026-12-06T13:36:36Z",
+     "medio": "Revista Digital Minera REDIMIN"
+    },
     {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
@@ -456,28 +462,22 @@
      "medio": "EL PAÍS"
     },
     {
-     "titulo": "Las 40 horas en Chile: Conoce las fechas de reducción de jornada laboral y quiénes quedan fuera de la normativa",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWZTNnN0ZEtFeVZNMXIxd0tDbkpOQnBJY2RkS25qbUJNRnFjRzZqMWZQZGNndGNCSGd0TjRsT3hJZDYwbmZMTHI4aWF0VzdxTEc2MFdkY3VidVFzcVpKeEFuUFJtMWxkcVNIa1g5N0R5SVJBWnVkZ3lLTkdpcEk2YkVVNFFLS01xMk9odVZ3SGRVeFR1VWxMLTIzbDFTTEh1dVpkc3hVc0RHNmM5MGF2Uk9WRUViWS04eDZobDhDaWRpNVhwTkF1alJZTDVMRlJ2dFhJS2lwbmpfaVRHbWVILUV3SzNPSDNzNy1IajhB?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "Publimetro"
-    },
-    {
      "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
      "fecha": "2026-11-09T08:00:00Z",
      "medio": "BioBioChile"
     },
     {
+     "titulo": "Las 40 horas en Chile: Conoce las fechas de reducción de jornada laboral y quiénes quedan fuera de la normativa",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWZTNnN0ZEtFeVZNMXIxd0tDbkpOQnBJY2RkS25qbUJNRnFjRzZqMWZQZGNndGNCSGd0TjRsT3hJZDYwbmZMTHI4aWF0VzdxTEc2MFdkY3VidVFzcVpKeEFuUFJtMWxkcVNIa1g5N0R5SVJBWnVkZ3lLTkdpcEk2YkVVNFFLS01xMk9odVZ3SGRVeFR1VWxMLTIzbDFTTEh1dVpkc3hVc0RHNmM5MGF2Uk9WRUViWS04eDZobDhDaWRpNVhwTkF1alJZTDVMRlJ2dFhJS2lwbmpfaVRHbWVILUV3SzNPSDNzNy1IajhB?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "Publimetro"
+    },
+    {
      "titulo": "Gobierno alista ley miscelánea con 10 medidas de adaptabilidad laboral: incluirá contratos por hora y cambios a las 40 horas",
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb3NmWWk5bzE3RTNKdHppc3pHSTlSdk5yekI0Rm40cnA0UG9fZDY1aE1SNUhISkhCMjhKQXBkeGRJUWlZX2NrVlpoVnlCTkJxNVpIQU1CbnprQUJtMW0wTjZEcTZGY2FZUkpNdTQ5QkV4LXZJZ3J4T28xODZNQ050dVQxc0tlRFRVOGhtdllvMkpEX0htTXF3Unp2eGVXZDdLTU9DY1ZzWGNXbVpFYkFzZW54bXdOZnhkYnZoU29ZbUdLdXNrbkFsMFBJMnpXbW1YOG4ydmtHNlQyWUQwTEpocWt4WTVJZHJPRVJLSk9NQTTSAYQCQVVfeXFMT3hoUmRjWkNGTzFGVDZzVTlGMFdWY0Rha1kzaHJvclVtVGgtbFl0SGhlNXJmMktpaHFxN0Q3cGVXaHpCeHh1R2xJS1FmSWQ0NElZQUkzX19DM3RCRU02STE5OHZINkR0aHo2QnRBT2MwdkpZak9OSEp5SWZERlUzNkhtckQtWjd4VXFLTHEzRjdxWG5iVnBTXzhLcXg1Y2ViZ0E1SDBVbkFiWGhocG5BQ3lGOE5HeXBCM2FkZVktNHRxMFhYMTU1WlVjNTB5MEFiOUZGUHZKMThsazZvOXVpWURnc2V5bmg3d3dCOTdjY19aVDBURXlSWmJJdWRIR1VlNUtGZFM?oc=5",
      "fecha": "2026-11-06T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "BHP ofrece $28 millones por trabajador al Sindicato N°2 de Minera Escondida en propuesta final de negociación colectiva",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkxmM0Y5Y25LcUpDSTc4ODVBY0FhNnRXM2ttcjJxb3RtZVpqZmt2b1ZuV3g2WTZGYXBqVnd1UUFWLW9PMHRCdk5WTkJUdWgtdkVwUWV2bkhIM2QzZU9neDRUazZNbV8yUzJ2Wm5TdDZHVG1xeXVoSUk3dzY2b0RPQnFZRk90N0l6OHRieTVhSWQzT2otV19NOFI0MldXQk4zYVhMVFYyX2ZORW56NDZGQkZvMjRyQzd6Vko0bm5XeXk1dDRYNm1FcGdxUU51UWJPbXZkMGNlTXVTNDlPd1JfdUJ3?oc=5",
-     "fecha": "2026-10-13T07:00:00Z",
-     "medio": "CNN Chile"
     }
    ]
   }

@@ -1,16 +1,10 @@
 {
- "actualizado": "2026-12-06T22:03:50Z",
+ "actualizado": "2026-12-07T03:48:14Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
-    {
-     "titulo": "“Es el Estado de Chile el gran ausente”, abogado Alejandro Moreira González advierte vulneración de derechos de pacientes que permanecen hospitalizados sin necesidad médica",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmRkQnRjUnNJU2dqdDI4UFZOa3lFWk9kMHR6WG1TWjdCUk9QRnR6Qkd5NVlHcVZJV2c3UVN2ZktHTlFBalNDZHM0Sy04RUYzYlJqV0RWTnAwRDNWaFFiSng3bFhHZTVVamo0YzJ4dzVtZWNhMFhqLXU0NjRmNGJfYjRJa0dJLTdWcFlOUWxFY05obTdCeFRoZzU3NDlOaWRzemtQcWNPdW1qMHRJUE1aU3ljNHNteC1EcEViS3JmZGdCNFhNQUN4b2lpeHdPd21yMENCRngtUTk4eGZ0?oc=5",
-     "fecha": "2026-11-21T01:23:23Z",
-     "medio": "Diario Constitucional"
-    },
     {
      "titulo": "Las Higueras de Talcahuano lidera en reputación entre los hospitales públicos de la Región del Biobío",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVl9QZjJMRTB4WnkzdExJYWROTi1yWU5WaWloWmwyQ09KUWt0LWIzMnhDZ1NhS001SDQ1MElaWmo5Qkd1NTdZUV9QNW55UF8yS2xwYlZvU2NKOWxBd3ZHYXRKWXU3a3czUTV2WEJIRzh1RGlFSkFDcG9MbnBocFFhMGpjal9nVWh1amhrTjVMdDc2REFrU0tZV2RYMVF2Y28zbGtEQUNhc1ZyQndiZjNnaFdZVmd1VE1md2FyNjhpemxUTEJ6dVE?oc=5",
@@ -84,16 +78,22 @@
      "medio": "Ministerio de Salud de Chile"
     },
     {
-     "titulo": "Dan a conocer el Ranking de los mejores hospitales públicos de Chile en 2025",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLTl2OWd3eDJralNCOFdzRG1CNUJUN2FEbXdJWjZyQVo2SGJ0bWM3UFpqQ2VRalZfaTllak9veDBWU2dSc3VGRlVnV2RSRUMybGVWYzhYOW9JRXdoSDZ4R1RITG5ib0dZZ3lNNnRuYzRhYUQ1V0lNNzR6dDVFOEZIdDN5NTNoS0hWLXFSNGNqRGR3Nm5FVy1ZM0FfT1NjV3I5Qm5wYkVWMA?oc=5",
+     "titulo": "Ranking de los mejores hospitales públicos de Chile en 2025: La Posta Central lidera la evaluación",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYzdtZFVlTTZEcm5UU0U2V09hbnhQcmZPTWFvTzQ4RlhUU3JmcWVWb1FZVzZDY1pHVGwyekFBN0gwdi02UHhlMmZJNkowdDdPSFF4Q0dzNzF3U082WFpxdjJKRVZpUFk3WXgxSFZ0anVSVWhCUjNJZ21MMWFoejY0LXhzYTdSZl80YmRJOWJZV1YwTDgzRDdCVmJ3Zzk2NTB5WGt6UDYtdVhJTVpLdFdxMTRuUmNZdm5uQnl4bNIBwgFBVV95cUxNdUpwRmNzNGdMSWJLQnJkNmxIYkduczdZTVJzRXNiTHZlMGZyU1FxVld5Qnp5emZxQUl3Q2VKZGF1OGVlYnlKSjB2a0FjRmoxWGNSQWVLREx6eEVMOXZ3eHgyVUNmdzBGb3V0aEczWGVYTEJ1dWhLVWdEUWpoTFlqaVlKWjVyVHh1R0p2cy10TjlwYTlBaXFaRTBPZnNTR1RqVVVIc1dyMGQ1YVpwanZOY05ZVXZ5TkRPSFExVmVYUHprZw?oc=5",
      "fecha": "2026-08-04T07:00:00Z",
-     "medio": "El Informador Chile"
+     "medio": "Meganoticias"
     },
     {
      "titulo": "Minsal publica ranking de hospitales: estos fueron los recintos con mejor desempeño en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSksxNUVUOG56cjFGc2VqNzVhd0gzNkhXS2ltMy0taFItRWRPS0VOVmtqaV8xMVIwOGNhOEY0RnlJSEowTnlTT0FnTlRDUUMySWg0OUhiRzZ0UzBQQW53eHJFNEhxc3luNlR5RHJrdTllZEI0Ym1KOUdwbGtHMmR4SVJVNnVXZDlHaVduQ0tpZnlHRmMtN3pST2FpNFpXRU81d29KRXh2YmtiNFl3YUNVVnMyeWtEb1RhWGd3QmN1MUJRRGZKdnfSAdoBQVVfeXFMUDNmaHFmZm1yS1pYMnZMclZWcGZwS2FPNjEwVTVxYldjUXN4cUt5RktQclRzMUJYVFZINTFGUnd5SE43Uk5ERzFzeVFGRi1SaEVNMjNzbTNDMHFfSTd2Nmw5R0xydE14RkZRUjdPdm9ha2xLWlBIRVM2ckZmV0ltU1p0dzNmWkVVZmhtcndrdnFOemowaTF3VC1oVHduSGVKRFBCMERwVkpaa3h2N1I1bmw2TmNvU0JYV1MtdDVUdFBzWkh5S1FvT0I4YkdrN2xOWXhDZmpFRGt4VEE?oc=5",
      "fecha": "2026-08-04T07:00:00Z",
      "medio": "ADN Radio"
+    },
+    {
+     "titulo": "Ranking de hospitales: Posta Central lidera la gestión en Chile y Hospital Regional de Arica entra al Top 10",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZmZ0TWg2Z2lEWnAybllCcGJqemo4eW5sSm5tNDlHbjU1THFqUXNJTDllSnU5YU1CeE9Gbm4tZ1pkMWFudExUUm1HOURSRFR4blVVa0RYUW1nZ0EtdFhjYlZXQ2lnZVBMeHBHV2tXZmtxSjlxVlJQSlVYbnFNOThoeWtialhYdm80bWZoM2FyUTYtdjZfamIxaFc3S19XTkJOS3JSOHNuREI3QnBEQnpDcW5qMUJ4NFBCUkw0cjdoMGpQMDBuUlREdA?oc=5",
+     "fecha": "2026-08-04T07:00:00Z",
+     "medio": "elobservatodo.cl"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "gremios",
    "nombre": "Gremios de salud y públicos",
    "items": [
+    {
+     "titulo": "ANEF Atacama se reúne con socias y socios de ANFUSEM por los despidos en SernamEG",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdDJuNHZwYk5lV2Y0SktVYmJaTDZFeXJLQ093Z0RvWEFXUmFjQjh6T2d3YnpzWmd3a3F1ci1RYXA5WnFfTHg3Wm5GMzNMU3ZtWEptLWM1cHVfSVRtVUViX2FOZEJVaXlwQ3Q1ck1mclRidFZJc0dUS0JvT29Way1QX2F1bXBOdUJoRDNxdnJqaUlMaWJDNjlYaDJkMmMyNGIwYU9kcWlMWHoxUUJBaU8tSWIwZHdNSWVFbmFmaUxrYUw?oc=5",
+     "fecha": "2026-12-07T01:00:36Z",
+     "medio": "Medio digital El Zorro Nortino"
+    },
     {
      "titulo": "¿Está todo perdido para los funcionarios públicos notificados de su no renovación? ANEF impulsa mesas de reconsideración",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTmhSeXNXTkEzUzRzTFRSZnVQVlN2d1hZUnh4V19Rek5RdU1wQjBON3pHT0laZ3BmT1VoTWc3ODg1bExwVHdmU3pjeDFidDBJQk9MTzZfY0R5SFJXR3VldGtJQnExektqcmdRWUhxbnc4Y1RFZWppZUFPUXVDWDZyb2xlaHQtMDFCV2dEVS13UHRFc1Iyd19fTTU5blh2RWtCSzI2enZwWGJ5QmRLcmh3V2lGcnlXRHJwdzJnSGxFY29FZjRET3ItVg?oc=5",
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdEhMdGpWV1g3aFJNeld1ekJxUXN0QXBwdWNrRjlkYXI3dEoySG14LThyTk9jZXJaNk1jMlpIUG1sOXZFZ3h2YmdQS0Fxd2dRc1dtNnVqeXVNSDh4aVAta2p0MTBjRndEd3FrdGNzT19pVFVmWER1eU5uNEd4aFBYbHNfeEhwY2hpSDFXX005a1A1TDFmTmQ4ZEZ0SzZHM1ozOG01c3BXTGVIbWJjUVo2QXhjY0dLNHFidXg1ZUQ0ZUR6Q2UxWGRvZjhQcGN6YUdX?oc=5",
      "fecha": "2026-12-03T19:47:54Z",
      "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "ANEF anuncia movilizaciones por despidos en el sector público: En qué está la mesa de diálogo y cuáles son las fechas clave",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXpuYlFUNzVXbE9vcmU5THlDWXlSeWFsT1RTU1A2U09qSzZHSjFwX3lTQlFoVnFuRzlOYmpZV056TnRyMERwLWdxUkF1WXEzSjFVU2RGNEZnMVdDQ0lRRVpBaW50blpBYnU0TVlNcDA3OHd2NGNIRmpsek1jUG16TmZEbEdsemdSNEUyNkJHMTRnVHBWVEN6N2tuYzBwc3luUXg1RUlzNkFzdnJIQXVNampydGJMT21QOXR2Q0FpSEZ5RktlSGx5Yw?oc=5",
-     "fecha": "2026-12-03T11:11:43Z",
-     "medio": "El Observatodo"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "SEREMI de Gobierno por reajuste del sector público: “Es fruto del diálogo y de la responsabilidad fiscal”",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYU1fVEYweUp6TGo1R01SMTVGTk0wTkFob0ZwVEVOM2x2V3M0Zms4Rm9FU3N1dHE1dkxrbXhXRHF4MVRJb3ZFNU9nQTNiYks0SnBqcThfOUd5Y2hLQi1xRzVkbWlZMGRrLVhvZmItaFN1SDktaXIxNUN6MWFYSDFhNS1TaEc1MFVGb21xblZkNjAxVngxTU1la05NYXQzUFFkaGRXbngwRUxGR3hpUTJYWkRQcEMwaUFaUzlqdkxzd3B5MXlpbUl5RWZzNzlxaG11ZzRtMlQ4LVQ3VU9ULUdZRVBwNzU?oc=5",
+     "fecha": "2026-12-07T00:39:07Z",
+     "medio": "Medio digital El Zorro Nortino"
+    },
     {
      "titulo": "Reajuste sector público 4,6%: SEREMI Atacama",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWmEwaWNWYlhETHpaWE1BUGVVd21FTmZmNmxRSWZEdktzakhucWtYTjlVTEVXcFlYUl9VYnZsVDllcjl5dGZFSzVVRDdUeGZUNzloTXM1d2M3UlB5M01kS2o3MHlMT2gzRHIxdWZWaVBwTWJEMUhHalJYLTctUncxbTVjQ05KSExVN3h2U3ZmUGoxd0lMNHBmU3daa1RVMTlpcGxoandDSFZjRi01Z3JjRmpCRV93YXhsRlZRdEVJSldleUxxOTBXRw?oc=5",
@@ -208,12 +214,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUnFsX01fQTdnX0FQR0tadlI0bUdoUzZjcUNtczBwblk3VnBHMndRSHlkNVozVVFoZGpEamswODNHVVpTYk83UWhJNVVhNGZmMU9EbWZtbkdmaW05eXRmSW10RFpGOWhqeHZpMDJhYnNKcDFfa1N4R1FMc3EtSXd4QTZGSkxacVpEbWxDTHJlV2JYNkxOSG5XQVhtckx6b3JsNENjajI0dzdvN2dzd2xwc1I3dkQxTGUySEwyOTZQMWZ2YWI0aWs0Ng?oc=5",
      "fecha": "2026-12-06T20:06:28Z",
      "medio": "Radio Pauta 100.5"
-    },
-    {
-     "titulo": "SEREMI de Gobierno por reajuste del sector público: “Es fruto del diálogo y de la responsabilidad fiscal”",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUpOR0YtYUdqTU5uT2dVcDE2aXVjRVU0aEhHSjBsWU5JRXhRVDZrWG85dm1ocTNKTC0tS0ZjSy1wSjZQWlVTQUNPYnotVHBTRWc2MWM1cmEtX2poV0U1alNWbDBmNDVROGZ2bGl2bTg3X0RrVGtPd3loc3hwanRtVUtycTRyMGZhMkJLbFdJTm1ERHZrUlpjSGFfeDctenE1OVI1U3BjZXQ5d0dzZjIyNWdud2s1WWJRRGFSd0M2Zm16TTVIY0MyeUdCcFA5SzEwNUZzbGVKUno3LV9vNmc?oc=5",
-     "fecha": "2026-12-06T18:05:51Z",
-     "medio": "Atacama Noticias"
     },
     {
      "titulo": "¿Está todo perdido para los funcionarios públicos notificados de su no renovación? ANEF impulsa mesas de reconsideración",
@@ -232,12 +232,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFhBZ2VJcE53Slh4OEl2OHZwZHFfaVlteTRxa3VCMWhjMDBUblVKZUZSNGg1dWlYckJxVEcxT182MlFVQkRDNjFYNjRxYmNaODI2eHItNFQ5TUNUVHZkZFFuZGVPd1hDMHdYWDhfX05Dd0tvTlIxNzVYTmNFaU1OZ1QxV3ZnYkZMQ09STDdDbkNLRVZKSzBuWXJzWGJ2aFljTWZ3a1FOMDdna3NCcVZQaQ?oc=5",
      "fecha": "2026-12-06T13:30:00Z",
      "medio": "DUPLOS.CL"
-    },
-    {
-     "titulo": "Japón implementa una plataforma de IA compartida para aproximadamente 180.000 funcionarios públicos.",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMVJHZWZhakE1MFhyZ0N4MmgtU05XaHhtUFJXd1p5cnA5YnpDalp5YUVrVzdDbkZXLTlfUjhQd3k2RlQ5RFJuYVktUG5mNW1VUzJxRnRFUm1EeWZvWlhMMnhPeHFfQm9NbUd0TzMtVFpYT3Eya3duV0U4eDBvbEhZbGdocTA1a3M5enJ2RWdxQTl4VHZvY3dZUHV6R24zUQ?oc=5",
-     "fecha": "2026-12-06T12:36:10Z",
-     "medio": "Vietnam.vn"
     },
     {
      "titulo": "Habría funcionarios públicos involucrados: Interponen querella por presunta estafa a vecinos de Bajos de Mena",
@@ -274,6 +268,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVXBTWmpBclZBMGtYODRMd01WaUhDNW1Md3VMWU0xY3pQb1RsQW11RkNOb1JPaHVXTmk4WDl6c0pUSE5VSjdodU04VWVzM20wYkNOZEVqdHVfY1h6aHlPZmxxaGlmQlJzX1J6NV8xWTF3NzJvbk01OFVjVWdWYndPZjd1bTh6OHZOZlE2RG1UOEpXSFdpOUU3MlBWWEpobWNqaUdaV1JfeUhCZVdEZkVjbzZINlVvd2w3S3gyay1DWFdQakM0N2sza2J5N2tzdw?oc=5",
      "fecha": "2026-12-04T11:29:57Z",
      "medio": "Diario Estrategia"
+    },
+    {
+     "titulo": "Unánime aprobación en Comisión de Hacienda de idea de legislar del reajuste del sector público",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRllhQzZvdEo4UGlKaDFYaFg1Q0V5Z3dYaEhlTElETE9CRHc0anZmd0hQdUVPeXF5RERMTFZyRTd6U1NMbHBGTmh1cnZDZkoxRWc5dHh3UUp2cTlJeE5hWThPS0Nnb2NnRXZ3VWxZYWdwTVRXTVVUbm5JdWdNbUVCaTN4X1ZVZVpLUEJBZlBIZlhTenpGWGtidHJLVFlfd3NUUEpNc04tQVZtY04yLVNWZ0xOTXB1dmlvOUlIRXQwMnBobnFtOFFBRUFXV1AxQQ?oc=5",
+     "fecha": "2026-12-04T02:00:17Z",
+     "medio": "Diario El Heraldo · Linares Chile"
     },
     {
      "titulo": "Conecta Mayor UC llama a revisar el cese obligatorio de funcionarios públicos a los 75 años",
@@ -354,12 +354,6 @@
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "Servicio de Machi Continúa Con Éxito en CESFAM de Pitrufquén: Alta Demanda de Horas de Atención",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVJqNWZvcDdDeTlXVkc5WFhLa3g2Yl93N21XRWhYQldLZGk4TURFMVFZdk5UX0tfZndtckJiWDh0TEdFRW41aVVzWXRvYW5CYkpaRVdQVGF0YWVHS3lNQXY4cUtKbDBXRTZGSWJydTFueEJLRTRhOXROcDU2Tk5jeFBjWTM1SjVvT0J1a2UyMmo2QVAzY213SmdUckItc1IySURqU0VyMUJkeDVYcmhDenNLSkh1TUF6ZFVLN1otNXA3djVFNUE?oc=5",
-     "fecha": "2026-11-12T02:01:03Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
      "titulo": "Nuevo CESFAM Huequén de Angol alcanza un 49% de avance con inversión superior a $15 mil millones",
      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12YnROM0FNaXM0d1JlTDQ3Y0FnUVVTaVdOOUdmYUduMkg2Z2U5aDYwYkxjYU1vVVRldHZxRWxxcEZYOThiMDdMZkVOaU5sSTloWnFsXzZKWE8zWjgyZXlQWnRPZ053VUpucmtKbEI3RGJDOG5kTENkUV8xWlQ?oc=5",
      "fecha": "2026-11-10T13:43:07Z",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDN5S3cwVld0VHg5RVdxM1IyZ0VJTERZNzllZ2djWVFqc0JPUFQxWktZM3liYkd2NEtDcThvbjdGdHYwRmdUZzNtRmo3UHpKdmM1VHpCdXVqc0Fzbkw2VExzdFduR3BkdG51dXVueUwzN3R1dnpZTlYzTnVWQU9XVkhtTmlGQ1BpZ3RfekpiZExJTzdIMm55OHF2b3lBZjVOWGZ5R3lxVk8tQ0w1ckppODlIUERqUQ?oc=5",
      "fecha": "2026-11-05T08:00:00Z",
      "medio": "radiouniversal.cl"
+    },
+    {
+     "titulo": "Villarrica avanza hacia una atención de salud más cercana y centrada en las personas",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWENXdlBUVHIzcWduamsxbmRMMklTSk8xZG4tTTF6a2hBQmhTVVoxdWl3TEdZTzRqY3JKMEttcU5weWhsWm00V1ZlemdRUEUtdWE3dGdObjJma2hOYWRWc2Y3Q05mMGZaaHI3XzIxb18ySGd4VXhfZTduYk9CS3phcG9xaHhHQnhfMkhjRHdlZ1IxZnlqTndZMUVLSkpvUHZUd0M3OGFuTGZFSF9pVWVsb0NlalU?oc=5",
+     "fecha": "2026-11-04T08:00:00Z",
+     "medio": "Radio Universal"
     }
    ]
   }
