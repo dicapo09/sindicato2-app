@@ -1,20 +1,32 @@
 {
- "actualizado": "2026-12-08T05:25:59Z",
+ "actualizado": "2026-12-08T19:02:23Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
     {
-     "titulo": "Agroseguros implementa seguro gratuito que protegerá a más de 189 mil productores frente a ataques de animales",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWnYyZ3dTWDlrVEJyX2UxZHFyZHVqWExUY2JiUFNjSmE2ZGt4TUZxbWJyZEwzZW9RSmFrVFdNUnRLVlBGTXdLZHNINkprUkg2b2NlSkNzZnNqZ29yc2VOek1fS3VHQUIxMkw4SlJkVFI2QnN5cGxmSjNrOV92QkhyZVQ5UzczU0s0VlRwSGdfM21TS1NlaEZfQzMwWHpDeU84NUYzTkFsRGxVdWJueVZCcFc4aWx5OGxHTVdRdHhQTVRiQkprTnhObjJxZGtJODdLNlJFZU9FN25GMDVrY3VVb1hQSDBEbGRf?oc=5",
-     "fecha": "2026-12-08T02:59:48Z",
+     "titulo": "Liderazgo femenino y biotecnología regional para una agricultura resiliente",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMThqaTRvMnhwUnloWDlpSHl5cFZhS2x0NkdPb1ljNm5UdTlEWUlNbWplYS16ZmVJMW1sX0ZQQVpHYjdvOUFDUmlGeC02V3FLcmhJaWxhRGNRMkp0UDRtNGd4amFCd3JrRF93cmtWd2ZudnpiaFlNQWVOS3N6N3NMcTJQWWlSLTJXZ3pRY3E5VWxFODZ2V2xZN1NUeWQ1Yy1WY2FrNy12aG5Vdw?oc=5",
+     "fecha": "2026-12-08T13:39:35Z",
+     "medio": "Ciencia en Chile"
+    },
+    {
+     "titulo": "Del campo al algoritmo: cómo la digitalización está redefiniendo la agricultura",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSFVEVmV6RW9sRjBRcWtCTEc1cEtOQ01lRlVKUmpjSndKb3QyMVhBX3NpWFpjcERqN1ZCb3JTOXJxWlNjSW1RMERUeU1sM05sdzRKS3NNRlNfQ2p0bmRWdk9zSlBpY0xoaDNpNHFIaUp6QTFkOGNqUHJhNTUzcEdKbnFpcUZNS0lDYjRlQ1pUMUhxNzlNdGpqMFJ0U2hZTk8xVERTdFpnSXlKZldCSmJrYUFINXROS0xITl9jLWl3?oc=5",
+     "fecha": "2026-12-08T12:43:35Z",
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "Liderazgo femenino y biotecnología regional para una agricultura resiliente",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZWxFbHZWbGJ5bmZWb1lfSVZWRnZMX2sxUl9fYmFlVDRaZ3dEYk5HVmJ1WjVOUTU5SjZJcE5fTkpnc3V2QlhyM2I3bkNQMVlGMkVqWktseFh3bk8wb2ktWEEzTUJVWDM3c25vNFY0NF9jT1FXeGdNcU9ONGUzdzcxSldKajZGbnRKSkFLdWsxakFRNzBJTzM5bmdBM2w4M2ExdGw5X2h5YW9fWGhzaEs2R2dBUnp3N19UYWc?oc=5",
-     "fecha": "2026-12-08T02:58:43Z",
+     "titulo": "La menor oferta de uva peruana abre una oportunidad exportadora para Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEFEMVBqS0h3Mkl4RkozV3VjNEplNTBBbTJIdzdxNmxJMk1FVHB3cDNYZDFZQVhiRzBOcE1sMmY1Nm1yWkVod21yZ2I1YllLWVR6aHdmeEU4MnBxOE1lcTNHU0NxcmZhTURqMDB3aVVMY3QwMEZHVk5sY0s3MURxYV9UdXc2NzBhazM5bE1oTnlVQXc?oc=5",
+     "fecha": "2026-12-08T12:00:53Z",
+     "medio": "AgroLatam"
+    },
+    {
+     "titulo": "Agroseguros implementa seguro gratuito que protegerá a más de 189 mil productores frente a ataques de animales",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWnYyZ3dTWDlrVEJyX2UxZHFyZHVqWExUY2JiUFNjSmE2ZGt4TUZxbWJyZEwzZW9RSmFrVFdNUnRLVlBGTXdLZHNINkprUkg2b2NlSkNzZnNqZ29yc2VOek1fS3VHQUIxMkw4SlJkVFI2QnN5cGxmSjNrOV92QkhyZVQ5UzczU0s0VlRwSGdfM21TS1NlaEZfQzMwWHpDeU84NUYzTkFsRGxVdWJueVZCcFc4aWx5OGxHTVdRdHhQTVRiQkprTnhObjJxZGtJODdLNlJFZU9FN25GMDVrY3VVb1hQSDBEbGRf?oc=5",
+     "fecha": "2026-12-08T02:59:48Z",
      "medio": "Portal Agro Chile"
     },
     {
@@ -82,18 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTnZCa1FxemNsVDFYdkk5TEZDN3d2aGZlTGZBcHpzNUoxRm9aenBMYzdGSDlINjlXZGYwVXh2eXJhWVBLQVhqaEtuMk5JQVViUUdpbjhmeE9TV25tcm1EaE9wQ1dTNkQyc3RhVzdZZjNBaV9QTFVMcHFZWEdkZnVaU1drMzh3aUxEVGVSZkw4VjlLejJWcDExbm9LV05nQXJGRjdZQVNZcVZPWkg0eHFpVmhJSHR6d2JMNkpyRVAxRVZFaVp5ekRQRXVGUVN2WWtOb0hBanhncTZaRDVVRFJCU1lTMHFocmxkSGFORkl6cw?oc=5",
      "fecha": "2026-12-04T19:11:10Z",
      "medio": "https://agustinafm.cl/"
-    },
-    {
-     "titulo": "Salud del suelo: medidas más allá del discurso",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUXhlVWFwRjdfd2lhVmtMREJMaTQ4OWFsajUyMmp6LVJsUVN6aHl6MlNNY0FTV216WkdrenRiTTJMRURmUHNkcEZTMmIyT0p4M0VPUGRrcy1HY29tTm9uV3pRMVBiQlY2bE41Vmd2Zk04RjFsbkt2VG9ZeGM0VUtwV1VQNTFGd2JRd1Vreld6eGVwZw?oc=5",
-     "fecha": "2026-12-04T15:00:03Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Ministerio de Agricultura implementa nuevo seguro gratuito contra ataques de animales que beneficiará a más de 189 mil productores -",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbEtXVTFFNGtjaUczMGpFcnFlYTdUUENpM1M2QWpHWmF3SWxRdFhVd1owZUZpUXVmZWt0WXRDUXc5UGdkNmVfVkFqdWJIRG5zZmlFQjN3eUo3ODllaGRQLUlMSEt5ZzF3bE91dEJpeEpzR21Ya0VGRkRiNGdfMkpmaHNoRlJfcHAwcW1ucVhER3kxSngzdDdjUDdHUDNvYUhWWWFUMmx4c2R5UmFrWk13dXRMWmstMEU1SG13Q0kybi1WZUZ2ZTRPQzdaNVRxUGVRc212dHVkXzVUOGlFWUl5Y1E2aWZjSEhQQzFwY1BBb0tIeHJYS3VGT2RObGxOUQ?oc=5",
-     "fecha": "2026-12-04T01:20:17Z",
-     "medio": "Diario El Heraldo · Linares Chile"
     }
    ]
   },
@@ -102,9 +102,15 @@
    "nombre": "Agro en La Araucanía",
    "items": [
     {
+     "titulo": "Innovación agrícola: proyectos de riego por más de $177 millones benefician a Victoria y Freire",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTkExWEV6eVZ4NlVKOTVsUXZXYXpXVTlRYXh3clVmeTdyX0VNUHF2TmtjLXBxSzNYb1JySHhmbFFubUE0WlRjRjRJbTJCVHdMclUwNmZNY2czcDhjX0h1bl9TRThqSFNJeGIxenVwWUdOQTR3ZXl1ckVzVlJxYVRnY3FYdw?oc=5",
+     "fecha": "2026-12-08T15:05:49Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
      "titulo": "Municipios de La Araucanía fortalecen sus capacidades para prevenir y enfrentar incendios",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQnU0S0ducTJpdEpsWUVKcnR4VEdOcVZuZUp5STQxNHROVDdYaHBqMjJMQ0sxa3B6VzAxalVSZVVrcnNxMGlFZmZESFZBQkRDRkhXYUstYm40OGh0eUU5S2VFU184YnNkTnN2ZkJhRjc5SXpjVjlOM0lxVkFNOV9WUElPZzFTcGZoQkt1QWVVWGxLRzUwZms2QkQ2MzNDZzlQSi1xYzRDbEFjV21PYkRqR24tUDhIaEFGRXR6b3BOOGJ1cXpTTGc?oc=5",
-     "fecha": "2026-12-08T02:49:08Z",
+     "fecha": "2026-12-08T02:48:52Z",
      "medio": "Temuco Diario"
     },
     {
@@ -126,6 +132,12 @@
      "medio": "Radio Temuco"
     },
     {
+     "titulo": "Temuco pone en marcha piloto de ciberseguridad para 40 estudiantes de liceos técnicos",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnBuUjRscXlIT2c4UHYtbTBXRy1MbVpMRnRIeWZIbUJOdzZlcG1VTmNuTXBLWFF1QlBleEI0SVBiMzlZYVVZU244V0Mtb0ttNlhBZTdPWHpZQ3Ryc2lCZTJLNGVvZ3pxRHpIMXJQRUxfbjJFeWc3dGtrS1BPMlVGTmgwQ3dZYVdDX2hwcHhITzhFN1FSSUNr?oc=5",
+     "fecha": "2026-12-07T06:32:09Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
      "titulo": "Free Flow en La Araucanía",
      "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RZXJKS0lTS1N6WjZBOURlbEZLaG16bFlFS1pwWWZuQm5jZHBFM01PZ2RFUnNkZ3ZnaWZlWkpFVGxLQ0YyU08xYmxjYl81dm5hYXlRQmJLT3cwOFlWaTMwdWNodkNldnFKNk1WMU5LZw?oc=5",
      "fecha": "2026-12-07T02:25:53Z",
@@ -138,15 +150,9 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "Productores de avellanas de La Araucanía alertan por caída de hasta 28,3% en los precios y piden intervención de la FNE",
+     "titulo": "Productores de avellanas alertan caída de precios",
      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONi1mcG1FcEw1V0JleWtrOXo4UFBaTDlJeVVvam9uM2c0YWtidXkxd054a1FPcUVZckJPRFpvRVh2OXZKc2xHYU1GT2J3RUowM1ByWmdPcHR1MXIxcV8xckRQYVNPS21jZG10bDJxcDVwS3dtbWFlT0ZOTEpwYUIzUkZ6ME0?oc=5",
      "fecha": "2026-12-06T14:35:28Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Tras tragedia en hogar El Edén: Comisión de Personas Mayores solicita ELEAM estatal y centro diurno para Pitrufquén",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDZpZklwcVhHYmFUZHExeWViZ3FjZFRTbG9Gb3dkSVJ6c0ozOXFuSEV3YkFBTzVpY1htX3pjdV9XRkZxNWRnTjYtbUNGSm85UWpyTkJjQXAxVXd1TkE5RzJQNEdtOUVvSV9US2tTZzFvbHM2SUdnbmY1OGV6cVc2T3FCaENLd1U?oc=5",
-     "fecha": "2026-12-06T14:15:24Z",
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
@@ -159,18 +165,6 @@
      "titulo": "Teatro Aguja presentará proceso creativo con una conferencia escénica en Espacio Txawun",
      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBleGs3SnpPMHJtRjFCYThMOTRTbFViYl9wVG44UEhCZmxXZDNsRkZwc2thV1M5SlduSWNlbUU1VS1ZbU5GSE40YlQyUlFNUW5UYnExcmVrUXpHVzFDYmliM0xqWUl2andNMG5GemtyUkNlVGhYVm1BY1dNWWpLQjA?oc=5",
      "fecha": "2026-12-06T13:12:48Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "PROENTA UFRO abre inscripciones para sus programas de verano 2027: aprendizaje, creatividad y nuevas experiencias",
-     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IR29WX0VVcG9lMU1UMTdiS2huTHAyZGVhZXlpRWhyMU8wLXFXT1BqaDJQMEZMRVZyazNIY2F4Z0dSWWJzRTVjRk9CTVhQZlZDUWwzYU1md0h2VFlIeVlKV2xEbWNERm9rOXZ5TG5OSGg1dzZ1clZJNUc4SQ?oc=5",
-     "fecha": "2026-12-06T12:49:36Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Temuco pone en marcha piloto de ciberseguridad para 40 estudiantes de liceos técnicos",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnBuUjRscXlIT2c4UHYtbTBXRy1MbVpMRnRIeWZIbUJOdzZlcG1VTmNuTXBLWFF1QlBleEI0SVBiMzlZYVVZU244V0Mtb0ttNlhBZTdPWHpZQ3Ryc2lCZTJLNGVvZ3pxRHpIMXJQRUxfbjJFeWc3dGtrS1BPMlVGTmgwQ3dZYVdDX2hwcHhITzhFN1FSSUNr?oc=5",
-     "fecha": "2026-12-06T03:12:58Z",
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdHpRZWY5V1pQLTlhOXBhcUJNY3hGbTlKbHE1YWNubjJGVmZoSWlVTS1SNFNBWndyRldSSlhpNm13ZDJHRmlRR2hETUJxY3h0QUpSUERXZEdkNnNPeFVGaFlPRGptLXVhZ1h4YTI3RVVvRWItQmM2OTJqVmZ3SFdxWmFYWFEzQlZ5cDlLRUtUZGhJd0k5N0hvWEIyaU5vdWlLR3A5YW5mZWFmVWE1Z0o2WmNEWUtreC1mbmtHamZxQ0pmMVE?oc=5",
      "fecha": "2026-12-05T01:01:43Z",
      "medio": "Diario Tiempo21"
+    },
+    {
+     "titulo": "AGRICULTORES DE MALLECO ACUSAN A FILIAL DE FERRERO DE CAMBIAR REGLAS Y PONER EN RIESGO PRODUCCIÓN DE AVELLANAS",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOak1hRjRvNktvUkQ2N2VFR29SV0MtTkV3dUdvdUpKbVpmYy05T3hNRzFkamVZRk9rZmMyZE5DOVdvaDB1MFU1dnprTnBQUXRBc3lNOHdZSDhHWGtDQW13V2lzTWlWRExvbVQ3MDBXWDBMYUZ4VVQ1SFBuTUhtZjdVOVk0azFiSmhnQll2VkZIV1BxMHhteXVVMURhQWVtaFRhbmd3ay0yTXc2cXdEQzRLeWdyQzlCdTBMZWtYSVcxS1pZUGJOb1o0NGFfOF9zUmUyMmVFM1psZnpncGhxTWxtdnBwUjR3UmJtZ05V?oc=5",
+     "fecha": "2026-12-04T19:04:39Z",
+     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -294,6 +294,12 @@
    "nombre": "Mundo sindical",
    "items": [
     {
+     "titulo": "Un incendio en una nave de Cervera amenaza la Harinera del Sindicato Agrícola",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFVpc0pNcTdVb2ZQajRtdGxkVTg2eDUtZmdia0lXNTJWVV9zTm45SmJQSmt2Smg2cG9na1JFdmMtSmRuQlphdUwwQ0FYX1VTaEpjd3VUeGhFX2s3cjBxdzdsMjU4TTl0amdySERCU2d0d19NQ1VmejZoNFBkQ05FaWUtdXFWaTUzWTlQc1JXZVQxRW9qMXA2eEQ1a2w3UHBabkcwRGotRkN0ZFIwSlE?oc=5",
+     "fecha": "2026-12-08T09:51:29Z",
+     "medio": "Diari ARA"
+    },
+    {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
@@ -334,12 +340,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEZPQzZHaGlnQkhHbVRieWVLS3ZkR3d3T2kwOWR6clBRMzRhYWlOZVBDXzZCaU41d2g3eFRtMW9XWFJnQ3VBSU9ob0hqVHVlUFhMQkluaF9rZjY5aG5aV0FidHlIcVgtYktaVnZ2UFpXbjJNNHZTeW5JMUJpMXJjb2c4cmpXdUE5bEg5NV80d3JHQkZzSzR1ajc3ZFJKSWg5c0ZPMFhXSHhXRFBuSkZiV1duTGRUS2M3ZVlGdG9OWFl3QzFwc3c?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
      "medio": "The Nevada Independent"
-    },
-    {
-     "titulo": "Muere Dolores Huerta, cofundadora del sindicato de trabajadores agrícolas en EUA.",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkdnUE1JV3ZpR1dUZUpYaE83RzNsT2h0ZEFzTjEyZTNvLWw3SUgzT3pQZDYxWGQ1V0ZpXzl4ZWVaZXBmckFvbUN1R0l5Q1FtQjFhNkdZVDVFdGNNTWphV1hFamFaRTJmVzgtdFNwMFhJbXFJSExVSjZmTW44ekJnZ2tZVDhVb2h3Tzl6NjFBWU1iT3UybUVWcGdLbi1TNElBN2otNGo5RkZ3eExfLUN4WdIBtgFBVV95cUxQQnNiZnd4QmZBVlZPbmsycmZpcXEtcTF2Y2dWZG44MUpUYVZCNDFMa0w1OWVuR190QnJYYV9nc0o2SXU3TEdIOTJOWXhScVdkMEpfUlM1d1YtX2RWTm9hekhYRUZ5T0s4bTJNSUlqZks3MXhOSlM1bVRhSVoyN2trMHBBZF9qU1o4S0Z5OFRKYlNXcnpwLUZ1RDlZX20wQnNCWDUzMUl6ZHFvUXdwMmtfQlF2ZUQ3dw?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
-     "medio": "Siempre En La Noticia"
     },
     {
      "titulo": "Muere Dolores Huerta, líder que denunció abusos de César Chávez",
@@ -426,12 +426,6 @@
      "medio": "Publimetro"
     },
     {
-     "titulo": "Ley de 40 horas: ¿A quiénes aplica la próxima disminución de la jornada laboral?",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcHI3V3FSQ0JFSHdTZHFmeThEaHYwZW9ndkZ4NFQ4eWJvTE9Wd1RWWTl4X25zeTVsd2ZDVHpqNTFvN3dBemdDdURtOEJyZWFwSmlFSW44bHZwVkVFMUU1OTB4RUF3VHhEUTdPSjUta0Z2QlViZmQwSHcyZWowdU13VE9DNjRLaWliUkc4bEFuVVJmTG11djIxZXY1Vk4yOTRDbkdub2M3SUNXUkRDUUU0WUllZTB6OXRZdDBGZEkwekNCWk9kU1U2djliRktTNzkxUW52UkhDSFpsMkNDR0dtTVI0VEF4RWlkSWx4c19B0gHzAUFVX3lxTE9id2o1ZzR6b0V0SzFkVnNicjlKUjhJcTRub0pkY1ZlbUw4ai16Y05PbHdQV01yWmp3SWtIZktGLTh2SmNTc2tOV0lDZlhKQ042QUtWZXByWmM3V1VTVGUyR3lQcDhzWDE2MGI3cmxmQkJfWjJwQkhhLXNyamdIV1NadDdONTJjMldPTXhXUXVOYWtacjhFRFV4aGhzTHFTb1VodVVuYnFHclJLTU40dzhLRU9XMWhRckdGbkxEZ05zdkpCR0pUbEtNM3M0alRoVjdkSGNPNG93RUlRaVd2bDIta1E2a211Q2loY1loXzl4NkdWWQ?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Meganoticias"
-    },
-    {
      "titulo": "Ley de 40 horas en Chile: ¿Cuándo será la próxima reducción de la jornada laboral?",
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV85UFBvN2pCM3VER1FHYzc0SEFzTjI5RHg0Y195d21ZWG5wMVFOZkVQX1VkRS1PNUJKTkRjcTZiRDJSUnpDQXBXWFMyQms3NGpKZFB2TXladjBTSVVXTlRYOURhWFJKUGJOM3luYVdKczNpZk1YdUdGbkk4OWhHUndpWnlvU3RkLXMwcFVWMFRuSkNHSUIycHVnWkI5dlMxeVI4VF8zeTdfMnRueVVhYjNaU1k?oc=5",
      "fecha": "2026-11-16T08:00:00Z",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb3NmWWk5bzE3RTNKdHppc3pHSTlSdk5yekI0Rm40cnA0UG9fZDY1aE1SNUhISkhCMjhKQXBkeGRJUWlZX2NrVlpoVnlCTkJxNVpIQU1CbnprQUJtMW0wTjZEcTZGY2FZUkpNdTQ5QkV4LXZJZ3J4T28xODZNQ050dVQxc0tlRFRVOGhtdllvMkpEX0htTXF3Unp2eGVXZDdLTU9DY1ZzWGNXbVpFYkFzZW54bXdOZnhkYnZoU29ZbUdLdXNrbkFsMFBJMnpXbW1YOG4ydmtHNlQyWUQwTEpocWt4WTVJZHJPRVJLSk9NQTTSAYQCQVVfeXFMT3hoUmRjWkNGTzFGVDZzVTlGMFdWY0Rha1kzaHJvclVtVGgtbFl0SGhlNXJmMktpaHFxN0Q3cGVXaHpCeHh1R2xJS1FmSWQ0NElZQUkzX19DM3RCRU02STE5OHZINkR0aHo2QnRBT2MwdkpZak9OSEp5SWZERlUzNkhtckQtWjd4VXFLTHEzRjdxWG5iVnBTXzhLcXg1Y2ViZ0E1SDBVbkFiWGhocG5BQ3lGOE5HeXBCM2FkZVktNHRxMFhYMTU1WlVjNTB5MEFiOUZGUHZKMThsazZvOXVpWURnc2V5bmg3d3dCOTdjY19aVDBURXlSWmJJdWRIR1VlNUtGZFM?oc=5",
      "fecha": "2026-11-06T08:00:00Z",
      "medio": "ADN Radio"
+    },
+    {
+     "titulo": "BHP ofrece $28 millones por trabajador al Sindicato N°2 de Minera Escondida en propuesta final de negociación colectiva",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkxmM0Y5Y25LcUpDSTc4ODVBY0FhNnRXM2ttcjJxb3RtZVpqZmt2b1ZuV3g2WTZGYXBqVnd1UUFWLW9PMHRCdk5WTkJUdWgtdkVwUWV2bkhIM2QzZU9neDRUazZNbV8yUzJ2Wm5TdDZHVG1xeXVoSUk3dzY2b0RPQnFZRk90N0l6OHRieTVhSWQzT2otV19NOFI0MldXQk4zYVhMVFYyX2ZORW56NDZGQkZvMjRyQzd6Vko0bm5XeXk1dDRYNm1FcGdxUU51UWJPbXZkMGNlTXVTNDlPd1JfdUJ3?oc=5",
+     "fecha": "2026-10-13T07:00:00Z",
+     "medio": "CNN Chile"
     }
    ]
   }
