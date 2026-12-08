@@ -1,16 +1,10 @@
 {
- "actualizado": "2026-12-07T16:14:09Z",
+ "actualizado": "2026-12-08T05:25:52Z",
  "fuentes": [
   {
    "clave": "banca",
    "nombre": "Banca y finanzas",
    "items": [
-    {
-     "titulo": "Santander cambiará la presentación de información financiera en EEUU tras comprar Webster",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZmVzd3FCMmFkNjAxWEpZNjVRejFydjJzODBOUU93Z2xSQ05TSjEyLW1aQ1A5dVpVUkdHRTBLbUJiejI4RFJPNlBZZmJONEJpc0dGRlpsQkVQQzRteXNmeGZJQmVLQURWZzByZWJ1bEQwNkhOQXRsOE5rcHZ6ejBJQVpIcVljcUFObjIwa3RiaHczaWV2WnpMb1hVU05ySWxkQ3RnU1NLc2EtM0lCRE1HOVN6cUtYemJ6dFpxTFo1bHN2bXVNRTZ1TzhpSHdjWXhkRzJVcDE3aHd3UzJWMzh2YdIB5gFBVV95cUxNcW12WThCQlhzOEE0aHJlMmdsbG90bG1xNldaYTEwNkhPNjU5UHVQUy1yLWtvRFBFcnZZMmFCMmJsUG5nUWxSY3d0dXFhbEtpeUlPRkJxODc3cnB6bUN3NTFubmJLX2wxQlMxYVRSMXktLVVqWUhZWHdUelg4MmpsU3pmSmJteURCbExhV2dMem4wQkJ2a2Z1OGFIT0lTeWxMX2diRnhpa3BRZUYzRFRra1FHTTU3Xy1XbjgxRktMRWRNamRDRDRhOFhveVRQeWRtcFJSVXdTSUtydzVJaXpHMHhLb1hLZw?oc=5",
-     "fecha": "2026-12-04T08:30:07Z",
-     "medio": "Radio Intereconomía"
-    },
     {
      "titulo": "La Bancaria advierte sobre una ola de despidos y reducción de sucursales: preocupación por la situación de los bancos Macro y Santander",
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcFpUMnY2VHF0WGZCRWsxNjVZbmFaSGl0V0xlX2Jad28yMWxkVEVLWEVQSDR3NWJDX19jZ0xXMDFGd3lRaUNBT2c0RVI0ckZRQnYwRTNhMVdyQnVsZi05NXB1Z2NzWXp0X3A5a1c4MVZLdTYwOW4wVWpNUUNTS2hHRGVBWERCTm00SnlVX2l3Qng3OW9xRDVEQ1g0VnJHcXN1ZkVraG9qcDVyVjhKWXNvYnN2X0JZc3Q0MXZlal9aYVB0dzlXTnVnZFpOMFVMTFRlQl9SeFFpR3RYZlgxNHg3Q1NVVXN0VlJRUWRYT0YybkZvbl9HSEdz?oc=5",
@@ -30,16 +24,28 @@
      "medio": "Ambito"
     },
     {
+     "titulo": "ESTALLÓ EL CONFLICTO EN UN GIGANTE BANCARIO: anuncian dos días de paro nacional",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFVSRXNGeXVqMHZOcktwVmdWdTJCWHk1S1J6WkpPeVU3MkVlVlVuS3hGN1p4TWNwODF5QnVrc0pDN212VXFrbld6WUtLQ3BVZl80MkQySjBTUnQ5ODJCUE9PVmtwSjZVTjB1V0lKYnA3SUZyR3hEUHpDeTlwRFlNRUVHbkZEZ0RDTVpUb3F2b3FfNEN5RXlCM3M1TzVVTW1oUm1fSy1adWVXaThrYnp30gG0AUFVX3lxTE9jTTg4OHdXb3MyV1dGQWxWTEl3S1h2eDZ4VWlPZkg4WEQzMXBwQW1PVC1QNnVWcWh1Y2paNTJYRUZYdWJUdUt4NnZyNHRzRlJBSHFDNzRrdVJlcmJGeFVYUzJiV2g3OGNZYU5lb1NxY1dTSjQwT2hIdWFLdHBUMnBHaUdLdWVHYTZXZ1BORzVGSFFYY01BOUxPb2pzbE9XMHVNbWRLeEN6NWR0RDZyZ0NVZUtCSA?oc=5",
+     "fecha": "2026-11-26T08:00:00Z",
+     "medio": "El Economista - Últimas noticias económicas y financieras"
+    },
+    {
      "titulo": "Santander Chile logra su mejor resultado en la evaluación de sostenibilidad de S&P Global",
      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDBOamsxY0h4ck0zNG4wWUk1Z2dhT3RtLVI5VnFrZy1QYTZwWEZ4XzBaWTI0X184M1hlelVNUkUxWkU2YnV2RG1HM3NHQmhmWXNKS3JiZXlpd1lzQlFXemVLY2I3NWx1b3IybmRBanFPcjl2T2xnNS1HZ2hGdXI3bFlIWloxbzEwalg3aThBWFo5ZWZvUFp0d0JlU2hTUmRvZHVEdFUtTktLdUpyemxlS1JEaUQzQWNxTlRKWUp0MHBGMUpBOC1oVFdodjFxazJ5M3hJVjlBcnlRUTlnX2ttam9MWGdpazFMSHJMYzhsMXdyRlVfcGc?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
      "medio": "Banco Santander"
     },
     {
-     "titulo": "Diez años del concepto que revolucionó la oficina bancaria",
+     "titulo": "Diez años del concepto que revolucionó la oficina bancaria | Economía",
      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2lkVjVKZjRGS3MweVFpRV9kWW9TSWxtOHI5MGY0LUZQSHppT0M2bUJROFp1MG5aRC1UYUV0cmpNOFN4M29VU2kzTkMxcTRSYnQ2Rm83Y3Q5X2ItSGZMTUN3ekVfbE4ydUE0SjBsczBvdUphTTBNQk5KdXJOQXc3SFlWOXBweHVrRmxPdGhCWlE1SUxYSVluOFpwNlN5NWY0OVpSQg?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
      "medio": "EL PAÍS"
+    },
+    {
+     "titulo": "Los bancos pagan hasta un 4% por los depósitos de las grandes fortunas",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcW1hdER0V2t6eHpaelpsSzhONkxOUGJSbUZXRkc2ejhwLXVBVkJ6R3JMVjgzZHd1UUZ3ZGw0Q205T0N4eEJLTFhBdUxZR1BnbGRIOUpIY18wM2dxcUxDRUhjMERkeTlfM0Y5NUI4Y25TVWJRWGJmbWlSc1R3cF9IU1AtR2JkSVpJa082Mm9UNFljVEVnX0lJREFXTVhIRDjSAZ8BQVVfeXFMUEhOSlVkVnJZendsajNIak42QnFma1NRb0hKdExtblFyU0VtcmlhRkpOYkM1ZnkyY19rWi0tNVJQeVoxM21UUnY4YUw2N2lVRGgySWdxUS1MUTlJbTJuMC1GTlB1Njh3dDl3bGE5T25RdDdXRW5RQ3lLb19KRF85cy05clJiWDVXZG5TdkY5a2JYSnNDSm13MWFOMC05TGZ3?oc=5",
+     "fecha": "2026-11-24T08:00:00Z",
+     "medio": "Expansión"
     },
     {
      "titulo": "¿Y si el banco fuera también una cafetería? La idea que el Santander lanzó hace diez años y ya triunfa en ocho países",
@@ -72,28 +78,22 @@
      "medio": "El Cronista"
     },
     {
-     "titulo": "Bancos en México como BBVA, Citibanamex, Banorte, Santander y Banco Azteca cerrarán todas sus sucursales el lunes 16 de noviembre, según confirmó la Comisión Nacional Bancaria y de Valores, por el día",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQVk1fWFBtMGkwTWZkcU5uQm04MXhka3V5WVZaSkYtM1VISGZQYmlPZ0VJQzh2b1pHVzlSZzM2cl92djJuMVhaVmdUNFZVRGk4a09GVEgzbllGdlowaENKOXdKVngzS3p5UlNDTEc3c0t3dEMyUE5ya3RNSm9kWUVZNUlhaUhyM21VQVdKMmtDRU1wQ2kwQlpPTi1tRzF5Z0NVUHFPaTZGMktsakJXS3J5RlQxT0h5MW5lV19yOWJTY3E5aGhRX0t2WHlkN2NxejRFdmREcE02UVRjb19OTmIyWU9DYjR6VHJxMXFUZ29HVXl4NG8xRnRXOUowN3VUMzhSS082SzQwd0J4Ym9CNFhzSDdHMG5ONTE0dnk3OTRrRTVCYVNZeGEzcWVidlRPendVQy00Q0pweWtrTGFSTG9kVlJrU1phM2ZyT3gtUlBlRmFhVDl4Y1hrZWdJb2lKWDVZcFBTOTJ2Y2x6ekZhMXZzUzV6SjB6aklSbGI1LUItMUpEbzRCQ0tKLUxvU2JWcFJPWWlZUmh1QmtybjlYWmZneEYzSWZxY2NiM3hF0gHGA0FVX3lxTFA5TWNOcDFINUMwcUZ6aXI4MzBCaTdnVm9BUldwTjluU2YzVW12VF9XV3N0YWpOX1ZEd1hRblgwbzIwcVRYRG5GenJyQXFuLUM3bHdQaUVINlJleVczaUNRUGJ5blhCQV82N3MtemhHbzFHelpOQWh4R0luaHRKeFEzOFRaU044bFJ0MXo3bllvX0NYQWZVNE5CeUFDRDV2c0VJWDRidUhEbDBVOGEwdG1aYnlER0pKcHRzR0J0VXdNYlNSZk04ZGtlRHFYa2NxRGxjWkRCckUwUzByeDJLbTdZdnBpMmdrazZnV2Z4MUswRXMyVElkMmwxVWIyMXkwRmpheHRPaE9JMURlemwzbzJHbHg3SkZZZTRaSmZtRTNoVE01RGRHLWJyT29ma0VmRjItZktuTGpsam02MV9xWExzRk5LLTgzdDdjcElzbG1xSndHblNheUtJc3EzUm1NLTNpMmt3YzU0SWFoVlNHam52T0l6Z1lVRlpZWkRxZkY5SUJidTE1U3p5R0ZrdGpqa1hTR2NiQlYwaWRJWXoyQXJXNFRSNHRUeEdFa2lKcWlIcmNkYllWNzRXS0lnVnhmMS1TLWRDVFE?oc=5",
-     "fecha": "2026-11-15T08:00:00Z",
-     "medio": "El Imparcial"
-    },
-    {
      "titulo": "Cierre total de bancos este lunes 16 de noviembre: BBVA México, Santander y Banorte entre las entidades sin servicio presencial",
      "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPemd3ZXg3cE9Manp0dHdfd09UWGNEQ3ByMF85bm1rNEFjN1NVcTV5a3NPSmtBSThyb2JNZ0xoQWRyU2NsSkNPMGppTHBZRWZWV09vMGJiSGZlRTNGZW8yVm53cFNZZHFEUDBNWmNWRWNhVmdhSllqZ3dFX3dkSzVNMXg4TFZQN2JTUnU1MTF3cmVxdWFpcWVXVkVCWFBfWDJibEFqYUxaN0wySTFjMlc4MTRCUE9tbEs3QWJjRlcyalg1NjFWaXRWeVVGdERWMGVHUzN0UmMtR1hWdTJ1T3dkTWFxMUs1Q1VoZGVZNE92SzRnWF9Oa1ZYcTVKSVlfSU5Oc2fSAZwCQVVfeXFMUDdHLUc3Y2tDLWN3aGhKaDJldjdJcnFuek54MzZ5cFNJdUpKa1piMlU4T3VYMWxHZmJCYWRta1lxclpCakExYmdUS2tweUJHX05rSEhXeUZZNkV5NXRLeUtkVGZuRjV5NGtuSi1scFdFYXpjNHg0QkFHZ05xbEFlWTZOUC1tY3B2TVlMdnFab0g1bEdEOWc2MGtXemxRaHpfN2R6cEpJcWNWWTlkSnlZT2Z4d1diY2QybGdJN1RDQUo3Tl9hSDVvSkhVcnFEREFWRUhIcVJRdElfby1mTTRDa1NOVWNPeHZ1ZFdVSkd3WC1uVlJzSVVTNjVuX2dEbHpwd1NsOFQ1eWN2MEppTThRS1I5S0I1WEZHTDNmNkU?oc=5",
      "fecha": "2026-11-13T08:00:00Z",
      "medio": "El Cronista"
     },
     {
-     "titulo": "Robo de $8.500 millones a sucursal del BCI en Concepción se convirtió en el mayor atraco a una entidad bancaria en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0V6OFJsYjMzVG1naFZjSHZWbENVRmVScHZQLXVSenV2RXp2UkhhRmJrSkVNWkxiQl9abEpnSHd1ajIxRWJSdHVTZVk0cU5TY0t5Q0tHdkNmLWczajBGN204S1NXek9oNlctWXlrYmJ4cU8wai01VVdYb2toNkxSTkgwSTg2TERDejJLUHg4enhBRWJWUzZJa2JTYzE1bnhYMVkxLVJSOGpaYmtLTEhN?oc=5",
-     "fecha": "2026-11-12T08:00:00Z",
-     "medio": "Puranoticia"
-    },
-    {
      "titulo": "BBVA, Banamex, Santander y HSBC cierran sucursales el lunes 16 de noviembre por feriado: qué bancos sí abren y desde qué horario",
      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdHNZbFZKSC00Y1FWWVNLUHI4UmNaNkJGNGVZb2UycDVEc1J2Z29kQzUtdUdWeTJSd3A5cVVPSHBkcmt1N2ZMd2xLbTY0dGxaWjE4UG93RnIxbVJJUkx4VnN3c1J6Z2ZNUk1feTVBQXB4bmxXWDFxVkxrVWNjeUllYTVvNGdkZ0Q4RWVnam9JMmRtMVIzSlFmX2k1V05JOGdackU2M1YtOVRsU2lVMW9pY2Flc0lrTFQ2dzVkbFhMZXQ0MHBJZ3NhUzJoSHQ1bHlvU25iQ2VNc19hSVhIQUl5ZXF2bHgzNnAwZlVGRDZ4Y01OZDdJRDRtRXZFSTPSAZcCQVVfeXFMUHViNDg4dG5Ka3JUbS1nMjl0b2VRNHhUUDZ6VDBjNTQ5M2FqU2g0THRIUVcxSWxzVGkxX2JWQzBZNUVWM2hlZ1J3Uk1EajJicEtBMXdMOC1COFdhUWxoY21zWDVTYTd3NDRMRzhhd2FLSG5ZcW94RV9RUzhRSC1Pd09NazVMeFpPLXR0d2RGSGZCWVRXaHlZbXBaTzBjUnJKZXYzZ1ZSa3BncXRtMWllREN2NmtlRzRHcFlsYVdvQmJDd1FxaUVsbVR4UVJuVmNPaGp6bkFVOEJqemJDaDdpSGJOT0xEd2RMUVFvMDAyLVFhUTRYR19vdUtBRGdJUHRTeXJhZTBRdV9rXy0wdFpralF4TF9WUTFN?oc=5",
      "fecha": "2026-11-11T08:00:00Z",
      "medio": "Infobae"
+    },
+    {
+     "titulo": "BancoEstado discrepa con el gremio bancario por duración del Fondo Nacional de Vivienda en debate por reforma al mercado de capitales",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1JVQ0FvR1lZNlhsaWJNRHdjaGVmelExdk9FZS1WTXFfSGtJaExaYlJrblRvYUpZVHpzRVRGSk9xWWY0bGpuQUdfV05uLS1RaTEzaXdJZnJWektmZC00c05LLWpXUXNqQ3FWcHpxSWhULUZZWDhGcmxpZW80UHhvdXlaSVhucmNEUkVIT1E4eFJXc0hzaEdReGRLQk51RHJtM0twcFYxMWFCWTBLU0IxSVBWRnotWWUyQ2hZempGTm1UOF9mT2s4MkxmTERNUnpqUEcwa29CS2thNGY3SmozVXc1clliM3ZUaHhQVGtYZGtmYWNNOGFPTU5xZ0JvbEE?oc=5",
+     "fecha": "2026-11-10T08:00:00Z",
+     "medio": "The Clinic"
     }
    ]
   },
@@ -102,9 +102,15 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
+     "titulo": "Inflación anual llega al 4,8%: economista advierte sobre una eventual alza de la tasa de interés",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObkFqaWwtNnhUYTIzczl0OVJ2aDd1V1ZUcnYyaXlfU29xM2JrOEhqS1ZnRlQ1NG5SalVJRVlIS0lVSXVOeGJHZ2NNblZtcXJzYlhLZVhRVG01bTVNcXltcTUxUUd6ZzBqcHBpY182cEF6Q3hmeklINmptbzVHaHk3dXRUVlNfeVRUc0JuT3JIaGRDOVk0eTl6TFQwbUl5V3hjREFlemhMSjZyZTQxaU1LRGhtb0F3bU1oUXBzb1RDc2tyekVQcGVtdUp1MlRQUTdWcURhLVVDa18xTnVaYU41cmR5eVc5UW52?oc=5",
+     "fecha": "2026-12-07T19:00:48Z",
+     "medio": "Radio Agricultura"
+    },
+    {
      "titulo": "Morosidad de créditos de consumo alcanza su nivel más alto en dos años",
      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVDBfa1VmZDVmTUktZXlSTFZweHZTVGtIVVh0OHQtbnhtdkRyYmRvWmVCRDA5S19lVDJvUDJwTWthOFFMemtoblVYQzFZX1ptM0tiSnlpMHdCcktLaXhKRW03bzYxLUR3dFhTMHZUQ2lwY2hhNHcyMEZod2Q5QVQ3SmlxQ1laazl5VXRkd2Yxb0oyNmZpT0Z3bjRmRUpYZDh5TnJjOUN2MkVRUQ?oc=5",
-     "fecha": "2026-12-07T15:31:35Z",
+     "fecha": "2026-12-07T15:33:21Z",
      "medio": "Universidad de Chile"
     },
     {
@@ -168,6 +174,12 @@
      "medio": "La Tercera"
     },
     {
+     "titulo": "Peso chileno fue el cuarto más devaluado por alza del dólar y Banco Central descarta intervenir",
+     "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVFE4amszU0trQ2pPaFEyUFphYVc3N3Q3a1k1SWF1aldJa01nZWtiSWQ5d2NCcTZuakZFdTJnUHJ5QlMxbTNmeDBiSGtvWktYVXp1RGZDU1lWelZTUEgzUUxOcG9ma3E4eGJScTFrYjc3aUkyOFlNdUZpcjg5bnhoc0ZsNVFsamE0Z3dYc2duVEV5cGx6RjZNVEFrNkFzeUh6ekxHMDNUaGEtdUlMazBJQTNrX3ZkMDJkNDl4X3l5YkRYZEJtS25NeHpNMXh4N3F0UnZIYmgzU2hVQW1hOTVPMkxRaXdybG5xNElwenRRT3hWc2llZ1I4SnNNc1F2N0JmaUhaS2QwX3RoQQ?oc=5",
+     "fecha": "2026-11-26T08:00:00Z",
+     "medio": "BioBioChile"
+    },
+    {
      "titulo": "Impasse: Costa recalca autonomía ante sugerencia del biministro Mas de que el Banco Central podría bajar la tasa de interés",
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYTBlTmZiTEdTV0hQTjdpME1ENF9Ua29GNFlxUGdMQWgxbkgxNm93US1tMjVUQ2VwZWFXQU1OUGRQdjF1MTdPOHNncTJINnV5Z3NRaS1CcGZTaVhZb1lWY2E5T29vUmxsNHVqSENlMkhPRHFEUDc3VHVQdlpuVGdnWEZqLTB6ZUpQbl9EaFJESkJRMFBWVTFLV0JtdXJLUWRPaDlhdHNJRFhZZ3R2VnhJcjZfNDhVUHFsQThnazBmTW1rcjJPLWZWM2t4b29NNXdTMjFHQVB5b29PNjYzUzY5S194YTN2Mmt0ZHRRb3pYMkE?oc=5",
      "fecha": "2026-11-25T08:00:00Z",
@@ -175,20 +187,8 @@
     },
     {
      "titulo": "Escenario económico pone presión al Banco Central en decisión sobre la tasa de interés en diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa1J1ZlNlTFpWdF9MczNSZEdZLWV0WnowOXp0OUx5dmJKYmx4c2E5VXNHdnVETWUwbUdZdTBOMHpWNUtMZTc5aGJYTFhBLXdkZVh1d0syLWZrZHQzSWJuNFJWcERKVll5NlBvdHAwSTlKb2J4a00zejZYdTQ2RFB0WmtLR19Zc1Z1ZlNkY3hKSmFmek9zV0ljeVBiT3N3UGljY05xc0ZBVmdhX2l0akJWMm5vVWp2ZTlHYVJHcjFKRnpXR0VDV09DcTJHX0NXVk9aUVRTMHZmb9IB-AFBVV95cUxOR2ZsSDRmcWxlbS1RTGNWbnV6YmxsM05oTmVtN3d0Wi14WmNQdXluTFFtQkJZZ0I3bmpubjV0QVZPM2MzMlhwU1dmVjFfR2VmSjhDZUQwdHBiaE45QVRrTjJjbkFFNXNkby1CRk1xWFRXV2VNWHhKUVJDb0ZWOFJXT0w0bDRmdWVCbnIzd0pFMmQ2QU5WZGFIOVZiV2ZoRFlDM2lTU2xzY2htNFNyN19NWDJzeWxlZHpjXzd1NzhtYjVCblJoZFJYZnVfNjExdl9VVzhUNkpiSTdRSGxEQkxmOTFYMDh0R1BZSUhCOE9lWlg1dkEwbTd6Vw?oc=5",
-     "fecha": "2026-11-24T23:40:00Z",
-     "medio": "La Tercera"
-    },
-    {
-     "titulo": "Biministro Mas toma distancia de Quiroz por segunda vez: las diferencias entre Economía y Hacienda por la minería y la tasa del Banco Central",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVWZhTERJYkhKNVpUTHhkU1Y2dDJ6NVlNX29PbnV6MkRPNDdFVGoxakJpYWpGTmxFV096a0RXWDFCZENLbklHUTE0U2Y5MW9ZNDBENU40cmh3OW1qR2pUWVNZMFg2ZzQ2TmxMbHpSV1lVSGFUeFVDc014THZhUl8tVkVPWFlJM2M2Rk8xaGVBcF90cHBxeENfSDdFYlo2ZUhXaE5HbnJGZVNLSEJuRTFXb0Q3b19TdGhJNGhUSUJjSDE1X3J4MTdFOVFUUEdNTlJ6RkZzMVZsZHVzZFlMQlpQaVVaazEyWUdaOWV2dmRkZkxCOE5sX2ZydFg2akNVY3hKNzgtNWhSOEg?oc=5",
-     "fecha": "2026-11-23T20:57:10Z",
-     "medio": "The Clinic"
-    },
-    {
-     "titulo": "Biministro Mas sostiene que existe espacio para que el Banco Central avance hacia una tasa expansiva",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVWI5c0tJWUEwVmxwRXJkWWhxd3JFNldVYWVHOHc5TkpfaU9Hci1QVlpiQy1vNEJ5OVhaRTg5Qjl3NkFWbjNEUVB0Y3JzeXZlRDZrNjVUMDgtdmo1SEtqbzFGMU1jRWNQZUQ3UF9sc2plTzhyb3B2THp1MXZkazZEWVpVVHFOZGtYRjdFakVGOW9Na2lpeEE0ZFpTLUk2Z056dzZKNHlKeHliV0FtYVllTmtUTGhLSmI2NHhxZUR1a21mdUc4VG04cVU4U2M1QTFPck5F0gH0AUFVX3lxTE9mNlRYbWtma0JZZTdtOGx6VVpWTUpGaTVTZ2s4RTQ5Q0NPcTEyaklEM3lseUpXWXYzU1hDTVBYN1VQbGNaRzVfUEZNekVpLW1mMHM2aE15a3djNHRXT0lEMHl0dzRhM0NvX2lHcVNDQXdHVmFSQ3BmTDQ1bHgwSXVRUk1zQ2puU2hETmlHT1poTkJVRHdHMHhueEczekI1ZEF2R3NtNEJlNmY5TDM3Z0RhLVZ0dEU3WGh3ZmQ0WTVpbGZGU0k0V2d5TkszMGd5bHJGZG0wWG5wTjVIRmQ4UmM3amNicGZOZ2MzTkxrcURCNTJxYjI?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa1J1ZlNlTFpWdF9MczNSZEdZLWV0WnowOXp0OUx5dmJKYmx4c2E5VXNHdnVETWUwbUdZdTBOMHpWNUtMZTc5aGJYTFhBLXdkZVh1d0syLWZrZHQzSWJuNFJWcERKVll5NlBvdHAwSTlKb2J4a00zejZYdTQ2RFB0WmtLR19Zc1Z1ZlNkY3hKSmFmek9zV0ljeVBiT3N3UGljY05xc0ZBVmdhX2l0akJWMm5vVWp2ZTlHYVJHcjFKRnpXR0VDV09DcTJHX0NXVk9aUVRTMHZmbw?oc=5",
+     "fecha": "2026-11-24T08:00:00Z",
      "medio": "La Tercera"
     }
    ]
@@ -294,6 +294,12 @@
    "nombre": "Leyes laborales",
    "items": [
     {
+     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7 y otras jornadas excepcionales: los cambios comenzarán a regir el 14 de diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
+     "fecha": "2026-12-06T13:36:36Z",
+     "medio": "Revista Digital Minera REDIMIN"
+    },
+    {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-12-04T16:11:12Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOb3NmWWk5bzE3RTNKdHppc3pHSTlSdk5yekI0Rm40cnA0UG9fZDY1aE1SNUhISkhCMjhKQXBkeGRJUWlZX2NrVlpoVnlCTkJxNVpIQU1CbnprQUJtMW0wTjZEcTZGY2FZUkpNdTQ5QkV4LXZJZ3J4T28xODZNQ050dVQxc0tlRFRVOGhtdllvMkpEX0htTXF3Unp2eGVXZDdLTU9DY1ZzWGNXbVpFYkFzZW54bXdOZnhkYnZoU29ZbUdLdXNrbkFsMFBJMnpXbW1YOG4ydmtHNlQyWUQwTEpocWt4WTVJZHJPRVJLSk9NQTTSAYQCQVVfeXFMT3hoUmRjWkNGTzFGVDZzVTlGMFdWY0Rha1kzaHJvclVtVGgtbFl0SGhlNXJmMktpaHFxN0Q3cGVXaHpCeHh1R2xJS1FmSWQ0NElZQUkzX19DM3RCRU02STE5OHZINkR0aHo2QnRBT2MwdkpZak9OSEp5SWZERlUzNkhtckQtWjd4VXFLTHEzRjdxWG5iVnBTXzhLcXg1Y2ViZ0E1SDBVbkFiWGhocG5BQ3lGOE5HeXBCM2FkZVktNHRxMFhYMTU1WlVjNTB5MEFiOUZGUHZKMThsazZvOXVpWURnc2V5bmg3d3dCOTdjY19aVDBURXlSWmJJdWRIR1VlNUtGZFM?oc=5",
      "fecha": "2026-11-06T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "ANEF junto a la Mesa del Sector Público inicia proceso de negociación colectiva de las y los trabajadores del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYlFwU19KRVhVQVdRcUlSR3VXdlNOd3c5VzcxMTJZS2lwYmhuVVI3cXh0TkIwWGJPdDBERUM1OG9ieG1TUnhPSnVlRU81eFI4ajNDTGFjZEVMbXc0d3o1ZGJqNUM0cUZnV056OEcyY2NZUjE3QmZLLVlTdTJaaFEwdmNYTDZnVnBjdHRHMXFPcVZKNXYyR0RYVjNBejhtQ1c0amdCOU5lN0lyMXBhWFctNG1telUwWjBFbDFoN1RRVmplNWRDMWtzbmR4VFl4YVVvbjBmZnN1OU0?oc=5",
-     "fecha": "2026-11-05T07:40:01Z",
-     "medio": "anef chile"
     }
    ]
   }

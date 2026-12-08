@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T16:13:54Z",
+ "actualizado": "2026-12-08T05:25:37Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -102,6 +102,18 @@
      "medio": "Portal Minero"
     },
     {
+     "titulo": "Minería autónoma: estudio de NTT DATA revela que el principal desafío está en rediseñar cómo se toman las decisiones",
+     "enlace": "https://www.portalminero.com/mineria-autonoma-estudio-de-ntt-data-revela-que-el-principal-desafio-esta-en-redisenar-como-se-toman-las-decisiones",
+     "fecha": "2026-12-07T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "CNP constituye Comité Técnico Estratégico para fortalecer la vinculación del Proyecto Concentrados con la industria minera",
+     "enlace": "https://www.portalminero.com/cnp-constituye-comite-tecnico-estrategico-para-fortalecer-la-vinculacion-del-proyecto-concentrados-con-la-industria-minera",
+     "fecha": "2026-12-07T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
      "titulo": "Novandino Litio registra aportes a Chile por más de US$2 mil millones a septiembre de este año",
      "enlace": "https://www.portalminero.com/novandino-litio-registra-aportes-a-chile-por-mas-de-us2-mil-millones-a-septiembre-de-este-ano",
      "fecha": "2026-12-07T00:00:00Z",
@@ -142,18 +154,6 @@
      "enlace": "https://www.portalminero.com/salineros-de-yoncaven-reciben-equipos-para-fortalecer-su-oficio-y-el-patrimonio-del-maule",
      "fecha": "2026-12-07T00:00:00Z",
      "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Codelco inspira nuevas vocaciones mineras con la graduación de la cuarta generación de su Escuela de Jóvenes Líderes",
-     "enlace": "https://www.portalminero.com/codelco-inspira-nuevas-vocaciones-mineras-con-la-graduacion-de-la-cuarta-generacion-de-su-escuela-de-jovenes-lideres",
-     "fecha": "2026-12-07T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Gobierno Regional Atacama y Fundación Sonami fortalecen la formación técnico-profesional minera",
-     "enlace": "https://www.portalminero.com/gobierno-regional-atacama-y-fundacion-sonami-fortalecen-la-formacion-tecnico-profesional-minera",
-     "fecha": "2026-12-07T00:00:00Z",
-     "medio": "Portal Minero"
     }
    ]
   },
@@ -161,6 +161,12 @@
    "clave": "mch",
    "nombre": "Minería Chilena",
    "items": [
+    {
+     "titulo": "Expande Minería abre convocatoria para desarrollar soluciones ante los desafíos climáticos de la minería",
+     "enlace": "https://www.mch.cl/expande-mineria-abre-convocatoria-para-desarrollar-soluciones-ante-los-desafios-climaticos-de-la-mineria/",
+     "fecha": "2026-12-07T17:47:13Z",
+     "medio": "Minería Chilena"
+    },
     {
      "titulo": "Tarapacá: Se califica favorablemente DIA de proyecto de continuidad operacional",
      "enlace": "https://www.mch.cl/tarapaca-se-califica-favorablemente-dia-de-proyecto-de-continuidad-operacional/",
@@ -171,6 +177,12 @@
      "titulo": "Anglo American disminuye descargas al estero San Francisco tras emergencia por deshielos",
      "enlace": "https://www.mch.cl/anglo-american-disminuye-descargas-al-estero-san-francisco-tras-emergencia-por-deshielos/",
      "fecha": "2026-12-07T12:56:08Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "SEA aprueba 34 proyectos de inversión por US$3.092 millones durante noviembre",
+     "enlace": "https://www.mch.cl/sea-aprueba-34-proyectos-de-inversion-por-us3-092-millones-durante-noviembre/",
+     "fecha": "2026-12-07T12:50:00Z",
      "medio": "Minería Chilena"
     },
     {
@@ -204,21 +216,9 @@
      "medio": "Minería Chilena"
     },
     {
-     "titulo": "Proyecto de Continuidad Operacional: El Abra solicita extensión de plazo para presentar Adenda",
-     "enlace": "https://www.mch.cl/proyecto-de-continuidad-operacional-el-abra-solicita-extension-de-plazo-para-presentar-adenda/",
-     "fecha": "2026-12-04T16:52:27Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "¿Cuánto aporta Novandino Litio a Chile? Estas son las cifras a septiembre de este año",
-     "enlace": "https://www.mch.cl/cuanto-aporta-novandino-litio-a-chile-estas-son-las-cifras-a-septiembre-de-este-ano/",
-     "fecha": "2026-12-04T13:00:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Los factores que explican el incremento de la cartera de inversión minera a US$111.149 millones",
-     "enlace": "https://www.mch.cl/los-factores-que-explican-el-incremento-de-la-cartera-de-inversion-minera-a-us111-149-millones/",
-     "fecha": "2026-12-04T12:55:00Z",
+     "titulo": "Emprendedores de Atacama finalizan proceso formativo",
+     "enlace": "https://www.mch.cl/emprendedores-de-atacama-finalizan-proceso-formativo/",
+     "fecha": "2026-12-07T12:03:00Z",
      "medio": "Minería Chilena"
     }
    ]
@@ -336,16 +336,22 @@
      "medio": "Interferencia |"
     },
     {
-     "titulo": "Estudiantes ayseninos se certifican como monitores de seguridad minera",
-     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSGJKUEhsVkZ2N0VzTzQzai12aWNrZ3ZPaHJRVjlEalJJNGowZGdRVnIzeml2bDR3LU9rSmo2aWU4WnNiVGduTG9kOWFRUVJGTFZZODh3cUdqbzNsNTJLaDVQbTBkLWk5a2FGMmJGTDRaUTV1QzAxTHJwY2RBR2xkUXhiSG1jRmd0MHo5SDdzSl9VYTNoVnNsUkZvUlNGbFNNVmdaWkU5elBGZ2RlMUpQRHNTdWdRcjRabzNJSzRMem4tZllYZmItVzE2WUg?oc=5",
-     "fecha": "2026-11-21T00:05:01Z",
-     "medio": "Diario Regional Aysén"
+     "titulo": "Aysén marca un hito histórico: 95 estudiantes se certifican como Monitores de Seguridad Minera",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXNOUERpN2hNNzBrZ1dwUlk1MEpGRVNQQmtNNU1UMUhuOFpNaml2UzZrYVJ4SjJXcmlBN0poR0NrUGtqUmdiUG1haDE2UkNqdXBORmVFM2pFcXd0dk40anVNTllzb01MQ0FnZ0hhZE41MGJZLUhVWWFrMDVrVURWYlMxM1VkZGJXWS11RWVHZ3NlM01BOURqRTFKN0RRQjdLSFRWcDB2Z3dhOWJKOHpjSXhVZXc3VmhUWUdVSWhXVl82eTVSdXdkctIB0AFBVV95cUxOYS1xM2s2bTJwbjlncWNpUVJmckRtZXlhNW1BRnluOGtlM21BckxMMS1VQWc0dzZVRDFnUFhqV3VhUll3SlpRd1p0UjdsdGtpdGVxRnNNSmE5QnpVOUcxdFJaMVpQVWQzVWJwY3pBZkk1OUYybDA4SUdZUGRvODNuaDNqdUpOVTBOamNrRzZySHhlcUcyYnkyR3JQV3FNVkZXTTExeG4yY2s4WDZNRXc3TzdLNUVmSmdBc2hPQ3c5cG45c2hBQ1pEc3hhU21SRVNs?oc=5",
+     "fecha": "2026-11-20T12:26:51Z",
+     "medio": "Radio Las Nieves"
     },
     {
      "titulo": "[El Desconcierto] Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVGg0WkRSOVo1dG5rcGNGZC1MOENBb0NjcVlZek9Tek5mdGdJSFpJUWtGUmFqZkx0M2VwcTNRZUlQSnVmbU12UFlrUUJ3M0g4YUota1VQV1hRTmxNSUxBa2JyNThjb1Via3JKS3ktZUlrVUwtNjJ3d3dubVNmT05xVkxRN1Q5R1ZITzhzaENPazZiSUROSnV2ZmxDWTF0TlpvakhvVS1GcEpEQXU4Q05EU1MzMFJvRFRuRktpYjg0a3pYNzJaSkw4V0JyTjVqeU1SbExmQ2dn?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "Fundación Terram"
+    },
+    {
+     "titulo": "Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZIRFEtb3Bqc0pXOWJ3WWxwcVpxaW5UMWNNSU9zeGliZWh6TW1JTDhaUWR4T1RwVm0zMExnU09yQ1NUd3ZFZEpMMmRBRWhXQzNQRTZ6anVqcG5xZHlCMFVLRmpaNGlacTBqYldpRWRLYS1ZYVFQUUJZampEbjk1cEh0c1ZXWGxXVTI0cWVHODJadEVKVEU5MV9wdGVnM0pyVlpkazZhRW1KLV82MmU0R0RnSUNNZDJJTUx4b0ZKS0kyaXl2WWtVajdYbFgzdmhHN2lXZEFxMA?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
+     "medio": "El Desconcierto"
     },
     {
      "titulo": "Director nacional de Sernageomin visita Aysén para reforzar fiscalización y seguridad minera",
@@ -406,12 +412,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3dCeVFtSklnMVFnR01PR3ZCMjJnSThRTTktd3RGUHVSQ0dkRWhSYVlrY0YzVC1LZ0ZiR3JpZl9jNkxnMmNjekxrRDZQMEo5YXBCT3BKVk1TanY2S1ZQdmxFbnMzTjd5WDBmVFliNGFTRlRZMmpySlFuUzBJZmxDN1NGLUdmNjhpNlBXbzJkOWRGbHhIOUZuSnp3N3B2aGdpZHF0NjN0R3RVTTBlWG1wZk1ad01YdWJTelhNZ1MzWVpKV0dSNGxCMDZUdkd6ZUZUWUlidVJBaWNpaXpxU3dDVlV0Zw?oc=5",
      "fecha": "2026-09-22T07:00:00Z",
      "medio": "Diario Regional Aysén"
-    },
-    {
-     "titulo": "Abren convocatoria a cursos gratuitos de minería en línea para personas de Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2hrRmY2RTZDanhFUkFoVkNlRWpacjdCWEFUNWJKTFpuaVZPRGhkczFKX0hOZTQ4OTM5ZWlWRTdUd1hSUmNjOEJESFBxWU4xRzlPOUNLYlVadTdybFh6UXpUZG5LTEc5QnQyNW9GOTZWNjJpWngtNElNT01uZnl5ZWpUakpURWxyRlA0WUlkbVEzdzZ3cU9IRkpqa0E0ZF9HZEFobGdRMVBYTFJWWlQtb2V1RkxtLXN3NmFhWHFEN2NIR0JIY1JIRGpvNjNxNGxkS0I1TDBSM2ozUQ?oc=5",
-     "fecha": "2026-07-22T07:00:00Z",
-     "medio": "Diario Regional Aysén"
     }
    ]
   },
@@ -419,6 +419,12 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Minera Centinela y Sindicato de Trabajadores N°1 culminan exitosamente su negociación colectiva anticipada",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeVZNTjRkWnhnU2xCYVZVYjdnY2ZYS25LTnpTbDl1T1JCMG1RTlV2V0RTakdKcmtqbW5SNzVQdUlfQXBFYmxHWk84UVhaMUM0emJObEpxZGhmMkNUQnc4aVBUSFp4bm1qaDIxRjlsTE5ZUlRCQ3h1U1Byd3k3YS1vaUVDTGRoT1YzQTFKcWVFM3VublNFNEJ2WHB3eDlfMndLQUM3aEJmS2xBZkU1cTZxOHA5WGJUbjJlWktMc3NPQWtIZmhsQXlWR3RnNl9keVRiUVFUSXY4MGVoeFBh?oc=5",
+     "fecha": "2026-11-30T13:17:37Z",
+     "medio": "Portal Minero"
+    },
     {
      "titulo": "Minera Centinela y Sindicato de Trabajadores N°1 culminan negociación colectiva anticipada",
      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY1AwbUVLUXlCMVl5ZF9LR3ZqZDROQmZFZllYbl9sd2RIWGt1UFVSd1p3aEt2ZmhvQVlGeDZhd08zeTRQd0M3c1ktNlpmQmQ2YV9Cd1JjUWkzV3VFU1NpbXhCZ2loMzh5YVJpZFhBOENvajgzMXE3cUpRT2VjTkp3azNuRENSR20tWmxPdVo3aGlMVXZvX1ozaEVyS0g?oc=5",
@@ -456,10 +462,10 @@
      "medio": "La Izquierda Diario Chile"
     },
     {
-     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
+     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmw1Rk1VUUMyMGNtUXMycWFCMlZUbk5VRHI2eEJiR205RVBLdzVvdVlCOVFKWTVBRmVHbGdabGhPbHZYcEUtODU2TXlXb0ZNd0xnc3BiVC1RcWFmVmx3N0JjcjBlMk5oQ1RuOVViRFFOVE93QXotOTZUMzl1RzZnNHpzZkhzTml5TXR5bW5BYklPTDlyaGFGYmdtU1pLLTNwN3ZCQnNEUF8ySHpjRndiUEpQRGV3LS1DTjRWY21fVzdrekNyb0EzTmZEYnhHN09GMlNjRGNGZ0w1TnVtVE5Ndg?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
-     "medio": "Notimérica"
+     "medio": "PressDigital"
     },
     {
      "titulo": "Chile: sindicatos de Minera Centinela inician huelga tras negociación colectiva",
@@ -502,12 +508,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEtoTVhCNk1zZEF1S2QtZENrWUxLQ01iWHV6ZzBOemQ3eDdWZlhGU2pIN1lybFRYQ0RyVXR1dFY2eGx6NlNqdVRTdjJCaVU5bVRod1JVQzdZRUFTaDhlOG9uMmVhZ1dQS21pT2x2WUEwckk2VkxkYlJlTVFEa0prSG5uQXJYOFZoRi15eXIxajZUcmJnUzQ1Z3RtaklhLWota1pja0JHLUFNeTA?oc=5",
      "fecha": "2025-12-21T08:00:00Z",
      "medio": "Revista Minera Crisol"
-    },
-    {
-     "titulo": "Candelaria cierra negociaciones colectivas anticipadas 2026–2029",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRXJBWHhuck04R0dQTkowblpjajhQdlRKV2o1MmhmOUh5SmxtVWpZQkMwVjhwT05wRWRhUmFXUUxUZzRZNkgwaXZJSjY1d0NoZldEeVhnU3h1dmdzcmtPR3JwTUQ1NVhyNGdTX2RLN2ptcjBQTXhpUjgtS210TmNnbFdoRng2REFmbmhkN2JMbU1IZFVEOTAtR0FzWEdyeXMxTjZzUnY0QmN4RjM5QmxLcEo0NFJDLWhmRnlHRy00Q2dEYkgtYUJHb0hB?oc=5",
-     "fecha": "2025-12-20T08:00:00Z",
-     "medio": "Reporte Minero"
     }
    ]
   }
