@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T19:02:04Z",
+ "actualizado": "2026-12-09T05:02:17Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -16,12 +16,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWpDWm5hMFhQU215ZnYxSFVBdUhKa0w5OHpfQTdTRFdGby1MY2Mtc3h4cHVtanNEQ2RVeHpsM1c5RGxmMXRYVnpkamNhRF9BckZERE5JXzZReWhEdXNzU0pZYzlidEpIcTF4T0lPRkRQWUs2a3FWQk5zdlc1YXNWOEJnS2pCM3lZQVdVdkEyaW5KZnY0RGx2aU94Z0JhLXVPYWhPbEZtX3R6dTFCNy1JR2dJTkhKS3RiSkZqZkVoSDdFZw?oc=5",
      "fecha": "2026-12-07T17:15:56Z",
      "medio": "Walmart Chile"
-    },
-    {
-     "titulo": "Cajeros con experiencia en caja Walmart - Supermercado Talagante en Adecco Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS2ZsOHZWMEE2djd2WnFaT1NFcG52LXF3MUpDQzFZaWFXS0FodmRMY0U0NXZHejJmRklhRWRWNjBVM1B0emhWUmtwVjM5YmtLNWlxRXc2aGIwV0FhcVZ1ejdzTl9wMUFHbVcwcUdJXzFVZDJzSVgyNEFNU1hqLW5XNlk3QmlQMnR0eWppbEdHYmlhQk1jWk5GRTNMT2lqdlNGWTRTdUdWLUdnSmtfeENMSWhHU0s5UHNUTzF0WHhn?oc=5",
-     "fecha": "2026-12-07T03:00:00Z",
-     "medio": "Supermercado Al Día"
     },
     {
      "titulo": "Walmart Chile abrirá convocatoria a proveedores de Valparaíso",
@@ -48,9 +42,15 @@
      "medio": "Walmart Chile"
     },
     {
+     "titulo": "Lider es la 3ª Marca Ciudadana de Chile y la más comprometida con el país",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0M4NzBPMUdXVzA3Znh4d2tmYzFBU0xCMmZyR0NwR2hkdjk2NzkzUDkxdWtVQThfcS1NYjF5RmUtVTFQMkJ0RDNBOUJ1aHVyeG5TTldic0dBdDJTX2Rvc2NSRXRFSndaMHV5T0hkNnJqdW5DdldkU25jTEZyeWxfRHZGbm01S01iSVc2OXhaVnlZX0hkY3kxbHM2V21VRkc0WHk1YQ?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
+     "medio": "Walmart Chile"
+    },
+    {
      "titulo": "Accionistas aprueban fusión de Cencosud Retail en Easy Retail a partir de 2027",
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzR4eTFJSmszZlotWTk5SEZTYTVsWUpVSGgxakJsRXlKSS10MlQwQUJHR0pJVm1SLVBrOFBlVTIxS3MyWmZVdW50V29TdllXc1pUWUJxRUNWTnIwZ253UERpN1RHNTY1MzQzMW9CQ0s2bTNKc3dFdzNjR0puZ1VHa0ZNY0NXVlNIMlh1WVR5akprWUpDV1pUUXFaUThYcUhTLUdUbm9wdzBrVTloeWlUdGlVU3VqcVE?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
+     "fecha": "2026-11-23T12:59:47Z",
      "medio": "Supermercado Al Día"
     },
     {
@@ -90,10 +90,10 @@
      "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Retail financiero mejora resultados a septiembre: Banco Falabella eleva 33,1% sus utilidades",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0RjbjBQV2tiZnN3OUkwaFBCQTk1WjdGYTVkUHVVTVl3UkhTVlNSU25KWkluNHBsM3VNU1Jab0NrbUk1dllUbWtycV9HYmpzN1pBbXNUYkhVUUZCLUF5Tms0Z3BsNjNrVWRDUlJWM29fTml4aEY2Vjk1b281RnhRdFpyT21uM3BaeGhIb1ZrMHFrUVZqRnFWNDRJb1FHTmYwWEFjZHJpZlVaQlpscUhERmJTRVgyNXlDT1dUM0xCRVhQV2h5ZFE?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Supermercado Al Día"
+     "titulo": "Somos la empresa más innovadora del retail y la tercera del país en el ranking Most Innovative Companies 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbHZBaTVRUmtqZzZvcjNTcHk4aUZqRFdoeEgtYVZMVkI2RVFJM205X19BRjVrRUF1dWNtMUtrM0RQck9YNzBJLTRjQlU0em5xbklNaWxwRFhoTkZrSTBicm1TTm1ZVzFURHV4QXdyU0FLb040R0FZU21wcWNtYW1YalhxUnJoc0I1OXd6X1V0bC1uYlNQa2VXam9RRHd6Z2pLaVE3Vy1JTXdfc3lmcHVzaV9HS21qVkVwUGYyX3Z1d3RvcFdMcDVHc0NvRXNXbW4tT0VuUw?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
+     "medio": "Walmart Chile"
     }
    ]
   },
@@ -101,6 +101,30 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Se reúne Segovia con líder del Sindicato de Trabajadores",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1FOUjlsYWVaa00zcVliNVBXcGVTdW5HVHhGTGFoNEUzWGhoa2xOZ1FKMkxtbkpUVFR3M3RzUTZoOGNWcGJkenVfb3lPUmJadTZYa3VQOW1ZUkZWUVp2X3pnWXJrWnZNR1NSWTE4TDdObUZGYVJwU1Z3ZHdWeWtKMkw1M0R6T2s3SzFaWVlfYlYyc01q?oc=5",
+     "fecha": "2026-12-09T03:19:25Z",
+     "medio": "El Norte"
+    },
+    {
+     "titulo": "Marcelo Segovia se reúne con líder del Sindicato de Trabajadores de Monterrey",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2pySEROVnJNd3FVck8zcXdyeko0NXgtZ2wyTUFKaGRTQnRQbHA0bEJCbGlVbUZkY0lXSHkwaWR0VFBkZEVHT194eGFPV09JZEJ1dlBvTFNhYTM2cVVabzNmV1hrNF9obEs1RWpFeGJWMHdMbVVDVEY4cEdhOHZoOTBDUzN3dUR4bGZlV3pVQ2dqbHBhUjJNYlZBOW5wV1ZNQTFqRC0waDBUVUIwVG04N3VuTE5qY1Y0VWFlZFhoT2w1Nk92T2g3dk12OXU3ZDhuREE?oc=5",
+     "fecha": "2026-12-09T02:45:01Z",
+     "medio": "Reporte Indigo"
+    },
+    {
+     "titulo": "Marcelo Segovia fortalece diálogo con Sindicato de Trabajadores de Monterrey",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQlA2a0YyTl9mbF9BVkFtSmE5UDQ1ZTR0cDBkT0lnUnZGU1V2ajRDcmk4bWc1SkpmN3Rjb0lmTEp3U3VyblljTjEyN2dmU3FZS1dOUzhhY0w0dEhtWGQ0OTRPakduLTdBTUFsQ3VnRkhkbktDTjd1d29zUzVxQUhJSFU2RE5hWHJnQ3ZiZ3ZyX2NtV3dzY2FLLUFldVpKOVh6akppNEg4aFNXZ0lpeV9lQ2VhQVQxRHcwaWI2MDljY0RQbkFqWHphemRR0gG-AUFVX3lxTFBSU01WbzNYQ3dBR1JWOTRReWYxdmV2NEd2SFhwVlhXbm1mLWVLS210RWJweWI4cWJYMjJOS0Q2OEJRam43MnlMbkk1eVppeC1FUjE3Q0lrLVRRRGJkalNER0xHc3YzS2UtN2JPNEhxZFlFS2pfV1RYZ1pacGx2WVF6emtBdGdMeW1rRVNKQVU2WlZIM3lrWHF1Zy1iVm8zektCck5LdGctSmNiU25neG1JOENJMkl1cEhoNHJteWc?oc=5",
+     "fecha": "2026-12-08T23:12:17Z",
+     "medio": "La Política Online"
+    },
+    {
+     "titulo": "Detienen en Poza Rica a Víctor Kidnie, ex líder sindical de la Sección 47 de Pemex",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbDA3aEJQZkNOa2YteU1zbFpnSG1xRktSX1BLd0xPZWlrclRrMnB1MWpISzl3c1Q1TU1nX2NWM21zSWJrRTFpSkVDS18waUZCRVpSeVo0OTBRSTJCTlBmTlU2VzhkbTBoUW5ZX2N5Yk0wRGlyb2FkNGUtazVwUEluaTR3V0hPdEhWMXk1YVptdVhPckt3c3JudzVEU2xjYkhEcXliNS03S2lORU0xcTdPSGxiLTNuYk1yRm9xY1Z0OFZtV1FuOWQxTTkzNlJjRzVQ?oc=5",
+     "fecha": "2026-12-08T19:10:00Z",
+     "medio": "La Jornada"
+    },
     {
      "titulo": "La Justicia intervino el sindicato de trabajadores rurales y apartó a Voytenco en medio de graves denuncias",
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcDNzYnFHYzdWaVlJR1NkRDMyNHJablY0WnpyaVFYdTEtSlRXM3JTRnkySm0xaDN3ZEdtZTF2eEN2bEltdV82dkhFSGxIZURvMGF5aFhFZjJwSmhoa1ZycXZSUnJneXZITlRfN3ZwQUNCTlJiVlVHZnV3TEdjdi1CN3k2SU5fQjdZaXVuN3VldUQ0QWZQYzUzZGRKbkpYb21pV1BzYXpndlN4OEFxazRmRFVodHFCOXNRSUZvU0dKcUZTTnM5M2h1SXlFMUVmdHFfUHhLazFoTHFvVVB1Mkw4NHRucnMtMXVZUmfSAYQCQVVfeXFMTUlMYVBjR2xaS2RJYldUU183dUJDZnNvUHllczctUElVLVl1U1dyRTlTd2dwY1pUelVxLU41QkdoWXNkcTNEWTNvbHFJRmR2SC13ZVRvLTVmVFVQM3YxQUxIVmNSTG5QS0RjNWVmRmVJLUFjV0JBSy1BRFZHZXZaSGtOLXptVDU3UmFZMU5JNUR1akZVdkpFQVhQVUk2Wm9kYU4tNTRfamw1NG1QVTBvdnlJMDBiTFhiSUlPNkU0eVo2ZXlKanAxMFFydkJlcEYyd2x2SDVlMmRxR1FENUdpd3Q4RU5yZ1pMR0RhWU5vSzUweVlCUnBTUFNkdURLMG4xY3ktNFA?oc=5",
@@ -166,30 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaDlnbV9DYTRZYUlwRUNCeVVfaFk3T1ZobExOam9UYlI5dWxLVHV0NU9ITTdxd1Z4eWhpSXpKdmRpUHRmZG1VeTVicWtEZHowSW5WV2FVY080aEZ5ZjBFYXFQSWhjRnJBVVJOWDZlWEJKV3VoV0FzZmNUTnNYd2VucXVLaVVES3VEb2JORElfaEx3LVM2dlJoQ2J6ck42a2ppZFQ1R2NoVnVVNnhXamZSX2VLN3JIQkdRaXNVVXR6TmI2M3cyNnNvNWln?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "Democracy Now!"
-    },
-    {
-     "titulo": "El TSXG avala el despido del líder del sindicato de basuras de A Coruña",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY25pNTZMbmxyTXZPMVdrVHl4QmZmSVFuRkZHaXBfSGhKM0hhakZXMXBUWjRfNi1uRDEyTUZoc3Y5WXcxZUR4Wko0V0lnbm5WTWNXLWpRQUdST2loNzhGRG1UMGZKem12TVdOVGYyVGVDZ2hSWXBGeXNEMENUUEplNjRZcHZJMjZuNjNEVlpIei1VcGJkVjFyWGhSYlRQZGZYcFdRckgwNzJocVhYVXpjUVNR?oc=5",
-     "fecha": "2026-11-16T17:10:46Z",
-     "medio": "Diario de Santiago"
-    },
-    {
-     "titulo": "Trabajadores de Walmart México amenazan con huelga",
-     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZEF6S0VyZkZCRW5HN0FheU93ejZVUUIwR1NlMFdCanA4bExPUmowa1ZsTmo3S2xxTkNIOERyQml2d1RPaWVrQXVlREh3WlRsd2M2LUZtaW5ZdHc5SXR6d1Z2SXFpT25YT29LamRXUEtrX3FmZkNEbXJNOV9SQjJIVnFDSlhvdw?oc=5",
-     "fecha": "2026-11-12T04:35:15Z",
-     "medio": "Buzos de la noticia"
-    },
-    {
-     "titulo": "El líder del sindicato Solidaridad tacha la huelga de \"circo general\": \"Se está usando un derecho de forma torticera\"",
-     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaUdIeG5rTF9XazhuVE4zWFFZWEE0aWdpMDhoMVFESEh2eU9sWklya2tUb3dsYU1HMkxhMHdaWndBU3RweTBuN1J5am5EbWNDOWU3TktfUWdWTFFFT094cU80NGRWWnFCTlVNNmdwc2NwalFQMWY4Q0xoT2FoY3NxVVdhVWx3SmNPMm5HbGhsZTRXQXVVQXg0NHh5aVNTZUl0a0Q2QUd3dnYtVDBVeXRUT0NLYzZ1UFBidXM2RVBFMXpLMjhadDZhSW9SMXJRT0E3V0NnTEtDWV9WaTdwbWNDRDVOWUVpajJXa0tobndkONIBgwJBVV95cUxNVThocXVwN3BMc3pfcnN4Y0dNOTdFUTlJLW54YTdObS1zYWZyb3pTcUJGRUtZQXNxNUtmR2xGZlJKYjJOQ0xoYnBydXJXZjNZTWo2UzZnOGZuVm1NWUdUUUpiVjdOMUpvNkkxSWhrMk04Y29DQm94bzN0RVF5c3JIbXpjZjcwOU5zYmVDeHJzVDhFcV9CM0k2ZF8wTkRCOUVfSzVEdDg1aGNrTEVkUmlPNmU4Q2M0UzlCbW5fellUbF9QVmVOVDRXSlV0UDNJamF2dkdxXzVlTS1Dck9RTE1vZ2RIM1pWSVVYZWFXUUtISHgzZVMxX2tldnEzWHppRWJPWUlB?oc=5",
-     "fecha": "2026-11-11T08:00:00Z",
-     "medio": "La Razón"
-    },
-    {
-     "titulo": "Exigen con marcha renuncia de líder del sindicato del IMSS",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeExDNllMRmkyb00wNVRUYl9Ja1B3cFZDMDhPYjdSbUJOZ2tqNm5zSFEwdUNtQ3dKYk11d2N5MmN4dEZxc2ZkRVhDOTZIYTcweGpPLWgtdzZKM1R5UGFYWGJDSUhMNTE5SE13UUlqS2lOeFBxS1pidHV2R196YUdWT0s4eXYyRkdhdUg2aDlVek51Q01XMmo4?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "Reforma"
     }
    ]
   },
@@ -297,13 +297,7 @@
      "titulo": "Cenco Temuco inaugura ampliación con 69 nuevos locales y fortalece el empleo en La Araucanía",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXFGRDduWDBDMTdGRVZ6ejdwZE1VVUpWOVoyMXJqamRvREFWcWZOMW1vcGktWFZqNkVoLWs4NDk1LTRPTmE4M190Tm9NY2ROMG0zSVltX3ZPOGl0aGkxdWJ0TVJ6NU5IUmljY2h0T0V1dnY2VHAzUExjT0E5b21OR2V2TnU3elRLRWRIX1Jyckk2YklRTHhOMVp6c1l2N3o4bjJBMThkYzg3Z0pHVE5KU21jWmtFRXY4NGZJSXRBUXNhREcxV3dj?oc=5",
      "fecha": "2026-12-08T05:39:19Z",
-     "medio": "Temuco Diario"
-    },
-    {
-     "titulo": "Una tienda de artículos deportivos llega a Temuco: revisa dónde está ubicada y qué disciplinas prioriza",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkxPQ3MzUE1wdWp5ZTMwZjVvLS1USk5KR1hRYXJ3ZFNtanItZzlOU1lpdVRiYmJFdGFfSEpkYk0tRFRiTmgya2o4Y1NrSndlQ0hnckk5QThPalVZU1NXa21uMGlUTGxyYVhJX01kckVpMjBVLVVvZWk1REpJRVZ2dmRkci1mYTJ1MENmc0RfRXU3T3c4VHZQTlM1WExQdDVackZmTkxIRHlvZUFraExfdHBucFkwczBFRms0cTRJWW5vZw?oc=5",
-     "fecha": "2026-12-07T19:07:00Z",
-     "medio": "La Opiñon.cl, Noticias de Temuco y Araucanía"
+     "medio": "TemucoDiario.cl"
     },
     {
      "titulo": "Cenco Temuco suma 69 locales con ampliación de 16.600 m² y llega a 223 tiendas",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc2gtVldwMVkwaGZ0V0Vycy1vc0poYTZZU2FWcTJCMWtOY1pSNFU1M1lKT2ZVMTRES0NJU0xHRnp5RWtQR1k1SUV6Q29YeGdmMzh6RzRpTWdPT0h3Mi1pbXRwaHpGYURTOG9zeEFldno3VXZCUjN2cWtQZGUtSWdLWDctVmpDZ0hYdjctQWNibllTdDJUbDY3TmRYVnlSRFdZMEMzbVJXUnZHSGt0bDFxejhjOVUwdmlITXVzd0ZDNDNsaUxCV3lWY3BEOTlDUjBHOVVTUThvOXE5ZEx3ZmQzNm1wUGxMYVVyYXZNM0lGdnJna1BINGVsQkZ3?oc=5",
      "fecha": "2026-11-16T08:00:00Z",
      "medio": "G5noticias"
+    },
+    {
+     "titulo": "Consumo en regiones no repunta: comercio cae con fuerza",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNF82N3lSOUtqREd0UG1xR29WeWJZTGxNSmh5Y005REF5VWwwR1NCVjkzWVoweEtuSkJNTFRaN2J2Vy1Yb1hrZTBEczJNM0l2Y2huX1pfa1ZYN3B5YzdjZWRmQl9fZ3ozeTZyNDJEX0pVWlRaMjRUM2pYdTczejNDRzBR?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "Paislobo Prensa"
     }
    ]
   },
@@ -390,16 +390,16 @@
    "nombre": "Leyes laborales",
    "items": [
     {
-     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7 y otras jornadas excepcionales: los cambios comenzarán a regir el 14 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
-     "fecha": "2026-12-06T13:36:36Z",
-     "medio": "Revista Digital Minera REDIMIN"
-    },
-    {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-12-04T16:11:12Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "Director del Trabajo firma nueva Orden de Servicio sobre jornadas excepcionales: certeza para las partes y menos burocracia",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rU1JDS3lxZl9weGJSM0g3SXFkSVlraDgteWpUY2xkT3B5RGU3SklDZGxqY0pWX2hEM0QzVjRTVVRjR1VtTk0xWEdOaGMtdl9fQlFvQzl2bUJza1Z3bnJEMldWN2otcFU?oc=5",
+     "fecha": "2026-12-02T12:22:52Z",
+     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
@@ -456,16 +456,16 @@
      "medio": "EL PAÍS"
     },
     {
-     "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "BioBioChile"
-    },
-    {
      "titulo": "Las 40 horas en Chile: Conoce las fechas de reducción de jornada laboral y quiénes quedan fuera de la normativa",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcWZTNnN0ZEtFeVZNMXIxd0tDbkpOQnBJY2RkS25qbUJNRnFjRzZqMWZQZGNndGNCSGd0TjRsT3hJZDYwbmZMTHI4aWF0VzdxTEc2MFdkY3VidVFzcVpKeEFuUFJtMWxkcVNIa1g5N0R5SVJBWnVkZ3lLTkdpcEk2YkVVNFFLS01xMk9odVZ3SGRVeFR1VWxMLTIzbDFTTEh1dVpkc3hVc0RHNmM5MGF2Uk9WRUViWS04eDZobDhDaWRpNVhwTkF1alJZTDVMRlJ2dFhJS2lwbmpfaVRHbWVILUV3SzNPSDNzNy1IajhB?oc=5",
      "fecha": "2026-11-09T08:00:00Z",
      "medio": "Publimetro"
+    },
+    {
+     "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "BioBioChile"
     },
     {
      "titulo": "Gobierno alista ley miscelánea con 10 medidas de adaptabilidad laboral: incluirá contratos por hora y cambios a las 40 horas",

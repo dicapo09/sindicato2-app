@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T19:01:39Z",
+ "actualizado": "2026-12-09T05:02:00Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -30,10 +30,10 @@
      "medio": "El Divisadero"
     },
     {
-     "titulo": "Minera Pacífico del Sur comienza cierre de deposito de relaves en Alto Mañihuales",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQlBxLWZvZzlvdE56di0yc2k1WWJ2VEF4YS1kZWdRS0x1RWdHS1VfNE9uLUQ1ZjhfaHFMa0xKV3NoQXNvNlBfNWNxc3czMFRhTHU0WVJBU01oR09oRk5oWnBqdDVrZDZ5dmNfZjhDeUZCRmxOMlRzTy1MYWNnUFVuTzJEOXBuWjl4RDZoWTNqaHlhMXR6dTdhN21oZDZDYVRUWWozVjRrRGducHp2WW1SQkNoSU1yUUZ2SE1nT214SE9NNnRNWWxhV3FjdGU4akxmZlVXdE4zMW1pQWs?oc=5",
-     "fecha": "2025-10-24T07:00:00Z",
-     "medio": "Diario Regional Aysén"
+     "titulo": "Minera Pacífico del Sur inicia plan de cierre del relave Confluencia en Alto Mañihuales",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMXhTSGVLNVVyVFQyWmdNTHZWS0c2QVFGTVY3NWxHUmtXNExfY3h3endqUk9BcG5qSWl0MlJmT2NKNm1oNFA3cWtLemY2Ykh0ZURjRTAyRkxUWEt2by13eVRCdms2Y2hwLXpLOHpqQkpxNlV0S2w0MWhyQnVpRGU4a0ZWUUlCTkFXUWF6R2N0dDhWc2xfUVlZMVlIWGY3NmVzS1hSdWdiNHRTckd1OURNdmp2ZkZFV1dqaURJVFd3?oc=5",
+     "fecha": "2025-10-23T07:00:00Z",
+     "medio": "radio45sur.cl"
     },
     {
      "titulo": "Contaminación en Alto Mañihuales: SMA anuncia formulación de cargos contra Minera Pacífico del Sur",
@@ -162,21 +162,27 @@
    "nombre": "Minería Chilena",
    "items": [
     {
-     "titulo": "Expande Minería abre convocatoria para desarrollar soluciones ante los desafíos climáticos de la minería",
-     "enlace": "https://www.mch.cl/expande-mineria-abre-convocatoria-para-desarrollar-soluciones-ante-los-desafios-climaticos-de-la-mineria/",
-     "fecha": "2026-12-07T17:47:13Z",
+     "titulo": "Anglo American informa evolución favorable de la calidad del agua del río Mapocho",
+     "enlace": "https://www.mch.cl/anglo-american-informa-evolucion-favorable-de-la-calidad-del-agua-del-rio-mapocho/",
+     "fecha": "2026-12-09T01:07:55Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Sernageomin reporta accidente fatal en Atacama",
+     "enlace": "https://www.mch.cl/sernageomin-reporta-accidente-fatal-en-atacama/",
+     "fecha": "2026-12-09T00:00:00Z",
      "medio": "Minería Chilena"
     },
     {
      "titulo": "Tarapacá: Se califica favorablemente DIA de proyecto de continuidad operacional",
      "enlace": "https://www.mch.cl/tarapaca-se-califica-favorablemente-dia-de-proyecto-de-continuidad-operacional/",
-     "fecha": "2026-12-07T14:38:00Z",
+     "fecha": "2026-12-07T20:38:00Z",
      "medio": "Minería Chilena"
     },
     {
-     "titulo": "Anglo American disminuye descargas al estero San Francisco tras emergencia por deshielos",
-     "enlace": "https://www.mch.cl/anglo-american-disminuye-descargas-al-estero-san-francisco-tras-emergencia-por-deshielos/",
-     "fecha": "2026-12-07T12:56:08Z",
+     "titulo": "Expande Minería abre convocatoria para desarrollar soluciones ante los desafíos climáticos de la minería",
+     "enlace": "https://www.mch.cl/expande-mineria-abre-convocatoria-para-desarrollar-soluciones-ante-los-desafios-climaticos-de-la-mineria/",
+     "fecha": "2026-12-07T17:47:13Z",
      "medio": "Minería Chilena"
     },
     {
@@ -213,12 +219,6 @@
      "titulo": "Primer Tribunal Ambiental realiza capacitaciones en Arica e Iquique",
      "enlace": "https://www.mch.cl/primer-tribunal-ambiental-realiza-capacitaciones-en-arica-e-iquique/",
      "fecha": "2026-12-07T12:05:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Emprendedores de Atacama finalizan proceso formativo",
-     "enlace": "https://www.mch.cl/emprendedores-de-atacama-finalizan-proceso-formativo/",
-     "fecha": "2026-12-07T12:03:00Z",
      "medio": "Minería Chilena"
     }
    ]
@@ -459,13 +459,13 @@
      "titulo": "Mediación obligatoria de Sindicatos de Minera Centinela termina sin acuerdo y se hace efectiva la huelga legal",
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXhOUHQzLUtvVzZ1clo1RTZaZGVqN3FpVlFkQ1MtazA2eFNOeWFwSklnVnZaZlpqck43MG9jcjRXUDNqd19wczBnQVN5N0htNER0QWNBa21KaG5JQ0t4ampFNlBaOHE2b3BDODNhQm5RcmRWN1Z1QU93d0NQWERnbzYxQXByUEJzRUNNSEZvZmJwaTBqOW1CTEZXUTFqYTNmbXBiV01UZFZQZ0dYVlhMemhyV20tYk8taDQ4ZTJ2NURGOHZYUlFqM0hB0gHSAUFVX3lxTE16MkJXVWpLNkN4ZWxfNWk1OGt1eXJxbTYzNV9IU0ZRV2l0czhtUDFobGJoWE1qZVJXZWVPam1JTTMyeVk2LXBiOEZDb1NsZzRXZGYtMHJLM1hMQTdlZWR4YW5HVktqVUNZM3Y1UllGeWhVTHUwdkVmOE9FTTg3TDlDOFgyaVl1R242c0tSakRVRHR2ZXA1aW9ZUHhFWC1YU3NSeENCRWtMSDRJVWR5TkJBZ1pwUVJmaE50QjAxR3N2WUFveEE0cVFYREZEbW1oZ3FNZw?oc=5",
      "fecha": "2026-10-08T07:00:00Z",
-     "medio": "La Izquierda Diario Chile"
+     "medio": "laizquierdadiario.cl"
     },
     {
-     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmw1Rk1VUUMyMGNtUXMycWFCMlZUbk5VRHI2eEJiR205RVBLdzVvdVlCOVFKWTVBRmVHbGdabGhPbHZYcEUtODU2TXlXb0ZNd0xnc3BiVC1RcWFmVmx3N0JjcjBlMk5oQ1RuOVViRFFOVE93QXotOTZUMzl1RzZnNHpzZkhzTml5TXR5bW5BYklPTDlyaGFGYmdtU1pLLTNwN3ZCQnNEUF8ySHpjRndiUEpQRGV3LS1DTjRWY21fVzdrekNyb0EzTmZEYnhHN09GMlNjRGNGZ0w1TnVtVE5Ndg?oc=5",
+     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
-     "medio": "PressDigital"
+     "medio": "Notimérica"
     },
     {
      "titulo": "Chile: sindicatos de Minera Centinela inician huelga tras negociación colectiva",
