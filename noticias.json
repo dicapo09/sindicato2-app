@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T21:40:41Z",
+ "actualizado": "2026-12-10T10:46:38Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -66,6 +66,36 @@
    "nombre": "Portal Minero",
    "items": [
     {
+     "titulo": "Sernageomin inicia investigaciones por accidentes fatales en faenas de Antofagasta y Atacama",
+     "enlace": "https://www.portalminero.com/sernageomin-inicia-investigaciones-por-accidentes-fatales-en-faenas-de-antofagasta-y-atacama",
+     "fecha": "2026-12-10T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "BHP suscribe nuevo contrato colectivo con el Sindicato de Supervisores de Spence por 36 meses",
+     "enlace": "https://www.portalminero.com/bhp-suscribe-nuevo-contrato-colectivo-con-el-sindicato-de-supervisores-de-spence-por-36-meses",
+     "fecha": "2026-12-10T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Minería registra alza de 25,5% en sus exportaciones entre enero y noviembre de 2026",
+     "enlace": "https://www.portalminero.com/mineria-registra-alza-de-255-en-sus-exportaciones-entre-enero-y-noviembre-de-2026",
+     "fecha": "2026-12-10T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Atacama BESS avanza en la construcción de su sistema de almacenamiento de 250 MW",
+     "enlace": "https://www.portalminero.com/atacama-bess-avanza-en-la-construccion-de-su-sistema-de-almacenamiento-de-250-mw",
+     "fecha": "2026-12-10T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Senadores conocen inquietudes de trabajadores sobre el desarrollo operacional de Codelco",
+     "enlace": "https://www.portalminero.com/senadores-conocen-inquietudes-de-trabajadores-sobre-el-desarrollo-operacional-de-codelco",
+     "fecha": "2026-12-10T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
      "titulo": "Anglo American reporta mejoras en los indicadores de calidad del agua del río Mapocho tras contingencia en Los Bronces",
      "enlace": "https://www.portalminero.com/anglo-american-reporta-mejoras-en-los-indicadores-de-calidad-del-agua-del-rio-mapocho-tras-contingencia-en-los-bronces",
      "fecha": "2026-12-09T00:00:00Z",
@@ -124,36 +154,6 @@
      "enlace": "https://www.portalminero.com/asociacion-de-industriales-de-iquique-y-el-tamarugal-aii-celebro-sus-36-anos-con-cena-de-camaraderia-y-premios-anuales",
      "fecha": "2026-12-09T00:00:00Z",
      "medio": "Portal Minero"
-    },
-    {
-     "titulo": "ATI consolida su liderazgo logístico con transferencia de equipos de extracción (CAEX) para la gran minería",
-     "enlace": "https://www.portalminero.com/ati-consolida-su-liderazgo-logistico-con-transferencia-de-equipos-de-extraccion-caex-para-la-gran-mineria",
-     "fecha": "2026-12-09T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Cinco mineras buscan soluciones para mantener sus faenas operativas ante eventos climáticos extremos",
-     "enlace": "https://www.portalminero.com/cinco-mineras-buscan-soluciones-para-mantener-sus-faenas-operativas-ante-eventos-climaticos-extremos",
-     "fecha": "2026-12-09T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Mine Talent 2026 reunirá en Antofagasta a líderes de la minería para abordar los desafíos del capital humano",
-     "enlace": "https://www.portalminero.com/mine-talent-2026-reunira-en-antofagasta-a-lideres-de-la-mineria-para-abordar-los-desafios-del-capital-humano",
-     "fecha": "2026-12-09T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Acuerdo entre Chile y OpenAI: ¿qué oportunidades abre para la minería nacional?",
-     "enlace": "https://www.portalminero.com/acuerdo-entre-chile-y-openai-que-oportunidades-abre-para-la-mineria-nacional",
-     "fecha": "2026-12-09T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Fundación Tecnológica de Sonami y CNP conectan innovación y financiamiento para la minería",
-     "enlace": "https://www.portalminero.com/fundacion-tecnologica-de-sonami-y-cnp-conectan-innovacion-y-financiamiento-para-la-mineria",
-     "fecha": "2026-12-09T00:00:00Z",
-     "medio": "Portal Minero"
     }
    ]
   },
@@ -161,6 +161,12 @@
    "clave": "mch",
    "nombre": "Minería Chilena",
    "items": [
+    {
+     "titulo": "Spence | BHP suscribe nuevo contrato colectivo con sindicato",
+     "enlace": "https://www.mch.cl/spence-bhp-suscribe-nuevo-contrato-colectivo-con-sindicato/",
+     "fecha": "2026-12-10T01:37:47Z",
+     "medio": "Minería Chilena"
+    },
     {
      "titulo": "Exportaciones mineras aportan más de US$74.000 millones entre enero-noviembre 2026",
      "enlace": "https://www.mch.cl/exportaciones-mineras-aportan-mas-de-us74-000-millones-entre-enero-noviembre-2026/",
@@ -207,12 +213,6 @@
      "titulo": "Anglo American informa evolución favorable de la calidad del agua del río Mapocho",
      "enlace": "https://www.mch.cl/anglo-american-informa-evolucion-favorable-de-la-calidad-del-agua-del-rio-mapocho/",
      "fecha": "2026-12-09T01:07:55Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Sernageomin reporta accidente fatal en Atacama",
-     "enlace": "https://www.mch.cl/sernageomin-reporta-accidente-fatal-en-atacama/",
-     "fecha": "2026-12-09T00:00:00Z",
      "medio": "Minería Chilena"
     }
    ]
@@ -360,12 +360,6 @@
      "medio": "Canal Sur Patagonia"
     },
     {
-     "titulo": "Aysén abre ronda de seguridad minera con El Toqui y apunta a sumar otras faenas",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmd4S3NKeDdTNXl5MzhEdEQ3M1E4ekJyZ2VVdEZtaXg5dWVtQi1qZVd3bUVIUDBBaWEtR2dIdXVTUE9zOGxyN1ZhbnVGTlc4LVB4U1V4cmdONG1kM05NbWVMU2pDbVRlbW1YckhtWFhMTmwxVHZJTWJUMFlUblhaVVZhQ1lKbkJKY0h6UzV6MXlXSGpSNkpaNkpDbzRMTnNpMXVVcg?oc=5",
-     "fecha": "2026-10-29T07:00:00Z",
-     "medio": "Revista Digital Minera REDIMIN"
-    },
-    {
      "titulo": "Seremi de Minería y Sernageomin de Aysén inician reuniones con empresas para fortalecer la seguridad minera",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1ZER2ExaFJYMTl0YUp5STF4SGoxWEFvRmUxcXE4S05PVmxoRWJCYTNTZ0RXci1lQ2RhRXdORzFuMHZ2ME40ekpISF9DbS04ZXloVFNFemdvVWhibXVEaDV4aFlMcDkxTzNud1FXMjZfZzR4eFNYV1RkQ0hJYjBkQWkzSUVJYlV2b050dm8zUElYS3BBdE5SUWU0LXpVUGNVOTZzdWc3THJRT0hiVUJxOGgwcjMxVlFBb0ZoLXZhV2NoenhWd0xSeGx0Z0hjMWJmR2VGRXBieXVKQ0HSAeMBQVVfeXFMTml2bzVJcm9meHpnWDBWQU95YjI1VlhGcjB4QVcxc1FwSFVOanUta3g1SDRzUnZDRFZ0RXZnMDFHN3A1VUtiMWp5N04zTE56MWYtd19qN1lQeDZlM0x0VF9RYm1kRVlfQm54eVZvSHlDeDQ5eDRLTFNRaXhPXzhQMkQ4NkI5a01WUFp5bWp3dmVZUmFqRTBqRXFGS1JSazRSUnh1QjBkQVRHNEVTa3pGVnRGazVMY0hrMUZqMXV2dlJzXzkwSUx4dVFEamQtYzk1NE1WeDlTTmE2aFh3MUhjYWN2YTQ?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
@@ -406,6 +400,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTHBzSDNyei1ZS0JuUHdfU19zU3pvUU4ybTFNNzlmZjBSSjhNTVJKcmZ1VDdnMm42dzlyTDRlazNJRE45Y2M2WDZNWUlueGM2MjczYjJQZXItRmVfVXg2aldfOWM4enI1QnBRcFB5TnBtQmEyNUhPNEJXUnJWSDMzYlRsWUFCdVNDZEN5NWxyanhFb1lxd0pFX3pkVHNuMWUxOHJZa0Z2WGJvUjJOeVZ5TkhVWndQQkl2QlVuamlSNlhfd0dZZWhmS0FHQjNSclNv?oc=5",
      "fecha": "2026-09-26T07:00:00Z",
      "medio": "Insular FM"
+    },
+    {
+     "titulo": "Estudiantes de Aysén podrán formarse por primera vez como monitores de seguridad minera",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3dCeVFtSklnMVFnR01PR3ZCMjJnSThRTTktd3RGUHVSQ0dkRWhSYVlrY0YzVC1LZ0ZiR3JpZl9jNkxnMmNjekxrRDZQMEo5YXBCT3BKVk1TanY2S1ZQdmxFbnMzTjd5WDBmVFliNGFTRlRZMmpySlFuUzBJZmxDN1NGLUdmNjhpNlBXbzJkOWRGbHhIOUZuSnp3N3B2aGdpZHF0NjN0R3RVTTBlWG1wZk1ad01YdWJTelhNZ1MzWVpKV0dSNGxCMDZUdkd6ZUZUWUlidVJBaWNpaXpxU3dDVlV0Zw?oc=5",
+     "fecha": "2026-09-22T07:00:00Z",
+     "medio": "Diario Regional Aysén"
     }
    ]
   },
@@ -456,22 +456,22 @@
      "medio": "laizquierdadiario.cl"
     },
     {
-     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmw1Rk1VUUMyMGNtUXMycWFCMlZUbk5VRHI2eEJiR205RVBLdzVvdVlCOVFKWTVBRmVHbGdabGhPbHZYcEUtODU2TXlXb0ZNd0xnc3BiVC1RcWFmVmx3N0JjcjBlMk5oQ1RuOVViRFFOVE93QXotOTZUMzl1RzZnNHpzZkhzTml5TXR5bW5BYklPTDlyaGFGYmdtU1pLLTNwN3ZCQnNEUF8ySHpjRndiUEpQRGV3LS1DTjRWY21fVzdrekNyb0EzTmZEYnhHN09GMlNjRGNGZ0w1TnVtVE5Ndg?oc=5",
+     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
-     "medio": "PressDigital"
-    },
-    {
-     "titulo": "709 trabajadores de Minera Centinela inician huelga: empresa asegura que producción no se verá afectada",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkI4Y2JmTWc2cDRwd1RFSWpiSnFhaDJFY0h5WmtrbUs5Q096OXRVVVMzdzZzOWNyeF9DdHJqQ0QwVENNMHVhM2QzN3o2ZnRLYXdITS1HWndqdl91bXpiWUpVTkRENDdCVUpLdHhoWkZPZHhKR2x0dHVXT1pNaTJTQlBDWlVNeTJCSlFlSEU3Ri1PeWs5S2hJa3p3VDBvNFJhVEN5dV9n?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "SoyChile.cl"
+     "medio": "Notimérica"
     },
     {
      "titulo": "Chile: sindicatos de Minera Centinela inician huelga tras negociación colectiva",
      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlBUaWdCbFBqRXlUZE1fak54MU0yQ2xsXzFfSDdMMlY0Tm9QMkliYmVrMXNzcUdXRk5xVUF4YmhGdy00TnkzNVYyUXVsR3B3TXZoMWFVeTlxbnBiLUJXTGZXM3R0VGRoelhQQ2NHR2EybGc2cm9hbXJlYm0wM1hOYzhPVjZQMzFZbkk2M1hmck9pVU9GRHh2Nk1KZTllZw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
      "medio": "Rumbo Minero"
+    },
+    {
+     "titulo": "709 trabajadores de Minera Centinela inician huelga: empresa asegura que producción no se verá afectada",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkI4Y2JmTWc2cDRwd1RFSWpiSnFhaDJFY0h5WmtrbUs5Q096OXRVVVMzdzZzOWNyeF9DdHJqQ0QwVENNMHVhM2QzN3o2ZnRLYXdITS1HWndqdl91bXpiWUpVTkRENDdCVUpLdHhoWkZPZHhKR2x0dHVXT1pNaTJTQlBDWlVNeTJCSlFlSEU3Ri1PeWs5S2hJa3p3VDBvNFJhVEN5dV9n?oc=5",
+     "fecha": "2026-10-07T07:00:00Z",
+     "medio": "SoyChile.cl"
     },
     {
      "titulo": "Sindicatos de Minera Centinela inician huelga y advierten que \"impactará progresivamente\" en la producción de cobre",
@@ -498,10 +498,10 @@
      "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
     },
     {
-     "titulo": "CANDELARIA LUNDIN MINING ALCANZÓ ACUERDO ANTICIPADO DE NEGOCIACIÓN CON SINDICATOS",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEtoTVhCNk1zZEF1S2QtZENrWUxLQ01iWHV6ZzBOemQ3eDdWZlhGU2pIN1lybFRYQ0RyVXR1dFY2eGx6NlNqdVRTdjJCaVU5bVRod1JVQzdZRUFTaDhlOG9uMmVhZ1dQS21pT2x2WUEwckk2VkxkYlJlTVFEa0prSG5uQXJYOFZoRi15eXIxajZUcmJnUzQ1Z3RtaklhLWota1pja0JHLUFNeTA?oc=5",
-     "fecha": "2025-12-21T08:00:00Z",
-     "medio": "Revista Minera Crisol"
+     "titulo": "Conversatorio en Antofagasta recordó la masacre de la Plaza Colón de 1906",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV0dwWTBKc1JTUGowVFdKMWctQXNkMk13a3hGRUJsWFBMZURoN0VCU21aMWV0TGk3VG8xTWViLXZoRkpqWGFHWE9zblRGM0RISUIwMmdvT2wxWGtXSHRocUk2VGdxUTB0bGRGOEVvWE9ZanJhU2xsWTlrcm5hVzhxTW1iNi1TdEFPMjljMnRjYVBPZGNhUnl2TUhCcmhtVENfV0RhdXdHbGRLZ9IBsgFBVV95cUxNQWM2SnJrdy1DZTZhaGRRamFQeUdNTVNVZVRHRUZoY2RrZDRpWmNDS3E0YTM2RzBacERVUzMwMzhZM2lYazZKVTI0SjI0dmFwLVFxYkJVaVdaZXIxMzJWRm1LbzdfU0UyVlZSbXYwRm0zYUl3VUE4cE1FTkh5NUo4WTVnUUdMVVpnd29NSm51WmppTzVRZHRkNnBWZm5jTEVFM3FzdXJlSVVib0VIVURuUEtn?oc=5",
+     "fecha": "2026-02-08T08:00:00Z",
+     "medio": "La Izquierda Diario Chile"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T21:40:56Z",
+ "actualizado": "2026-12-10T10:46:54Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -21,7 +21,7 @@
      "titulo": "Santander Chile logra su mejor resultado en la evaluación de sostenibilidad de S&P Global",
      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDBOamsxY0h4ck0zNG4wWUk1Z2dhT3RtLVI5VnFrZy1QYTZwWEZ4XzBaWTI0X184M1hlelVNUkUxWkU2YnV2RG1HM3NHQmhmWXNKS3JiZXlpd1lzQlFXemVLY2I3NWx1b3IybmRBanFPcjl2T2xnNS1HZ2hGdXI3bFlIWloxbzEwalg3aThBWFo5ZWZvUFp0d0JlU2hTUmRvZHVEdFUtTktLdUpyemxlS1JEaUQzQWNxTlRKWUp0MHBGMUpBOC1oVFdodjFxazJ5M3hJVjlBcnlRUTlnX2ttam9MWGdpazFMSHJMYzhsMXdyRlVfcGc?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
-     "medio": "Banco Santander"
+     "medio": "santander.com"
     },
     {
      "titulo": "Diez años del concepto que revolucionó la oficina bancaria | Economía",
@@ -72,6 +72,12 @@
      "medio": "El Ecosistema Startup"
     },
     {
+     "titulo": "Europa necesita crecer más rápido y mira la agenda de reformas de Latinoamérica",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWExUMnVVXzNOM2hNV2ItM25xaWZPb0dxeGRsZmZQMmlTM2w1UjE1Nkh6ZVFDZ3M3S3NTQi1nM01zaDlWX0pfRkVQOURyOG93cDNsaTdxdjFsa2owT3pLckZNQm9kTm8wbkRINGR3WFFXbnFVNWJ5Q0ZHcFRoMXZwZGFoN2VTcnZ0aXRHV19icjRWUnpfUkRRNW5zc2N1N0lWTXZWTWwzUUJ6V3hFUjB3R0p3ZXZoU3M3Sk5rN9IBwgFBVV95cUxQMHdfS0VKX3Y2ZEg4U1ZSbGZMSWNYWHo5UGh2aWs5SldPdVAxMW9HbFNTaEVrOU8xUTFDd3g4SnF5a3VyaXZWVUIyOTdwd0dUREVxMWRaNVZjVUtDTGdxZWpXemJYOFdfenVOOHAyaVE2TUVyUzZ0RzF4aEh6T2h5UlpsMXZjX2ZZOFE3NXBQdlMza2FBYndjMEtDanZfVk5jUV9keVQtblJ1bGhwTTVQN3d0ZUgzdEhEV2RLa1o1QlR4dw?oc=5",
+     "fecha": "2026-11-04T08:00:00Z",
+     "medio": "El Observador"
+    },
+    {
      "titulo": "Banca gana más de US$ 4.400 millones a septiembre y Banco de Chile lidera el ranking de utilidades seguido de Santander y BCI",
      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmxKb1pBMThBM0kxMWxBRjNYVnBRQzFHMndLa1B4UzJwZUx3Qkl5bnFKazNFbzNZZkpLUUoxQ2VJVE10dkZJb3JEbTZpR3prdlEtYzMwMkpKUi1UaHktdkppTEl5N3ZJbTZuajdwNjlieW1lRjk3T3o4VHpOWFZpOXJrR2JhRUR4dFdNV1NiSkFSOEMwZFE?oc=5",
      "fecha": "2026-11-02T08:00:00Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSVo4cWRMRjhqTThYRE5kVU5KSU1wZ3l5ODZpT0dYWWxIQnB2UHhLNE5oYmlUYzRoRXczRFIzY09kTWlpU2tid29wYkhaSVl0bTVPb2RwbUl5SkNRcFZXOHFBbmdacjREUDg1TldPdzRjcmo4MFVwZkYxRXFnM3lEbDAzSTVSbG9hemN5VThWRWpWZWVTS1dRUzRFRHRUdmZBM19TQUNJSkZnNDlacXE1R05yZ0JVNUFGOGotZUpBeXVJYnVQM3g3ZzNIczJlSG1kNS1kNDE2d2tMcVdobUllY2lCdFN4M2NFdE5Z0gGGAkFVX3lxTE1YcnJoUFRWaTR5WXNOc05tSU1rbXJ6U0xEZDROZTdfbnJxbTc0YkpQaThkd2txM3pzRWhKcmlkbVZIaGVJUUxhaGZuTmVxS0NobHRLS2R6REtESEk3QnBwNWdVY0lRRDc3TTN1SWRvVGZ1clRPMTVGWFZFcVJlOUlZV013TmpHQjVTN0VhekI5Y0FORm1KN1VudVdENXlHVHZQZ1k5UmtjbFoyX0Y2WFpZaTEyWnpNaU55Y3ZWMDlLV3J0M2FlT0dmQmdRMVB6STVoNi1lSDdCN3R3QWFfSzA3X2JYUjBOakgxOTNud2hqWXgwaGxLbHBWV2hzYTcxcHNYYjRjQVE?oc=5",
      "fecha": "2026-10-30T07:00:00Z",
      "medio": "Infobae"
-    },
-    {
-     "titulo": "La banca gana un 15% más hasta septiembre y apunta a un nuevo año récord",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWElUTE4ydWk2RTQzZk1WMTZqWnVGd0tTcUlNOE40NFZxbnBlbTdKUUcyT1FQSzRDUEVuU0dSc3dIblh2dGhxaThibWM0RVNxZ3VBTU1LcVZra2g1ZU9WQ0FvdlVIdmljMEpjaHlQRlkyeUs4eGhQdjJ1STJEWkQyMjVjb1lscDQzQVRzNmpKa3lEd2E1aFdsV0d2bEpEeG16US1HSlZGYnN5RzF3ZEhyUUxTcU9zS0tIckdERngtcEE2TDlJ0gHYAUFVX3lxTE5HSWt1UEpHV2dHNzFFRjR3SExsYmRZeGdHYWpHamJ5a1hEQlMwZldLa3ZlRDVyV0RhZTd1anFYUWlFU2M4VU1LY3hNVlVhUnRpY1RWdGlvdWE5c2I2VVVOMWo3U2Q3cG5Md2kxYzJnNTBxZE9INGVKX0lDRkNXUWFuR19uWDZ3dGM5b3VZcG13UWlveHdkQlVfTUJuX3MwSWcybExyUUNSYzRQMkFXLXFaa1NyMlB0bFVsMVdPUkEybi1EUl9zQ2JjZ3g0blVsNTdsc0s4bi1sSA?oc=5",
-     "fecha": "2026-10-30T07:00:00Z",
-     "medio": "Cinco Días"
     }
    ]
   },
@@ -102,94 +102,94 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
+     "titulo": "Fed eleva 25 puntos base la tasa de interés en EU y apunta a más alzas en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1FiLW1OMGlic290bHpwZTBKSWpzOURpbFktNERRYVk3dFFQRFN1dkRNNm1MZy1raVI5aE5oaUM2VnpOemhMNGI3UjVXYnFOU0lNOFpwUGNJMkpFODR3Y2ltZE1YTWpkZzB6MTBaRm0tS0dYaUhBQTRQazdJaDR3b1J3eW5mSEV0MjZ1WnU1a3BndnNQdU83cS1HS3hSZ25uenlhRV91MmZMakl5U29mOHgxQVpkMGtHS2l2dGVBam5VNjVaYThRYXp3bw?oc=5",
+     "fecha": "2026-12-10T09:30:29Z",
+     "medio": "El Financiero"
+    },
+    {
+     "titulo": "El banco central suizo mantiene su tasa clave con las presiones inflacionarias bajo control -- Actualización",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMFFuMWpGTGc4TVd5TGN4TEtsLWV5UTVNY0Q2dU9qYzF5NDExRUxpUnN6U3pHVHFYMUFNcnM3MVBwMG5HQmtWT3lPd3U5VnItNVFWY3R2N3lxbkc5R2h1eXlJamlHMUZxc3BnTEpPXzU3dV91TV9oVlNsZWFJRjFCa0dlVktEUXNyQUJjczlHd1pvYzJZMmkzSi1iQVA1dGd3emF1LVg0ODc5MDZadEJsWVM2R1dQcnVLdzVGTzRNSE8tbFZiNVZLalBrUG9TcTA1cVg2WFBVOW1GZmdQWVRHQUFGdGJndnJU?oc=5",
+     "fecha": "2026-12-10T08:52:16Z",
+     "medio": "MarketScreener España"
+    },
+    {
+     "titulo": "Banco central de Brasil mantiene tasa en 13.75%",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbXRQeGFzeDZpWW1HWDY5ZmRGMGpKb3BNRE9UY09NUmg5M2xhMEh1MC1MYmJjdmozdmNGbFVWTmZQRUNjTTdCamVUUV9oR0lkcGZ0NEJMMGJjdzZOQmxxVjRjOXQ3WU1VYzZXOTJwQW95em16aG9LaDRVbmdmR3Z3WlgwOE12SF9BSnNpWFJaSVE0cWhZaGc0ak9xbWRtUE5KdVA0?oc=5",
+     "fecha": "2026-12-10T08:03:46Z",
+     "medio": "Investing.com México - Finanzas, Bolsa y Forex"
+    },
+    {
+     "titulo": "Noticias Mundo",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ3htWmhQcVhJdUhHbDV2T3JvOXBDci1lOUF4TlJpcFBLWkJha3hrRXNnOFBxLXgwNklENmVoem9UY01KQWVxUkpDUVZqM2Zpc251aGp1d1I2b1NKTVpiWEtZUWxDM1JLd3B3bEJ6Rk9UUkx2a0s2b3VQLUllZXh6TEx5T2tzcXBJMVFXMS1LOURIaVpRZHUwOGJwMjhDbG03el9mWUFjNkhYUjc3eVE?oc=5",
+     "fecha": "2026-12-10T01:51:49Z",
+     "medio": "portadadigital.com.ar"
+    },
+    {
+     "titulo": "¿Volverá a subir la tasa de interés? La advertencia tras el deprimente IPC de noviembre",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcEEtOHpDVUZHWUdjVVZkVFFxclNfNXQzcDliMlFsSXBBMHFJMjQwV0t6VWlmMTRNVDZMaDczQmFkUUpQZ05EbnlJczIyOTMyNnEweG9VS2ppQU5KaGc5QlJyMGdKT19sR0M4N21ZWHd1NXF4Yl9HRlk5b3NnYV9tNXF5SlpXdGd6WXEtN2Y1dmV1dEtHZ2xQV1YwZTQ4SS1rZEJzUzVDVHdpZHowdmdCZUplaU5hTmJ3czRqMG9kTQ?oc=5",
+     "fecha": "2026-12-10T01:15:54Z",
+     "medio": "hora de noticias"
+    },
+    {
+     "titulo": "Fed sube la tasa por segunda vez en el año y mercado se divide respecto de si presiona decisión del Banco Central de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOS1ZpekNfS1c4MlNrOHEtQjh3Z1p2Q0p2T3IydUtOb1hwSmp2WGlHaWFtOGEweU0xRVV5NEE5SzF0cFFHN3RlWm9lRGQ2V3BxQk01ZzRNR3k0NEpER28wRGhTaGFVUEJSeE54UGg5X0lIX1BEUEFWal93WFA1ZTlHOFUxenQ3XzJqNmFsZkR3Ui1OcVVYT2VXU3Q1YlBfalVXVG1rTG8zWWJCN09aLWkyRnNZYWh2UlpfVnoyLVZVRm9qeDBvYm9ZTkNuWG5UWWFXNlVGZDB0Sm9HVHB1UXFUX204N01sNERXRUhqQUZzWlFhanFSTWc?oc=5",
+     "fecha": "2026-12-09T23:40:00Z",
+     "medio": "La Tercera"
+    },
+    {
+     "titulo": "Banco de México se desmarca de la Reserva Federal de EEUU, defiende sus decisiones de política monetaria",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS2ZKYldSMnlxRTc5ek5kemtpbmhEY0ZlbzFQWm9ZUzJsQlNuX3FTNHRUbVBFblpFZDRBVHIza0Zid20xbkJDTkF6U0V6T29rQWxURWtsNmxWS1hSMkh1TXRNZWE2ZWtRX05BVXFLa19vYUpNNVVyc3FBbzZTd1dDQjBweS1hOVRwVnRnWnh0ME9rcERtMy05YndTN0x5QlptMDZqYkMtenNveDVZRzkxOFFqbnlnd1MwZ2otWEdabnZWenpZNXZMUmplNUlVWWFjdXNXVE84eTNxeWpnWVlZ0gH6AUFVX3lxTFBCQ1BxSmMwSm05dk9IYmtoYmdYVmpROU52VXdkU1U5SFZRNkJ0WDhOVkRkeTlmYkZWc0xpZndFOHZzOUNIczVpTk5WZW11NkljeDV2REdfSWdIMzVKZlZCaFNnZUIxaXJ5NU04MDVZc1MyR3hOZ2tERWFzU09IVGFtTkI0YmQwaUtiUW9zN3NLSk1ka2M1X1NDYnhjbGZMaDlJakxTa1NOVDhGODZaOFNrZnY0aVlrd3BmZ1dkVGtTeWZ1WERpLUNtN3VzdkFkc2t2T0IxZHQybDZ4ZjdiMXdtdVBNV0R3U2J6TWtXTmpja2xIYUF5eEZPTkE?oc=5",
+     "fecha": "2026-12-09T23:35:00Z",
+     "medio": "Infobae"
+    },
+    {
+     "titulo": "El Banco Central de Brasil mantuvo la tasa de interés en 13,75% en medio de las dudas sobre el rumbo fiscal del gobierno de Lula",
+     "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNaDJ3RHBZR1pfVTN6QlpIdDd6Y19jM29UNWU1TElNUk5BdlJSTkFJSlpCUlNPQURzNWRqalVUa29wMXBBV1phQ1FROFVKRWFqYWlOQUJRZHBlZnFJSjBhS1pkdEw2VXBza1dIYzd1SUtFMmRuS3R4eEdkVXk5d2ZVekpIYUw3RmEzM3YxdlpXQi1Yd3dXc0RVRHR1a0lIbklQaFlQLWRtQndmQTRER1pxaEVsZ09kOWRET1QzX25FdFJ0Ymc3dlB2TENwdW9nR2drOGxGSngwd29CdUtqRXZHNjg4azlRMzh5eFJrS1RIYVVETXYydnktYXlwbGJLYk5tbV9KTHJzbmpUUVhSOFZHczZvb9IBrgJBVV95cUxQTG1PZmtrb28xMUJUT0VmelljR0Ziem5EQUlpbjAtRmFQUVJoSkRIMS0xaW1KcFV0YkJrUFdiTkdFY0x3aUNpZ1VxSkpINE9mdVBlMTVKTkhhT3ZnZjYtRU1waTB3QkZqRjhneVR6LXF5eVcxZkVXZXR2VTdTcVNBSl9BNWEzQW5fcTJMTXZPNjV5X0pVTHdKbU0wQ1ZEeFdaQVcwRDBGUXRibW5xQS1xcGpkcHRnMVVNY2t0UnJ1ZUlSNmlvWXk5QWJoanJtYVNPLWhYX1c3a3EzNkdObU9sb1oxc0o3Yjctbm9fX3lPcHMtaFhxVnNVUkhYTGJBNVUxVENwX2F5XzZ0WEEzT1l6RHhyajEwdjZlQWF0VkJMYkZzckhPYkZ3QVlKY2RHQQ?oc=5",
+     "fecha": "2026-12-09T23:26:00Z",
+     "medio": "Infobae"
+    },
+    {
+     "titulo": "El banco central de Brasil mantiene la tasa Selic en el 13,75 % por segunda reunión consecutiva",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcW9RcWlCcEs1R2s2dmtJZHJkYk4yUzRoX21OUVE0YlA1c3p6MDRRVk9QMlhCMEQ0UEoxYkNQbjdHM0gwdVFyRzlqTDRNOVJpOVZTWllnS1VjQnhHblJlQV9EUVVPaV9HREFXX0RfN0xweERDTEI4eEhKLTRSZlF3UXpROTllZk9pbFNxbkswS25hUmpRT2paV2d6TlluUWp6WTh3UTNTeFY?oc=5",
+     "fecha": "2026-12-09T23:20:42Z",
+     "medio": "IndexBox"
+    },
+    {
+     "titulo": "Banco Central de Brasil mantiene su tasa de referencia en 13.75%",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGJMeTExU0pKRGFXRXg0b2N4MzBvUkwyRXVuTkRiWUVlckFLMHhNTURlODJrVFBMU0RfeHVjVHdwWU9xcVBwMzdzVlliTzE1UXRnMFI2eTlCVUUwSllYVXlCbkJPaFlMZnBXcUx4QUFXR1VtLXEzelhkd2ozLWxJVlU3SkMyTTg5d3BkTmI1RFlHczU0VVgzejJyQ2pCNXpCTWhOTmpuSTVNNFo4a2NHRnZnY1lIV0lvdUHSAb8BQVVfeXFMUHROdER3RGVmb25wRW11Y1dma2V5M01OZVRIU1FBUGJfeHliNk5aN19OUVNaZmpmcjhLRkQ0ZUlWWG1HOVA5X09CTUR4cVRrQmVuczJRZmd1bHNZOG9yOUZSZFRqMk9CQ1RsOV9RVVQ4bWR1YXRFQVIzUUhsUml5SWg0blBPZDNhMjZUaVNnMlY4QmVZMF9oOGFkbExZZlg0TndzelVwekthblluM2RWTlZHTmJDSzJPcG8tc2ZEMFU?oc=5",
+     "fecha": "2026-12-09T23:10:26Z",
+     "medio": "El Economista"
+    },
+    {
+     "titulo": "El Banco Central de Brasil mantiene la tasa de interés en un 13,75 % anual por segunda vez seguida",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2UHFsNXRtNjlXUHg3UjAwNF9VS0FvdFhFLVNBVWNhOVNzZmc1WkxvSlFuMTJPV0xNNENjT3EwN3dxNU1TVlJibnVZLVpiU2EzQm1La0dncGdGVHlrQkQzaDM5QV9haDR6RkFLR3ZNZ3JEd1FWMUF6TFp1aw?oc=5",
+     "fecha": "2026-12-09T22:45:07Z",
+     "medio": "EFE - Agencia de noticias"
+    },
+    {
+     "titulo": "Banco central de Brasil mantiene tasa de referencia Selic en 13,75%, en decisión unánime",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWXZWdTR1WGFzSEJGYTZFZ1d3NHFrdVZYSVZyMTRMNFd5Y1dhNW56ZGtYTDlZMk53ZUo5VUVNeEZQRlVaT0tXcXBHVzVzWVJ3d19rQkc1N19PdVAwdGR0cFlYd2h0aHlTVlJZazhXS1N6NWtXMW56bGZWTWExakE0WlFEQjJQcnFPalNYVkVac2VUX1JSSXg2OU40RXR4QXJhWThkWnNydzZ4LUViczZJ?oc=5",
+     "fecha": "2026-12-09T22:29:00Z",
+     "medio": "Diario Financiero"
+    },
+    {
+     "titulo": "Banco Central de Brasil mantiene la tasa de interés en un 13,75 % anual por segunda vez",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcm12MjFkOEZmV1RaVU1yM3U1LTZwZVh6Vk9pTWxCQndRQTc2VHctYlpLb01Dd0EyNmdXQmNmQVI5dmo5U3ZjX19xaGt1RmVuUnM2N2ZiUmlzckgtTU9yVkxYcEJJWnpWUWJkWGh4M3hOcVNrU0hNYzMyek1ya0VYMW9qdFdfSTlxc2JvSWZJTHp0X2JmMnd3NTc0cEp5b2ZGWWlLd0lzd2R1QU3SAbMBQVVfeXFMUHptd1FZaE5vXzc1dFFLTy0ybmR4dVE4Qlh1NHJGU3M3cWQ2M1NEUEdEMktyNldLQnVEcWpWdXM2Tnd2UnRtSkwwRlFBQlJ4OXFOdThoU29XOGFDMDJrdkRKdUd5b2FUOGt5cnZJa2NodWJfSC0ta2MzVUgtMHVuNUQ3NHBvdWEtc1c1MFgwNmpBcVhFaDBKbzVST1pQN1hIbGwtOExnSVBWbkVEZ0xIOXNZQU0?oc=5",
+     "fecha": "2026-12-09T22:13:34Z",
+     "medio": "Noticias SIN"
+    },
+    {
+     "titulo": "La Fed sube su tasa de referencia a un rango de 4 % a 4,25 %",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEpkMUg5YTVueXFKb1ZNQnJkUnNFTmJoLTUzMlNkVU9nWi0wZTFTSDIyaGxhMlp6Q0NES2p0QnYtMDhiRklQQ21kanBFR0k0YmtnYXhzNUl3ZTAwX0NrZXg1U1ZOZzk0SVU1YWhtMnY4VWIxaE5aakktSHV5QmJ2MjNheVdKU0FZM1B4eUFDYmNDYk05OXF2alVFTQ?oc=5",
+     "fecha": "2026-12-09T21:38:09Z",
+     "medio": "SNIP Noticias"
+    },
+    {
      "titulo": "La Fed elevó la tasa de interés al 4,1% y proyectó nuevos aumentos para 2027 pese a la presión de Trump",
      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdUNURDV0TlF4OVJ1UDZRLTBZQTN3cE0xVGJ4bEg4dHBFc29scEs4U2trWmpBMWxOYVVwRTM4VG9kNmlnS2UzNFg2VDhJVnRpYkVHZTh2WGxVTUdHR3RCTG14anIwTlhxY1U1YTlfX0NIZWFsUmJ5eV9ZU1E5UWxQYWZ4QnJiQll5bjdfNGg0UzllZFRmMkY4aDhDS2tneEZTaXpTamFFT1AyZm9JZm01aVU3ZDNFV0wwU0ZfQjJ5TTY?oc=5",
      "fecha": "2026-12-09T21:04:18Z",
      "medio": "La Voz del Interior"
-    },
-    {
-     "titulo": "La Fed eleva su tasa de interés a un rango de 4.00% a 4.25% y prevé alzas en 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNamgwRUhhWlZBeWVoYktuU3lTTGtNN2lOUkZCQkRrQ1phVnYzQ3poQUMyV0k2STZTVlR5bWRrUkt0cEJXZDFSSkhPV3ZZS25oakZ4czBHU1RZX3Foa1lKaHRsS1dxZlJLRjAyTHdpWnM2R041bGlNQ21rdk1DSHB1VTVTcTBUMDNVTzNueGtpcmt0amRRWUhaTGdHV3phZWRqVThwMkdsMHFuYk5mUWtPeF90RC11WXpudC1MU0lienpNdU1lN2lSVVN1Z3JGcEI0?oc=5",
-     "fecha": "2026-12-09T20:13:32Z",
-     "medio": "Reporte Indigo"
-    },
-    {
-     "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este miércoles 9 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeHc5eVU0NDRKWTZ4Mm9RdUF5Yjdqa1d2SXZ4bXVJQm9YT2pMM3dKN3RHNlkwRlduamZHWkYxSGdkaGpiTEh4b3dFVlRCM0tmQXFza1c1R0V0ZXVZb1Y3X29ZblJEVEpPQ1h3SkNEb0RCNmJKWkwwQWhKbWplQ0xsQjNEX01oczhiNTJ2bFhWTVRFQUh4dzQ0R0dLTlFKcVFhWG95YlFPZFlJc2thME16bk5zRTd4azlaVGFITGIzR2haRWJ6UnJlelZsUUw1UQ?oc=5",
-     "fecha": "2026-12-09T16:22:00Z",
-     "medio": "La Nación"
-    },
-    {
-     "titulo": "BoC: El BoC ve pocas probabilidades de una tasa neutral más baja – Tiff Macklem",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMXFEWmgzYVBnQVBpWVd5VHVUWERlTjZKaHdaWkRqVm55cjFTZlFYMnV1M1FNQS1uTk15eV8tX2labmRHOHh3T0plQ0RoY3d2M01xX3Nic0Iyc3oyRHhYLVNCcjZJUm1xY3lGTV9nb3lnRG9CS0ZBYXJKcXl1ZFNvMDJpejdlT3hDeXZjcWZIRndOQUVwWUJIdm8wU3hGQVFfTnFEWDRVdlpkMjFBcmdJMzJtUDRRZkgyMnpMTQ?oc=5",
-     "fecha": "2026-12-09T16:13:23Z",
-     "medio": "FXStreet"
-    },
-    {
-     "titulo": "El Banco de Canadá sube su tasa clave 25 puntos básicos hasta el 2,75%",
-     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1rMHJNWDdKdXlZYVFMdDBSem9mMkd4aFNwcGZ3OVJpMEJ5VEloQ2RLWE1mOWtTQkltNlRr?oc=5",
-     "fecha": "2026-12-09T14:46:14Z",
-     "medio": "Howl.Link"
-    },
-    {
-     "titulo": "Economistas anticipan: Banco Central proyectará una caída del PIB en 2026 e inflación cercana al 5%",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXBDbE9NNDFXbEh1RlU3cDNDQjR6M1NMOWhkajJrenFqOEJfUTJXaVFxOHZUNFBLbFBZNGlzcnJpUTdfVktjUEVYbEZnZUQxaUU0VFlhdFlLMVBsdnJUclFhM25rUG9FWmM1azVMWEp4TDV2LU5weVZwNFJKenRCUTJrTnU0OUhxaEdiREVjYjRfTzlaeENBTkNJd2dWM0lQZ0g0dUNQZm02N1JOU1YxMmZwRE1rVDdIaHhYalBWcG15T1daTEdWNW1UZFFpSWFJX0pSUWEzV3p2WFlZWnc?oc=5",
-     "fecha": "2026-12-09T14:07:52Z",
-     "medio": "El Mostrador"
-    },
-    {
-     "titulo": "Economistas prevén que el Banco Central proyectará una caída del PIB para 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcS1HZDhNNVMzc2FaeVh3ZW1jNGZMM2M2QWdRS0RGaFZYR2gwSTZacWg5RFUtM1VZQXhlWnlLYW9WM2ZrdW1rN04zbWxpUGh5ajlDYjhrbFpzcXh5R0pfRmxVQXl3aG1Fa1ZTSklReXRFbmF5QVFpUk1VX3N3UEtVd25NZWVpNjVHbkRoajZrWjRjZ0p0Q1FjaWZtRENMblhsYWFDY0tqSmpYWGxGX2Njcm1n?oc=5",
-     "fecha": "2026-12-09T13:56:33Z",
-     "medio": "Canal Sur Patagonia"
-    },
-    {
-     "titulo": "El banco central de Nueva Zelanda sube su tasa de interés; prevé una senda de alzas más pronunciada",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTjFzcDVMUXRJNlJ6dGtjN1A4Q3ZXRm1yeGFWcU9tSFo3ZTRELXhHSHdqVnlzaHJlSjBGU2xVOHNfTWgtYkVqZV9QVWlhdXNody1mbWxMVmxhSVctYjh1MjBNeWNBWUhVd3l1UThfMjgzYnY1Mm5heHRtNEZadmtJNHBjWlR0dmxtTWdmeDBFcE1kSUd4N2ViOUwtRl80TWNQRHJjQk1MTzNxSHBScG81QWQ0N1N5QjJpLVlwYWZ2ZWh1N3FiY2Q5YW9YcXpMbHVrOFJaRi01dlp6V2FnWnfSAeMBQVVfeXFMTWU3UnBRUklEVFk2YXRQUmo4bERSYmhBaXBITnJ0eW45QnZSTjc4MjJHMDkxSUZRR2tWMEx4QkEyOWpDeEdIYU9KYldvemJjc1dqemxiQW5DZkc3Z1g2elFGWUtzWUJLU3F4ckZCVEFsbXVUX2c3RklYYkdZbnNtZWhPc243U0VuY0R2R0JhNXNNRkNockpWb1BXMDkxbnRzQXN2bWdoOC1qOHhIOFFvTlB6OEpIUWZhdUtuRWZZMEF4UUh0cWQzY0tRT0txaWVnMzJyMjRZZDRtLVpCNmFVUjhCRmc?oc=5",
-     "fecha": "2026-12-09T12:29:09Z",
-     "medio": "El Economista"
-    },
-    {
-     "titulo": "Trump sigue presionando a la Fed para que baje la tasa: una asistente escribió a los gobernadores antes de la reunión",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZEprZzV1YlpGLVBWSDdCZXREWUtBaUxMV0VxaHozbGxJYmRXQUY4OXRFM3ZRbHl4QkZOeE1WSmRpNGplS1owdnVQbmRXMmpES0FlN2J2d1RqbHVYTTNjUHZ2RUY5RTlYYk9aYl9WUjN4SmpSNHNkZnBjYS1URlJ6QTVwWlhTZmMtTHdhLV8tb3hiSjEtZ2tQY0dmM0NNQ0Z2LWNPTjNwZTdSZjlkMGdtcWxnaWY0U0RMVVdKbjBXRHdYU0VTWDFTelFLcEkzdV9zVGpBNHNyU2hvbC1vcC1EUVUtUTBOU3JWdWw0ckpB?oc=5",
-     "fecha": "2026-12-09T11:33:23Z",
-     "medio": "La Tercera"
-    },
-    {
-     "titulo": "¿Cada cuánto revisará el Banco Central la tasa de referencia en colones en 2027? Presidente de entidad adelantó el plan",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUMySDdJWGtSN2NvbTB6WUlLUEprTG9Nc09LWWtCVnZTc2JMOXBYN3NHOTdjdjhoTU01XzN1ZG5TSDl4bi04ZUlhSVN2UmFGeHZpZWl1N25hbHhTdU9RTzM3enNQcy1MV05Fb0otRC1hUXZ2Uzl4M2NMLS1wRXdVNnVHMTlQdkFSR2E5NmtrSmNiUnVwRTcwQ0x0eG8wVXJMNVBmTEpGbVVHWUpJb3hZYUhYcmI?oc=5",
-     "fecha": "2026-12-09T09:02:46Z",
-     "medio": "La Nación Costa Rica"
-    },
-    {
-     "titulo": "El banco central de Nueva Zelanda sube su tasa de interés y prevé una senda de alzas más pronunciada",
-     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16LWhnRmhzX2VFS01SU0RUUmdJSFh6NDBGQ3RTOWoweWRkdkNqRk55NUQweGhhUjhUb2ZrSnptZi1CMXN3ZlFhMlRiWjRyVmN1OVhZTEZmeEl3MDE3MnJUUnZkeG16UVljaThQYnFyYloxd2xqNDI0?oc=5",
-     "fecha": "2026-12-09T06:55:00Z",
-     "medio": "TradingView"
-    },
-    {
-     "titulo": "Supermiércoles de tasas: la Reserva Federal de EEUU y el Banco Central de Brasil darán hoy señales clave para la Argentina",
-     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVHd5WjNSY0gtLVBoblpUU1RDVkxNSWJmUkhTdFZLUU1aOWZaMmRfUnRQR2c1b2ZMTjVsOU9zNGxTa2Npd3FkeEFhZzl1MFlzNDNhN0FqdjY5OENMUExUTmo1V0VkZnl2RDJTdDFTcmNMMFQtWFRCaEEtUjE1MjNRbnpITTk3RldiY1VIaXZ3a3lDQ29XSWh1ZkNNRlN1X1lCS1B5Mk5LZm9pcGV6QWtCdWktZWpLNzVCa0lvdWJaMEczRG9XT0dVelJZdENERUZSQlhZMm5HejNPdTlOaTY2cFZsMXZ3clV6SkU5UUdCcDgzNjRKTjQ0Qm930gGUAkFVX3lxTE9EUkVVdV9aRjVjbGhobVh2Q1BuREV4MTJiSXZzYmhsZHBZQXJBNWJlTkswUUlkV3owUlZwUW1odC1UQk9BdVN5OHpIZWY2RW9fNkJDMTdOT2VWaFpNUnlFRXZvdTRsUUx6VklERDFuOWhKY1VUN3k1TFp6RW00WHBDRTFFLXlpTk1EZ29ZS2xWZG9qdVd5eFA2UGd1MlFPd0xHQUhWZS1wVFB2TE1EY1lxNFQzZ3llSU9FY1pHZnJ6U0Z0UEp2bWctMVJMdmpQaUFDc2NUZXFCcF9VMkFDcGdTTF83b3piREl4eERCU0JXNG5TckpneHpYMTNDTWN2QTYteVU2WVp1cm83djRvQTZvUXZDaQ?oc=5",
-     "fecha": "2026-12-09T05:35:00Z",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "¿Volverá a subir la tasa de interés? La advertencia tras el IPC de noviembre",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRlkxZ1BsZk1OTDZWYTJlSThra2RlWEFHRVd6YjMwb3piNlRKNnBPVTNIWjVsZ2hyWVFFME5KN0gzT01FVmJJZkN0bGNKRkozZmR4enQ1NjR4eU12X0FiVVRPdm9ETlYwVDdXMF94YU9mRHlydHU0LUJEX1VCZkpzaFd2QVRHNzc0Q2hqdDltN29zUEtlc1oxbkIwWUhKZTktR0thYVhkcUtfaVB4?oc=5",
-     "fecha": "2026-12-08T22:17:43Z",
-     "medio": "El Reportero de Iquique"
-    },
-    {
-     "titulo": "Precio del dólar con baja hoy en Perú: Así se cotiza el tipo de cambio este 8 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUlqdGpDRlU0bmp3SlZQNUNFWjQyUG1MTkxOODd2WkdlODJHeTZVaGIyM0xvM29aSGtQMFQ3aXRfU0RwZURJYVI1WkRhMFllTnViTUo0aF8wTXRQOXBzbHhwQU5OZW1vejJVS2RiLUx5aU9jNlJ6czcwWW5WX1NnLTMyblRwekk1QmRmSTIxV1ZPY01KYXNYbldBeWRET1dreFhpQzh5dm5rZ0FWX1lOSdIBywFBVV95cUxQOENPMlltcTVUOVc3ZG5wVGI2U3FIeUNnRUJodE9JSTVIbzFHOXJHLW5fRmNpZ1F6UERRcjRZM3pDLTlScUNpSkhWbG50MElfM0Nua1hYTmZjaDVLTUJ0YVJacXZoM191cFg4YjB3MENLWmVQT2NuMkp4Tm51T2RFQnU1ZWRZU1JIc0s3bUhsQnVTXzBMSVQ2RE5FSjRJenpuSXpabFVaUDhBUGIzaVpMNDliRXJ5aXB2OWtqN3czVnBHN2hDdk52VG1qUQ?oc=5",
-     "fecha": "2026-12-08T11:28:00Z",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "Morosidad de créditos de consumo alcanza su nivel más alto en dos años",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVDBfa1VmZDVmTUktZXlSTFZweHZTVGtIVVh0OHQtbnhtdkRyYmRvWmVCRDA5S19lVDJvUDJwTWthOFFMemtoblVYQzFZX1ptM0tiSnlpMHdCcktLaXhKRW03bzYxLUR3dFhTMHZUQ2lwY2hhNHcyMEZod2Q5QVQ3SmlxQ1laazl5VXRkd2Yxb0oyNmZpT0Z3bjRmRUpYZDh5TnJjOUN2MkVRUQ?oc=5",
-     "fecha": "2026-12-07T15:33:21Z",
-     "medio": "Universidad de Chile"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Bancarios ratificaron el paro para este jueves",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmJib2wtbXRWSW52aHNkd28yX2JPbVdCbFdmV242MVV0LWhZRUZOalZ6bFpaUW1hZUlfXzBsUFpZbXhYSTFsMC1aTm01Wm9vNmlSeVptWmlQY3Q4cUxIb2xWcklJSEJLcDJBMnYzV1BuNTk3ZW1DNUF2RkhOM0F0NTk5TXhLRDFDRG81dG9obUw3T0RX?oc=5",
+     "fecha": "2026-12-09T16:46:13Z",
+     "medio": "El diario de Tandil"
+    },
     {
      "titulo": "Denuncia penal contra Jorge Bermúdez: por qué la FUS pidió levantarle secreto bancario",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX25DZWdrVkR2bDlLejV0dDVMX0hIVGdtSDJRVzQtamRkeVlwaGRMM2swUzR3Y0hMaTg1WldBbGw2em1saU0yN3VjbTlURWRZVzUwVE5NaUw3VVVENzlEaE45X0JnU0s3LU1VRWFlRDFmZUdxMWgxQkRwX2xCaVp2MXE3eGdRcGhUenJYVlhPZVU5YnVhdi0wUktKQWtrVnozaG5NRE5wc1dVcFlpWXZNWDBwUGRXTHJtZDFtUzJvTmJUV0tmUC1oTHFoM3VvQdIB8gFBVV95cUxNTWZvaFlNRGdWOERyTk5VWDF0VUFNSmdWc2ItQWxuZWtfYUdqNzBSdUlQWEZMWjNnbVJiaU1zcUZUUW9NUnYxMWltTG9rdldVUTFMNlYzVmlNQjM5aWRhQUpnWFo0U182cl9TdEt3OTk2WmxZdDJ6UkpUaHRKMjJrd1dvTW85TVFWT3kwSzZTWGpiOXN4Z0JkOVgyWHNNM2tBYTZHejViVk51eGtYUEtEZHBWendyblZUbXpQNmtjdmp5YkVTMDVPWXpXLWtFQkJGaXlCRTZmVXFyeE42dk5iX3N5TFhVUEdXY0V0WEtnbHNtQQ?oc=5",
@@ -220,6 +226,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYTc1YlI3X3RCSi1FVFJPTWVPcnExaUkzMUphdllvQzlvbldSNXhfb1BMaE9hWmVVUWNOQ2NQT1UwdDRORDItbkJ2VFBkWTJCQ2tINlE1US11SEJwMGRWZkdNb054WlliZkgtYVozYTBGdWtOdWdsQklEVWRtQWdrMHNveHVJb2U1R3lKa2lqRjNEVEJyLTZoaHZGNFZnUXg4aDNwbXU4cGFzVzhjSUxNUmd5QmNBWlFIR1E00gHAAUFVX3lxTE4wTGppNVF5YW5vLWdtVk15Nmlwd3JDcmJ0RUpTenVjTl9OUkYteUhJcmxQbUFEcThqdklHSDUxNEYxNWlVelpWNV80V09lZFkwMmUtUzBlYlNtYy1tVWd6LUZna0g1WFM1U0tUUXVqUXQtYUlUcWx3R0s2WjlHeFJuYktrU1lYQ2dYempDamNLWGxDcGxaSlVGV3FqQ1pKMmtXeUxhM3QxZXlSTEVOVkVVMW00UXprbC1CNWtqenBOVg?oc=5",
      "fecha": "2026-12-02T01:25:00Z",
      "medio": "La Capital"
+    },
+    {
+     "titulo": "La Bancaria de Neuquén elige autoridades: dos listas se disputan la conducción del sindicato",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFliR0p6MllqVGlmdjdpYmFmX0dWalFuVElPT3hZWG1wbUZKMXFHcGUzNk1YNTNrV3dZV2EwRGRfTFVDR1dUMlR6dnRXU2VBZVo4WW9qXzg0YVFyVTNKUDlQd3czSVNTem1TVk9mN0pVVE5sY3dMN3NqbDdrTTNxLUxGVk8zWThOU3N0NGM2VlNURVEyWENEdzdoZ2xVZEYyVUFKbnd1UnVTcGQzdU9qTFpEeWJkdWZzdnV3TmFzd0JWOF9MMHBLTWxvONIB0AFBVV95cUxQR0szV3Y1dDBXNXRnSDBDVHFFLU15akhiR0dEWk1Tc1dhOS13ZFpKZ1h0SENkRGFOUktRaVdNTV9OX3IyZVRiTmNvRjhMQ0NRbDdhZTgyYmdjYkJqSmZReWVsRkhDbjdrbFpZQ051TW9RYm9NcV91WHNJWFpEbVhfQ3lSNnJLS2RlVjhQTzlHVW9BZE5vMXFGMk5lcWlhSjRGbnRiMjdwUzJCR1U3dWo4UUk0TWEtaDBodThVRERBV0ptYm14M3hneUhDLVVNNzRI?oc=5",
+     "fecha": "2026-11-23T08:00:00Z",
+     "medio": "Lmneuquen.com"
     },
     {
      "titulo": "El salario inicial de los bancarios supera los $2,6 millones: así quedó la escala salarial en noviembre",
@@ -274,18 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUkpCZEg3akRYR28zVklGSEJXZ0NGQVBCR2ZXM1BMNVpybjQ1c0ZwbnJycnZMeGdsLW9rVDE3TlFRWWZuV2RKZ1RZMllzVzJ1ejQxZ1puNFc4QjR4MUZobk9udmgycDRZRUFnSTQ0UC1UY0c3cHpxUGQ4QXMxamxiSFFBeC1keHJOWE5SZ0E3My16RmR1X0dYbHFQWDVkRWRGTExvX3hycmE3SVhveDNwakxCUUY1ZjI4NnJabFBQdk9WUGVmalpn0gHrAUFVX3lxTE5OeHUzVjBrNXh0THRVNGMyNFQ2NXdSdVZPWUp6VDIzNXcydTJTSExYLU9SdzdMdldFS3pUcmI0bHZKTUQ3RmdIR3NtYURFdVRMTXNPVC1aZUgyRTd2ZVBiM25rb05VTVQ3NWkwYTgwdnR1UEJ2dDJ6YXV4QjROMlA0MnZ0SmtibjlUSWhqWkJnSVdYUVdzcVRfeGxZWjBiS2MxV3I0SDJyV0xNUlk2SUNtOEpmUUE3TVI2T1NEeFJieHktMlFnLW8zdW5MeGlQRlFJbDdxZ2NqNUhsUWUtUkNsVFFjejF3NkhISzA?oc=5",
      "fecha": "2026-08-19T07:00:00Z",
      "medio": "Montevideo Portal"
-    },
-    {
-     "titulo": "Paritarias 2026: La Bancaria logró un nuevo aumento y el salario inicial supera los 2,5 millones de pesos",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0FJWW5rWGF6OG81UzRuTUJkWU1hT21sSUxFZ2Mydm9HWnFBVXBXbDRBOExiQk5JakQzSjZjdzI2cVFiRUhrSWZDQnJlektnZW1vSjVBaVZKU2traEpUUEN6QTFnbVRkZFY2cFNmYVJuYnozYWJLb1hYdXRGWVZPbnp2RkktRXpkVGpJbURTY2M3SzBIblJkRzNoSmlGNVRKcmZBaUNnVmVqQUtTZ3RMdVdlc3U4NUMtUEdYdGtHS2NLazFhZXRLNXBlUzBfdVVE?oc=5",
-     "fecha": "2026-08-18T07:00:00Z",
-     "medio": "Clarin.com"
-    },
-    {
-     "titulo": "La Bancaria acordó un nuevo aumento: el salario mínimo será de más de $2.500.000",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZWp5eFlDejdnYzZ5bmJjb2dpalNnakE2a2xSWXdGSHdtbi16MnVjV0RvZTZ1dFhaaUw3cnA1ZUt6dW00WXc2enFsQUxBa2thajFmWnRrUU01dFhIbUl4ZW0xZkVhYWZwWXpCblJIX3k1aWdIeFVHMVVCSDVCUE1IOXp3U1hadFRZdU13VnRwVzMwdlJRY1BNWmo2RWhPYUQyVnB1UHlBVVVLLTdhMVVVTm10S191d19WeVhxUHNhRFlMak13RkplTTBGZnFSZ9IB4gFBVV95cUxOampmeVBKZDZCRXVDeHFSRGdTZVhyS2lxZ01tdGVLNU9jN1F4YWNNaDZJREhScDZjanltLTR3bElFai12WHVLNC02S2tLNG1sNzlwSkVNTF9mWm9Da29KcHk3N3FRRElhMzJVTTBaSGZXdVQ5SDhIV3dPVkRBNWlTTGlyTWdaM3J2S1p4QVFwQjNxbHg3YVRGZWVoWEp6bXk4dFRaRU56TFd2dmQxWDRwME15SzNrWUdUWHBNdkE5dW1NdEcySllCUkl4T3lHLUFHckxVQUNfQjhjamJPX1daaW1n?oc=5",
-     "fecha": "2026-08-18T07:00:00Z",
-     "medio": "TN"
     }
    ]
   },
@@ -296,14 +296,8 @@
     {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
-     "fecha": "2026-12-04T16:11:12Z",
+     "fecha": "2026-11-30T21:17:13Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "Director del Trabajo firma nueva Orden de Servicio sobre jornadas excepcionales: certeza para las partes y menos burocracia",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rU1JDS3lxZl9weGJSM0g3SXFkSVlraDgteWpUY2xkT3B5RGU3SklDZGxqY0pWX2hEM0QzVjRTVVRjR1VtTk0xWEdOaGMtdl9fQlFvQzl2bUJza1Z3bnJEMldWN2otcFU?oc=5",
-     "fecha": "2026-12-02T12:22:52Z",
-     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
@@ -322,6 +316,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
      "fecha": "2026-11-21T08:00:00Z",
      "medio": "El Mostrador"
+    },
+    {
+     "titulo": "Brasil reduce la jornada laboral: Lula establece dos días de descanso sin recortar salarios",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGd1Zks2b3E1N3RvX3RmeHJsN2JQakZQdFU5ZmhFN2dDTUIzaEhicTlCak45dDBSTHRIYmZPQ1pGT3JuVDByQi02cGJNQ2tGamdTQVNNclYyN2JBSDRSTGNVQVM5M1RhTHVVeHFKd2FZUlVIMHNJOS1NMzdmdEtNVVN2eFVReS12c1JudEJwT004cnZQUEZQcTVqZjlFbXdBUjZ3d18wTUEzaTRjcG84dVpUQUdyeFB3RVdva2tzQ1NwT2JUZ0lNWnNUMENpLXhiVTRN?oc=5",
+     "fecha": "2026-11-19T08:00:00Z",
+     "medio": "Publimetro"
     },
     {
      "titulo": "Ley de 40 horas en Chile: ¿Cuándo será la próxima reducción de la jornada laboral?",
