@@ -1,17 +1,17 @@
 {
  "uf": {
-  "valor": 41501.94,
-  "fecha": "2026-12-09T03:00:00.000Z",
+  "valor": 41509.95,
+  "fecha": "2026-12-10T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "dolar": {
-  "valor": 1028.39,
-  "fecha": "2026-12-09T03:00:00.000Z",
+  "valor": 1024.18,
+  "fecha": "2026-12-10T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "euro": {
-  "valor": 1117.69,
-  "fecha": "2026-12-09T03:00:00.000Z",
+  "valor": 1113.6,
+  "fecha": "2026-12-10T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "utm": {
@@ -20,8 +20,8 @@
   "fuente": "mindicador"
  },
  "libra_cobre": {
-  "valor": 5.57,
-  "fecha": "2026-12-09T03:00:00.000Z",
+  "valor": 5.5,
+  "fecha": "2026-12-10T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "ipc": {
@@ -40,8 +40,8 @@
   "fuente": "gold-api.com"
  },
  "zinc": {
-  "valor": 3481.0,
-  "fecha": "2026-12-08T00:00:00Z",
+  "valor": 3503.5,
+  "fecha": "2026-12-09T00:00:00Z",
   "fuente": "LME vía Westmetall"
  }
 }
