@@ -1,15 +1,63 @@
 {
- "actualizado": "2026-12-11T06:09:17Z",
+ "actualizado": "2026-12-11T23:54:42Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
     {
-     "titulo": "En O’Higgins: INDAP conmemoró sus 64 años de historia al servicio de la Agricultura Familiar Campesina",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNDlic3Y3eERHalEzQnpPeGNSQVFkMGE4NHdDRVZsTm41OUw3TmkyV21veGVJcGNSaWU2ZEtoNkVsdWozY3NSQUI5bWc5c042bG1FVnhVOFJRWnR4NmVQYzhRMVVpbF9janZ5dXR0ZnpBR2RBM25YVHZHZmRmdG4yb1FKbzZhXzRUZ1ZGNkxCWnNtSFNZMXBxRTdfNWpvYnJYc19OSS1XN1kydWxVSVMtODBpeEVVa0szRHRKNC11al9QTkk?oc=5",
-     "fecha": "2026-12-11T02:46:22Z",
-     "medio": "El Urbano Rural"
+     "titulo": "CONVENIO DE COLABORACIÓN INDAP y Centro de Formación Técnica buscan ampliar las oportunidades de capacitación para la Agricultura Familiar Campesina",
+     "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOeHRfWEU2ZzVlWGg1Tk1QTXFjM3VobWpkWEJCMDlKSzBOeHFyYW16TkNjN3l0eC02OUlscjhmdEthS2RhQjVfVTdDSTROOTdZXzg4NHp4aTNGUEFuUE5ETWt0a3hMLVhLWFkzcm5yN2NCNFZUWFIxd3JncEplWUprTkZQb0I3ckRLVjNzNHF4b1U4V1FYQmloTGI0dlUtdkFlczRXQ1Rkb253YjdYeXRoeHB0OEItdTlaRXNTWUs0TXE0U25KbWV6TTFmckxKcm1raWxLYTh1aWY3RXVNWklUbzdQWXdOQnRsZ0lXVy1SdmxPeUJTYThVM3FqVktJdkZZLXY1b2FoN21ITENsb09B?oc=5",
+     "fecha": "2026-12-11T19:27:35Z",
+     "medio": "https://agustinafm.cl/"
+    },
+    {
+     "titulo": "INDAP Ñuble inaugura feria campesina con productores de 16 comunas y reconoce a destacados viñateros del Valle del Itata",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaGtOWVI0a2h4YmtMRHhWa01TbGltalgxV1JDWWgyd1VZMnFoV2NKUEh3Zmd3ZTVDcWFZMExyLTA3MDA0N0FtaUdwbzBCU2Mya3B2LU5RMjNBLS1icWFhbmpzaTBKdTlTRzFmeVRxYkJwcTN4R09SeC04b1ZxY2pIYm1OYTF2UDdPUjNsRjc2VmZYZnE0ZWstQ0hWVXlLZHJpT2M5aG5hN0RJXzFGOWVZTkdLS1NmZEF2ejY0eWRzZHJyem1xUkozM2Nwdlc3bFBiQ3BERnA5SEE0NmhZYk5BTlFubE9rdC1QS3JkMkl1blhjVjNyWVE?oc=5",
+     "fecha": "2026-12-11T17:09:22Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Agricultura espacial: Chile busca producir alimentos para futuras misiones fuera de la Tierra",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3B3S2U4TmczalZyeUR0anV0NkF4bC1wU3BEc0tOV2lxNWNucGRHVEQ3VERMY1B2SUFuSVBrS1JDSWowU0YxcU4ydjlPZ3BPNWtxZlk2cUpEeUVKbkp6Mk9pcFU4WlFXWGZsRzNnOWlFa3k5YTNubUdkWlpQYU9CTmVoRTFscFdYdE1FN0x3NW1HWjRjWFc1UGVlV2trbGZXeUxSZFBGZmhxNFd6?oc=5",
+     "fecha": "2026-12-11T16:44:00Z",
+     "medio": "reporteagricola.cl"
+    },
+    {
+     "titulo": "SAG Aysén informa nuevos horarios de atención en pasos fronterizos Huemules y Coyhaique Alto",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdURFRmFZdXB6SUFnTTZCMl9VWDVydVZOLWFSSTJNOGJJTTNDSURWZUJlaEFBa2thelF5SmxlQ3RqNF9VeGFla0FqYmJKNGNrdGs2UVR2NDZUdUNDMlJLTlBfai01cHRKVjZ4di1XeHFkVlJEOU1JVWNvNF9fOFhRam1oYU5ib1ZvU2Rad0p3bFBTdlRWcmRfYTZHU01SYWN3MEt4ZVhVWG5UTzUwWHdPaWF3NjlSelRSeUVNZ1pCYWpzclhpOVBjb2R3dGVLWncz?oc=5",
+     "fecha": "2026-12-11T16:27:30Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Mientras las exportaciones alcanzan nuevo récord, pero el agro se mantiene rezagado, APA suma experiencia internacional y regional a su equipo",
+     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZlEtbDBFNnRiaFcxRGdjbUZtSGsxay13YndhTDFKQ0Z4WDR4R0sxNTRLSkxEenE3WVVWUmU3Z0tueC1jcU5CY2hPX1FXUE9PQUVRSkJLQ1J4Qk91ZXo1eXdKUUNpY3hpaTBWU2RWY1BzdGM4WU5jUnU4dzZyYkVJcnpucGZXbms2SmVPOW1xNVYwZTJZWkRBVWZCY3hrUlhlVVQ4MGd5alBxMzROM3hnQlpHMElXRHk5ZnlRc0FEMzdRY2VORkk5VWVleHBSLWNwZnJlMGRoR2k4SWF2a21Sd1N2a1UyaXMwWHQydGdIck5hempSQkZnNXlseEF5RWQ3VWlZeGE2b0YzX0NyUGdnbA?oc=5",
+     "fecha": "2026-12-11T14:57:15Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "INDAP lleva drones al campo: 15 ganaderos de Arauco producirán forraje con tecnología de precisión",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakJFN21XeUtkUXl2TDR4RzBvVFdoTm01SzNYeDQ3dTZvRk1TZE90alVZSEJqQjh1dlNMRkdDQXk3eDk4LWs1WlJtVGYyUHFVMXpuQmIxaEtyVm1rdlQ5VDN0dFNZTm5oUHB4Ul9aVmtPaVlPcjlqYkx6OVQwU3h6cU1PTHJVTjVKVjFWMGltVlZCX1hwQ0VzN3JpREN2Q21SOHBR?oc=5",
+     "fecha": "2026-12-11T14:57:00Z",
+     "medio": "reporteagricola.cl"
+    },
+    {
+     "titulo": "30 Brigadistas forestales fueron capacitados en prevención del Hantavirus",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFVvYVRtYXhfTHlNMFUxS0NZUFN5NENDQU1qVW1lUzZKNEU5UzBtWk5TMVZNb1VSektTSnFLenJMN3VUbzZla1JXSUowTlRuaWpYV0ZYSmFFYTg5UXV5ZThxbGRHZWwtcmVQMG9HWWg2eUVvUUYwNWpLTnJ2THVrV2VvWHoyM25wOWpLZWkyZGdhMHh0RHFsUURHQWlZWHl5TVlIWUY4NzF0UEg2ZmQtUHV0U2NmWW8?oc=5",
+     "fecha": "2026-12-11T12:48:30Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Gobierno Regional e INDAP fortalecen la agricultura familiar campesina con inversión de $15 millones en dos proyectos productivos de Freirina",
+     "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMW85NXR5V2FTdi1IS3JFX3J3dFFzX1F6TTA3a0RBREtTM0VJTGwwamlsbHpSSlhtSXM1djc3eWppcWlVTzVBVEJuVW4wRzFTdVNnR1V4WDRiNVhoM0pqSk9oZmxRMWEyTDhpMFd4ZS0xTGhhQVNCb3ZpWjNOQlp5SF9COVhZdVluMl8yMEo3LXB3Z0dTTWJEZjlyZHFDSjdpSC1hcDBUa3ZyOUM1X3k0Y0VwOG9PTWRoc2Q5YWZKR1lXcDgwTEM0WlZYUmxIZFEwZ3hLMHBfOHhhT3NleU5DNmhyRnRFS0I0ZjJVNTcwWkZpUTF2MFVDZ0s5NExCSE9jcEprbE5tMmZrNllWNmlfS2ZuNGg?oc=5",
+     "fecha": "2026-12-11T12:47:45Z",
+     "medio": "Tierramarillano"
+    },
+    {
+     "titulo": "INDAP y Universidad de Concepción sellan alianza para impulsar la Agricultura Familiar Campesina en el Biobío",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3E0ZEdodEh4LWxjS0dMZGRTRlNnOTVUbU9sT0xxQkZnU1A3Q0RBOExMQWFWLVVPSXU2blVDanhUcGZTZHMtVmtIOVFKZE5TV2NYZzVJNEhxdlhQRXM3Ulc5bU0tQmFyUGlpY2N4XzJwNjFfRlVJa2g1Sll0QThkZWRJLWtqeUdrMUNFM3dta2toMjdRMWlkQ0RGZzlMZEpvWDlNSW53?oc=5",
+     "fecha": "2026-12-11T08:35:54Z",
+     "medio": "Diario Concepción"
     },
     {
      "titulo": "Productores de avellanas de Chile temen perder hasta un 28% de sus ingresos en 2027",
@@ -30,12 +78,6 @@
      "medio": "Indap"
     },
     {
-     "titulo": "Ministerio de Agricultura llama a productores a contratar a tiempo el seguro forestal con subsidio estatal de Agroseguros",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVkNOU1VvdjI4Rmo3VkNKREJ3MFpwd2RSTU9tMHRJTzhKR2dBOUJpd3kzVUdPU1FCM2thbk1uSVdkZVpQUFZUWHNmN0Z6Y0dIdGRnRnNSUVI2NEJZR2dXalJyS0JNeDI4cmRlRS1GRzd2NjNOcFJJUUdNZExacTFSMDVxRm9MdnZpZXlJZVlfVUFfM0s0OF9UV0lRUVJqTnF6SEtUa2E5RnBock5wSGNtcmZmcHRYdFFIak50aGtvUTNkbGZnN0RpMndqdUZFcEFORWx5OUpEMnlUT0VjR2owbEMzbzJGczI1S1NXNFB2a3NWSllkVnRN?oc=5",
-     "fecha": "2026-12-10T14:28:26Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
      "titulo": "Chile esperaba una gran temporada de cerezas, pero el clima cambió los planes",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQenJWc3R2VklYS205Z1VISlZvdmFhOE41bHVtQzRvcGxyejUtcThZQ0JyMks1NTdQeU43NWROYTdlbndHM0ZBUTBTdnZKSGdoMllKaFhiMlozbTlacEl2cXJaWjdfR1ZvVHFTak5YbzZPMDJ1Vm1JekpzY19SQUF1MW5aRnBPdFpLamo1OEpPcUllZ3dzZlpBLVRwdDYtLVhVUW5LMF9tbmw2Q05MUXE0Rkh5NWlHYjBwRVQ2ZnBLU2VZSHpfUHc?oc=5",
      "fecha": "2026-12-10T13:25:17Z",
@@ -52,48 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV0VQbjRHRHpCcTVqanI0eXFIcUNTa2RocHdOZDFFWXJqeURGbGRqdVBkWi14MVpvc1FoRFR6U2hCZmZ4QmxyVnVHRnJWYjlub21WcFZUM3RIbmUwNWFmMWY5VDdsYV9jQnJvYTBMUmhxcldPYTQ4dTc1eER6dVhyLVMwRG83SUFHZ0g5bDdxZWVvRUd2eG1PNmNCeng0WmJDLXM4SGVmOUdIem93R1NCVUJmaEVKcmdsdXFKY3BpdWpmcWViNjRpWURDbGtwUURpWVhaNTByVWNqMkg3LWoyalQ3YnpsUGowWGxEdEZ0d0JnM0huQnkzZ1diZUNHaE0?oc=5",
      "fecha": "2026-12-10T12:20:48Z",
      "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "INDAP conmemoró 64 años de historia al servicio de la pequeña agricultura en O’Higgins",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWUJjZERRUk9GM1Z0NENwNmNCX212bzdJTTkyWUdXeVFBQzJwZ3hldU9aMERtT2FqWGwyTV9NdEo3REh1ZUlYOW10ZV9Od2FxR0NSN2lJamYwZ1pNX3NVYmQ3dDdSYnY1YlZ1WG50T3lYR2Q5aktpVHhYS3ZjdHlEU1I4dFZVRDBkX0s1UXZUVUQ1QkFZVEpFd1pzaDNOQk1wLWY4NUhxb0RsZkphaDdrVmdIeE9XMHc?oc=5",
-     "fecha": "2026-12-09T21:30:50Z",
-     "medio": "El Tipógrafo"
-    },
-    {
-     "titulo": "La Agricultura Familiar Campesina de Chiloé brilla en Catad`Or 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ080TkFOYmRsa2s1bUxuVzUtRnhLRUJGY2hMNTVzUEdYYlVpYzhrWk5lQThZUnM4Tk5ZUGdZVTNRMjNLZ3ppZGMwbHhxT0pYV1BLLTBhLXlJOUF4QXdMU2NiZnlHbWtQZWtycWVmcGtTeTBBNU9qdHlQNjduUE1hdEktbE1HT1UtSUk0M0NfT1JrV3lkQUZielJCRkxrRm5SYUE?oc=5",
-     "fecha": "2026-12-09T14:30:36Z",
-     "medio": "Indap"
-    },
-    {
-     "titulo": "Comité de Uva de Mesa de Frutas de Chile actualiza Homologación de Calibres para la temporada 2026-27",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWGw4am0yTG1DS2hrSkdOOGZIVEdzVS1teHJpT2FSMlc4MUM3YVlpeTRhUU1MUFNKQlBGN0R2TTlUYTlXRVBEbmM0U2dIM19xdnFjM1pKWHl2em9TUWtUZ1dJMmU4SUVXVmFoVTlwZVVJZzktNXZBN05TY1dadVp2Qm5HQVJRYnBqYXItZTBfMGhYYUtLcG05a05sb1ZDMnZYZzZMejdtREFxNXA0NlZpS0I0d2FzQ2Y5OEVJcVhoMmF6VUc2LUQtWmJoZmxIZ2E4OGp6aXI3dEJrNXpL?oc=5",
-     "fecha": "2026-12-09T11:55:18Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "INDAP cumple 64 años apoyando a 14 mil pequeños agricultores de O’Higgins",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPclNXeWJoT0hlcjdPRHdJSkFxNXdocmlMZWZ5SENoSXlQWHk0RThaaXRodGgxMTdQQVhZME5Ca3VhRmNKc1ZnYm96blFiM1pZQzlnZ2loNk8wUkNhbXFvQnMxTWRlQXdxNnRGSTB5ZlJCa0FlTVJsOEVPdmxRZF9wN2JDanN4Nm1LNXdkUU42NFF2N2xncTdERk9ndVAyQld5OTR3ZXdTMnJwUTVnUEthckpWV3A?oc=5",
-     "fecha": "2026-12-08T21:38:03Z",
-     "medio": "De Mar a Cordillera TV"
-    },
-    {
-     "titulo": "Liderazgo femenino y biotecnología regional para una agricultura resiliente",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMThqaTRvMnhwUnloWDlpSHl5cFZhS2x0NkdPb1ljNm5UdTlEWUlNbWplYS16ZmVJMW1sX0ZQQVpHYjdvOUFDUmlGeC02V3FLcmhJaWxhRGNRMkp0UDRtNGd4amFCd3JrRF93cmtWd2ZudnpiaFlNQWVOS3N6N3NMcTJQWWlSLTJXZ3pRY3E5VWxFODZ2V2xZN1NUeWQ1Yy1WY2FrNy12aG5Vdw?oc=5",
-     "fecha": "2026-12-08T13:39:35Z",
-     "medio": "Ciencia en Chile"
-    },
-    {
-     "titulo": "Agricultura Familiar Campesina avanza en la recuperación y conservación de más de 107 hectáreas de suelos",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUgyWGFPY0p1Qjl3LVBHMS01eHVoY2xrMXhzVUVfbXJ4dHFhLW5hbmpXbVp2SlJmdGV6SV9wbGJ2U2Q5aXN3UXdEbmZRVjhwa0wxdE1iWnhDOTZrTGp4SEUxTjRSbkhUT3kwb0FTX0RGSXJHcEloWmIwM1NYbkdYcHpwZWJUVDFQQ2F3ZGxlU1RZSHRPS0tmUmcyU2p2dWlqXzBEVGRoN005R09Xa1ZKQnNzbmw4b0xBazg0NE9oQ1RtMXhoRHAwZ0VwT3d0OU5IQ1N1b3ZVUHdaWWM?oc=5",
-     "fecha": "2026-12-08T13:22:33Z",
-     "medio": "La Serena Online"
-    },
-    {
-     "titulo": "Del campo al algoritmo: cómo la digitalización está redefiniendo la agricultura",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSFVEVmV6RW9sRjBRcWtCTEc1cEtOQ01lRlVKUmpjSndKb3QyMVhBX3NpWFpjcERqN1ZCb3JTOXJxWlNjSW1RMERUeU1sM05sdzRKS3NNRlNfQ2p0bmRWdk9zSlBpY0xoaDNpNHFIaUp6QTFkOGNqUHJhNTUzcEdKbnFpcUZNS0lDYjRlQ1pUMUhxNzlNdGpqMFJ0U2hZTk8xVERTdFpnSXlKZldCSmJrYUFINXROS0xITl9jLWl3?oc=5",
-     "fecha": "2026-12-08T12:43:35Z",
-     "medio": "Portal Agro Chile"
     }
    ]
   },
@@ -102,21 +102,33 @@
    "nombre": "Agro en La Araucanía",
    "items": [
     {
-     "titulo": "Escuela rural de Chanco inaugura moderna multicancha tras inversión de $178 millones en Lumaco",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnl4anV4ZE1iUEFTZzNaeVJfVE5LN05xcnJBTnpKQlZRa3p2UUFieGZQT21BT0oyQkQxR0EwMFA2ZmY4VnBhNFlJLUN1aG5saGFfS3hPbWMweXUweGxSbXUzT1dKbXVQenFRRFRZQnRZUVNpQlBsTW1KUmJYcTNMUTQ3QjJ6Ul9L?oc=5",
-     "fecha": "2026-12-11T01:43:35Z",
-     "medio": "Alerta Noticias Temuco.cl"
+     "titulo": "Subsecretario de agricultura destaca asociatividad y transferencia tecnológica en La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHFHQlEwNHd1eC0yTC1mcGdPdElEakhQb3BGRjk0MUdNbDBBdW1zTnJoY0JUdkRlSm03eXE0ODdHdlN5RF9OYWF5R1lSemhSN2NDQnFsRmRhSTdoeTdwRU1LMWczZm9pTTA4ek40Z3lxRDU3d1ZQamUxSl9ydHJWNnktSTV6Y0lJZjBCcFl3Q3FmSndNTTRkMjU5b2VPTkJJaFBsU0tZYWY0UWh4WFJfV2Y0eTc?oc=5",
+     "fecha": "2026-12-11T15:52:00Z",
+     "medio": "reporteagricola.cl"
     },
     {
-     "titulo": "24 personas consiguieron empleo inmediato en supermercados de Villarrica y Pucón",
-     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ybkQ4bzNwakJoNWxzZm1QMDBSM1dyQkI3Z1RENUpnOW5XQTNIalN0TjJTOFB4WXRNVEFoZ2cwVG9LaTdUcXhaUFMxUGdJTlpxX2lzUTNmdXoySXQ3YnlYa2pveUJ4QUJaS3ZsYms5bm5kem5wR0VGaW9nVQ?oc=5",
-     "fecha": "2026-12-11T01:38:51Z",
-     "medio": "Alerta Noticias Temuco.cl"
+     "titulo": "En la zona cordillerana de La Araucanía: Proyecto FONTAGRO ejecutado por INIA fortalece prácticas agrícolas sostenibles",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWHlORTBzQXk5cGRFY3VCYkJ2OEdkNUFKbXhzbF93WnJldkhPcFFpTVpaNVp0UEU0WGdxdnhyUTBiMk03TU8zeUloY19rVDU4OExES1Atemh6d0lab3cta2ZKS2Zzblp6ZjR4SG9EX3BNUHU2MDhfUGFsWjEzTHIwcFM0YXJucHJWX0k1Y1JNZDRGbjFrenlaT3VQOFNiaWJRYjJEaUhjYmRaaEYyZUtFc2NtNnpXTWxkSFN5OUd5ZVVLcUpBMkRLRURuZ2FyQUlQWWg2aGZFeHRhbGhIZmdPNXNsNWM2SFBwUjdDb2k3dEl1STA?oc=5",
+     "fecha": "2026-12-11T15:04:42Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "LEVANTAN PROHIBICIÓN DE BAÑO EN PLAYAS MONCUL Y MAULE TRAS ALERTA POR FRAGATA PORTUGUESA",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN0RtVVktR2lXeThiUWNHNU9CanpUWUdHYzJ6ZTM4QU5FenZtYVJaOU8wS29yc3pjMmZRYVdxQzZIcDFqZGJ5MG81eVNPdGdVQjh1a0tlY3cxeDJOMTVEN0VVVWxJaEF0WnRqWmxncktmNTVWdTV4WHAyOFBOQTlxQkV4bnpGLW1PLWVWTlZLQ2tZOE5aRzl4X1NOZ3ViSXJHU3FtZm5vaHZ1TF8zcnJTYUZ0WlN3UVRnaGphNTQ2dXJRT2Q1c0FoYkRJS2NTZw?oc=5",
+     "fecha": "2026-12-11T01:04:15Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "SUBSECRETARIO VENEZIAN DESTACA LA ASOCIATIVIDAD Y LA TRANSFERENCIA TECNOLÓGICA EN LA ARAUCANÍA",
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTF9qUzZBTElmMzJMYTYxWU5Ba3NDX2xFNmw1R2NxU2NGOXVHYzVmZ0lTeldFZmJCVzBGRkE1OE43WHdUcDZfUEFkYnR1NVNBTjlscXJabk1leS1BQmNqOHpFUlNHcnE2WFRBRldEeHFvTlFPVjhlX2dPcUdjU1ZLNmJhdjkzVmlhSFUxX25HZ3RxVHZXX1doVUduUC1ZemszRGZsX3dqTlo5cktxeEtjX0lwTm9wRm1NQjR0eXE2UFk0emxsbW5DZk02NGlXeTc0U1Y3aWFB?oc=5",
-     "fecha": "2026-12-11T00:49:12Z",
+     "fecha": "2026-12-11T00:49:13Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "MEDIO AMBIENTE FORTALECE CAPACIDADES MUNICIPALES PARA INCORPORAR EL CAMBIO CLIMÁTICO EN LA PLANIFICACIÓN",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX0JVcnFTTVFQOTNZN2l1UGdOeXNoTmxoTVhuUlp6MHRURFp4OFN2SU9lZE91TkpzMFZ3MDFZVmdPM1hvdTllMktwaTZhSHZyM2dld3JPQ2VFSXpZSzc0Y2dheTJFOExiNXFQTjBrSXJLN2ttUzhYRGlLS09DQUZudUYxOEk4ZkRUQmVrY1laUVdBdVZ3OXpWT0NzaEg0UmtON1ZndGYwOXZnZEN6UmU3OXRYcF9lRy1EcldFVEc5elAxTWN1eGo4SndyVU80cVVERXplUnBRRVoyX0loUlNQV0ZiWQ?oc=5",
+     "fecha": "2026-12-11T00:34:10Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
@@ -162,10 +174,10 @@
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "FISCALÍA DE LA ARAUCANÍA ADVIERTE QUE LAS QUEMAS NO AUTORIZADAS SON DELITO Y PUEDEN TERMINAR EN CÁRCEL",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUEFld1FTQUdnNXItMzVDekdkamVXSW40X3RGanRFcEdNNUhTbWhPYzBBZEZZZXZjYWxidzFuWFZOZld4cUdjNkRnbnVib3RSclJlY2xnN1h6MDZIVUNsOVBwSVRndklZNWl0U1VVc0NlMGlIbjV5SjJPX2dIWC1mY0diSVdad1J3Zl9yeUlwbEpmWm5LRDJvM3pBQVBlc2kybnp1aHJWMTlyVFBfYkZtSGZUbGJ3REZmV1U2QUVaaFVnWWtOWXUySm5SZTVBdE1DU3NWWnpHRlY0cURIT3I0TA?oc=5",
-     "fecha": "2026-12-09T03:03:11Z",
-     "medio": "Araucanía Noticias Temuco"
+     "titulo": "Reqle: el emprendimiento gastronómico nacido en Temuco que inicia su expansión mediante franquicias",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXNrUFJEU2RMNzVYdkZMVDRReEpkWHNJT0I3NTU4eWw0cW1IVndiQ3hlNjNwZFF3VThMV0k5OWFNUlJBaEdjNjV3ZkRFcnBqaGpoYmRWdWVPSVRzVW05dWlXc0J5T0JuT1p5cXJyM05GWURDbFdPN2RFVGVPdDFkWkVB?oc=5",
+     "fecha": "2026-12-09T00:53:21Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "Innovación agrícola: proyectos de riego por más de $177 millones benefician a Victoria y Freire",
@@ -174,22 +186,10 @@
      "medio": "El diario de la Araucanía"
     },
     {
-     "titulo": "Andrea Parra cuestiona salida de Poduje y acusa doble discurso del Gobierno por respaldo a Rabat",
-     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZnRSZVh0UHotRkpMYmowazFILW5yXzI0ZERLb3REcHJKQlJsNU1VanJLUjRvWkk4RzlBMjRJZWRmYmVMN0lvTUVDSmV0TFZWQzZZM1hDWFE0RnVkYXNUdGdXWktVT3dtZ2FucEVXcFFfclJpdnc5azdiWXhKcTVqcQ?oc=5",
-     "fecha": "2026-12-08T03:24:07Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Municipios de La Araucanía fortalecen sus capacidades para prevenir y enfrentar incendios",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQnU0S0ducTJpdEpsWUVKcnR4VEdOcVZuZUp5STQxNHROVDdYaHBqMjJMQ0sxa3B6VzAxalVSZVVrcnNxMGlFZmZESFZBQkRDRkhXYUstYm40OGh0eUU5S2VFU184YnNkTnN2ZkJhRjc5SXpjVjlOM0lxVkFNOV9WUElPZzFTcGZoQkt1QWVVWGxLRzUwZms2QkQ2MzNDZzlQSi1xYzRDbEFjV21PYkRqR24tUDhIaEFGRXR6b3BOOGJ1cXpTTGc?oc=5",
-     "fecha": "2026-12-08T02:48:52Z",
-     "medio": "Temuco Diario"
-    },
-    {
-     "titulo": "Villarrica recibirá a más de 100 productoras en la 7.ª Expo Mujer Rural",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOFl0Y2k2ZWZkSldjcWF1RGZORkltM3h4SldZdGMwZzE3aHhyTEItNUpocklCVlpEcDNySHVzbWZtbVBuU0RVV3haTDYzeFV5R3dkUHJVdWFjT3lUSXFHLVN6R0NDR3hSLWdJUklHMFhxeTJJeW1ONk9hRC1aNnBzUWFGNXdCNl9Z?oc=5",
-     "fecha": "2026-12-08T00:01:03Z",
-     "medio": "El diario de la Araucanía"
+     "titulo": "Productores de avellano europeo de La Araucanía advierten que nueva temporada tendrá menores retornos tras cambios en estándar de AgriChile",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWZOUnluX25xeTJUOTVlY21hNjlfLVhja0V3ZXppRTVySXBkSEJWV2FhRFRUWktTTWJ0VXZvdU9LcHdlbmlLbXdoMTdmMDcwaTdSaHYyeDlZZ0UyYnRTVXJYTGJuaFRTeTQ2YTFuQlhudUFnZVZTcGx6UXMyelpnNEJ6VzlxRk02VVFUSFFXakR1ZUdObWZscVZVYWY4SHp2MEZxOHgyRmRFci0yV2NVczV5NERoOE5oOHVxZHFwa3VjZw?oc=5",
+     "fecha": "2026-12-08T12:00:00Z",
+     "medio": "Diario Financiero"
     }
    ]
   },
@@ -396,10 +396,10 @@
      "medio": "Revista Digital Minera REDIMIN"
     },
     {
-     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7 y otras jornadas excepcionales: los cambios comenzarán a regir el 14 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
-     "fecha": "2026-12-06T13:36:36Z",
-     "medio": "Revista Digital Minera REDIMIN"
+     "titulo": "42 horas hasta que el empleo nacional repunte",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
+     "fecha": "2026-12-06T16:51:30Z",
+     "medio": "Diario Constitucional"
     },
     {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",

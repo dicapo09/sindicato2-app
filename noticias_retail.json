@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-11T06:09:05Z",
+ "actualizado": "2026-12-11T23:54:32Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Cajero/a Tienda Jornada Part Time 25 hrs en Sodimac Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUENCTnJzTW9pYlQtaExKSFpiMGZBYVJ4RkVEMW1EM09pNzJHVGJMek1vTDVVdUJhcmMwdUVrR0lMNklzYXBwMjVkcUgtT1g5cWtkY1FWLWdZQkd3LVZPOVM4VkpvQnpiUnlmaUhmT1h3UWwxX1ZjaTU1SHBMbklNdTJjcUdhdkRMbVFHMjdodFpOLTIycHEzQk9SWkw2QTRwM3c?oc=5",
+     "fecha": "2026-12-11T03:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "Cencosud y SMU intensifican competencia en el mercado de supermercados de bajo costo en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlZQLUJ5REhBWEQ0NXlXOTMyWGFURHNKZ1FLamhvbUtCTHgwb3Y2aXZxUUxnY2tQdXVmZE9tdVZlWFMxRS1fQm83ZzluVnVuSjlncTBRS0MzUkUwVFBGMGVFb2V4OEFuYkl5OTlPd2xwODhjclE2T1Z5X3d1enNyN1E0RTBPZGJqcXk5ek4xNFBzYUdtejB6OE1aTEVZSUFSb1h4a2tIRkxNbXdFc3lGUnR2UlhYb2M?oc=5",
+     "fecha": "2026-12-09T11:00:02Z",
+     "medio": "Publimicro"
+    },
     {
      "titulo": "Walmart Chile sube nueve puestos y entra al top 10 del ranking de reputación Ipsos-INC",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHQ0bGktVlQ1Zjl2Q05lSVdUOWVzb3loTUdSVDBoaDRTbmRvQ3EyaTlHNDN1OUlKeEtjVi13YzlMcWF4Y1JhdE1pZ0JzTUx6N3dIeTIyZjNpamVXZWYyRlp2NnlDNUtOLTBCRVMtb1VmbnpnWm5ESVNKbnZRc1RQTzQxZS1Lc0V5LUJhMzF6bjRTM2ExR2dOQjA4RjktV0dXbGlMbVJsaDJsUGFHelVmWjY1RlRvbDBQVktrZDhrcC1DQQ?oc=5",
@@ -16,6 +28,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWpDWm5hMFhQU215ZnYxSFVBdUhKa0w5OHpfQTdTRFdGby1MY2Mtc3h4cHVtanNEQ2RVeHpsM1c5RGxmMXRYVnpkamNhRF9BckZERE5JXzZReWhEdXNzU0pZYzlidEpIcTF4T0lPRkRQWUs2a3FWQk5zdlc1YXNWOEJnS2pCM3lZQVdVdkEyaW5KZnY0RGx2aU94Z0JhLXVPYWhPbEZtX3R6dTFCNy1JR2dJTkhKS3RiSkZqZkVoSDdFZw?oc=5",
      "fecha": "2026-12-07T17:15:56Z",
      "medio": "Walmart Chile"
+    },
+    {
+     "titulo": "Golpe multimillonario a los supermercados en Chile: condenan a Cencosud y Walmart a indemnizar a los consumidores por cartelizar el precio del pollo",
+     "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOTkh5NjE0QXU0X3VVdVV1VHg1SHBVVVNnZEtDeW5HTXV5VUxjWndUNVUxX2hOS3NBMnpmbEI2MlFWS0FaUGxuNmNqTENqRmdlMmVPUTVxU2pHSTExU0NrSlZJN1VOcl9qV19qQU5DVFRFTFFPeE1VWFFMNW5Sa0k0R21qNzYyZ1lFam40TlZoRkhic2FwTXBvY1F0R1E2VzZrZXhDWmhiYkd2UnlhWTl2V3VJVzNNQ29SRnh3NzZsT3hwcTZScXRKMWhfNEhxLUg2ZnpKWEx6Q3ZfTEp2ZElnaWtiWDlCWmdSaUo4elJWMFZMUm9mRlVjWFdwem4wZl9ubVc4WFhFc2VESGEtN2Y5eDBpSnhCTXczQ3h6Q2QwMHVVdw?oc=5",
+     "fecha": "2026-11-27T22:07:00Z",
+     "medio": "Tiempo de San Juan"
     },
     {
      "titulo": "Colusión de los pollos: Esto dijeron Cencosud y Walmart tras condena a indemnizar a consumidores afectados",
@@ -36,6 +54,12 @@
      "medio": "ADN Radio"
     },
     {
+     "titulo": "Walmart Chile y Copec detallan alianza que cubre 70% de la energía de la cadena",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFczbGMzcUdXNWQycU4wS2VYVTRDNmhib2VjdDNLcEpzNkt6TVlxcFRqVWxOZWYtWWptdktfaXVIbUZDOEZ5R29YQ2hIWHVtWHEwZDk0dmdyd0E4NFVWMGI0LU1WMG9DZ1ptY2JaUl9NNV83YU5tRmEwd1BwaXVNSzE1Y0paOHQ4MHppYWR4R3ZMMjctYks4WC1scEdSbVYyVExZM1A2LWFiQ1FDVVFGZnNpMnRORE0?oc=5",
+     "fecha": "2026-11-27T08:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "Walmart Chile y Copec: hidrógeno verde y 120 camiones",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOME1NVHFnZEg5cjlZd0RaLW5SOG5BS3d0cTRxekZHZkpKM3ZsdnJEODNUMmt6NWRtYmVhVVE3OERIcGhiWEloNlNRdlloUm1KN3h2cDE2V2JqLWRVbzcycmloVHNaMjFaM2IwTFhFV3c2VG9WVWx4eXIwRXFoTG9FS1RldHNwaGpzdVpZ?oc=5",
      "fecha": "2026-11-26T22:51:23Z",
@@ -46,6 +70,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2ctcFR5OEtCNDc0WTQ3Q0I3dU9FX3VETVNfeVpGWWpRamp2alJpRGVtRmRJSm1UQUh3MHpKc1pTZVNLVDRsaE54b2RJck9TN1M5Q1AyTGVyaHF6cXJZR0JyWjExM09hOVJFam1NWlQySGZsQlZWQmtHTWRIeTNMMi1lSzFRZFo2a0pzTDV4RzdwekZqU3BsWlRPam1wbVBEdzhQbENPVV8xN19JbmtVR2xXS3RlelU4a0tySjVtd3hYLWlpUWVYcjBCY1p4RGt0WmhLbXRIRQ?oc=5",
      "fecha": "2026-11-26T22:40:23Z",
      "medio": "Walmart Chile"
+    },
+    {
+     "titulo": "Grupo Falabella: estrategia 2030 e inversión récord de US$1.100 millon",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEdad0ZzZnVCekZOY3k3Q1VxTmh5NnlieGhJVnI3czBlSGNyTlJNYkU3Qkx0V3NaUkdlaFpYdUFFWVVHaERYY09xLThic1VUS1g3Um5zUm5SMW5EYU95cFhWRzU4Um9nbnloemNlMnJJczkxdklxbGVTbnNPSElVVHlPcW1iLXFNWHhYRFFNMkM4VVRJMEJfMDRYOHg?oc=5",
+     "fecha": "2026-11-26T08:00:00Z",
+     "medio": "Supermercado Al Día"
     },
     {
      "titulo": "SMU impulsó el emprendimiento local y conectó a pymes con el retail en EtMday 2026",
@@ -60,40 +90,10 @@
      "medio": "Chócale"
     },
     {
-     "titulo": "Lider es la 3ª Marca Ciudadana de Chile y la más comprometida con el país",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0M4NzBPMUdXVzA3Znh4d2tmYzFBU0xCMmZyR0NwR2hkdjk2NzkzUDkxdWtVQThfcS1NYjF5RmUtVTFQMkJ0RDNBOUJ1aHVyeG5TTldic0dBdDJTX2Rvc2NSRXRFSndaMHV5T0hkNnJqdW5DdldkU25jTEZyeWxfRHZGbm01S01iSVc2OXhaVnlZX0hkY3kxbHM2V21VRkc0WHk1YQ?oc=5",
+     "titulo": "Lider es la marca de supermercados más valorada por los chilenos según Cadem",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMW1JMllyZGwwT0toczZQblJhWHZrazVTYnFfTGxFa0FqdXpyRFRaQU9EZjRoRjhpbkxPZzFoM25ZWV9Jbjg2STdKLWYzMVZ1Z2QyZy1DNDJWa280Qmp3NnlMdC1yMEZRNEFjM252dENwT3hESUphbHpTUEZsck9qQ1RCcElzVTE0Z2JlMmdSU2NXaXhwRVRVVTFmY2hEQS1KMW15R1FiaFVMOE1US3JPQ0g2SDg?oc=5",
      "fecha": "2026-11-25T08:00:00Z",
-     "medio": "Walmart Chile"
-    },
-    {
-     "titulo": "Accionistas aprueban fusión de Cencosud Retail en Easy Retail a partir de 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzR4eTFJSmszZlotWTk5SEZTYTVsWUpVSGgxakJsRXlKSS10MlQwQUJHR0pJVm1SLVBrOFBlVTIxS3MyWmZVdW50V29TdllXc1pUWUJxRUNWTnIwZ253UERpN1RHNTY1MzQzMW9CQ0s2bTNKc3dFdzNjR0puZ1VHa0ZNY0NXVlNIMlh1WVR5akprWUpDV1pUUXFaUThYcUhTLUdUbm9wdzBrVTloeWlUdGlVU3VqcVE?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
      "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Cencosud reorganiza sus filiales en Chile: aprueban fusión de Cencosud Retail en Easy Retail",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTVdXUC0yTkhrRHlRejFoOHh0dGhNQTkybWxNSUl6MlBqRkRaYUlvQ3pieTdCYUdhTjFaZF9XWFFUcnF1bnNJeGt4ZGhvTGU4T2RQMlBua3VYMUswd3NEdkZJR0ZwNlJUSVRxTFd1QlNUb09xWE9XYUU4SjBjSzFPeTZWbk5HY1lvQktHb2ZvSEhMRVBYY2p1Q19vMW9MNVNJczRuZGNDeUdwYy1pUC13bTU4WnZ5bl9idjZEUQ?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Perú Retail"
-    },
-    {
-     "titulo": "PriceSmart y Walmart protagonizan disputa por marca en Chile: ¿cómo terminó el conflicto?",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcVdaZElvekZSMWk5aUxiYzBXTEJJUE5oQlVJbmdLNFV6NzBpYnlLcWN3b01raTBkcmdOUTNaYUxSQ0pQaW5NMnd3akxQQjJTSnFnS3N4dGpNenBKcVhzY09NSGRoOEJxcU5EWUlOZmFnSWJiVHpSN2ZyNmljcDB3TDFKZmYxZ0gtWTVKRVNYNFNWNGlsSWY0emxnOHcxOGNUc1lDNWpLUGVFVUZLNEx2S1FhWnZmSU84cWp0VHp4bFQtLW8?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Perú Retail"
-    },
-    {
-     "titulo": "Walmart Chile inicia en Maipú ciclo de tres ferias de bienestar para personas mayores",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYVoyYVM3NmswLVFxSzFnVWp1RFVabHdjTHJOcnFfaU5MMDV5d0NHcG9YX0czX19BTFVPSE5OZFZqOWhpeFRQQXhyZmM2MWJFeE9JeHptbG9SN0d6aHZ6cE1fQ0xMY09DaUlEbFVVR3JDM3pZVUxnd2diM2xnRG1RNmRUOE5CWV9ycWpnc1pTVTB6b3hzNVUtSkE3Z01aRmZUVGk0YjhYZlFFUktiVmNMQmJ2WS1mV3lUdUV1Yk5ZcTQ?oc=5",
-     "fecha": "2026-11-22T15:09:43Z",
-     "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Cencosud inaugura nuevo Jumbo en Linares y alcanza 61 supermercados en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaS03bm1yRU5JeDdoTVhwRmRpZG5yMXN0WDh4SDZub2kyZFc4RHQyeVA2MW9JR2NkbkdJalFOWTFMVDZ0M3hNWWRMSmgwOGd2TVBFSHUyRGJRelUyZnMxX3V0RTBYdkZUVDVPSWRRMS0tZ0JSOXNwNkR2b0lwUV9GRnRwb0xwMkNFWGRDNmV5NF9yRnJrcVdQeGZodE51OXd5Z2wtTC1GZw?oc=5",
-     "fecha": "2026-11-21T08:00:00Z",
-     "medio": "Chócale"
     }
    ]
   },
@@ -101,6 +101,18 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "La propuesta de un Walmart en el antiguo Kmart Plaza genera debate sobre empleos y desarrollo",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYldMVTVCLV85OVQtSm1FbzlwWk9VT1VSYjNNRVdkcFM3Z2dvUjFuejhaRE1kNTFkZWNHUFUyWTVxcXVmMWtBcFpGUW9QbVJSZE40elBTTmtqb2stOXJWRE1nTnA3X19LWm5nbUkyV01XSG1jUUJvSG14NmptNUdteHJGN0hQREdpY3p2YTBjR2JmT3BGUWN2M3ozNTc5TkpRSUFvc2R1SXlRVVdWeUsyemN6cnR6WVpyN0xaRWZySmxFQ1RzUW9ycEwyOEV5a0NnUWIzUnBRUWlyU1B5VGhr?oc=5",
+     "fecha": "2026-12-11T14:10:00Z",
+     "medio": "MassLive.com"
+    },
+    {
+     "titulo": "Quién es Antolín Goya, el líder canario de los estibadores detenido en una operación contra el narcotráfico",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmRlemVTU1FsUWp2MTcyeXNnT3ZIV0JXWWgzWUItSDlsdkw4THoyT3Z5d1MwZmU1VS1ZclBSQm95bE5VbEpPSzYwVjcya1dEaVVNdkFJdllzamVJaERFakFUbmp0RmZ5TnNydUg0dHQ2cnc3UGhNR3JVbzdHQ3Noa2hqSFlBVGVBazd2WHRUdnNBakgtc2ZYeHViM3VJcE9ka0HSAacBQVVfeXFMTXpRNW1YdVQybzZ6N1hRZkFoZ2RhLVJFSmt0eHNqeGJ2RnBHMkRXZGdLcVhaQ1I1aFVZYUp5Q1g4a2NvMm1mOXN2TnkxV04zWDN5aEpmWEVwV1cyTFdnY1lCQks3LVdfLTdsdEp3N1hmMFI2ZTdiSDA3U1BMR0NqVWhGRWxyV3Jpc2lzcWtQMEpxMVcxUTRQOE9oMkExZ3BObElKa0lHQXM?oc=5",
+     "fecha": "2026-12-11T11:36:18Z",
+     "medio": "La Provincia"
+    },
     {
      "titulo": "Detenido el líder sindical Antolín Goya en la operación “Spider” del puerto de Valencia",
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUJ5NjBKZVl5NDZYX1gyamJWN1R1X1RHUGZxd0p0d2pBd0prclpYcjF5RUxTNVRuZDl1ak80Ym5kMFRuZnVQM1NCdFJEb1h4UVpwZGplVmd3SkNJempQUnBYTkNMU0ppbmdpUlVWNTIxVnlScEg3U2tnVEhWYnBwYUtJWkRFMHFKMkRLdGdRXzFvLWtlUFp3ZjZORWluLTZ6T2FRMk9JbXl5c0YzZlNTNkU2RzN3TlE?oc=5",
@@ -152,7 +164,7 @@
     {
      "titulo": "Sheinbaum recibe al líder del sindicato minero, Napoleón Gómez Urrutia; revisan modelo laboral",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTkZYU2VOUEpRTTVzejdZRkhxSGNobTNJTVdHOHlESENJZGtIWFRzRVpMcEkzTDJyQXBGTnRoZ3pySlhpdU5jaXE1YWJ5THB1WGM0dlRQaWlSRmREbllETThrZXhYMXdUYWIyNFhXOHp4YXRNZ3EzcGRGQWNSV1ZvNVpZdndDVHRxNXlZU3Btak91eG9XWTFBZnpnQnY4WTIyVVRxZUlGMWU5amtNbll6WVVnSF9sZzU2bFB2RXI3M1l5Q01KSXZUc0UzUQ?oc=5",
-     "fecha": "2026-12-03T00:10:43Z",
+     "fecha": "2026-12-02T08:00:00Z",
      "medio": "El Universal"
     },
     {
@@ -178,18 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQmJpMldqVTI5YTJkSmwwejBiTXBJeXRDWXFzZkZPQkEtTm5SdUM3X0NIZG9ET1BNQmdfYWo1aWx2TzdVOENqdmlWVGx3NExucXR2VDRkQWtHZHRWZzlxMjU4dWN5QlpVUXhYZC1wZTFocEtDNXBvcGxNYlJ0aW5PN011aFpfbkdR?oc=5",
      "fecha": "2026-11-26T06:02:18Z",
      "medio": "24-horas.mx"
-    },
-    {
-     "titulo": "Elección sindical clave: los Metrodelegados elegirán hoy su nuevo líder entre tres candidatos y con un resultado imprevisible",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNNXlyTjJSTjRWMWYteGRpMW9XV0N3VnFBQktBZk90Z2NFdjdCdjJKN1p3cXpwRjZ2T24yTUctdE43Q3Y4ZmR0WlRkc3ZjbFg1RXlFLU8ybzlVNEFKaHFzVVplU014WXR2cXFfUkR2NFFSQ3hfQnlZbThUQkpPc01uQ0h4NTVXRXo1b1pGTUhrWlljb0RhU09hUEhoVlAzSzZOZ1BlV3FBbEZ0aHI0YlZGZTZqTTBjTTM0TzBQREQxaTVNekRZcF9ZNFN2b3ZjZnlFQl9zN0NNYVBRUDQwTi1tWmF0QlJZdWFtRTJHLUpzLU9LN1FiUlEwOVZoaW9nZ9IBmAJBVV95cUxOOEd0TmRoS20yQTJ1Y2VYa1BPcFZqQmFDS21GTGpkajliMjJIUWRqelVzSnU2QVJhblR2ODF0SVVEdm1ZcTA4TnNFcFJSM1RsMFJIWmh0YUpwdGpjbDl1Skt0ZHhDUDZiQ0g2WWZnQmp4dG40SjFMZzlBVGFoWTE2dkxUY3JhSF9hSEdkSjRIUzhsYi1Iblh3M3ptRWxUcDBYYXJfNG1vS3ppTERGeXFHdkduMVZUZGUtVUZnM1gwdGk5NFVyRlZVYTZfdl9Db2V5VzIwcjNlMHEyejJ4Y2xOYWEtWmNRbDdta3QwUm1MS0NsOU4tazFidWY3SGN1NVpXLVR5ZEJNS01lcURabVFWWGFYaG5qUTVs?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "La MLB realizó nuevas propuestas al sindicato",
-     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0p6RjFpUkZRWmdubDYxZFAzLXNISzBTcnhuZm40cDJBQlZKX2ZGWDRkNVVmeXVzbFRLd1l4NkU5dFN3cVlZM0czMnRZZU5CZXh2NEkxQ29ISG5HZFBxTk9rNUdEREhScGhDeWxsbFpQRmxuNllsOHQ2MVJoNWFBamlfM2JoVTdtdndGNGxHZFI?oc=5",
-     "fecha": "2026-11-24T08:00:00Z",
-     "medio": "Líder en deportes"
     }
    ]
   },
@@ -202,6 +202,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWXZUWGRFRVdfaElMT1JMNTJQMDhvUEh0TTh0Njc0X1ppaW9DNnZHT290N3RlMl9lSEw4eTN6ZmlFeU9vUWlONF9vako0eTlCVjFSWlhaUHlWYXNwbGtHb25uMFRLMko1aS1rVWthQlJLS0xRc1FuWkppMEk2QS05a0hMQ3NoWVNKZ0Nmc2tsOE5nZ1pGQmF4UEU0RE9Ub2haN0o2Vm8tSVl3NmZHR01iMTJKSExrMS13R2dVdVhOeUpWYmk5Ni1UcGVkb0l4R3FmMjJzVEQ3cTlIWjY2TG1Z0gHkAUFVX3lxTE5WM2pEbzVJdzYtemRKYmdiM09aY0hveWd4cFVxMjRIQk42eUEwVkdOMGJwWU9zNE52M2l6R25RdGVvdGJ2NWdSeDM3X1R0V1BrbmNJeVNiMmROMHhjTzI2TjJCbWk4ZjNqNWVPSEh0Q1NmRkJlQXRveFNXaE5pUEcwOHYtTzd2bGtiZlozUTl3NGdJZkZyeHhXT094U3ZWamNEcThORVNVMDROV2hwUjhzRkpOQ0pNQ1pUaVhGVThpRnVOLTVNd09GZzZ5UVJ4el9BYmRfT3A1Tk9tNEc3WGRkM3ZuWA?oc=5",
      "fecha": "2026-12-07T13:16:07Z",
      "medio": "Futuro Chile"
+    },
+    {
+     "titulo": "¿Por qué es feriado el 8 de diciembre en Chile? Qué se celebra y si es irrenunciable",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEQxckZUSTc0ZkV4ZWdRazFCRWFBTkQ5bjNGNWN4SHBPSXFrd1N4UlRvYVB1YlVVaktrX3p4end1Z3lHZkZOb1YycE5aeXl2Y2ZwZEZDOGtRbmNMeHlhZDhRWXZEMURnQVVyeDdMT2kwT3BHQTRRTVNseHBiS01JMlNTNFFyTnNScEItYlBNRkEzZkYxeHZscEdtMG1vaGlfNjNteHFYbnE3VmNjWVZ0eHpEMXRDaWFvdGlUcEhGYjJuN09uTW40?oc=5",
+     "fecha": "2026-11-30T08:00:00Z",
+     "medio": "El MorroCotudo"
+    },
+    {
+     "titulo": "Feriado del martes 8 de diciembre: ¿Es irrenunciable y cómo funcionará el comercio en todo Chile?",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMlA3RnVTa2FVNkRRRjVfcFh0U2YtMFJacGdfN1pNUUVMc3NDc2FpY2hqVFV5Q2JkR2V1VFVUTTAxak5TdjVKRTgzc2RJWVpTLXNhNjdEZ1k2blg1SXZOY1BtNGp3NEg2MmtTNUU1amlSdTY3OEpSc2tvYkg1OVExTl9IT0hMQ2Fma0VFUGxYc3lvZ3pzNnNTUkp1RFc2cVlUS3BHQkdhUTJ3TEVNU0o0UHdjR1R2UFJ4Q0pIeTVYRjBhVzRxekRwTmtZVl9acWtYcmfSAdcBQVVfeXFMUDhUWWZ3XzJIR0J1NjR6SWtMUTRQODZiaHhhbUtIdXpfTExfRHJfYlJUWC1jd1dmNjFSZnFZUm85TEwya3NPQmtqaXpicEk4ZnhaY3hLM2ZVR2NicjVDeEhnUXdxRGZ6SmdkellBa0Z0Rk1ObDVqbjZ5b242RjBNR0x3SmduWTBzbk1mMnFLenZNMFhEVHp1UHY0RDFFdzN0bDZWQ2YyMGlrYW1EM3J4Xy1FV2NVQzMweFBGRUxjeXVwX1NIWTJtbjhTcWZwbi1hUzl3MjN4aHM?oc=5",
+     "fecha": "2026-11-24T08:00:00Z",
+     "medio": "Radio Pudahuel"
     },
     {
      "titulo": "Este lunes 12 de octubre es feriado: ¿Cómo funcionarán el comercio y los supermercados?",
@@ -228,16 +240,10 @@
      "medio": "CNN Chile"
     },
     {
-     "titulo": "¿Cuándo es el próximo feriado en Chile? Revisa la fecha y quiénes podrán descansar",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGZXRnl0XzIwRnNld0pidzVLQi1DY0VNMjNEbjhBU2s2TTlmVGRWcDZXM0lWZTM5MktrSlRweFpua1ROWjc1ZEN5ZVhEeG1SUG1WeUVQLWYzQ3BxTGhiOVp4S0xqd1E4T2NwSklsUDczd1E0cUlEd0lJcG1DemZFSGp1Yzd5SW9DcHVMQnNSTzROeFBhVTZ6eWNaTmZmeUh5T2tjWENhbWN2RU9wVlZwYmp1LVBjTFpkemJ1SGV0dXpTUGRZZTc5b2VtTzhRdWUtSTJHMk5XX2dxUW9Sc1E?oc=5",
-     "fecha": "2026-08-04T07:00:00Z",
-     "medio": "Radio Agricultura"
-    },
-    {
      "titulo": "¿El 16 de julio es feriado irrenunciable? Revisa qué comercios abrirán y quiénes deberán trabajar",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdHFONUtpX2tudHhsblZjejByNGZ0ajhZUFVnaDJGOW0zdUlLWFZwRW9xUWhhZUhmOHpqUm5nXy1uTUo0Z0RaU3R5cHVwaHhpcXNmSERNQjB0ZjBZQUp0Y3phS0NaR2xFNktOQjdjWGxSQm5UVDFsc3haV0s0WVh3cjN3bXdKOXlrcnB4bDlQd3pibExMa1UyRlJLdHNMYm1lYUF3OHpwSWFPQWhkVktMdHBVUWpFcmlLeUlVYlZwWTBWQ1FpTHRNeA?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVVjOUJSMGVSbmhwWlN0ZmgwSkRaX1FEanUxYlRiQ1Zxd1MyRldWNE1EQ2VyZ2t1OFJhdUs5QTktUl81NHhDY2M0cW1Yc2pYbkxIRmw5TmlHRjVQRnhJVFlQcTYtcDBvQVduVFR6OWpPYnpiQ3NfanFqNTZwbWhrcmYybjlIdmtFcV81N1Vvcm1tbDFfVjdsbTRxSmRnYjI2UlJ0QzBmcHFQMkU1aXZnaHh6WExqYWNJMEhNbWpiSTY1NXhmMGE1Sw?oc=5",
      "fecha": "2026-07-14T07:00:00Z",
-     "medio": "elobservatodo.cl"
+     "medio": "El MorroCotudo"
     },
     {
      "titulo": "Día de la Virgen del Carmen: ¿Es feriado irrenunciable este jueves 16 de julio?",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSGM4cm5MWjZTRE9HNERReDRXbW94T2lJczBlRjN3Um5LRzZ2Y2Y1SEdVTTloTFE5ODBJaUY0Uk1iYnJScFlSeGpacDdiSFZKbjhmNnBGMVBYUWdod3NZcUdzbE10TFd1Y3NETFBMMExHZmYzMFBnRjllX3VHRm5zNzFXd0lDenRsOGNHZE9RSThqblpqMVM5T2xLaW8ycWJGY0o3UEQzOGZYNmM4d0tCa1ZzRjM3ZjVFWVprblhwM2ZvYVlSSG9haXRSU2c2cFJ5OUdFOUY3QmM2dV9TX2RzRnJ30gHnAUFVX3lxTFBBSnVXQXhHMDhuZWc1T2hNX2NHLWVPWklpRWhCbmY5ak5Rb0p2NjhlUkxocXgzdFhybUR6Ylc2YVhmeVM3dG1saEUyaWdnMzRsNjN1UGRtM0hZN2ttbklrdmJkY214ZFlreEF5SGEtNzlYSWhBdjU0V0M2SFRXZkg4WU1MOWpYakNhU1VDVTd3WWVJaHkxRFpYdXRybjNpOTZOZ2JULUxGLVRJWi1sajdVclcwQXpQTkFPOTZmdGdDUHdNVFBTVVdaNG8yOFp1WjVTM1ZhZkNzZUI5RmxKcGRxdk42bEk1dw?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
      "medio": "Meganoticias"
-    },
-    {
-     "titulo": "¿Se trabaja o es feriado irrenunciable?: Revisa cuándo es el Día del Padre 2026 en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnV6QUpNRThRMjdMZUczVnV0dHprdHpreGtvN3cwZS1leDZBYU16ZFJmWXQ4WlBfUzlNQTNxMkRPMUowbENEY1o2cVpDREtSVGI2cWhjLUUtRkdiTWh3dF9GalY0b1Y5eFA1V0hucE15eGtUNWsxVkQ3anpoTEFGX21DUXhyQm5PeWFEQmt6QkpsOXF2U2dNaDlYYlNBTnl2UVF0V2JNVkZON3JrZm1ySEp2ZE8tWXU5UzY1aVFSVWRtdw?oc=5",
-     "fecha": "2026-06-10T07:00:00Z",
-     "medio": "laopinon.cl"
     }
    ]
   },
@@ -294,10 +294,10 @@
    "nombre": "Comercio en La Araucanía",
    "items": [
     {
-     "titulo": "Cenco Temuco suma 69 nuevos locales y más de 800 empleos con ampliación comercial",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYnlEZzdrMVI2aFNtR0M0MlVYR1BMU2ctb2NEVldnU0FYM05SRDhOWVRIN0tlcVhoSlhhOGdnUHhndVdqdUZ0aU8xNDYyNGNsN082eWU3NkFjU0xPSWVkVlFWNGdZTmdscklfdTliZ0VxQXhTWllhWXVmUTByNUhaa291M0ZPZkhUcVA5dU1hUngzSWQxdFVzMzF2aEFmekM4U1Ywcjg2QUFtdw?oc=5",
-     "fecha": "2026-12-10T12:57:14Z",
-     "medio": "Diario Tiempo21"
+     "titulo": "Natura inaugura su tienda número 54 en Cenco Temuco y consolida su presencia en casi todo el territorio nacional",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeF9fcWRId3c5bnAxMDdwY3IzYjUzUWFlb25LNTFnbTA3b3NIVFZlQ2xWV0pyWUtjeGZnZHhsM3lEMGxsRVVJa05sLXdtY2FRME5qazlpSVFtZjZHSHVRTmFpVHpmeWdGVkpIQ3U3amNjREtsWGF4V09jekxzRlBKZTFiU3JGTHd2dWtPVHotOUllamkwVjRvSXFqUUZaUWRkeS1QQUw0eWJJWVpUZUJ2SGVOalhhdU44dGxUZ0xiV0x2VV82ZUVFZTlPZWFzNHRCY1haYURsa251ZGthdnR2YlM0QTFQblVzQWs2VVZESnF3bVRpOTZiNGdhQ3h2Tm_SAYcCQVVfeXFMT0JVSVIxUFhoTUsweFRDMEhZc055dFQzZG9GSXNYbW1aMzZIZ1g2Z29HMUF6MEl5dlVJdTZkS2JHNTRGcHNFWEoxVlFsX2dDV0lISG01Y2hoUHN4MXk0eFVIT29ZaHR2OGYtbEF5RlI4UjBURUFpTy1IQm01OWY5b0VJMFhRM2JuODF6Ni1zN05Udm9ab2NIS3VwSHRmbjlKYTRHSndoVFVtVUtQTnJSQ2c2U0JtUEVCVXJQYW5GR3M2Z3V5TmRDXzdsOENzQzdHM2k0ZWp0TU4wLVZuZ0k2T3dvbmV0UFNYTDZyazJUNHdLcnpOckF0SlFUbXY1UFBSMkdVa0VZX28?oc=5",
+     "fecha": "2026-12-10T21:12:40Z",
+     "medio": "Mestizos Magazine"
     },
     {
      "titulo": "Cenco Temuco inaugura ampliación con 69 nuevos locales y más de 800 empleos asociados",
@@ -378,9 +378,9 @@
      "medio": "Radio Universal"
     },
     {
-     "titulo": "LA ARAUCANÍA PIERDE MÁS DE 5.600 EMPLEOS EN UN AÑO CON EL COMERCIO Y LA AGRICULTURA A LA CABEZA",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDFRN2RraTBoVkd0YkpKem1iLXp2MHlOSmVjWDB6T05xVU9Jc1JRYjZiRGF2RmNNRjkwdFp0Qmh2Qm81QlNMRGpfbVlESWYzdzRQNk5FLWFHSmtndGVvV3ZjQWk4bDFDd2lvaTZrYWFhY2QzRm5IM2VBVE9EVnVnWGJSZHF4RUhBNGR2eklxSk9NaTZveEU2UXBINllrblpDSWs2MHJQTW5ULTY1bFlJYWMzTlNVZ1YtMERLbmZYaDFzZ2JidWlVQkVyNXBCaGd6UDAtWG9ncw?oc=5",
-     "fecha": "2026-11-29T00:18:14Z",
+     "titulo": "LA ARAUCANÍA PIERDE MÁS DE 5.600 TRABAJADORES EN UN AÑO CON CAÍDAS EN COMERCIO, INDUSTRIA Y AGRICULTURA",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQTRXNXRPUFd5WUVDekY1VFJsTkxuc296Q1gzamdISDByeXJhZ2JIaDRwelRUUmFrWVBmNnZnLW5xRnoxWTk1RjhGMktxc09kV3RicmVmdVItZmZvUlVyQmFiRWpXUFhjb0ZHLXI5aHhITmFoazdabkpYX2RWZzM2dEh5Qm5FTGdBQzRBRjFPOTNubExaNGFYOHhyLTVQWFdyUGVLT3pDVnpqcGtlZ0NROWh3NW1zNlVtSVc5Y1gtU3ZvVndkMDAyVThqdlNFYWJCVXdUN3FpakVoRGpUTGhzSQ?oc=5",
+     "fecha": "2026-11-29T00:15:44Z",
      "medio": "Araucanía Noticias Temuco"
     }
    ]
@@ -396,10 +396,10 @@
      "medio": "Revista Digital Minera REDIMIN"
     },
     {
-     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7 y otras jornadas excepcionales: los cambios comenzarán a regir el 14 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
-     "fecha": "2026-12-06T13:36:36Z",
-     "medio": "Revista Digital Minera REDIMIN"
+     "titulo": "42 horas hasta que el empleo nacional repunte",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
+     "fecha": "2026-12-06T16:51:30Z",
+     "medio": "Diario Constitucional"
     },
     {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",

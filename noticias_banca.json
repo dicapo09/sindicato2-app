@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T06:09:11Z",
+ "actualizado": "2026-12-11T23:54:36Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -24,16 +24,28 @@
      "medio": "Ambito"
     },
     {
+     "titulo": "ESTALLÓ EL CONFLICTO EN UN GIGANTE BANCARIO: anuncian dos días de paro nacional",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFVSRXNGeXVqMHZOcktwVmdWdTJCWHk1S1J6WkpPeVU3MkVlVlVuS3hGN1p4TWNwODF5QnVrc0pDN212VXFrbld6WUtLQ3BVZl80MkQySjBTUnQ5ODJCUE9PVmtwSjZVTjB1V0lKYnA3SUZyR3hEUHpDeTlwRFlNRUVHbkZEZ0RDTVpUb3F2b3FfNEN5RXlCM3M1TzVVTW1oUm1fSy1adWVXaThrYnp30gG0AUFVX3lxTE9jTTg4OHdXb3MyV1dGQWxWTEl3S1h2eDZ4VWlPZkg4WEQzMXBwQW1PVC1QNnVWcWh1Y2paNTJYRUZYdWJUdUt4NnZyNHRzRlJBSHFDNzRrdVJlcmJGeFVYUzJiV2g3OGNZYU5lb1NxY1dTSjQwT2hIdWFLdHBUMnBHaUdLdWVHYTZXZ1BORzVGSFFYY01BOUxPb2pzbE9XMHVNbWRLeEN6NWR0RDZyZ0NVZUtCSA?oc=5",
+     "fecha": "2026-11-26T08:00:00Z",
+     "medio": "El Economista - Últimas noticias económicas y financieras"
+    },
+    {
      "titulo": "Santander Chile logra su mejor resultado en la evaluación de sostenibilidad de S&P Global",
      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDBOamsxY0h4ck0zNG4wWUk1Z2dhT3RtLVI5VnFrZy1QYTZwWEZ4XzBaWTI0X184M1hlelVNUkUxWkU2YnV2RG1HM3NHQmhmWXNKS3JiZXlpd1lzQlFXemVLY2I3NWx1b3IybmRBanFPcjl2T2xnNS1HZ2hGdXI3bFlIWloxbzEwalg3aThBWFo5ZWZvUFp0d0JlU2hTUmRvZHVEdFUtTktLdUpyemxlS1JEaUQzQWNxTlRKWUp0MHBGMUpBOC1oVFdodjFxazJ5M3hJVjlBcnlRUTlnX2ttam9MWGdpazFMSHJMYzhsMXdyRlVfcGc?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
-     "medio": "santander.com"
+     "medio": "Banco Santander"
     },
     {
      "titulo": "Diez años del concepto que revolucionó la oficina bancaria | Economía",
      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2lkVjVKZjRGS3MweVFpRV9kWW9TSWxtOHI5MGY0LUZQSHppT0M2bUJROFp1MG5aRC1UYUV0cmpNOFN4M29VU2kzTkMxcTRSYnQ2Rm83Y3Q5X2ItSGZMTUN3ekVfbE4ydUE0SjBsczBvdUphTTBNQk5KdXJOQXc3SFlWOXBweHVrRmxPdGhCWlE1SUxYSVluOFpwNlN5NWY0OVpSQg?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
      "medio": "EL PAÍS"
+    },
+    {
+     "titulo": "Los bancos pagan hasta un 4% por los depósitos de las grandes fortunas",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcW1hdER0V2t6eHpaelpsSzhONkxOUGJSbUZXRkc2ejhwLXVBVkJ6R3JMVjgzZHd1UUZ3ZGw0Q205T0N4eEJLTFhBdUxZR1BnbGRIOUpIY18wM2dxcUxDRUhjMERkeTlfM0Y5NUI4Y25TVWJRWGJmbWlSc1R3cF9IU1AtR2JkSVpJa082Mm9UNFljVEVnX0lJREFXTVhIRDjSAZ8BQVVfeXFMUEhOSlVkVnJZendsajNIak42QnFma1NRb0hKdExtblFyU0VtcmlhRkpOYkM1ZnkyY19rWi0tNVJQeVoxM21UUnY4YUw2N2lVRGgySWdxUS1MUTlJbTJuMC1GTlB1Njh3dDl3bGE5T25RdDdXRW5RQ3lLb19KRF85cy05clJiWDVXZG5TdkY5a2JYSnNDSm13MWFOMC05TGZ3?oc=5",
+     "fecha": "2026-11-24T08:00:00Z",
+     "medio": "Expansión"
     },
     {
      "titulo": "Bci se suma al recambio generacional de la banca: Eugenio von Chrismar dejará gerencia general y lo reemplaza Gerardo Spoerer",
@@ -60,40 +72,28 @@
      "medio": "El Cronista"
     },
     {
+     "titulo": "Cierre total de bancos este lunes 16 de noviembre: BBVA México, Santander y Banorte entre las entidades sin servicio presencial",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPemd3ZXg3cE9Manp0dHdfd09UWGNEQ3ByMF85bm1rNEFjN1NVcTV5a3NPSmtBSThyb2JNZ0xoQWRyU2NsSkNPMGppTHBZRWZWV09vMGJiSGZlRTNGZW8yVm53cFNZZHFEUDBNWmNWRWNhVmdhSllqZ3dFX3dkSzVNMXg4TFZQN2JTUnU1MTF3cmVxdWFpcWVXVkVCWFBfWDJibEFqYUxaN0wySTFjMlc4MTRCUE9tbEs3QWJjRlcyalg1NjFWaXRWeVVGdERWMGVHUzN0UmMtR1hWdTJ1T3dkTWFxMUs1Q1VoZGVZNE92SzRnWF9Oa1ZYcTVKSVlfSU5Oc2fSAZwCQVVfeXFMUDdHLUc3Y2tDLWN3aGhKaDJldjdJcnFuek54MzZ5cFNJdUpKa1piMlU4T3VYMWxHZmJCYWRta1lxclpCakExYmdUS2tweUJHX05rSEhXeUZZNkV5NXRLeUtkVGZuRjV5NGtuSi1scFdFYXpjNHg0QkFHZ05xbEFlWTZOUC1tY3B2TVlMdnFab0g1bEdEOWc2MGtXemxRaHpfN2R6cEpJcWNWWTlkSnlZT2Z4d1diY2QybGdJN1RDQUo3Tl9hSDVvSkhVcnFEREFWRUhIcVJRdElfby1mTTRDa1NOVWNPeHZ1ZFdVSkd3WC1uVlJzSVVTNjVuX2dEbHpwd1NsOFQ1eWN2MEppTThRS1I5S0I1WEZHTDNmNkU?oc=5",
+     "fecha": "2026-11-13T08:00:00Z",
+     "medio": "El Cronista"
+    },
+    {
      "titulo": "Robo de $8.500 millones a sucursal del BCI en Concepción se convirtió en el mayor atraco a una entidad bancaria en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0V6OFJsYjMzVG1naFZjSHZWbENVRmVScHZQLXVSenV2RXp2UkhhRmJrSkVNWkxiQl9abEpnSHd1ajIxRWJSdHVTZVk0cU5TY0t5Q0tHdkNmLWczajBGN204S1NXek9oNlctWXlrYmJ4cU8wai01VVdYb2toNkxSTkgwSTg2TERDejJLUHg4enhBRWJWUzZJa2JTYzE1bnhYMVkxLVJSOGpaYmtLTEhN?oc=5",
      "fecha": "2026-11-12T08:00:00Z",
-     "medio": "Puranoticia"
+     "medio": "Puranoticia.cl"
+    },
+    {
+     "titulo": "BBVA, Banamex, Santander y HSBC cierran sucursales el lunes 16 de noviembre por feriado: qué bancos sí abren y desde qué horario",
+     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdHNZbFZKSC00Y1FWWVNLUHI4UmNaNkJGNGVZb2UycDVEc1J2Z29kQzUtdUdWeTJSd3A5cVVPSHBkcmt1N2ZMd2xLbTY0dGxaWjE4UG93RnIxbVJJUkx4VnN3c1J6Z2ZNUk1feTVBQXB4bmxXWDFxVkxrVWNjeUllYTVvNGdkZ0Q4RWVnam9JMmRtMVIzSlFmX2k1V05JOGdackU2M1YtOVRsU2lVMW9pY2Flc0lrTFQ2dzVkbFhMZXQ0MHBJZ3NhUzJoSHQ1bHlvU25iQ2VNc19hSVhIQUl5ZXF2bHgzNnAwZlVGRDZ4Y01OZDdJRDRtRXZFSTPSAZcCQVVfeXFMUHViNDg4dG5Ka3JUbS1nMjl0b2VRNHhUUDZ6VDBjNTQ5M2FqU2g0THRIUVcxSWxzVGkxX2JWQzBZNUVWM2hlZ1J3Uk1EajJicEtBMXdMOC1COFdhUWxoY21zWDVTYTd3NDRMRzhhd2FLSG5ZcW94RV9RUzhRSC1Pd09NazVMeFpPLXR0d2RGSGZCWVRXaHlZbXBaTzBjUnJKZXYzZ1ZSa3BncXRtMWllREN2NmtlRzRHcFlsYVdvQmJDd1FxaUVsbVR4UVJuVmNPaGp6bkFVOEJqemJDaDdpSGJOT0xEd2RMUVFvMDAyLVFhUTRYR19vdUtBRGdJUHRTeXJhZTBRdV9rXy0wdFpralF4TF9WUTFN?oc=5",
+     "fecha": "2026-11-11T08:00:00Z",
+     "medio": "Infobae"
     },
     {
      "titulo": "BancoEstado discrepa con el gremio bancario por duración del Fondo Nacional de Vivienda en debate por reforma al mercado de capitales",
      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1JVQ0FvR1lZNlhsaWJNRHdjaGVmelExdk9FZS1WTXFfSGtJaExaYlJrblRvYUpZVHpzRVRGSk9xWWY0bGpuQUdfV05uLS1RaTEzaXdJZnJWektmZC00c05LLWpXUXNqQ3FWcHpxSWhULUZZWDhGcmxpZW80UHhvdXlaSVhucmNEUkVIT1E4eFJXc0hzaEdReGRLQk51RHJtM0twcFYxMWFCWTBLU0IxSVBWRnotWWUyQ2hZempGTm1UOF9mT2s4MkxmTERNUnpqUEcwa29CS2thNGY3SmozVXc1clliM3ZUaHhQVGtYZGtmYWNNOGFPTU5xZ0JvbEE?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
      "medio": "The Clinic"
-    },
-    {
-     "titulo": "Banca gana más de US$ 4.400 millones a septiembre y Banco de Chile lidera el ranking de utilidades seguido de Santander y BCI",
-     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUmxKb1pBMThBM0kxMWxBRjNYVnBRQzFHMndLa1B4UzJwZUx3Qkl5bnFKazNFbzNZZkpLUUoxQ2VJVE10dkZJb3JEbTZpR3prdlEtYzMwMkpKUi1UaHktdkppTEl5N3ZJbTZuajdwNjlieW1lRjk3T3o4VHpOWFZpOXJrR2JhRUR4dFdNV1NiSkFSOEMwZFE?oc=5",
-     "fecha": "2026-11-02T08:00:00Z",
-     "medio": "CNN Chile"
-    },
-    {
-     "titulo": "El Santander supera los dos billones de activos tras la compra de Webster y pugna por el trono de la banca europea",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNN21LYTM0TXhyTGpPMjNUaG1tcDZSeGpjWkcwemRwRElQZ1ZmVjNBdGdSaDNtR3RjUXFFV05STjlOZHJmajNmYkxMUW9KTEpDYktRanU4WWlUbm1jdWI1QlpTMm1QWnh2Z3IxNlFJcGc5RVRHLU00SmJNdnR3bno0VEZ1dFlINzNUdHRpTUs1bUFuXzlGeEcwaEVHYk5VMFVFeVNWYWJTNWdVTktmR0JFalhsMDJLb0s3NWZ4TFRkTEZVTTFsUEdHM082Z3NMRzA5a05MenZ6Wi1qQ2dmZl9HQk0yTWdNLXR3ekxtN2F6cXo5YlJEWUhuNWxDYmctQdIBkgJBVV95cUxQNlE3WlVkREFHREF2R1FtZVcxQnlJSl9zTkF6bzFtN1dsV192Q0kyYWFBek11bHFfODVvLTFSS0NRWDNZT1JQZDY0V3dQZ0daWUpHSUVkdVI4Y2pnQ2RhVlg2OFNCbnQ4eUZMUjN0RTMwQ2p0Y2ktb3BHU0JqRkg4R1RhbGt6cGJFeUFwSWRGcVFrQU9SV3dQSDIya2xtampPaDZwQy1TRTl2SDVrcjQyeF8zT0J0elN5c0ltMm4zLW1MRlpyMlBuTmNuZmFwZ2lYR1N0QkpKQ1Y0RmRPbkVnY0xQWGZYNk5IbFdzRFppQUU2dEk2THU1NDFmLUV4MDRvRW9YcnpOMHVvTWhLMDhYY3F3?oc=5",
-     "fecha": "2026-11-02T08:00:00Z",
-     "medio": "Cinco Días"
-    },
-    {
-     "titulo": "La banca española no toca techo: sus beneficios se disparan y rozan los 30.000 millones hasta septiembre, un 15% más",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSVo4cWRMRjhqTThYRE5kVU5KSU1wZ3l5ODZpT0dYWWxIQnB2UHhLNE5oYmlUYzRoRXczRFIzY09kTWlpU2tid29wYkhaSVl0bTVPb2RwbUl5SkNRcFZXOHFBbmdacjREUDg1TldPdzRjcmo4MFVwZkYxRXFnM3lEbDAzSTVSbG9hemN5VThWRWpWZWVTS1dRUzRFRHRUdmZBM19TQUNJSkZnNDlacXE1R05yZ0JVNUFGOGotZUpBeXVJYnVQM3g3ZzNIczJlSG1kNS1kNDE2d2tMcVdobUllY2lCdFN4M2NFdE5Z0gGGAkFVX3lxTE1YcnJoUFRWaTR5WXNOc05tSU1rbXJ6U0xEZDROZTdfbnJxbTc0YkpQaThkd2txM3pzRWhKcmlkbVZIaGVJUUxhaGZuTmVxS0NobHRLS2R6REtESEk3QnBwNWdVY0lRRDc3TTN1SWRvVGZ1clRPMTVGWFZFcVJlOUlZV013TmpHQjVTN0VhekI5Y0FORm1KN1VudVdENXlHVHZQZ1k5UmtjbFoyX0Y2WFpZaTEyWnpNaU55Y3ZWMDlLV3J0M2FlT0dmQmdRMVB6STVoNi1lSDdCN3R3QWFfSzA3X2JYUjBOakgxOTNud2hqWXgwaGxLbHBWV2hzYTcxcHNYYjRjQVE?oc=5",
-     "fecha": "2026-10-30T07:00:00Z",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "La banca gana un 15% más hasta septiembre y apunta a un nuevo año récord",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWElUTE4ydWk2RTQzZk1WMTZqWnVGd0tTcUlNOE40NFZxbnBlbTdKUUcyT1FQSzRDUEVuU0dSc3dIblh2dGhxaThibWM0RVNxZ3VBTU1LcVZra2g1ZU9WQ0FvdlVIdmljMEpjaHlQRlkyeUs4eGhQdjJ1STJEWkQyMjVjb1lscDQzQVRzNmpKa3lEd2E1aFdsV0d2bEpEeG16US1HSlZGYnN5RzF3ZEhyUUxTcU9zS0tIckdERngtcEE2TDlJ0gHYAUFVX3lxTE5HSWt1UEpHV2dHNzFFRjR3SExsYmRZeGdHYWpHamJ5a1hEQlMwZldLa3ZlRDVyV0RhZTd1anFYUWlFU2M4VU1LY3hNVlVhUnRpY1RWdGlvdWE5c2I2VVVOMWo3U2Q3cG5Md2kxYzJnNTBxZE9INGVKX0lDRkNXUWFuR19uWDZ3dGM5b3VZcG13UWlveHdkQlVfTUJuX3MwSWcybExyUUNSYzRQMkFXLXFaa1NyMlB0bFVsMVdPUkEybi1EUl9zQ2JjZ3g0blVsNTdsc0s4bi1sSA?oc=5",
-     "fecha": "2026-10-30T07:00:00Z",
-     "medio": "Cinco Días"
     }
    ]
   },
@@ -102,16 +102,28 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
-     "titulo": "Noticias Mundo",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVTg3czBzY1hmSGNpN0tNVUZ1ZFdEZnllVkl6Y3d5cTVWdER6MVBDT04xWVJ6bzAzMmRJTUhyZE02R1FBVi1qUFRYcEpqeHBxdENrc3hROHFCMWQzYWdwSEtlazBac09IbmpOMjB1T3VhNFRNczNCRFNvS2ZjY1VKWklUaEVtaTBSdjV3VGM5c0NGQjFUc1RmWnFVQVRYcGlvcTZRTUwwRFFKOEFfNXhhYU5VUWF1b0JINjhzNl9LN21VbGtUWklXektpc2ZKVzJoY1JSZ0puWkkyUQ?oc=5",
-     "fecha": "2026-12-11T05:12:29Z",
-     "medio": "laradiodelmercosur.com.ar"
+     "titulo": "Precio del dólar bajó hoy en Perú: Así cerró el tipo de cambio este 11 de diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWldaTEQyYm14SHhhWHpPaUdwOGlJVFFwY3A3NnR2b2EtVGVsNjU1LUJBNC02R3RhbTltTV95aEp0bDFOZGxFYlZfZ0ZyeUxPeXBWMUNtLS13eXl2aWJyRXZTYUhaU3RaZXVoWEUxY0F2UThWWEU4anp5MTZWbGgxU2c2MjZWTDlva094S0hFdF9GZ2gzbzYzN0ttMXAzMkttUE930gG-AUFVX3lxTE9uMFQ4c3JiVDNTTnduMG1uTmh5TGtYYmxkT21oUHkxUFF3T0NITkl6d1VHVWlQdzBObWhvY0RGYWpaeUNWNE5Wemp6ZW03UE4xLS1lOTFBbHdhcjkwdmg5TUllblNNVjlham15ekpRNXpxZm9jVURpZVZyMkJRM0xiaGtDY2tPbHVycENiN2NvNFVVU1o5S0NYX28yLVFpMllQMFVHY2xBVVR6RS1aU21BZFU2NGhWcFRBNE83dWc?oc=5",
+     "fecha": "2026-12-11T18:59:00Z",
+     "medio": "Infobae"
     },
     {
-     "titulo": "Banco Central de Reserva del Perú mantiene la tasa de referencia en 4.50%",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWFRUFZONHhqcFJlakN0NkJ2ZkltNFBEMzNzOFN6X1lYSWw0ai1TaFR1U3FXZlZpbkVDajI5aU5FU0VqLUVSai1hcUtxZWtUUkxhc2NpeGN6VW1UcUZCc2YxeUJFc2oxOUZ4SE5RTnhZaXA0eEJjQWRFX291T2FjX1oxSGVudkhYSDlMM0ttaXFDNjR3cW9ua2s2eWcycHJNRE9pV09sV2o5Z3ZVUDVBa0hnQlVpNzJZQlZLNmtpOVhmZEk?oc=5",
-     "fecha": "2026-12-11T02:17:32Z",
-     "medio": "notiecuador"
+     "titulo": "Banco Central de Colombia dejaría estable su tasa en última reunión del año, aunque existe amplio disenso",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZnk5c1AtWU5LcGt2eDE2VzM2dnlydmVETkJOWUR0MTRkR250VVEyTDg1ZmJhM21FMFdjOHJxV2xKSzJtUjVsUDk0Y3Baa1BLMWpTTmVKZTJoM1VZNHR4bFNYN2s2Y0RJTmV2WjVkQXpzWGJpQjRkZWU0MjBRVEljeg?oc=5",
+     "fecha": "2026-12-11T16:27:09Z",
+     "medio": "El Nuevo Herald"
+    },
+    {
+     "titulo": "BCRP mantuvo la tasa de referencia a 4,50%, frente al alza de tipos de la FED",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMHFORUpqNkEwd0IxRWhiaE9ZblVKa0JRejFqVklvUTB1QVdadTh1OFVBZ2k5YjFGLUZ6U0R3NGE0REs1T0dZZmxSTDJXbHNoNDBETlJMbDhMTVo1WlZJSG42U1VzWnFjRlktalNVRmFlMm9zNENKZ2kwQWZiTU01eExhb0NfYXJjRHhKZWlWeDZIQlN4UEY3TjN6ZGYxRC1kOU9zSld4YjF0NUg5dWVlczFFYm9OUdIB0AFBVV95cUxNQXdnUTlIRU5iaHFGam5MV2dRM3AwX0ZEUzd1a1RYdGFhNTJ3NjYzN0FTR3o5NmxkcldjdVl2UlRhVzJiQThicUZvUUw4TGFYSzMtemNGazlpTjZRZHBaVHVhUEIwWElMc1BQQ2JiRWx0TmRQTGo4d2lxeGQ2U2xqMnE3QjNkN2lfZkVWUWJ1WENMUmRnRFF3ajVET21HdkdOWjhVXzROdkRlRENyMmpvR3dlb3FvNnZwaWR6dkVCZllzY1hucUV1OVFVaHBpZTJX?oc=5",
+     "fecha": "2026-12-11T12:56:00Z",
+     "medio": "Infobae"
+    },
+    {
+     "titulo": "Noticias Mundo",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWmNaOFdhQmhsdU1MWHViN3R2bGFVV2xvc0wxVEsyMWhtNWxBRURoTmpULVVJNUlWQ2hIby1INWhNb2R3RHNDWkUxQnZEemZkSWkxWUtIdkY0NWctWkpQMXFBWjRBeUhJQkJmZEpJYTNRRWh0NHVldUx2czl0N2NjWTNUSHlTY3J2NGVPeURxSVA0S3dWeGxLT1FFTTQ5QkxLZFZZVS1VeG8yQzlrcndWT0Jfcl9YZ0Ztc1VjalZ3SHFlM2JQVmVoU0hJdnVkWmZSUEZJSQ?oc=5",
+     "fecha": "2026-12-11T05:16:50Z",
+     "medio": "portadadigital.com.ar"
     },
     {
      "titulo": "El Banco Central de Perú mantiene la tasa de interés en el 4,50 %, en el último directorio del año",
@@ -120,16 +132,16 @@
      "medio": "Infobae"
     },
     {
+     "titulo": "Banco Central de Reserva del Perú mantiene la tasa de referencia en 4.50%",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUGI5WFVOYkZsZGs4XzRvdUREa3BmbnZVWnZSOUoxMHNhYWk4VFFJZ0dENG9uSXl6RWVlRDNVRThPeVg1cWQ1UkRVZ3dNenZraDhCZDBEZnBNdTVOYUlSd3VkaEhvbDNia18yWnJST2JKcFFyWXZUUHRLeE1nSGc1U1VEUVVjaU0yZDZmbWo1MkxHREgtdHRfRXhTdTQ1TDlKZVlscG9YVVRvZw?oc=5",
+     "fecha": "2026-12-11T02:14:00Z",
+     "medio": "Agencia Andina"
+    },
+    {
      "titulo": "Banco Central de Perú mantiene tasa de interés en 4.5% pese a repunte de la inflación",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNamktZWJCVVFEc1BJTXBXWGhKbFRhaDcwM2Y4ZnVIeEFuWVZLZzUtRXBFUkZ5NE1HTWVZczZZS0o2ZGlOX2RWWkpTekUwdkhXQ1FTalY3UnNYSmF4Wm40VDQyR2VnM1BSblZod3RDVVMzcEtNTHQya0hSNUZKdnNTeGhMWXRpa05SbEFHMGtqT3pyR21HVV9DdklHM1VGdHV4RVhjX3VQZjdlTjlYZDU1WjNjSnYtRTFFakVyYU1NUXdhTEN3ODN0VtIBzgFBVV95cUxPU2YzZEFBTjNPdWEtZlFNcmN2OG96V1o2WUhUUTlFbDB6Z3ZVU1VGaTBhQjNHeUJSUjdIbUZkeUdKMGFTcXlOY0tJWjMxSnpNNFh3YllJTUhnTEw3V2o5azU1MS02cnVPNHFpYlJhQTRxcWgtNFBBdUNRVlY0Y0NIRzBLTmRoUkF6TjNHaW9SR0JidmRCQVE4SVJxMmtFX01mOW5VcnkzRE5NMXRxVFNSNW03dFFRWW5vUzI0aE9vRTB6X2pZQXVtWUVPOTJwdw?oc=5",
      "fecha": "2026-12-11T01:36:46Z",
      "medio": "El Economista"
-    },
-    {
-     "titulo": "Banco central peruano mantuvo su tasa en 4,5%, contrario a expectativas",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczYzMUpDUjhZNXVZOVNRQWFEeUtLam9Zdzl0SVByVkxwUnoxaGdya2xjemhFMFRGSHFlLW9CNWdpbVB5TGRKeHZEN1dDcmZORnczVkgzSnlka01Pd3dxeTkyR01tSGc0d1FlbDhCMnNRMnBBVVhXUnZJTVlVM1FNb1hHeENuRDRXNkswYndrZkZOWUhtVklLSUNfQTAtTnFhQXh1OUQ1R2JrTDFIM1Zwa2NFMDFNLW5fakHSAboBQVVfeXFMUFZaX2tlLUdkdXJPVHF3a3E0ZUFNYThFQ3FwOVBsM240LWlVS2N0OElkLXhNY2wzc180cWJvWWxob2NIRF9rVlluaGtJQy1ScTIwcTZtU2pNSVB1dlctV01LSm1kUjBQUVBKM3U2TVNLNmRKZjB3bFd1M2Z6eWdLdzRhWmJJS2lXRXR0aFBGR3FvZFp2TUtPdW5zODZmUW9Ka2U4LVBvRXNFLUVUZklZYWdFbWtQU25PTDVR?oc=5",
-     "fecha": "2026-12-11T01:36:04Z",
-     "medio": "LaRepublica.co"
     },
     {
      "titulo": "Banco Central peruano mantiene tasa de interés en 4,5%, contrario a expectativas del mercado",
@@ -178,18 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSVVFb3BrcU5aVDE5bXB6YzVPckJ4T3FtREVVcEEzSllVbXcwZk54T1JZdkRhdEN6d1htSC1EcnFvemJidGJOaHBVMGhMdkYzNzRYX2Y0R1VHZTg3TnRsV2ZEYkM4bnlkelhNVU9vTXl1Qi02cG53TkJHZEkyMmtfX1U3UmdiQjVKelh2dXJWLXRXQjhnUXZYdmxDZElJbDl6SWEzMkJ6MFBBYjFsN2lPb3dZRzJjMzY1aGhmbTNlTjdxdGFGd1Z2MGhGUzhhVTBUNkpxaWFhSQ?oc=5",
      "fecha": "2026-12-10T12:18:03Z",
      "medio": "La Tercera"
-    },
-    {
-     "titulo": "El Banco Central mantiene el tipo básico de interés al 13,75% anual",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzNydzdaUzZYZ2F6ekl4QmhzeG5wNmpmUl9nU3gwVDJOSTBCWTVZQUo5VWJSbk9KY0Q5ZXRKZ0V2WGJsT2VWaHdySmxVc2VMUk1LVzkySjRlTEwtaUlod1JfMmZEb000YWNaTHJYYUZqSjFna2w5c1FSSko3b3dpWmtSQkNvcW9zNmZUM1lBdDUzX2NmaUZjVDJsZlRrMUpWaGlsNlgyRnJ5c1Q4cm1VUWVyaFJuc0Zja0xNZFV4RDQtM21j?oc=5",
-     "fecha": "2026-12-10T12:05:00Z",
-     "medio": "Agência Brasil"
-    },
-    {
-     "titulo": "Banco Central de Turquía mantiene tasa en 36% en diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPclpweklNcVprZ2NEV0c1TFhzVHZ3NFBmZ29rR0tjZlI3eW1BQnRxY3pFaGl6YXNJOGd3U0FELVhQMHZXX2s3TEdJemQ0WW5qb3FOaDFRcXlLQUdjMXBRUUJVbVU5bEhKMGFYS2tYd0V0R1BQV0IySFY1dS1SYjEwYVF5ZXpobDlPVzJHQy1LVjJ4RllIbE1TOWtnei1SVTlLWWZzeDhseGtSYXYwMnd3eDNvUQ?oc=5",
-     "fecha": "2026-12-10T11:57:26Z",
-     "medio": "Investing.com México - Finanzas, Bolsa y Forex"
     }
    ]
   },
@@ -197,6 +197,18 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Sindicato de Agribank: 30 años fomentando la unidad y la colaboración para el desarrollo.",
+     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY3I4X0p3MVFiTVc5Zmp0Y1g5TXVDSHRsZmVDN2dKR1ptbVduNm5yMy1HSWZzUmREajNUblp4UUxQT2RaNVN3SWRvalZtRkNZdU9Tbkpla0NXUVhNemFYNWZVeUxmTmNPdWVTRE1DSVY5N3RkWVhnNE1SUEh4VnhkVGJpcHRJYWdNd3VQNzI0LTV1SGZ3LWdwRkhtTVNsYzhi?oc=5",
+     "fecha": "2026-12-11T11:21:35Z",
+     "medio": "Vietnam.vn"
+    },
+    {
+     "titulo": "El vicegobernador y presidente de la Unión Bancaria de Vietnam, Pham Tien Dung, asistió a la ceremonia de conmemoración del 30 aniversario de la creación del Sindicato de Agribank.",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUEY5dWFNSldLSVZpdEJnZGtJX01MajZHUy1JckJYSThfVTA0WnY2a0dwRVJyMk1Ebm1XQm9Cb01BMkQxLTFQWWRscWluWVlmY2FfNXhqU2xCbHdUekkxRXQ5alBjalVTcnFZb1dxRnZEZXZpNElWNWxQQzZxWW44S1daYlhYOEppVm9UMUxwdDE3Szk3V29PYk9YTmVLTWcxQS1JNzVGMjhuN2QtUlI1ZWxXZWRHNWdkdUZiYTU3N3MwNXdKRjE5ZkhTOG1SLVAtNUJST0NWUHptdw?oc=5",
+     "fecha": "2026-12-11T11:00:11Z",
+     "medio": "Vietnam.vn"
+    },
     {
      "titulo": "Bancarios ratificaron el paro para este jueves",
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmJib2wtbXRWSW52aHNkd28yX2JPbVdCbFdmV242MVV0LWhZRUZOalZ6bFpaUW1hZUlfXzBsUFpZbXhYSTFsMC1aTm01Wm9vNmlSeVptWmlQY3Q4cUxIb2xWcklJSEJLcDJBMnYzV1BuNTk3ZW1DNUF2RkhOM0F0NTk5TXhLRDFDRG81dG9obUw3T0RX?oc=5",
@@ -216,15 +228,9 @@
      "medio": "El Observador"
     },
     {
-     "titulo": "Las ciberestafas aumentan y muchas víctimas no denuncian: el sindicato bancario reclama más prevención",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd2pDdnliY0cwOTBRb094cUVZdkdCNEpkeVEzVzk2bWkxQU1mY3BqUXBEdU9BNVdjRWh0T1AtT1p5bElRVUVzQ3J2eGVvQzdqMXJEaUhYVHdhTXowREo2dFlDcVctcVpPNGJOY0Q4NF9LRzVVOUxUaEdZWWtYakRsYnlkWjlhcDk4OUZLZjVkSnJkOTZDVVlEQnJpX2ZOcVYxVlg4MnJLTnZhOHczVEZVUGZ6Qmw1NHh1ci1UMFhEbGRWQWU5VkpvNkRUTXdaNXQ1ajI0Y2dZTjB2cWFD?oc=5",
-     "fecha": "2026-12-02T11:38:38Z",
-     "medio": "La Mañana"
-    },
-    {
      "titulo": "Conflictos sindicales: bancarios en lucha y alerta en marítimos y rurales",
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYTc1YlI3X3RCSi1FVFJPTWVPcnExaUkzMUphdllvQzlvbldSNXhfb1BMaE9hWmVVUWNOQ2NQT1UwdDRORDItbkJ2VFBkWTJCQ2tINlE1US11SEJwMGRWZkdNb054WlliZkgtYVozYTBGdWtOdWdsQklEVWRtQWdrMHNveHVJb2U1R3lKa2lqRjNEVEJyLTZoaHZGNFZnUXg4aDNwbXU4cGFzVzhjSUxNUmd5QmNBWlFIR1E00gHAAUFVX3lxTE4wTGppNVF5YW5vLWdtVk15Nmlwd3JDcmJ0RUpTenVjTl9OUkYteUhJcmxQbUFEcThqdklHSDUxNEYxNWlVelpWNV80V09lZFkwMmUtUzBlYlNtYy1tVWd6LUZna0g1WFM1U0tUUXVqUXQtYUlUcWx3R0s2WjlHeFJuYktrU1lYQ2dYempDamNLWGxDcGxaSlVGV3FqQ1pKMmtXeUxhM3QxZXlSTEVOVkVVMW00UXprbC1CNWtqenBOVg?oc=5",
-     "fecha": "2026-12-02T01:25:00Z",
+     "fecha": "2026-12-01T08:00:00Z",
      "medio": "La Capital"
     },
     {
@@ -270,22 +276,16 @@
      "medio": "El Confidencial"
     },
     {
-     "titulo": "El gremio La Bancaria tendrá elecciones en noviembre y hay interna en La Plata",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU1ZkYjVNcFowSlRvRmswelR6bEVXSFRVT1hPQ2o0R1R0TmNBTTc4ZWo4SzBwWEp0LVFwOUlzejNBMkhtWkowM2FWTzJWaFdDSkVSLXVZOHkteGNYVjFfTjBwUWRQcEJHM0w4WDkxb1JLVVBJemptV291bUxrcVJOQ3RUTEpyRUhQSXE0Wk8tUlVaeDFGV2Y2REVidXFGN2o3VmJKaVJmVlRmOTVydExyejVEb9IBuAFBVV95cUxPYlMxT25wRUxJLS1qZENEdnJUVGtCMVJxX19VanNSSzFSMUVHQ2dIVGpNM3YyVGpFaENwdXZtamFvMmU0UHFQdlExSklEZjJzRFp2ODNfTVhianpuRTh4THZjMDlSbDBzWVZaU09TaG9mVWJNMUVkclBfRFBrMVhzNWJtUExUcDlPUHgyWXRKeG56M3h4cVVzNHc2ZkpjZEY0N2k4d3N6Z0pJTHFhdmd4b0hwY1g5LXEy?oc=5",
-     "fecha": "2026-10-20T07:00:00Z",
-     "medio": "0221"
+     "titulo": "El Gobierno avaló paritarias y un importante gremio tendrá un salario básico de más de $2.600.000",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUnRfemMyRWdkQ0pOLXZKbm42ektkV2g3Z1NTMDFPTFpGdGVHUkxRWXRkN2lvc29oX3dLeFMzVUNNVl8yNFp4Wi12Z2VsaWtHNkdqcUxndVEybXRUcWJxSFA5a2wwWE9SQy0yaFI5cXdzdWhWY3N0TDNMWEpySjExTTh3VURkUFRORE9vTjd0OW45bDRSXzdDc1RneGt6TDF2X1ZLdV9wRkhwdThnb0lzS1ZTQXdVMTFGRkZRV1oxZTFHb2EyTlZFN1hkci3SAcwBQVVfeXFMT1J0X3pjMkVnZENKTi12Sm5uNnpLZFdoN2dTUzAxT0xaRnRlR1JMUVl0ZDdpb3NvaF93S3hTM1VDTVZfMjRaeFotdmdlbGlrRzZHanFMZ3VRMm10VHFicUhQOWtsMFhPUkMtMmhSOXF3c3VoVmNzdEwzTFhKckoxMU04d1VEZFBUTkRPb043dDluOWw0Ul83Q3NUZ3hrekwxdl9WS3VfcEZIcHU4Z29Jc0tWU0F3VTExRkZGUVdaMWUxR29hMk5WRTdYZHIt?oc=5",
+     "fecha": "2026-10-19T07:00:00Z",
+     "medio": "MinutoUno"
     },
     {
      "titulo": "CCOO lleva las protestas del sector bancario a las calles para exigir mejoras laborales con movilizaciones en 12 ciudades",
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQWpEMnlPS1VoZVJ5NDAxTEdIMUFtMzBiaHo0QVl6SjJheGoya19CZjhUaFQ0eTdDU0RSVDN6c0VwN0trcksyMEdTSzlzWllCUVVsMXZyeU1taDJPcWhPZHlUSnVVREVKWVJ3Si1hVFJtVGFRMEEyZFZxQldrTEdyQmg1R2JMWVFFekpMYmVTektPd3Vqc0FnV0JSS0RsaGk2NW5HMDhJTnZJSldoaUdPZnprS2NKMUotZjhPdzBBV3ZVcE04QWVySGRMMGRKVGhlbEwxVjJB0gHbAUFVX3lxTE14d3YzMmNpN3FMb2Fzb0tmVW5VWkpnWlk4WDBrWEV4YlA0Snh0UEFjUFVPRklDWDBmMkhPOWRrVFZOOUwtTnVROGVzN1BDNkQzOEowQ3otTmJjYWF0T1JDSVBVZ0tNTGZDMDhCUm5CazMwTWNXS3UwSnB1dGNxczBjQ2U0dnItMHA1aVVSUVJ0bEstRUlCbGtCV2tYTm5jdDVPNnBxOEFqeEtua2gxMl82czRaMmdWbFlkLTAxNV9qTVFyanJYeFcydWxqX0Z0SFE0cE14Q2UxZ2ljWQ?oc=5",
      "fecha": "2026-10-14T07:00:00Z",
      "medio": "Elplural.com"
-    },
-    {
-     "titulo": "Los bancarios tendrán una nueva actualización salarial y el ingreso superará los $2,5 millones",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMDJzdFFhNVZwbjVLRHV6T2Q5Tjdha29qWEFDb3V1SDVoejVGRC1XTThhZzFQanZFS2ZtNjlfZ01NbnVhLV9iQUFrLUNKSG1KTEkwUkdrZDdoZTduMnBmUGhTRW95QTVRa3hScFZLOGRka0ZrdW9FS2k5TXFISmtFYmxPVmtOSEVxLXVhWjRYaDVXYll0a1dLOWE1UER4OVdLTUVWNTBpR2FiZ1ZBLXpNYWFVSF9LOVY5Y250UTJITWF3dTVvTjlITnlkd0ZodWRHZ094SHVic2c1UdIBygFBVV95cUxQczNfbElpRjJ3XzBtczFHNTVfM3pycVc0VTBkbTBJRkVFZ3JES1loei1CQURPNG9vNXowekZtdVEyZXV0WDBtWWlaV2dwdGFzUXVEV2RjSGU5b2NGdXg5VzhaVGk5WGZvSnFyeUlwNk9ZM3lHckJWRW5BWWtZMDdFenB6bWNCWUNlamlNUHFseVB3RmlQZnFFUVd4Z2twLTQ4V0hrNU5yY1g4NWFRMF9kSk1BLWhTcW40ckM4R2ZRczdubWwwdF9xVlh3?oc=5",
-     "fecha": "2026-09-12T07:00:00Z",
-     "medio": "Diario Río Uruguay"
     }
    ]
   },
@@ -300,10 +300,10 @@
      "medio": "Revista Digital Minera REDIMIN"
     },
     {
-     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7 y otras jornadas excepcionales: los cambios comenzarán a regir el 14 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
-     "fecha": "2026-12-06T13:36:36Z",
-     "medio": "Revista Digital Minera REDIMIN"
+     "titulo": "42 horas hasta que el empleo nacional repunte",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
+     "fecha": "2026-12-06T16:51:30Z",
+     "medio": "Diario Constitucional"
     },
     {
      "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
