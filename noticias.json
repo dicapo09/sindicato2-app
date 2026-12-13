@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T15:04:09Z",
+ "actualizado": "2026-12-13T06:37:20Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -7,9 +7,9 @@
    "items": [
     {
      "titulo": "Justicia obliga a Minera Pacífico del Sur a pagar millonaria deuda por plan de cierre en Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTWcwWGh0Tzh3UmljcFVDZjFYdGJuZHBGcGdFSldDTS1yeHFzUTV6YWE5NkZQajVSeHk1RkEwWGN0T0oyMTdHR2NKNXRNcjZLOGNWbnpHS2g0ZkJLOFVMUkdoOEJlS1c1aHA0YkJpMTFXT05UZFhVa0U3czFTNWcxc1QtcFQ0MXRZQ25KbktmWDQ1WHhCeWwtNlRPR3lTVF9MZk92aTlQekljWHdnb1dob2t1R1NmNkR3RGpqOFZNQWtuWl9fX0Q3RW1jaXVfdzUzZV9zbFhqNkgxQVhjbHRjZDEtYkZteWt1?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVG9nOEJ5Sk1CbUVIYjhyZWhvS3hPQlNUdDBGdGxVY1g1aXNVdDJpd1M1VlBJVExVcWQxWUNLR3hoVUVGejUyTGZDYmU4cU5JcklXRHlPSGpEazBjaktRU2V4SXpHcjFuOHA4cmwzaFFpdTFKa2JzYkU1X19ES1F1VVpETUJFSFlkRWFFZmJtRWJ1MThwUHZjT0x6NkFfQkhxNHp0RWx6TDJJSkRFZmFjaVNkbGRzTUhEWjZ1Q3pSWmdibzhnNElaNXBSbmxrZVNkREdtNE96SUtWNTBacnhjUlFSNGNvNGtfeTRVbm8yZTFxRWpKbVE?oc=5",
      "fecha": "2026-05-14T07:00:00Z",
-     "medio": "Diario Sostenible"
+     "medio": "Diario Regional Aysén"
     },
     {
      "titulo": "Acusan a SERNAGEOMIN y Minera Pacífico del Sur de retrasar medidas contra la contaminación en Alto Mañihuales",
@@ -228,6 +228,12 @@
    "nombre": "Reporte Minero",
    "items": [
     {
+     "titulo": "Sernageomin formula siete cargos contra Codelco por accidente fatal en El Teniente",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEJOd3RBMVItVVFXTmVYQkVpMzlCRUZMcWJ4akZyYmh5aHhSbFNzVFFveHZTS3c2VWExZ1FpN3JzT2x6V1hrSGJIbDBxYlNaaE9OWFZqMFBpY0x0Tkp0bXN4QUlrOXh2X2pkUWRRalFEa1RfbkFZX2Z3SVVlVE5NVEFVMlNSb1BxZDdSenRKNnVBUWM4ZlNxaHhJMGV3VElfam0xUjFkWmtiQ3ViWnFQTUl2bw?oc=5",
+     "fecha": "2026-12-11T13:23:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
      "titulo": "Accidente fatal en Mina Fresia: derrumbe deja un fallecido en Copiapó",
      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3hUeENVaGxKYUJ0UUlXbEg0enpiUnFpT1NXU1VzUG9QMENqQWZiSlFvRFU3Y2oxR3M0NEJQbzItczJOTEhaTzQ0UGx4WW1CRTBOTFZ4ZUdmWnl4NTIzUzF0TEdYVWxESXhWWFItdmRJOUdUdm1UcC1oUDlwa0J5NnRfaUVDSnplMVp6UDA2emg3NEp1Q1FYQ25ibVJXRjhoWXZpNnlTMWdzUQ?oc=5",
      "fecha": "2026-12-09T01:22:00Z",
@@ -310,12 +316,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3dKMDRicGtBTHZGTWJ4bWZxZERZOEh4dkZlTEdaMHJ6bXI3YXFzMGtEemFJLW5ad1ZFMTlvTUxfMElINk5pY01XVkhjcEpxU0N1LUphMi1waVNhcW1KYTUxUnJxNEk1czd5Mm84WXlzYnJUNHVEZUNMSWk4ckFoaWZnZDlyNWRpUk10RWNmVEFuZWMzdEdHYllfYldHdlQ5VjB0cER4NTlnemxZb2FaNnNqdlljNjZYeS1aV2c1TkxGcEFm?oc=5",
      "fecha": "2026-09-07T07:00:00Z",
      "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "El reto de valorizar los neumáticos mineros gigantes bajo las metas de la Ley REP",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejdOeHdHZmVCTWctNU96eDluQ2I5RjFSMHJDaG5FLXA4bGlya09QN2lZRVlqbmU5WXZyd1FjVU9NanFRc1BmN283OXpOS09vWkdDVzJXMmZVbFdHUXRpQUZPU25UTUJfWkJnYkVCOG9ZRVgxR2F0a19pQWhrYWJ1SklFc1VreVpMRjJxRmY3d0ZZR2ROZ2UtQURfQ1NOMG85RlNmZXVmNVFoUTZqbWZ2Tk9TOUdadw?oc=5",
-     "fecha": "2026-09-02T07:00:00Z",
-     "medio": "Reporte Minero"
     }
    ]
   },
@@ -330,16 +330,16 @@
      "medio": "El Periodista"
     },
     {
-     "titulo": "A espaldas de la comunidad avanzan dos proyectos mineros en la comuna de Lago Verde",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS201cHBDNWhqQVMycV9UbVBYU2ktUXllVTZXMUFTX1NFNWMwcjZZVXdXZnRBTHdqYktka1dZUmhHUUo5a1Y0MG1MU0dEMWQ3QmhhTDRJY2ZYV203ZHBHeXpCdEFNamdnN2RMSjUxOWlBTlJIek54R3JsaE5MN3NmeXRfZjZMSlhvY1FqNExFLW9KdjJjeUR6cEhZeVNmS195dEtwWEJ3ZHVNOUlRZ1hXN0pnLTRHelU?oc=5",
-     "fecha": "2026-11-26T09:00:00Z",
-     "medio": "Interferencia |"
+     "titulo": "Australiana Andean Silver inicia reapertura de mina Cerro Bayo en Aysén: prevén mil empleos",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWk2eFRCV2wyY3c1UnhVQ1dDdGczYnJfRXdBWWFOU3lfaWhxSzBzd1UyTEM0UnVvZEFDYTNuejFrOHZ0eDVra3JDZnZIT2hSZ0ZFVXJBZERSMHh3MU80a255N1NMTmZmMDFQVW1GVDI1SUxNRVRjNnVfTDAtRzFyeG1ld1NnRHdkaTNQRnJlSTB5WVJhMWZzSldLaWJ6U3lxTEJxTVM0WlhjdDNxMl9sVzNVRlJFN09m?oc=5",
+     "fecha": "2026-11-27T21:39:00Z",
+     "medio": "Nuevo Poder"
     },
     {
-     "titulo": "Aysén marca un hito histórico: 95 estudiantes se certifican como Monitores de Seguridad Minera",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXNOUERpN2hNNzBrZ1dwUlk1MEpGRVNQQmtNNU1UMUhuOFpNaml2UzZrYVJ4SjJXcmlBN0poR0NrUGtqUmdiUG1haDE2UkNqdXBORmVFM2pFcXd0dk40anVNTllzb01MQ0FnZ0hhZE41MGJZLUhVWWFrMDVrVURWYlMxM1VkZGJXWS11RWVHZ3NlM01BOURqRTFKN0RRQjdLSFRWcDB2Z3dhOWJKOHpjSXhVZXc3VmhUWUdVSWhXVl82eTVSdXdkctIB0AFBVV95cUxOYS1xM2s2bTJwbjlncWNpUVJmckRtZXlhNW1BRnluOGtlM21BckxMMS1VQWc0dzZVRDFnUFhqV3VhUll3SlpRd1p0UjdsdGtpdGVxRnNNSmE5QnpVOUcxdFJaMVpQVWQzVWJwY3pBZkk1OUYybDA4SUdZUGRvODNuaDNqdUpOVTBOamNrRzZySHhlcUcyYnkyR3JQV3FNVkZXTTExeG4yY2s4WDZNRXc3TzdLNUVmSmdBc2hPQ3c5cG45c2hBQ1pEc3hhU21SRVNs?oc=5",
-     "fecha": "2026-11-20T12:26:51Z",
-     "medio": "Radio Las Nieves"
+     "titulo": "A espaldas de la comunidad avanzan dos proyectos mineros en la comuna de Lago Verde",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS201cHBDNWhqQVMycV9UbVBYU2ktUXllVTZXMUFTX1NFNWMwcjZZVXdXZnRBTHdqYktka1dZUmhHUUo5a1Y0MG1MU0dEMWQ3QmhhTDRJY2ZYV203ZHBHeXpCdEFNamdnN2RMSjUxOWlBTlJIek54R3JsaE5MN3NmeXRfZjZMSlhvY1FqNExFLW9KdjJjeUR6cEhZeVNmS195dEtwWEJ3ZHVNOUlRZ1hXN0pnLTRHelU?oc=5",
+     "fecha": "2026-11-26T08:00:00Z",
+     "medio": "Interferencia |"
     },
     {
      "titulo": "Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
@@ -421,7 +421,7 @@
    "items": [
     {
      "titulo": "Minera Centinela y Sindicato de Trabajadores N°1 culminan negociación colectiva anticipada",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPczJxQTRncnlEWlpUQkh1aHlFVkotcnYxazUzR0ZDZ0ZDUFE4NVEwTUVIc3RrOWdMVnYyakhlQWVjZjh1VkZsdnRoQnFmTGpGZVZId1JTSjdkT0J3T1NPdWJOZUxoZUJTVHBGa21meGZPcDZpcHdUMUtWaVZvUk1LdjVXRTZTcTNkbHY5QmhQeC1Lc25CSHAwTC1HRGJaZw?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY1AwbUVLUXlCMVl5ZF9LR3ZqZDROQmZFZllYbl9sd2RIWGt1UFVSd1p3aEt2ZmhvQVlGeDZhd08zeTRQd0M3c1ktNlpmQmQ2YV9Cd1JjUWkzV3VFU1NpbXhCZ2loMzh5YVJpZFhBOENvajgzMXE3cUpRT2VjTkp3azNuRENSR20tWmxPdVo3aGlMVXZvX1ozaEVyS0g?oc=5",
      "fecha": "2026-11-28T08:00:00Z",
      "medio": "SoyChile.cl"
     },
@@ -468,12 +468,6 @@
      "medio": "Cooperativa"
     },
     {
-     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "Notimérica"
-    },
-    {
      "titulo": "Chile: sindicatos de Minera Centinela inician huelga tras negociación colectiva",
      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlBUaWdCbFBqRXlUZE1fak54MU0yQ2xsXzFfSDdMMlY0Tm9QMkliYmVrMXNzcUdXRk5xVUF4YmhGdy00TnkzNVYyUXVsR3B3TXZoMWFVeTlxbnBiLUJXTGZXM3R0VGRoelhQQ2NHR2EybGc2cm9hbXJlYm0wM1hOYzhPVjZQMzFZbkk2M1hmck9pVU9GRHh2Nk1KZTllZw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
@@ -496,6 +490,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObkI4Y2JmTWc2cDRwd1RFSWpiSnFhaDJFY0h5WmtrbUs5Q096OXRVVVMzdzZzOWNyeF9DdHJqQ0QwVENNMHVhM2QzN3o2ZnRLYXdITS1HWndqdl91bXpiWUpVTkRENDdCVUpLdHhoWkZPZHhKR2x0dHVXT1pNaTJTQlBDWlVNeTJCSlFlSEU3Ri1PeWs5S2hJa3p3VDBvNFJhVEN5dV9n?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
      "medio": "SoyChile.cl"
+    },
+    {
+     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
+     "fecha": "2026-10-07T07:00:00Z",
+     "medio": "Notimérica"
     },
     {
      "titulo": "Sindicato de Trabajadores de Aramark aprueba la huelga con amplio respaldo",
