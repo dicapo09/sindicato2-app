@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T22:15:28Z",
+ "actualizado": "2026-12-14T10:13:13Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -60,6 +60,12 @@
      "medio": "The Clinic"
     },
     {
+     "titulo": "Ministerio de Salud presenta proyectos de inversión 2026-2030 para fortalecer la atención oncológica en la red pública del país",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQckhya2FlR3IwUENPNy1ELVVyNm5ZSWYwX3JPWlFRcTMyN3V0aktnQVJRclRRZ0Q0V0RENGJKYlhZa0NrS21pejJ6NXFiQUFVSEpfV3RfN2JoYk1oNnd1NlluMWVVVWcxVElfcldvLXJ5Zmk5bzRrcUFpZE9iX1pFNUFFakNHenpFazM4U3h0a19EQmc5QTRERGxkVkxfeS1PQUw3QmlwVTlyTHZYZHNNU1QzS3Q0eHFubGhNTEl0ZWxOZWxsMnlLcnNnUGFjREg2VEtwUjNRVkQyOWg0R05lbnhBYzM?oc=5",
+     "fecha": "2026-08-31T07:00:00Z",
+     "medio": "Ministerio de Salud de Chile"
+    },
+    {
      "titulo": "Gobierno le subirá la vara de eficiencia a los hospitales públicos para revertir su histórica sobreejecución",
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0FNTkluY3VCVnFRa0dkSFByZjRUdjdDYmtDeUZic0xpY2lRaThiZjBQQmtVaDRfVTRpcEFUS0tqbmZCNFQzd2ZlVElXZVFhTFdEZElsMFpPbkgtYkpQeDZMTzU2bnVlV2g3SWtubjhMc3VkRV96WFBiQmRDTnFLaDh5U2o3VTVUT2swUThENXEyajI3aHRjUkJadE1DZklPeWJMbW13Q2FzdUpoN19oTk5uZWcxdw?oc=5",
      "fecha": "2026-08-24T07:00:00Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHBhZTJkTEt0RHlONmxJNDRPQjJYOXNfYlYxQTMwc2VYYXZjOFBWRHBndHgtcmVXSFRyZnlNOFVnX2twbm5UcjBNMThNSXNKOU1MdGI3bzh6WG9oWlFDbXJ3WGUwbG1iNUszSU9HcTFpbzRMZG83a0pNM2c5QV9YaEl5LVd5MVFaOVluUENoSHJBRTZXTHFaVzdBMkhuUzQ1R044SkdURXIxc1JxdGVTak1feVZMMk1zVG0wa1BVSjhrc1pjb2dpbDNiS3VFUQ?oc=5",
      "fecha": "2026-08-04T07:00:00Z",
      "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Ranking de los mejores hospitales públicos de Chile en 2025: La Posta Central lidera la evaluación",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYzdtZFVlTTZEcm5UU0U2V09hbnhQcmZPTWFvTzQ4RlhUU3JmcWVWb1FZVzZDY1pHVGwyekFBN0gwdi02UHhlMmZJNkowdDdPSFF4Q0dzNzF3U082WFpxdjJKRVZpUFk3WXgxSFZ0anVSVWhCUjNJZ21MMWFoejY0LXhzYTdSZl80YmRJOWJZV1YwTDgzRDdCVmJ3Zzk2NTB5WGt6UDYtdVhJTVpLdFdxMTRuUmNZdm5uQnl4bNIBwgFBVV95cUxNdUpwRmNzNGdMSWJLQnJkNmxIYkduczdZTVJzRXNiTHZlMGZyU1FxVld5Qnp5emZxQUl3Q2VKZGF1OGVlYnlKSjB2a0FjRmoxWGNSQWVLREx6eEVMOXZ3eHgyVUNmdzBGb3V0aEczWGVYTEJ1dWhLVWdEUWpoTFlqaVlKWjVyVHh1R0p2cy10TjlwYTlBaXFaRTBPZnNTR1RqVVVIc1dyMGQ1YVpwanZOY05ZVXZ5TkRPSFExVmVYUHprZw?oc=5",
-     "fecha": "2026-08-04T07:00:00Z",
-     "medio": "Meganoticias"
     }
    ]
   },
@@ -102,15 +102,21 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
-     "titulo": "ANEF publica catastro de no renovaciones de contrata en la administración central: Se cifran en más de 2 mil los despidos arbitrarios",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbFlFdGdNZkRVMlA0UktlNjA5dm9JWkx4OTRKNnJlYk4xUGgzWU9rS3gyang2SlRobjJEeDMtZ1RpWUd3NTdBeVBuTE1Mb2Y5RFFWclhSYllZTFZwT1RORFFzMmtXRHp1U3NjUnhPNXlvd2hjY1owTjdxc1lMWWg2Rl9VeWpuR1RtNjMzaU1NX2hqcEh5SWlkSUhwcGhkcXFLeHpzMk9GdzJxaGRkN2xoeWN5LUIxYzVOV2VYV0RkRkRuVlZCVUV3MFdnVEpvbnBYRV9hdjhVc3VCa0NDczZQMXE1SQ?oc=5",
-     "fecha": "2026-12-13T16:57:30Z",
+     "titulo": "ANEF Atacama advierte que los recortes y despidos afectarán el acceso a la justicia y a los derechos humanos",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVBtSlJyamp1ZXBNMWVrYjBtc0dNNEJtRkNKMVJKbC1YUlFBdGlydGUtSkd4dUZiUDJhRXZfVkozMnQ3VndyLUphUUJKTzI3REpzSXBOQ2hwR2xJSmdMamtuSmNtZ2g3Nnh5U0gtbDRWU2ZyM0NNR2VsM0dLRmgxd2prYVJKRmZ6bDNYSk9nbV9ubzVHMUNVMkJNNy02MkZxUjJwQmdBRWJFREF1cFZ0Nk93REU5NDM4SklPZkNfWFBCQWs?oc=5",
+     "fecha": "2026-12-14T06:27:11Z",
      "medio": "anef chile"
     },
     {
-     "titulo": "ANEF Atacama advierte que los recortes y despidos afectarán el acceso a la justicia y a los derechos humanos",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeVBtSlJyamp1ZXBNMWVrYjBtc0dNNEJtRkNKMVJKbC1YUlFBdGlydGUtSkd4dUZiUDJhRXZfVkozMnQ3VndyLUphUUJKTzI3REpzSXBOQ2hwR2xJSmdMamtuSmNtZ2g3Nnh5U0gtbDRWU2ZyM0NNR2VsM0dLRmgxd2prYVJKRmZ6bDNYSk9nbV9ubzVHMUNVMkJNNy02MkZxUjJwQmdBRWJFREF1cFZ0Nk93REU5NDM4SklPZkNfWFBCQWs?oc=5",
-     "fecha": "2026-12-13T04:43:26Z",
+     "titulo": "Unos dos mil despidos por no renovación de contratos avanzan en el sector público",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZWFJRnNvaGg5M3RldzVhbEx0MmdUb1NJUGprR0FabF9PTlRBUFJSTHBvLXpxVU1qNXhwZ1BjMU9IdWJwWnpRNlptcGd5bFhueDJkTmRYSHBaZ0NKOXIzZkVGcGJkbDU3cWoxYXBsN0Z0Z3JkOUFMN09vV1VXSklKUUF4MmJfS210NlUwZVE2SXZSb0ZVcFdCdnA1Z05pOW53ZzNkLTEwYWNhbUFqeFp4Q1k4X3Vzb09iSGZETXNxMVJvRFpGQXBiN1ExNjJDRUxKQ1ppS2VMakotb0s3czNVcWZKc0hOdkxBVGJ5RG9mRjI0YXR1Y0E?oc=5",
+     "fecha": "2026-12-13T18:45:21Z",
+     "medio": "El Clarin de Chile"
+    },
+    {
+     "titulo": "ANEF publica catastro de no renovaciones de contrata en la administración central: Se cifran en más de 2 mil los despidos arbitrarios",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbFlFdGdNZkRVMlA0UktlNjA5dm9JWkx4OTRKNnJlYk4xUGgzWU9rS3gyang2SlRobjJEeDMtZ1RpWUd3NTdBeVBuTE1Mb2Y5RFFWclhSYllZTFZwT1RORFFzMmtXRHp1U3NjUnhPNXlvd2hjY1owTjdxc1lMWWg2Rl9VeWpuR1RtNjMzaU1NX2hqcEh5SWlkSUhwcGhkcXFLeHpzMk9GdzJxaGRkN2xoeWN5LUIxYzVOV2VYV0RkRkRuVlZCVUV3MFdnVEpvbnBYRV9hdjhVc3VCa0NDczZQMXE1SQ?oc=5",
+     "fecha": "2026-12-13T16:57:30Z",
      "medio": "anef chile"
     },
     {
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2RfVDV0NHlSR2lqeGZKQnZtdnBYTlZDcXc1WjgxUDZRV1VPQ3gwQ3Iya1M2RlNfZWtHWm9FTlk0WHZSOGFsZ0N4a2s5RDlKbGJzSzZfSm12X0UzZmtaNjgtcGRsV0ZSN1o4alZwQlI3aWFFZFY2dnZaZXR6Umw3SXlIZEZsV3hUVWJOVDRCVG81N3REeXU1ZEMwQ2Y3aGtaVGRRRTZOLUZvcEx6SUVlNVQyM09NNUN5Y2laRnNUVUhvV3h5VDhBV3p3?oc=5",
      "fecha": "2026-12-09T21:07:08Z",
      "medio": "Chicureo Hoy"
-    },
-    {
-     "titulo": "ANEF advierte debilitamiento institucional tras más de 2 mil despidos en el sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZXJPX0lJMjQ2QllqQkV1Vk5rWmhLYUxjOUhDVmViNEk0YUhCR0d6S0V0OEphaGtYamtxVkVrV3FySXBqejhHS2UxclZzbGdGS3prV0lLcHZqRW1ManZUUDQxYzVjNDRPQm03MG1qUG1fVy1KM1Q2UFNwUzljTmJxbG5sWGxhVmVIUkVNd1h6bi1NbjV2d1FkMzAtdF9NcXNQaDNsX3YyRHZGRFZ0UDhEenRnY1VvdEdXZW9RNWVpYWM3Ylp5?oc=5",
-     "fecha": "2026-12-09T20:11:20Z",
-     "medio": "Universidad de Chile"
     }
    ]
   },
@@ -197,6 +197,18 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "El Ministerio de Justicia lo confirma: estos funcionarios públicos verán reforzada su plantilla en toda España en 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY1RmdjdmeTFTZ3AwMmxzZEVPWnBsUkVYOVlCUGhhcTlTb3NPODlmZ0JpcUJzUXlCNkwzN0h1N2dzWHM0SDN1Ql9qTExiaXM4NUVuVWdHdGhySmJ2VjJxOHRzT0xDUGw0UXVjd002SEdkS29TMUEtZmhNV0FWemlzbzdMOXVKVFNLbl9KT0t1SVU4X2ZlN2gzYXU2ZlBfR3czU1ZibWhPd3lOSWQ1X0dmQ2thcVM0N0d6U2Zud2NTck54cTBtekIyY1R3S1drYXpqam85RFVfU196ZUJUeHk0TFgwUl9hZDhscF9CRFJqOENXYzN5bXBJ0gGEAkFVX3lxTFBBZm5ENFdabXVsSmRnVEE1Smk5bkp3VFhPVTU5MUd4UUNUeHNfTWlDclRWZWNxdmsxMmpwY3RWZlVSdW9GTkNkNFU0NU8xMXBUOU5VNEdQaG10U3pCdWpEbGIteVZyUEFWeXlTUFhFSVJma3J5RkNDMmZxM1k0VGhsUEtzWFVrYXg0QjBmM1JqWWk4cTdyUnFadnh4M0ZaWTMyWkp5MnBHUVh5TjhFeFFxSVA4YkQ2Wk5HWU1HMVg1WmFLNEVnSm9MaWt1X192Q0xCczNTdzNxRXZhUnFRQVVkbGRZWUNSX242eF9rajlDUHFKNDE4ZEZQVHZKU1FaS0xOb0po?oc=5",
+     "fecha": "2026-12-14T09:36:32Z",
+     "medio": "Mundo Deportivo"
+    },
+    {
+     "titulo": "Alertan autoridades sobre fraudes que usan inteligencia artificial para suplantar a funcionarios públicos",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORU0wakp3MlQ1LXdzR3RUREgzcnhCTkI3dkgxOUFPejluREF1V3h2TG5XUGhZVkgxUVYtb2Z3NmcyaHN2RW5DeE9ZNHBxdFNZRGdnVXJFY1Ffd216TUs4ZGo3d1Y2aF9MekNWZVJzalUtckRKSW1kMUxmTVUxeVdPRTk4aVRlVDByci1uWVdqS0xPNmVQeG1LMXowZzc5TDRCU0pWUThmcU1tSnZkZ1NKVl9qY28xUHFzNGR2cXhtaXVhUk91ZFpKQXVpNEdQOGFFUFhYWmM5aUhXbkV3WkFDMHRB0gH8AUFVX3lxTE1yUDM3MlB1Nkw1YUtnY2Jfa2x1cGFjaGxLUHQ4bDA0VkQ1bDAtbjVhSG9uZ3prQmwzS3ktVTZwYUx1Ym5Nd3JGVWVfX3lpNkVldXFlcFpMZnFqUnF0bW54WFdhSDNJQzliR1luc1ZPTEo0MGtIS0VIdVYwQmd2MTlhN3psbWhLT01iakhGeGtoREttSjNkS0xvc2NWM2JFZW1LSFpkTDlRQUM4YklJSkY5WnZnSWdENExUYjFoTnpCTzZBMGREb21aXy0zZjk4ejBVRGQ2bHZ3S1k2bmJKNFctTlZnQll1QVRFUWdTaW5QQjZURzhjNERRb01vbw?oc=5",
+     "fecha": "2026-12-14T01:18:00Z",
+     "medio": "Infobae"
+    },
     {
      "titulo": "Tribunal Constitucional ratifica financiamiento del INDH y solicita precisiones al Ejecutivo por Ley de Presupuestos",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVWs3RHlTUXp1WDN6bWtXQ0U5dm1zMFZEUTdaSUc3V2ROYnlTenRkMlVJbFdHdmpNb1A0X0dPZ3JuZlRUQ2FSSnRVQ3JlQmhwTWh0aHd4X2VQMFZ5RjFaNXpfcUEwYnBid3dYYkoxVlNQeWZPLUxzaU12VnJIS0RkblZJM1BSOXNXMmVVbDZoa1Vqb2xkRHU5aFN6ZUgwRkFWNEZWRHlieG0wWVJqN3JJa0M0aEVWQnI3ZnNTLTQ0QlJwN2pmN2EwbG5udm4wc1YwMEhNMUU3NjMzaEU?oc=5",
@@ -211,21 +223,15 @@
     },
     {
      "titulo": "Ausentismo de funcionarios públicos registra su nivel más bajo en cinco años tras mayor fiscalización de licencias médicas",
-     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3UnhuUHdEdmdXUEVoOHFya0YzbXVCVFh0TGxTMWhPalNSa3RxVDdkWFJXd0dBNWtYYmxkYm5kUGMzQ3JlZmViMU9NcXFrcmxhck8xbjJuZ2Y1Q0NmN1c3MzRjZjhHdlNIMWdaY3VLa3loYkZXYTV6QlJVMk1CUQ?oc=5",
-     "fecha": "2026-12-13T01:59:27Z",
-     "medio": "¡Radio Angelina!"
+     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNzk4RjZXNEJIQmtscVRNZXBrTENHYmYwTnh0aFV5WjJrR2NfbEh6ajdRSS1qMXZ0WS1XOGE2c3Y5dXEzcGxvNlhLQ1VMOWxLZnJlczZ3YVlCMGlxbmlpd0p2bzZTM2JHUDFSUDZWZzhBXy1OSDVIODZJZm10Y2c0Sl9YeklkNy1leHQyVXRaejhOZHNrUGdKejl1MVZHYXo3MzBCb3ZDd0JXN2xDRjF4LWZLR0NTS0VSUE1OOXF0UkFHbXpfYkNvVU1QRHVXVWhXNkM5X3FKdkdncjdUdGwxczZ4VkJSd0xWNXhGcUN4cHFNcTVDY0pQNE9aVWg?oc=5",
+     "fecha": "2026-12-13T01:59:41Z",
+     "medio": "Radio Camila TV"
     },
     {
      "titulo": "Ausentismo de funcionarios públicos cae a su menor nivel en cinco años ante mayor control de licencias médicas",
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQY2F1THZBQ3pTcWxmUm9nejU5WExLT2ZUTXk4QlptRy1EMUhGLUJOVkM5NzdUcGQ4ZDBfUzVjc3VmS3hCUmdDSEx0aURSdVBuMzNlZklBbHMtZFRyTzlEOGotLUY4UVpGLUpGMnpJSzIwME9uUGkwbHZ5LTluZTNaQ2ZCbkI0TkRzelEtenRvaEU1bHJpTU9VMmFMU0NKaHYxaS02ZHVTdkZIQ2JESUdMeXhEQU1WZ2lieGxn?oc=5",
      "fecha": "2026-12-12T07:00:00Z",
      "medio": "Diario Financiero"
-    },
-    {
-     "titulo": "Gobierno habilita el desembolso del aguinaldo para funcionarios públicos",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc0h4MjJXUGFMdlc3cFhiVnRqdmZHNWJKdThIbzVDYktjR1JRNV9neTZtb1htS0JySERHRS1SMjBrMFhRZFRNZ2JuYXJnZFdpVUxYREtIX0ZIblJmVHpqc2JaUkVnTm1RTFB3Z0plS25VcDlYSXkyWndXQ3J2YzVsWGxjcVdGbGZ5b1BUQjRYb2oxckVCR00xbGQzNHhUTUllXzFvRUNn?oc=5",
-     "fecha": "2026-12-12T00:26:34Z",
-     "medio": "ADN Paraguayo"
     },
     {
      "titulo": "Reajuste del sector público 2027: ¿Cuál es el porcentaje de incremento que se solicita para los sueldos?",
@@ -258,12 +264,6 @@
      "medio": "Publimicro"
     },
     {
-     "titulo": "\"Bajeza moral\": Gobernador Regional cuestiona recurso de parlamentarios contra de la Ley de Presupuestos 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLWlQOXRSbjFCbFdhT3FJRXBpcXBXSlhweHhKLTEybFZTOWE1RjVhNVpWTWlselVjVFJHS0VtaHlTUzVuYmFWS3k0N3l6OW5FbFpLQjRrY3NsUXlTRVJ0aVRJU1NJY3JocXoxQXVYX0JXMFRkM0wzcVZacjRyY29sT1lDMUNpTXFvdDRjRDQ5SW9QckVJaEtXeU9uUE5aREFVVmppQUVPX2MtMHFUWC1reERrTW12dldNOEFTY21kWWQzTzc5TGhUU01GR0I3dw?oc=5",
-     "fecha": "2026-12-10T09:42:00Z",
-     "medio": "Antofagasta TV"
-    },
-    {
      "titulo": "Procuraduría ordenó verificar títulos profesionales y experiencia laboral de funcionarios públicos: estas son las nuevas reglas",
      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOT1RQNjVBV3hxM0JEYVJ3TGo0bE53VWM2dmVXQWZvQTE4LUtEVVlnVzV2VERKZDdGbHFNNVZucFMzOWFmWFZ6UVdDVGk4SnVIVGtrRFpOZ2ZDdVR6ZHlFQWlfQV9HU0k3dTk3RWxFZGN2WWZOX0ROeENqT1h4UXk5SHNRNG1hTlBzdE9FWW56TGVDVlp1cFhsV0o1V2hrWWoyay1Kd3h0Snh6dEV4aF82ejNNSjRMc3ZsbU1BUVNQc3liRXhzalB5eEZwZHU0TW5pck5ONmJSRS10N3E0RERmQ3JXWnZGOWVvQVVkQmhWRlNONmtSY3VQbGloNVBCVklf0gGbAkFVX3lxTE9VRXliY3ZsUW1WYW1vMVRpRjdFN0x2SUlzZndEU1NKWUxZbUd6T2RqWFV4V0V4NmpYanEtSTZpRHVZbUhRZ19QNUtoNEkwMmZqWGcyNFM5Y0dSVUg2b1JISHpNaThCV3Q3QWFaaW94X2J2UXUwVTE2TXA3NkNyazhTMUJUVFo5eU1oQUNlM0NIOU1rZ1BwZzlRMTcwYi1nZUR5S2FsMDAxYnF0ZWpweHpXc1R2a0x4MGZzY1h5V3RlUnM4NVRoN2F1Mkdjb0l2ZC1ULTFtaVR0OEh5MnN5QmMyVWhmQXRlOVBiTWMzY0lRQkQzcjRFZFJpTmg2U1MydjdpNktYZGYxYURaRkoyVWhRRGFvelZ6THVCQ3c?oc=5",
      "fecha": "2026-12-10T00:57:00Z",
@@ -271,9 +271,9 @@
     },
     {
      "titulo": "¿Quién responde por los funcionarios públicos desvinculados? Se agotan los plazos y la ANEF mantiene la alerta sindical",
-     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ1FxR0x5NGk5UTRRX2xNZC1IWmc2LXQ4Wm5KempZeUpERVY0MDgtcFJjZWsyNFlfUDFUZFJxMDJRY1BsalIxbWZnZzFOUVVmcVdZcXdCZElnQzlhR3FGV3VQTW9idV9LcTZWSVBBQXhkeW55VlBSR1hUZ3hpQ0tMTEgtQlJwTWxTQktpcEZJMl9kaWxvTXF1RUl2SlhHTmliNHJ3OXRRanF4YXJnOWZyc0hwc0EzaWhnSEw4UFNQZHRQZWxHaEN6MGlkRWY?oc=5",
-     "fecha": "2026-12-09T18:33:40Z",
-     "medio": "El Quehaydecierto"
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSlhmeFh1TDEwdEotTnFFZ0xnNTdzcld4SHBrRHBNY0xGWFZJVS1zM2VXNE1fanE3TTRXUWI4dXBITzA3UUI4QU1JbmsxSlJCektVdHJXc0Y2M09rRzdJT0ZyWFg0eExla05zaEhmMnlrRlRpYm5SUWxfdzMtTWtUZUczVllCTEI4dmRQYXFzcnZiUnpoRUlqczdWVVAtaTFlc0RDMmhFZlVvOGJmWFZjYk95ZERXTGdlbjJLRlNEZUdmT1JGLU5hUA?oc=5",
+     "fecha": "2026-12-09T12:46:04Z",
+     "medio": "elmorrocotudo.cl"
     },
     {
      "titulo": "Jueces impugnan ante el TC el retiro obligatorio de funcionarios públicos a los 75 años",
@@ -304,6 +304,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRXNxaGhzYy1OT0tYY0RVdkxUNmZKT25BUy15SEI1NU9rRWh0STZvazFzNUJyeWstZGZITWtPdzMyU3piR08xUUV0QXpIbG1CZ1dFbkpTLWtjVUdXVTR4eE5xR0hYRnpscHFSY0JZbzFrenNTbmRRNnJZajloOGtiVXN2MjRRTFdMQ21TWlRGcldadFBnUVNuTTJTNlhUOHVRZ3BkbVhQVGM3WnZTWjgyMVlKQ2tBaWV3VktHdTFHTy0xSmw0UUhsUXVCUGdjUEhEeXotZUN2SUpSUE5nOHZoZHJOQlZnc2tMSTE3d2VDeXMxbVptR3BTNklfR1h5QWZRR1Z2Mi1OQzBWLU9OSXBmYlVuQ3gtQQ?oc=5",
      "fecha": "2026-12-04T08:00:00Z",
      "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Anestesióloga fue encontrada muerta en sector de pabellones del Hospital de Villarrica",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1RpaDhKWnpVTFlPZVAxQzFacXRFMndGOWluWFZEYUpYNFZReVdhUVkteUNKa1ZVY0ZMSTJMSWlja3ZFLTlKaThtMlU1LXBTQlZuSDJnejhTRDMzM1k0aFdFZlNMWmJoanpnYzByRDhOOEZNcmRvLWVmbVg5LTFxR1hoRUllVjA5aDJtODRTbzh0XzRMYmtOUWt3Slhab1BPQmYtTHZlNE1pbGw0ekc4?oc=5",
+     "fecha": "2026-11-28T08:00:00Z",
+     "medio": "elperiodico.cl"
     },
     {
      "titulo": "AVANZA LA CONSTRUCCIÓN DE LA AVENIDA ALTO COSTANERA PARA CONECTAR SEGUNDA FAJA CON EL NUEVO HOSPITAL DE VILLARRICA",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbGt4RVhTbzB0cGotTjlIRnNVZlA5d0FHMFFKajBYaEhHWkQ3YVU3VGdLQy1XY2VEVzNmcnNoSWZpOFZDYzJtblI4NHdEYlFQX2dpQlVlYk1jdEFsMjFFNTV3eFZlXzZpMU01R1VNUTBhd2VBb09Mblhwajc3S1ZDREFDU2RlVnlBWFI5WHVkUHdncVNtR0JjemZKeUhra29JYmN0ZzdaSVRTRnhjUlYzdHBMS0pfRFhYaEM0TzJZTXRhY3BRelcwWFdXVQ?oc=5",
      "fecha": "2026-11-05T08:00:00Z",
      "medio": "Diócesis de Temuco"
-    },
-    {
-     "titulo": "Villarrica avanza hacia un nuevo modelo de atención de salud centrado en las personas",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDN5S3cwVld0VHg5RVdxM1IyZ0VJTERZNzllZ2djWVFqc0JPUFQxWktZM3liYkd2NEtDcThvbjdGdHYwRmdUZzNtRmo3UHpKdmM1VHpCdXVqc0Fzbkw2VExzdFduR3BkdG51dXVueUwzN3R1dnpZTlYzTnVWQU9XVkhtTmlGQ1BpZ3RfekpiZExJTzdIMm55OHF2b3lBZjVOWGZ5R3lxVk8tQ0w1ckppODlIUERqUQ?oc=5",
-     "fecha": "2026-11-05T08:00:00Z",
-     "medio": "radiouniversal.cl"
     }
    ]
   }

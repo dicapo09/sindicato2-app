@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-13T22:15:30Z",
+ "actualizado": "2026-12-14T10:13:15Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "La provincia de Quang Tri está animando la temporada de festivales de fin de año con 22 actividades culturales y turísticas.",
+     "enlace": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UNDNzNTI0b1JqV3FzejBna3hHVjVtNGRqbEg4dFZULTRQRkdPNWhJQ0JZcVZEM1FMdV9OSUVNcnRCOVdZeGNOSFVwNkgzOG82UlJJ?oc=5",
+     "fecha": "2026-12-14T05:54:44Z",
+     "medio": "شبكة تواصل الإخبارية"
+    },
     {
      "titulo": "¡Por octava vez! Chile conquista el premio mundial de turismo aventura",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVC1id0ppMy1VSmJsbHg2dHdGQVFSeGp6RktQOWw0ZHB4TnFIRm5wMjlZdmRSMTgwcG0zZ3p1bzhCbnlYcEc2LWRvbERLWVA5elZlZzNLWURyOF85b1h1MUJSQmx6NUF5NzVZOWwwQkwzdS14a1Njb2RZZXA5Z0RGeTZhdkw5aFVnNkc4aVVhaDVUREJYcldtZjZxYlVVSzNMMmMxMU8zei14aFVKMUZF?oc=5",
@@ -18,6 +24,12 @@
      "medio": "Canal 9 Bío Bío Televisión"
     },
     {
+     "titulo": "Chile gana por octava vez el premio al Mejor Destino de Turismo Aventura del Mundo",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZDFDQUlGdjlxVkxhb0ttNmlwV1ZwRzNyUWJvWVA3bzljcFdyb3JlNnY3amNlS3JXd2lCMVdnVFN6VUlKRXdfSElJc09naG5zQmRfWncyYjdadmZEUHNLTGJXaHdVVjM4MDVJSVhfdFBsc3puOGpxRndYYzBXWW9LRWsya2h1T1pnc0l3NWRUSGFBVVdFV0RCYjhLMVV6bFZSTF9CWVpKVlBEcDY0b1N3d0JObks?oc=5",
+     "fecha": "2026-12-13T15:04:25Z",
+     "medio": "Portal Metropolitano"
+    },
+    {
      "titulo": "La temporada alta del turismo no es un buen negocio para todos",
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09IRGVMR1NQNl9IdGExNEVneTFYbF9EeFJhVFdnVWV3anJaZWRNZDJIdGNJd0NsbUZxM0tLUnVPYnhkWEpic2pzdG1JU0hfWU1iYXBuVkxZVWhIMDNJNThEUWh1SmdweXd6LWxodGEtSlUtcjUydDdrUnh0czVSSlZ2U3dpZHU1Y05mRU5hZkJLWVJMWlA1UTlpVFFlYnZLcGZn?oc=5",
      "fecha": "2026-12-13T14:04:42Z",
@@ -28,18 +40,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTU1LYV9uNExCMGlHZVYtU19RLUN6anVSQnZmRHE4NFg3WEUwVHVmbDlqd0NlLVV5QkpaOWRkejBBNnVQLW9ZMklWb3BhUEhNZ2tnTHlvb1VoeUtrdzNWLWFveFVQV3lGYU04M3NjUFQzbzc4UE50VmJ0NUVWLVgzSmdvNEJ6eXJsY2ZVUE5wLVR4c2VkOEJQN2FTeG5nM0VBTXJDb05Rb3VWTkZtWGFXUS13dmphZks5NW90WDN6Y0xFYkhQZDBQU2h0NzYtQjRRQ0l4dV85V2FvNTZ5RS1Zc2RmSXNqTWE3a0ItZUNtYVI?oc=5",
      "fecha": "2026-12-13T03:02:33Z",
      "medio": "El Mostrador"
-    },
-    {
-     "titulo": "El Gran Jujuy lanzará su Temporada Turística 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOEpGZm5pRC11ZTJ4YmRhbnNXeUFrX0dlSUtVMWRvU3o2bTl6ZHBjYjRqU1M1NFh0QnJZT000YjVmVzUwVVlfdVlpR2ZPTG90YjczclplNGNiQS1uV1p0Rm5kSFNsTW9NOWxmMFJ1bTl2NWlUeDY3MTFZN3paUjhMQXhIQnRXZkhFZmxiajIzLU9PY2FRbFQ1aGhodEY5VmtvbFFPNnRxRjRPZ2ZlRlhpNks0dHhVSl9T0gG-AUFVX3lxTE0tYjZCS0N4aER6czYzZGF6aVZuMmg5RkNSM1MtbjdTM09KUWVVbHBBZWxlelVoS05POEd1cEZQMk9LaTBJbjRhU2lZcHMwWVFXN2ZwczM0SFB6bTNmVTFiYjJqNXZnaGhmTURfa09sUDJ4Q2U5QThqamVTTnJrVXctbTljVFZHNW9XbnNIMkFkbjhpcF9qSU9yTU9abGpCUENCaWlTZmo1ckIzQzZEYzJoWnBJT1hRblhNX3U3ekE?oc=5",
-     "fecha": "2026-12-11T13:41:00Z",
-     "medio": "El Tribuno de Jujuy"
-    },
-    {
-     "titulo": "Argentina y Chile destacan importancia del turismo chino para el desarrollo local",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTNLZHFIQWxETXc1SXdtVGlNWGxER2NxSVVzMjJZOXB5OVI2SFNwN0RDNGsxUGVQWFVHODI1ZF9oVGRheHM2TFR6U2cyME1qOXRxeDVfcERpeF9sNzVIUzRzVGtOQWNuc21Ec3NkT1VSNGpiYzhGanV4X0dzWDN6dnU0VzJ2NXNRbWEtT1RxUXQzS1IydTFxeXRVSGpxUmwyYl82RVZQR3F5SlpV?oc=5",
-     "fecha": "2026-12-11T11:55:06Z",
-     "medio": "Crónica Digital"
     },
     {
      "titulo": "Gobierno Regional y Sernatur dan inicio a la campaña “Vive la Región de Atacama 2027” para potenciar el turismo y diversificar la economía regional – Tierramarillano",
@@ -58,6 +58,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMHZjT3ZETXZnMjJ3NW1qLUo2aEk3SWl4UXdNTTQzYWQyUmV6QjJ4UXVYVHdmMlRVYXcxR2lTX253SS1xNThiUFhKQTZPUkRldHAxcDlZREhJWnlNTHFMemZNeXZ4cXBoZ2NEaTgzS2NRMDNPUFNzVTVadXhyZHRBWS15RzNTbnducXBZMHZkdHVfTkZaS0lhb3ZaNXo1ODA4Vk9keDVnbWlyVEYzb1NZUTZfUUtwSU9GV3c4ZURJd1Zndw?oc=5",
      "fecha": "2026-12-10T17:47:15Z",
      "medio": "Región del Maule"
+    },
+    {
+     "titulo": "Atacama destina más de $4.500 millones al turismo",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLVZWRW9yVE5mcUxJYmN5eEg2cUtsRzJIRDRWWnF2OWU4WHVDZ002TldCVl92STE5WGNleFlnZEZSeEhaRExtX0xZWmc0ZkJZV1FwRGx6WDNtOFBSSDdsUl8wUXdQbVdDZENCaWtsV3dfMkZ0dk5JSnptTUI2cXdRRGhDSTdjMEkzSDRFMWJUVkloUHlFS0Y5Si1HRFRUNzE3aktZRHFCc3p3VkRNUUZYVnVUeEtzXzJGTXY0aFo2WVdNa0VMa1pXcC1JNDhxb1FmYUJNdzAyaHhwYzR1YlpjcTJGVUo?oc=5",
+     "fecha": "2026-12-10T17:00:00Z",
+     "medio": "NOSTÁLGICA cl"
     },
     {
      "titulo": "Subsecretaría de Turismo, Sernatur e INN ponen a disposición de la ciudadanía normas actualizadas de Turismo Aventura",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcDNGX3JtUTlScDhjWmQxSEJ5dXNuWnM3bm5vcjlHSWxYYVFYWFdCU0UyeVVRSDJnS1ZsQXRhdHZSUU5kdmZTdkVMOFJtSE1NdUJNNnVHLVA2Y1FBa2ZDN21aVVdVczRIcnhaMVlCSXg5c0Utci1ULUc1QUFMaGFhZ3BfRFMwa3Z4SnV1STNhZHNJdjYwQ2k1TEFRcWhWYXJaYS1XaEZoaVFSSUEwNk00eEdqRnZCak85bjlxZkRianFfRWVrZ3FQNnJ0c0JMVWRUREZfWkhNaWJCQQ?oc=5",
      "fecha": "2026-12-06T11:30:00Z",
      "medio": "El Desconcierto"
-    },
-    {
-     "titulo": "Sernatur y BID lanzan plataforma gratuita para empresas turísticas",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDBpUGJnQTdaanhyMmkxelNIaHpYM09ab2dTaUVKQW1wM2hqVWlrQ3IwSlI2QUJmc1Z5WnpLTG43bE15LWNvazRFbGF3bm91TWROeUdLWk5vcjFzdld0X2tPVG5SR0VKN1hwc0JQUE83blQxTmlKdHREOEJaekt6bkpHQ3pGcGpnNkcxbUd2bkhWbHV6NkNDVVBiUW9pT2c?oc=5",
-     "fecha": "2026-12-05T22:04:10Z",
-     "medio": "Portal Metropolitano"
     }
    ]
   },
@@ -162,12 +162,6 @@
      "medio": "araucanianoticias.cl"
     },
     {
-     "titulo": "Qué ver y qué hacer en Lican Ray (o Licanray) | Lago, playas",
-     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82eURqMEhBOXRORUlzZUJzZzZiOG80RUk4N2ppamVTeGhJSVdQMVRINHI3dVVobDdfb0lYTmhYaGZTdUVjLWdIS19xTW5aSk12dllrc1J1WWxuZE1uSFU0NUk1TnYzUUg3ZHRhclhBZlhoR0FR?oc=5",
-     "fecha": "2026-04-14T07:00:00Z",
-     "medio": "Quiero Viajar Sola"
-    },
-    {
      "titulo": "Turismo de Melipeuco cuestiona cierre parcial del Conguillío",
      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81UXlZOU9ZamxCaDVMcnhqN283UElja1owRU44ai1xX05mT3ZxdDVHbjdKZzRWby1VbUx0Q3QxOVlIRmxVeHBaUzJLSDFYMUtNUEdYWHM2SjVuNjFTZWREM2plVjlJT25lVGVZODVHc0NKS3NsRlE?oc=5",
      "fecha": "2026-01-25T08:00:00Z",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWlMMkJMeUpOY1Qwbi1aM2JHa2NiNk9qajVNRm9vN1FLcFN6aWlXeXNWNHFLU2djcmJlelhZeDJxNXFKdXpIWmpaeVEtWWNmaGFRQ2pIUi14SlJjeG1oejNTWElKR1htVkV1LW9ZOWJiVk55eUVFX0RXMDRWWnRTYkRUYkJkYWwzTWVZb3h5X2Q4NGRzMVI3al9YQThJYzZsTmRNZnhFVTVjallH?oc=5",
      "fecha": "2025-07-25T07:00:00Z",
      "medio": "Turismocity Chile"
+    },
+    {
+     "titulo": "Lican Ray vivió exitosa travesía interregional de kayak uniendo La Araucanía y Los Ríos",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ1NxY0FiUkh6VHRrTGFLbU5YOFZyWFB4My1adUZLLWZWbGtwa2lIOUZHaVF1X1NsOHBGbHJZV2ZJZ2tYM2xPdGhvWGVqWXllc09UM2JhRjV5d1pzNXZSdUpqbXc2eXlxa1pselNRQ2ZKLTFZVHBKZkhfc1E5QmJMajJEVjZhb3AyVk1ETUpGYnJhdFZyU0xlbDRqUl9rN3dvZHNra3VoSF9BTGtMMkhiRGRXQklyaGgyWThEMmxVeWhpZjh2UDdz?oc=5",
+     "fecha": "2025-05-26T07:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -282,10 +282,10 @@
      "medio": "elrancahuaso.cl"
     },
     {
-     "titulo": "Aramark inicia reclutamiento laboral urgente en 5 regiones de Chile: Revisa los cargos disponibles",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1g5dUc0UUJ2Y2F5UEFldFhzSVVqTUN3R0s0cUlpM1R6MkpLb2VVeHZQWkVVYkpaS296Um1NLTA3ekNtVUNrbHoxRXZOVTNFSVF2WU0zalYyQ09hbU5HR1BPWVJmU1FQa2V0c0NLRzhJM0VtcW1RQkwwdU1ZVHJMYlU5TmktMVZxZnNsUVVaRFdhU0UwLVZablpSaE9jZ1pWS3BwUFlnNk14RTJjVkN5aGYzeklPWFhZdUFtU0NaM1lmaW9IRHVZ?oc=5",
-     "fecha": "2026-02-15T08:00:00Z",
-     "medio": "elrancahuaso.cl"
+     "titulo": "Aramark busca trabajadores con urgencia en varias regiones de Chile: así puedes enviar tu CV",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlRPcWxDMGQ2bzVfN3NjVE5aREp3bVAxc20xYUdacVA4dkFIM00wTXpQSXg0cHlXT3BIQWtQNlJBR3hFeDBVVW9PZXNrNXV3UGR2OUFYYTMyMldJdHE5RjdIRUhBTUc4Q2VnZ2F1Slk5WllRSWF4cDlGeW80eUxMaUZLbG9Da2x5bVJoMkRvWFp1aGQwdkRjcHJtSnBvaUR6T2RnZHNhRWZ5cGJmUXZObTdQVGRnU1ZySlFrdkk4eHBPdHJMZl9acg?oc=5",
+     "fecha": "2026-03-03T08:00:00Z",
+     "medio": "elconcecuente.cl"
     }
    ]
   },
@@ -304,12 +304,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZFozSENBVHhOUVlNNW8wdWNmNGdGaTMwTkFMbGhJcHhPb0FxXzg5dGJ3b0ltUzAyTV9LV0dyVlVKNWNKYXZHZGlMVkhFNGxCX0s3ZVVZbVBhV3B1cExPZjJodWp5Qjl3SVdDdjVzSURNNHlSWi1yNUxRNU5aUFMzODFheV94Yk5lSzB6QXRCWU9pSmVrZTlCck5ldGFRNWcxQ1hYYm90YkpDSUJLZWszbFROdEcxSnBsRFhmdjhtR1ljeGl5cVdzajk2WGg0QQ?oc=5",
      "fecha": "2026-11-16T08:00:00Z",
      "medio": "G5noticias"
-    },
-    {
-     "titulo": "Este 5 de agosto, en dependencias del Hotel Radisson de Puerto Varas se dio inicio a la celebración del Día Mundial de la Ostra, actividad que reunió a productores, autoridades y representantes de dis",
-     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZmcwd0tLSExoQS1aZ21GU2xOYXloTzNlYmtGZVZldU00NlhBR3pOUUduREFSWDBKWkh4dGJmMUJHOXUySTVBQUQ4QWdTb2JRMWc?oc=5",
-     "fecha": "2026-08-08T07:00:00Z",
-     "medio": "Instagram"
     },
     {
      "titulo": "Se abrió una negociación entre el hotel de Salta que debe pagar $100 millones por juicios y sus ex empleados",
@@ -376,6 +370,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUFoVUF3TE4za0JuaWVtWjdUTy13eENqR3N1MjVYUmFPZHd4YjJsVUw5aWM2UTJYMlYwTlpzQUU3SktnQmpFT1Y0UElTOW85MldkcUZ2X0JTaHRTZTFTa21nWjRaOXZ0REREenBDOWxyZG92eEsxWENWejFHYXVXWDVxcGw1bmtkcW1EYmdvOHU0X0pjN1VTSFRDcGRvTTMzaWVCX2wwX2xDWU1URUxYUjFJX01OUVd1?oc=5",
      "fecha": "2025-10-10T07:00:00Z",
      "medio": "Chef & Hotel"
+    },
+    {
+     "titulo": "Hugo Moyano echó a 4 dirigentes del Sindicato de Camioneros en medio de inquietantes versiones",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRDhvYWVuVi12QTRieUhDbkFwaW9yOXJiZUFqTDlxNlVEd2hLeGtreTV5ZUZsNnVHcXBUN3JhblFtNVh1WDNpOFlpTDJlRDdFM2laWFAxdXE4NGFJdXJLcm5uNk1TYlloWENkOGlDaDdWWUNmSFpGT21SbUR3SC1QZF90bW5xdHgwcTBramVPOUVjZVdVQWNhdF81TjRBUkFwNlRWSUswRHlBSFJEQU1xeEFQQ2xVZ3F5RXlfWVYwWV9QdnMwOUN2bkN5c3BILUJ4Nml1V2pJS2t6Z9IB9AFBVV95cUxOQk5BX09SS2VrWGNWaEM1OUl0LVRmWlhjNXlzdGtSWWxvMUtMYm1XbldqZzVxaXc5YXVxSVVfZWxFMjBldGRNd2ZYYlF1a2pVZ3BPM19aTnppMUhabkEyazBrUlhJVmx3Z2s3U2RoOEp2VzlKaHlEOE1vN3g5Wjc0YS1EbW5TSGxkbHZaREJjT2hTMXRzWkJINFY1azNSM3lZNkdVTVpPQ296ZHNmeGRpMy1mRDFiRVFac2Y1ZWxmVDhFUVVnRTFyOXE4UXl0ZGhya3QzRmF0eWZoUDRSXzYyUkM0TVlWcW5Ta0hTaVFNMks5YlVU?oc=5",
+     "fecha": "2025-10-02T07:00:00Z",
+     "medio": "Infobae"
     },
     {
      "titulo": "\"Si ellos tienen 20 años...\": Nigeria se prepara para el Mundial Sub 20 en Chile y se llenó de comentarios",
@@ -462,16 +462,16 @@
      "medio": "Publimetro"
     },
     {
-     "titulo": "Chile avanza hacia las 40 horas: la jornada laboral baja a 42 en abril de 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjcxMDBXNFJOeDJFZWFBSlRPWHhQY1h6a1hXbVBRc1FibEZXVzhwYUV6blVfQXZxVnVydDlKRThMTl96SnE4RUlRODl6am1zMmUxMDhaRVMwVU1CbG55cEhLOW9OMVdZTVBkeHhfZmp1aG42aHQyOVdzS1FNT242NnVmalJrRjBoenlFZUdNMFJEV3BuZ0JYMUw1MUhhY2N6UkdKN3IyVQ?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "Enfoque Digital TV"
-    },
-    {
      "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
      "fecha": "2026-11-09T08:00:00Z",
      "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Chile avanza hacia las 40 horas: la jornada laboral baja a 42 en abril de 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjcxMDBXNFJOeDJFZWFBSlRPWHhQY1h6a1hXbVBRc1FibEZXVzhwYUV6blVfQXZxVnVydDlKRThMTl96SnE4RUlRODl6am1zMmUxMDhaRVMwVU1CbG55cEhLOW9OMVdZTVBkeHhfZmp1aG42aHQyOVdzS1FNT242NnVmalJrRjBoenlFZUdNMFJEV3BuZ0JYMUw1MUhhY2N6UkdKN3IyVQ?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "Enfoque Digital TV"
     },
     {
      "titulo": "Gobierno alista ley miscelánea con 10 medidas de adaptabilidad laboral: incluirá contratos por hora y cambios a las 40 horas",

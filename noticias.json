@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T22:15:09Z",
+ "actualizado": "2026-12-14T10:12:57Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -34,6 +34,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMXhTSGVLNVVyVFQyWmdNTHZWS0c2QVFGTVY3NWxHUmtXNExfY3h3endqUk9BcG5qSWl0MlJmT2NKNm1oNFA3cWtLemY2Ykh0ZURjRTAyRkxUWEt2by13eVRCdms2Y2hwLXpLOHpqQkpxNlV0S2w0MWhyQnVpRGU4a0ZWUUlCTkFXUWF6R2N0dDhWc2xfUVlZMVlIWGY3NmVzS1hSdWdiNHRTckd1OURNdmp2ZkZFV1dqaURJVFd3?oc=5",
      "fecha": "2025-10-23T07:00:00Z",
      "medio": "radio45sur.cl"
+    },
+    {
+     "titulo": "Minera El Toqui y junta de vecinos de Alto Mañihuales abordan temas de colaboración comunitaria",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb1hLVTQ1RWNQVUlwUmNabFhKYmE0aU9IWGFEY0R3dENMdXJFUkZwSHpDeWNSaXdZOUFfbmZvU2l3QlNweDZleFZ3R1dRVjBjU1NXMnZubXZyOGhZS0RLcktEQ1lKRmNYTkxQelNqeXJ1clpIMTBfUjJMMkNpS0xndk9FT1RXNHhnU2dXYW1vTVZ2MWtoRVAyTHhxYkZsNkR6aEVpa2FJYy0tbFlJWG8yOG5rUW1RcGdxMS1hSnJHZy1WOHVPVjE1bVhBNEF0dXlITlQ0RVF0Zlg5VGMyMG53SFBhNW1pNXlGenQ3Q0tR?oc=5",
+     "fecha": "2025-07-04T07:00:00Z",
+     "medio": "Diario Regional Aysén"
     },
     {
      "titulo": "Informe deja en evidencia incumplimientos normativos y administrativos de minera en Aysén",
@@ -162,6 +168,12 @@
    "nombre": "Minería Chilena",
    "items": [
     {
+     "titulo": "Weir aporta a la continuidad operacional de la minería con nueva línea de bombas WARMAN® MCR²®",
+     "enlace": "https://www.mch.cl/weir-aporta-a-la-continuidad-operacional-de-la-mineria-con-nueva-linea-de-bombas-warman-mcr%c2%b2/",
+     "fecha": "2026-12-14T09:33:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
      "titulo": "Anglo American conforma grupo asesor externo y presenta plan reforzado para abordar contingencia en Los Bronces",
      "enlace": "https://www.mch.cl/anglo-american-conforma-grupo-asesor-externo-y-presenta-plan-reforzado-para-abordar-contingencia-en-los-bronces/",
      "fecha": "2026-12-13T15:16:19Z",
@@ -214,12 +226,6 @@
      "enlace": "https://www.mch.cl/sonami-y-aprimin-refuerzan-la-seguridad-en-la-pequena-mineria-en-la-region-de-coquimbo/",
      "fecha": "2026-12-11T12:30:00Z",
      "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Codelco Andina impulsa capacitaciones en distintos oficios para vecinos del valle de Aconcagua y Chacabuco",
-     "enlace": "https://www.mch.cl/codelco-andina-impulsa-capacitaciones-en-distintos-oficios-para-vecinos-del-valle-de-aconcagua-y-chacabuco/",
-     "fecha": "2026-12-11T12:20:00Z",
-     "medio": "Minería Chilena"
     }
    ]
   },
@@ -228,9 +234,15 @@
    "nombre": "Reporte Minero",
    "items": [
     {
-     "titulo": "Sernageomin formula siete cargos contra Codelco por accidente fatal en El Teniente",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEJOd3RBMVItVVFXTmVYQkVpMzlCRUZMcWJ4akZyYmh5aHhSbFNzVFFveHZTS3c2VWExZ1FpN3JzT2x6V1hrSGJIbDBxYlNaaE9OWFZqMFBpY0x0Tkp0bXN4QUlrOXh2X2pkUWRRalFEa1RfbkFZX2Z3SVVlVE5NVEFVMlNSb1BxZDdSenRKNnVBUWM4ZlNxaHhJMGV3VElfam0xUjFkWmtiQ3ViWnFQTUl2bw?oc=5",
-     "fecha": "2026-12-11T13:23:00Z",
+     "titulo": "Escondida | BHP y Aster proyectan impulsar 100 nuevas startups por hasta US$10 millones",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQnhmSE5nWVNXdEhXWGZfMWZnSDUyRXJNWjlxWU56UFR6NGI5QjJWM01oeURmWWdRSGR1ZWk4S0tibnJNc0NUVTdtQXFnbFhZekhOakZ3TXJHRmUwZmxUUGZ6and5WEd1QmRUQWZXX3VwU0lDbF9OZTJaYnVuZGEzRUZTLTl6OWdEWklYZ2s3ZG9pTEtqVXdadDYxczBSVXhkMmsyM21lNUp6QQ?oc=5",
+     "fecha": "2026-12-11T21:52:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "APRIMIN renueva directorio con cinco nuevos ejecutivos para 2027-2028",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmViYVBNUEFSZ0xyZ1FQYnJsZUdqel9hdUwzUDFrd0RfeFNFbE5KRWMwZ2xJSFZZdHlqSU10aWEyRG16QWRzTEJBYzFlbi1aZ0NwRUtPVFJydHJZNjNkVl9KZm51ZGNzVjV6bEVUUHZ6TFJrRktYdWdxMlpjS1dSRnh1NUhrU0lPR3NqODh2NmpETVNOQVZjVklNdFBhWm40QUpub2tGRmlpa3FNaTRwNWJMUTc?oc=5",
+     "fecha": "2026-12-11T13:17:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -310,12 +322,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYzI3NDE0SFVsWlJsZ1hGNFJHMWVidy1XMi1TUG1QeDFXQ2U2bzJzb1h0TDVLbGtKc3JtaXRJN25CSFVzakZkMUplWFMxYl9rWFdNNGN3ajl3ZlVsQjBSWElGUVBIZ1IzN2d2MzVxZVYtUzJ4ZkxTUjFFUTZ4T244UXAwbnhJdlNycm43dEEyalJRbVpVTWR2YVdKTDE2RkVlNURYNkZXMTNVWmFSRjBnY3pTYXhzNENh?oc=5",
      "fecha": "2026-09-07T07:00:00Z",
      "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Tribunal Ambiental aprueba plan de reparación por US$ 20 millones en humedales de Atacama",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR3dKMDRicGtBTHZGTWJ4bWZxZERZOEh4dkZlTEdaMHJ6bXI3YXFzMGtEemFJLW5ad1ZFMTlvTUxfMElINk5pY01XVkhjcEpxU0N1LUphMi1waVNhcW1KYTUxUnJxNEk1czd5Mm84WXlzYnJUNHVEZUNMSWk4ckFoaWZnZDlyNWRpUk10RWNmVEFuZWMzdEdHYllfYldHdlQ5VjB0cER4NTlnemxZb2FaNnNqdlljNjZYeS1aV2c1TkxGcEFm?oc=5",
-     "fecha": "2026-09-07T07:00:00Z",
-     "medio": "Reporte Minero"
     }
    ]
   },
@@ -340,6 +346,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS201cHBDNWhqQVMycV9UbVBYU2ktUXllVTZXMUFTX1NFNWMwcjZZVXdXZnRBTHdqYktka1dZUmhHUUo5a1Y0MG1MU0dEMWQ3QmhhTDRJY2ZYV203ZHBHeXpCdEFNamdnN2RMSjUxOWlBTlJIek54R3JsaE5MN3NmeXRfZjZMSlhvY1FqNExFLW9KdjJjeUR6cEhZeVNmS195dEtwWEJ3ZHVNOUlRZ1hXN0pnLTRHelU?oc=5",
      "fecha": "2026-11-26T08:00:00Z",
      "medio": "Interferencia |"
+    },
+    {
+     "titulo": "Estudiantes ayseninos se certifican como monitores de seguridad minera",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSGJKUEhsVkZ2N0VzTzQzai12aWNrZ3ZPaHJRVjlEalJJNGowZGdRVnIzeml2bDR3LU9rSmo2aWU4WnNiVGduTG9kOWFRUVJGTFZZODh3cUdqbzNsNTJLaDVQbTBkLWk5a2FGMmJGTDRaUTV1QzAxTHJwY2RBR2xkUXhiSG1jRmd0MHo5SDdzSl9VYTNoVnNsUkZvUlNGbFNNVmdaWkU5elBGZ2RlMUpQRHNTdWdRcjRabzNJSzRMem4tZllYZmItVzE2WUg?oc=5",
+     "fecha": "2026-11-21T00:05:01Z",
+     "medio": "Diario Regional Aysén"
     },
     {
      "titulo": "Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
@@ -406,12 +418,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3dCeVFtSklnMVFnR01PR3ZCMjJnSThRTTktd3RGUHVSQ0dkRWhSYVlrY0YzVC1LZ0ZiR3JpZl9jNkxnMmNjekxrRDZQMEo5YXBCT3BKVk1TanY2S1ZQdmxFbnMzTjd5WDBmVFliNGFTRlRZMmpySlFuUzBJZmxDN1NGLUdmNjhpNlBXbzJkOWRGbHhIOUZuSnp3N3B2aGdpZHF0NjN0R3RVTTBlWG1wZk1ad01YdWJTelhNZ1MzWVpKV0dSNGxCMDZUdkd6ZUZUWUlidVJBaWNpaXpxU3dDVlV0Zw?oc=5",
      "fecha": "2026-09-22T07:00:00Z",
      "medio": "Diario Regional Aysén"
-    },
-    {
-     "titulo": "Abren convocatoria a cursos gratuitos de minería en línea para personas de Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2hrRmY2RTZDanhFUkFoVkNlRWpacjdCWEFUNWJKTFpuaVZPRGhkczFKX0hOZTQ4OTM5ZWlWRTdUd1hSUmNjOEJESFBxWU4xRzlPOUNLYlVadTdybFh6UXpUZG5LTEc5QnQyNW9GOTZWNjJpWngtNElNT01uZnl5ZWpUakpURWxyRlA0WUlkbVEzdzZ3cU9IRkpqa0E0ZF9HZEFobGdRMVBYTFJWWlQtb2V1RkxtLXN3NmFhWHFEN2NIR0JIY1JIRGpvNjNxNGxkS0I1TDBSM2ozUQ?oc=5",
-     "fecha": "2026-07-22T07:00:00Z",
-     "medio": "Diario Regional Aysén"
     }
    ]
   },
@@ -427,7 +433,7 @@
     },
     {
      "titulo": "Las aristas judiciales que abrió demanda de Spence contra sindicato de trabajadores de la compañía",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUTlMNkdjeHJ4SDg1cjFuOEk5OXR6R1lYQVlHZUxib25qOFRnLXhXdzFPTkJYTFlEVFkwN09Fc1ltRDNtY3NnUVpfUDdWRVNubk83RWUtd21xS1NVQmdESGN1dzZ4Q0JFNDdyck41cTYwUWxEWnNYN0hnekZSWm1RcWxNTnRwWlhHcm9GOXdzT0dKcUR5YnBkQWhQeVVMQQ?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcE5DOXRxaXl6blBhZ0RLc0c4dzh3MDZuNldIN3dIbG9vRXVGV0haZDUtMlpkT3FyQ3JzN1l4dVRZbzI5TmxwU25yendqdUNjb0FtUWg2YlhQZTY4ZGpxbUpZb3R1R25OZTF3NEpQZElZVTM1NnFSVVExQXZZOVcydTc1Vl9TaXQ0UjhJU0xYUmFyelFPOGw5dw?oc=5",
      "fecha": "2026-10-19T07:00:00Z",
      "medio": "SoyChile.cl"
     },

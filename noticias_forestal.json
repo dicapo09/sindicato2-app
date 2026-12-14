@@ -1,16 +1,10 @@
 {
- "actualizado": "2026-12-13T22:15:23Z",
+ "actualizado": "2026-12-14T10:13:09Z",
  "fuentes": [
   {
    "clave": "forestal",
    "nombre": "Sector forestal",
    "items": [
-    {
-     "titulo": "Bomberos trabajó en incendio estructural que afectó a una vivienda en el sector de Forestal en Viña del Mar",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ2g2ZXR3azNTdnMzOXNzRU5iY3R0NDY3VWF0NGRMVXJlZ0NmMkZDNG9DWFpWOGJvZklueGJKT3phTGdQbTlPeWNScWFmUzNtd2gtT1JYODk1akVOdnFzckRkU0E2VS1YM3Vzck5yNEhYLTgyUDFoOVo5ellVRTJGLXpQc1Z4MkVLX0t6cEEwOVJ1NTRzSnA4WXRERTdhRk1xSjRrVmZlQjRDYThQTzRqVDlwclViZjVlbVZ6X2dtMUhmSXo4RF85a2RDcWI0ZTFXYW40WE5Ma190X0FLT1d3Z25KZ0U?oc=5",
-     "fecha": "2026-12-13T18:33:58Z",
-     "medio": "Epicentro Chile"
-    },
     {
      "titulo": "La \"Casa de Cristal\" de Gran Hermano Chile se instalará en Mall Arauco Maipú",
      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZmNSSW5OeFh1MXp6a0VYT2ZtX0VGXzluaEtLeW9Da2UyRDR0YTIzc3JzN3ViWElpZnJDN2NjVTh6ZWJDLUFuZEVLa2FkLWhTQU5uN2VBR3R5OXJmS3R2d0JrUlc4NTczMFNPOFRMR2tLSDUtV2c3clRFZFhYYWRGM2M1c3IyT3pReHFNdQ?oc=5",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdm1LM053S0VCVFVQbk02U1RkZ0g2cF9OYWcxaUxISm16cWxkNGZ4T2xkM1E5M2pNLU9XWVZnYkdaaDdDNV93eEhpSDFtWnJPVV81bWhfLVgxeTExS3pDWFRfZ2RhemNDS2dzRkVrWkdCUmkyanN2cjBtUERGUl9NbFBVSE9pZVNHbE1abElPU05DZlN6ZmU2dC1UT29OOV9GN1hMOGVUOGFHdEtCOFEzNVdPVGJpWnR4Rm9FRWRLbDU2VEJiLWhuREFMSjY1VlJGVGczaXZNbHVZM1k?oc=5",
      "fecha": "2026-10-23T07:00:00Z",
      "medio": "BNamericas"
+    },
+    {
+     "titulo": "Frenan destrucción de madera en Chile y el sector forestal boliviano pide un plan de salvataje",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWUh4eTc2NUpEMEE4NlhBLW5xeHdBcUpyX2x4RTg4N1ZyeXFHNEpKcVRVQlFJY3Q1QWdTelctd0xmTEJtdGJ6V3NyQzJ3ZlMtZDN6Qm5leFAyRXE1QWtiLWxPWkZMeWhYd2h5R3htWjRPN01NT0t2Z0l4Q3pHN0VDTW9BX3pfRmJ4cldvNlRwbFFSd19UeTc3QWRmUllmanRMaWUxeXZEaUZKcThKa3IyVmZWOFdXVTdrNnNzN1lGbGRBZG9WV2EwVlh2MUY0SlpDWVQ0Y0tWbEFkMU9F?oc=5",
+     "fecha": "2026-10-21T07:00:00Z",
+     "medio": "Red Uno"
     }
    ]
   },
@@ -198,6 +198,12 @@
    "nombre": "Forestal en La Araucanía",
    "items": [
     {
+     "titulo": "GOBIERNO REGIONAL LANZA ARAUCANÍA ALERTA PARA REFORZAR LA RESPUESTA ANTE INCENDIOS FORESTALES CON NUEVA TECNOLOGÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGFCeVlLNWVfY2pVOWJWQTg5dGlwNjJ1d3Z0S3NxZGtIWVByb1VIMWVXS21IckN4N3R0bTBYTjlNYkd0ZU8zLXNPQ1hjNnR6SHd6UWdReDc3bW44OEUwNi1DV25iUmF1TUxLRExXd29VNjRId3cyazVJZWQ2OV9qUE1qLXdGamZ3UTUwQnBDODRTbS1vTHdSQWVsazBNZTZzX1VnUlA4cFdWeUxxV1BkaDRZNTdvS3VhYlU0VlgxOG9mWS1sclJjM0tBaGJtTkNVWVhMQXoyS3ZRLWQzUjlxVV9QNTI0ZFRCbTBaWW1PQjk?oc=5",
+     "fecha": "2026-12-11T00:34:10Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
      "titulo": "La Araucanía refuerza la protección de sus comunidades educativas ante incendios forestales con programa Escuelas Preparadas",
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYS05QnBwRmJRWllSaUZQZUxDWHpyNDVNSFk3MUo5VmdrT1FhcmFPYjNmYlFrTFVkd0J3QW5IUjhFRjNzZmUwNTZ2amZOdzJYQXhrRnhqTjNxd2RndUlwSHNlbkltdUZtZ0IwVmNNWFlNU1lBNzVMVE5pdERwZjFTMXF6SlNOUEc5aDVsaEdmSDFGSlluVFBOZHN0UzV3Y25sd2I1LVhBbmhhLUREaE1QSXdnbVIxeGZHQXZoR1ZvcDVNa3VpSVNsNlVVdVhNQXNTT0NXQWZabTMyYWJRV2pSanJ3?oc=5",
      "fecha": "2026-12-09T17:55:47Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSHRJMC02TDZpWDJzZlVtaU5DLW00ZmE0cHBNcU03TnlEOV8xRVp3bDdYRlFDRmlHZXVpU3hzalp1NHhzd2J0UjFpLXRmRTJQUHNGd255QTYyM2psbHFoTGZ5dEI3WEJzWFp5dkNfX1F3UGRlVDlrUjFiSk5Bc29sSjNfSWs5YV9tazFtbzVvTjB2dDdCTkFqZlFFNjJ4cG85aEJmdWNiRWZEeDY0RmVDWDRMN0ZqTVZMSTVIaFRBTUlHa2Z2SHViZEFJMDA3SW4ycEl3?oc=5",
      "fecha": "2026-11-25T21:31:48Z",
      "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "Incendios forestales: Biobío y La Araucanía concentran el 45,3% de las comunas con zonas de riesgo muy alto",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVFQT3pOel91V3RpQWg2YS1ESXdLU3hOMFlOY0dmZGgzdDZJRnYydC1xdEctRkxTSjlDUExWSVNpekpMeVdVdTJBSlo3MGo5dnR6enRyOGhKdEdUUXgtYjJHWktGam1Eelh2d3EtbGZMczRZd3hVY3k3NjlCSERXSGRxVFpQWllQZkdVUU5XemRZcGQ2SU9DZy1XRU1oV0ZvR1hVV1dMcktJdTlDVWlpR2FQWXF0OWttdTB6TzlyNHI?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
-     "medio": "DUPLOS.CL"
     }
    ]
   },
@@ -310,12 +310,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkM3RWZ6WXVBRmYzTlVWQ1pfVEpmNWhHN3BOMl9KcDdGd2JCMjRxMTl2eFQ2OXVGRUFrd3JGcnFKZUk5b1g4ZjJMV1d0MzMtenZpUUtDM1h4dDNFd2RrSkRTZDltY0s2NkFaVDA1YkF5azZsVHRhNVlPMUhkaktOdkVsTzRWRzcxd2U2TnlJS19PUXZ6N0lSdnczUVh0czUzaW9JUUIwNVhQMkprZnR2aXhielg0WDhGNDlSejM0TnRvdw?oc=5",
      "fecha": "2026-11-27T17:58:30Z",
      "medio": "UGT Cantabria"
-    },
-    {
-     "titulo": "El 77% del sector forestal ve insuficiente la prevención de incendios, según UGT",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc21aWW5wb05ESVQ4QzAxQy1kM0xrbW53VjdRekQ2S3hHS2ZVRF9XTkltR29ZczNzWW9TRjFCd1B5TUc2SUJPdjdzQllYS2NxX3UyRDdwTjZHTS00SEFpUnpPc19TYlpKWmtzNGtFMk5iZXVKa2MtTnpHbXVldVB0X011bXFMRVR6aDJIUjBZM281RmlHVWRWNjZ5aF95aTlnaEdVVkt1aU1OTVk1MHYxMEh1Zy1hX1RDTzBRd21QX3ZFdW43dW1ObUdaXzJJTmZ3UThkc2h6ZFI0OHPSAeABQVVfeXFMTVFqY1V2WmVxV3YySmFMa1ZfeGRIZDZaQTkzeWliNGFicVNqSGdlQ2J3VWV5SjgweW9NYzltNjJoTHExMFZBcERaMk5RX25tQW5rMVZCN1RRYWdyYnNLNGxtbnZ2VlBKZWRCeVBVTDJhb2diZTlHOXhTZWJLNnh0ZHdxYXRQWmo3VWkzV0xFOVE3cWR1YndfTEZBa2FERWUwaC01VFFPbS1jZUFlMVBSRDhpSEVxZzlZOWZzYUZ0a1ZvWWhWV1R0VTV0aGJ0VTVxZkdWWGlIX0tNdDZBekQ0TlM?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Ifomo Noticias 24h"
     },
     {
      "titulo": "Chile. En huelga trabajadores de planta Maule de Forestal Río Claro: Luchan por aplicación de IPC en sueldos y mantención de conquistas laborales",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdjF5dTc3Y1FuS1N1NTFaa3VUZUhWVGdYd0JNZUlrQXZfaU5kVk9kZ09vYTRubTQtckJUVUlXdl8zcnFtSC1uYmUzVGp3OWVmdG1Oak1jcUo1TUllNVh3R1g2ZkxxRVBXbG11NlJtMzdXd19BTHVHVkdFdE54WVEyVktwNFRvdFlqYUFPM1ZETXVHTERfaU5iVFowVW9uVkdyeF92bnh5R3BldnNzam1sUk40UFNLal94cXZ2RXBFUTVkUFdGVWxrbDVSdkY?oc=5",
      "fecha": "2026-07-02T07:00:00Z",
      "medio": "Tribuna de Soria."
+    },
+    {
+     "titulo": "Conflicto laboral en Forestal Arauco: sindicatos denuncian despidos y precarización laboral",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVk9obHVYQ0hUcTJZeHZabW91SDBwcGhPb1RjU0dKVTNFUF9RbmU4NDI2VVJNVWdHOWotMkZvemRaclFHYWVwNEZORzdJNGtxXzhoVUQzUjNnQU92NlFpeXhLMmdIMlNTVWFOS3p6ZzRhWUtkTVpOdXJHc3o0ejhFM2F3QXJIUXlZZnJtWm5SdW1lUQ?oc=5",
+     "fecha": "2026-06-30T07:00:00Z",
+     "medio": "elciudadano.com"
     }
    ]
   },
@@ -462,16 +462,16 @@
      "medio": "Publimetro"
     },
     {
-     "titulo": "Chile avanza hacia las 40 horas: la jornada laboral baja a 42 en abril de 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjcxMDBXNFJOeDJFZWFBSlRPWHhQY1h6a1hXbVBRc1FibEZXVzhwYUV6blVfQXZxVnVydDlKRThMTl96SnE4RUlRODl6am1zMmUxMDhaRVMwVU1CbG55cEhLOW9OMVdZTVBkeHhfZmp1aG42aHQyOVdzS1FNT242NnVmalJrRjBoenlFZUdNMFJEV3BuZ0JYMUw1MUhhY2N6UkdKN3IyVQ?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "Enfoque Digital TV"
-    },
-    {
      "titulo": "Ley 40 horas: cuándo es la próxima reducción y a quiénes no aplica esta normativa",
      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHpzd09TeEVrTzJLcVNhc1R2bDAxcGhSQTg1TWtZczVyVFNMOE5fUzNzMlotOFc5Sk5wSlRVV01LeFM1Z3ZKVlR0NnBlRTV1cjRoc1N3cGxoV285dV9DQ3h0WmNqLU1lblpNNEh6OFdVZWNheHlpcGdzejM4Ymx4NllWRFZhU3NFbFB4bUZpdWVTRmZlc1g0cEpZTmpBUmdyOW9PVmJicjNKSGluNU1LYTlYN3hIaDVheUJBdWhYWlFxekxjeVZ3QncwUVpycUdtcnVjSU15QWRlUXBxcU5RUHlQcXNycmdJ?oc=5",
      "fecha": "2026-11-09T08:00:00Z",
      "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Chile avanza hacia las 40 horas: la jornada laboral baja a 42 en abril de 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMjcxMDBXNFJOeDJFZWFBSlRPWHhQY1h6a1hXbVBRc1FibEZXVzhwYUV6blVfQXZxVnVydDlKRThMTl96SnE4RUlRODl6am1zMmUxMDhaRVMwVU1CbG55cEhLOW9OMVdZTVBkeHhfZmp1aG42aHQyOVdzS1FNT242NnVmalJrRjBoenlFZUdNMFJEV3BuZ0JYMUw1MUhhY2N6UkdKN3IyVQ?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "Enfoque Digital TV"
     },
     {
      "titulo": "Gobierno alista ley miscelánea con 10 medidas de adaptabilidad laboral: incluirá contratos por hora y cambios a las 40 horas",
