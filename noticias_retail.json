@@ -1,14 +1,26 @@
 {
- "actualizado": "2026-12-16T15:37:37Z",
+ "actualizado": "2026-12-16T23:15:07Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
     {
+     "titulo": "Cencosud transforma Jumbo: incorpora cafetería, platos preparados y catering",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcnd2dTlKSWdtMC1wcGQwbEFFQUo0UDR3MGRJMGZRaWIzakM4dWVxcW1SMVNhOXg4Q1pFMDdWTTR0bVNMX01RZG1nYmpYelYtdTAxQjVldm10LXUycDJ3M1hUTWI4cUNnSmp2UDZuUXd4OGVZMVduTkYyczA1MUZKbW03bjB4dXlSZ2xCRGE2Y2F4Q0NHWHVNVEJIQmNOUWhKNFRUOU02MUZGMDR5WW5RUXJJZkRiaFJYYXlITGxR?oc=5",
+     "fecha": "2026-12-16T20:24:55Z",
+     "medio": "Perú Retail"
+    },
+    {
      "titulo": "Cencosud sube al tercer lugar del ranking Merco Empresas 2026 y Falabella entra al top 10",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczZXZUVYNFdvUGprWWg3SUZHUUpLSC1aLVdjT3AxSXNkaW1ja3Jldk10X1ZiZkVKQ2I5RUlidl9HVU1NZVAxaGpFTVBCOS1VbEw1aUtLWHBjNkRPcHM0M3R5RUkyaFduY2IxU2o2QTgxcEYzYzJsOXU2WXdYR2JiVnFySURFZW56WC1IWkZSQ1luNDFlNzNhNzFDeUJBZXhYUWVmbFJyQi01UjZGQmpmaWYtT2dxTW9qYkNtVkxSMHhFZU1LV1E?oc=5",
      "fecha": "2026-12-15T16:03:50Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "Especialista CPFR Sr (Cuenta Walmart) - Las Condes en CCU",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUEzOHdHQ0pMcmJyVFdnS29zejhHSUZDSWRmZ2ZleF93eFZKLTBHMEVjZ2FoRHlSdXp0MWtpVUxLRndmVTJEWnJ6Y1NOY0MyWnFZQVVhOU5ueEpSN1dYYzY4a3pQSlo0cjB5eVZDOUp4Z3I2eWxWNGlQZ2kzOGY4RnhRcTdwMXBMMTdmMTZhU2FhT3p1QWlucFVlSWo?oc=5",
+     "fecha": "2026-12-15T03:00:00Z",
      "medio": "Supermercado Al Día"
     },
     {
@@ -21,12 +33,6 @@
      "titulo": "Bodeguero Ripley Curicó - Bodega en RIPLEY",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNang2NDhtVl93amdPTTNmS0FVZ2pPWGlrOGtub2g4M1pZaHFQQXh0bU5FZ2Z0VFZ2UjlTZkVkWWpwaEtQTk5ZTnVXbnlXYTB3SWVxOFhkSFQ4QjkxZ3RWOGUtalk2WExkODd5cEpJcjg3WmNOZnhZbWxzUE5BUTc3MGZGMldXRDdFUzV3?oc=5",
      "fecha": "2026-12-14T03:00:00Z",
-     "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Capacitaciones Caja Walmart Renca - Supermercado Renca Ingreso Inmediato en Adecco Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUV3RmpQWllRRmF2Ul9SOHFVTnVEekMyai1DanRNTUdyRUFMNnZFX1EweUNmQUhwZ19jT1dlRDNJUndtY1hZWWJ2bXJpNjVZVFNCYk5fSHAxeTd6M1VtY3ZXVk9uYjRUVEJmRFpJd1h4a19RNWR3QThHd3NuZkZBZlgtU1ZEdVN6RU03Q2hoOWtfM29VVlRQUGJDb1ZZTGJHWXNFUFZtOG5Db1dVMG9sQjhyZmU3Y3dVX0txQ2hZUlY5TFgwZ0Zhcg?oc=5",
-     "fecha": "2026-12-12T03:00:00Z",
      "medio": "Supermercado Al Día"
     },
     {
@@ -48,6 +54,12 @@
      "medio": "Supermercado Al Día"
     },
     {
+     "titulo": "Walmart Chile, Nestlé y P&G recuperarán espacios públicos",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdmJFZjVTUEpUcG9kYTgzYUhyT25jYTVyNUNBLUtjVEd1X0VXU0FhdTdEZnB4eG9NaXk0UDhpR0cwZjFpS1VTMjhqRTg3czVMNkl3NG1JZnZPYV90ckowOWVUc2w5MVdwTVVDN2NpWnJCRXB0NzNhMFJ2cUk0cVVxLWdQeFpENWY1eUNRaVByMUgyQzRqa2RTcVZMcXVrZDRCTmV1TXdUSV9tLXdOaGRXQ3lVZEJmVU5PbG9oel8yc0FUbkpjblpXTHA2RXNJSWdOZlhtOUxzMnlMUQ?oc=5",
+     "fecha": "2026-12-01T08:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "Colusión de los pollos: Esto dijeron Cencosud y Walmart tras condena a indemnizar a consumidores afectados",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTkp5RVR6STZ3dnM1UkNpRXhvSVdrZjRHT0xsVHdKV2xSUmdySHAxVmttMEtLUkNWMDRwVUZkSWRvaWhVTkg4ZHJPNldyV3F4N2tSZXc5TU9CODh5akpFYTlkN2gtZ3paTHRQN3ExOUdsX1VoeEt1RFk4cEgzMjVHN0RjNElhbkFscl9qN1BsZVZNemFScFUtQ1RfS0NrQ05GcVFKZkdkOFBvT3ZmbjZ2ejNmcTYtS3c3TDhQUm9uc3NMQQ?oc=5",
      "fecha": "2026-11-27T20:17:03Z",
@@ -60,34 +72,22 @@
      "medio": "ADN Radio"
     },
     {
-     "titulo": "Colusión de los pollos en Chile: ¿quiénes podrán recibir la indemnización que deberán pagar Cencosud y Walmart?",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "ADN Radio"
-    },
-    {
      "titulo": "Walmart Chile abrirá en 2027 convocatoria para proveedores de Valparaíso",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Walmart Chile y Copec detallan alianza que cubre 70% de la energía de la cadena",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFczbGMzcUdXNWQycU4wS2VYVTRDNmhib2VjdDNLcEpzNkt6TVlxcFRqVWxOZWYtWWptdktfaXVIbUZDOEZ5R29YQ2hIWHVtWHEwZDk0dmdyd0E4NFVWMGI0LU1WMG9DZ1ptY2JaUl9NNV83YU5tRmEwd1BwaXVNSzE1Y0paOHQ4MHppYWR4R3ZMMjctYks4WC1scEdSbVYyVExZM1A2LWFiQ1FDVVFGZnNpMnRORE0?oc=5",
+     "titulo": "Colusión de los pollos en Chile: ¿quiénes podrán recibir la indemnización que deberán pagar Cencosud y Walmart?",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Supermercado Al Día"
+     "medio": "ADN Radio"
     },
     {
      "titulo": "Jumbo lidera en reputación y confianza entre los supermercados chilenos",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXNUa0pzekQ5N0MwV1F6SWw5SVdIalZfY0xEdkFhREVRbUpINEg1cVF0aWZyNUlvckdVTFdTTDM1Y2JmbXNpNElsNzBOeTZsODBPWWhPSV9TUm94Z09mUlQ1TTM5dWNLQTVIMGJVNTFUMV80RmZIVmJxNVRJLWRWX2VyTXRFNWo0Uzgwb25FMDlTejBjanN2elNHU09JdUw1VS1qdVJGWmVETktsakE?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Colusión de los pollos: ¿Quiénes pueden acceder al pago de la compensación?",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1NZSTRzQ1pKeUZ4bG5LcHkzRW5FcHEyV3hxelhNTWxzOUg3djBneUFmSUo0VHczTnlIVWZEdFAzcmxnVHVNWW5fanFGbGlNaGRNV0tnTjRhX1E3UTAtM2lPd09GWXZ3QUIzOVNnU25NWENhR3FWbTBjQXV4QWxEaDY3ZDkydVdMVU92NzFOck1BcEdjTWtSOExrSDFHWHhoa05oNk1NQjBRdw?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Teletrece"
     },
     {
      "titulo": "TDLC fija indemnizaciones a consumidores en caso del pollo fresco",
@@ -164,7 +164,7 @@
     {
      "titulo": "Detienen en Poza Rica a Víctor Kidnie, ex líder sindical de la Sección 47 de Pemex",
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbDA3aEJQZkNOa2YteU1zbFpnSG1xRktSX1BLd0xPZWlrclRrMnB1MWpISzl3c1Q1TU1nX2NWM21zSWJrRTFpSkVDS18waUZCRVpSeVo0OTBRSTJCTlBmTlU2VzhkbTBoUW5ZX2N5Yk0wRGlyb2FkNGUtazVwUEluaTR3V0hPdEhWMXk1YVptdVhPckt3c3JudzVEU2xjYkhEcXliNS03S2lORU0xcTdPSGxiLTNuYk1yRm9xY1Z0OFZtV1FuOWQxTTkzNlJjRzVQ?oc=5",
-     "fecha": "2026-12-08T19:10:00Z",
+     "fecha": "2026-12-08T08:00:00Z",
      "medio": "La Jornada"
     },
     {
@@ -294,6 +294,12 @@
    "nombre": "Comercio en La Araucanía",
    "items": [
     {
+     "titulo": "ARTESANOS MAPUCHE DE FREIRE INAUGURAN SU NUEVA TIENDA EN EL AEROPUERTO DE LA ARAUCANÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZmhWMDgxTGxaaVhsc1V5WmFQSDNXM19VWG8zVDJyLUJVVUJFald1cHFDOE1oX0JXZ3hIallOTW1lQ01GaG40dFhSbDI4M1gxY2pDUk5IcVNkU0RFZDJwbHh2VUFqTEp0b2lMVmhoQnN2VVBVcjJBQndjWHpNMlZwY3lJS21xU1JrcXJvbDVlNG40N2x6QjZWcFdRUElIc3ZlbFNyVjdiME0xTXpEUThVSUlvR0ExQm41cTV3WTBwWFY5YVlWS05wcDBJUQ?oc=5",
+     "fecha": "2026-12-16T16:19:57Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
      "titulo": "Mil emprendedores tendrán puntos de venta esta Navidad gracias a la red de ferias que impulsa la Municipalidad de Temuco",
      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc0FDVkRFR0NGamVCME5xV2ZyTGJ2Q2pfVExfSzJpUEoxamhyd0N6LXBrbnBDdUdJQjc5Vm95NlBQOVlTMmJmYjl2ckFXT0xkcTlBR0dfZFRHYlpBN3J2MjVodTZXRHBZS3FBMGZjcnN2R2x0TGJjS202QVQ3aUFqY0wxLWJLVlAxWkc1bUN1NGd5OFVXU2NxR1JkQ0dLZlAzMzJPb2hjQXctTEtkWmRSY0F0bnV4MDBBMUxsMHBKRUpMR2U5TkJtVUo4WlFYTGNOaW8wVWZWWFpVUnNKOGJkUmlqNVVSLUlxZGVmdw?oc=5",
      "fecha": "2026-12-16T09:39:48Z",
@@ -342,16 +348,16 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "Tienda deportiva llega por primera vez a ciudad del sur de Chile: Es la quinta sucursal que inauguran este 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2xHajhFZFMxX2pBdXB0OTZVZ0VzQm5FWFFZQTF1bVdGek5IWko3djNxZmpzSTJtRXBVVk9rYy1YZjFsTVFOdVJzdndUWWEwTmY5WEd0dWdPbjNJdEVhZVlPSzZUS203X0diV2wwQVpVLUNHNTMxN3BMd1R0ektFZWFRTlJJVklvYnhtc19yV2Ywd9IBlwFBVV95cUxQLWE5eUZxNVR2NDBwTG9LU2lhWjV2SDQwY1cyN0x4ZWRLTllzanZYUlZkMlZRVnVIVWZQS212NlVPNTBhNFJwOHR5enNQSHB3cDRiYlhfazBMOGh3SVpyVmxhMExQdi0tand0MnFwZGkwVEtVX0hXSUUzZUdMQnNvX2hBQ082OFg3d25WTEUwZ19TeHdiRTVV?oc=5",
-     "fecha": "2026-12-04T08:00:00Z",
-     "medio": "Meganoticias"
-    },
-    {
      "titulo": "Mesa Comex: piloto ferroviario conectará el Biobío, Araucanía y Neuquén",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0YyTHdCdXBaVkN3LU9jU3hTMC1QTnJDZkI2VlFVRC1xTGZmNjhSU3pyWE9xakxDV1YxRmJBLVQ1OGpZOUkwdVZGLWJoREpTblBfX3Fxd3puM3ZLVFVMNU91QW93WU9oS3cyM2lnUnNyM2x5d2R2OG95cG12WXZoRU5JcFZIR3V3OVVSQUhwRVRqdGRINkFaSEhvdngta2ZEZy16V3ZHTHhvbWJBMDVxSEFKZEZrcTJsVFhGNU51N0VVc3lnWDcxbGFnQQ?oc=5",
      "fecha": "2026-12-04T08:00:00Z",
      "medio": "Agenda Logística"
+    },
+    {
+     "titulo": "Tienda deportiva llega por primera vez a ciudad del sur de Chile: Es la quinta sucursal que inauguran este 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2xHajhFZFMxX2pBdXB0OTZVZ0VzQm5FWFFZQTF1bVdGek5IWko3djNxZmpzSTJtRXBVVk9rYy1YZjFsTVFOdVJzdndUWWEwTmY5WEd0dWdPbjNJdEVhZVlPSzZUS203X0diV2wwQVpVLUNHNTMxN3BMd1R0ektFZWFRTlJJVklvYnhtc19yV2Ywd9IBlwFBVV95cUxQLWE5eUZxNVR2NDBwTG9LU2lhWjV2SDQwY1cyN0x4ZWRLTllzanZYUlZkMlZRVnVIVWZQS212NlVPNTBhNFJwOHR5enNQSHB3cDRiYlhfazBMOGh3SVpyVmxhMExQdi0tand0MnFwZGkwVEtVX0hXSUUzZUdMQnNvX2hBQ082OFg3d25WTEUwZ19TeHdiRTVV?oc=5",
+     "fecha": "2026-12-04T08:00:00Z",
+     "medio": "Meganoticias"
     },
     {
      "titulo": "VICTORIA’S SECRET ABRE SU NUEVA TIENDA EN PORTAL TEMUCO",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVlJ0d0tWakxjVXVIOTVvMzB4RXlkQ2hmN1FyY2cyQ1lxOEp6amZ1Qi1jVmFoLVVXRUdZR2pMZFlCbVJndy16RUpDY3JjMW1JaDRtSF9KTGtYYU45SlFyM2xXejZpa2dMWEJTWlk3RG96cjM2UmFxemlfV1p0SWg1UEpIZzluaFc1X0dRWENtRmdZTGxma2xBbThPM0RtNldfUTgzNEZrcG9BRS1KRG1nRFVvWjlWU0lwUjFsSGQxNzMyMENyZl9rVlpudkNSNktEZS1Dbm9MekhhZw?oc=5",
      "fecha": "2026-11-29T21:15:42Z",
      "medio": "Radio Universal"
-    },
-    {
-     "titulo": "LA ARAUCANÍA PIERDE MÁS DE 5.600 EMPLEOS EN UN AÑO CON EL COMERCIO Y LA AGRICULTURA A LA CABEZA",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDFRN2RraTBoVkd0YkpKem1iLXp2MHlOSmVjWDB6T05xVU9Jc1JRYjZiRGF2RmNNRjkwdFp0Qmh2Qm81QlNMRGpfbVlESWYzdzRQNk5FLWFHSmtndGVvV3ZjQWk4bDFDd2lvaTZrYWFhY2QzRm5IM2VBVE9EVnVnWGJSZHF4RUhBNGR2eklxSk9NaTZveEU2UXBINllrblpDSWs2MHJQTW5ULTY1bFlJYWMzTlNVZ1YtMERLbmZYaDFzZ2JidWlVQkVyNXBCaGd6UDAtWG9ncw?oc=5",
-     "fecha": "2026-11-29T00:18:14Z",
-     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -389,6 +389,18 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "STG proyecta mayor automatización logística en Chile por la Ley de 40 Horas y el e-commerce",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUlOQzBPeUhUMDZaQ203b09saXp1dUFHa01scDJUU3lyWnpTTW9IRE1uM1RwTzBBT2FLOXJhNzFPUTJDYXFVVmhlQzNpX2djN1d2MnE1VDJnRE5BbWM0RXFoSTJUdzlOSy16cGNCdnp5UzBsLTFBcmZnZ1dJMHhxV3V2Q3R2VklsaUJ3QXRlYTFDc2xhTjc5TFF2bnh2cm5hVEtYXzNPSkpzTG16WWRqUERxcnJiV3dJTGxTWDE4cmJXWkEzUzJ0MA?oc=5",
+     "fecha": "2026-12-16T16:01:41Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
+     "fecha": "2026-12-16T14:01:44Z",
+     "medio": "Revista Logistec"
+    },
     {
      "titulo": "Senador Miguel Becker propone revertir la Ley de 40 Horas y restablecer la jornada laboral de 45 horas en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0otRExKYUtBV0c0cl9oVWtvUHhRei1qTVdOQXB2b3BGMmdHS080Vk5nTEdjY2tvcnlfaGdheUdQYndFenMyM09DSlJnX1UzMUt2M1RQZG8tdDBDY1NRZHZyWjZGQV94SE1Cb1ZOWWt4ZGJuZl9nR2Vlbm9sVGhaNFltUTBCRmlndVE1TmZ1dG9OSEwtdHdyZkFPQ3Jsc2RjM2Z6UF9rMzlCV3I4NWFQSjBlNG9BejdyQ2JyRFdZN3V2UmhEcFZrblE5STR5eUU?oc=5",
@@ -426,6 +438,12 @@
      "medio": "El Pingüino"
     },
     {
+     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7: se mantienen las 10 horas mínimas de descanso entre jornadas",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
+     "fecha": "2026-12-10T14:26:55Z",
+     "medio": "Revista Digital Minera REDIMIN"
+    },
+    {
      "titulo": "Director del Trabajo firma nueva Orden de Servicio sobre jornadas excepcionales: certeza para las partes y menos burocracia",
      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rU1JDS3lxZl9weGJSM0g3SXFkSVlraDgteWpUY2xkT3B5RGU3SklDZGxqY0pWX2hEM0QzVjRTVVRjR1VtTk0xWEdOaGMtdl9fQlFvQzl2bUJza1Z3bnJEMldWN2otcFU?oc=5",
      "fecha": "2026-12-02T08:00:00Z",
@@ -436,12 +454,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-11-30T21:17:13Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbmpWX2VtdkduRjNmQWFqbHZkb3htcUJuSGhjVHZOaVVNUmdIeTl3TGk4bGRicHdFQThoZ2MxR29TTHF5ZlY0R2lUd0lTWlNUTmFtckR6NEx2bXVRM3ZIcDdQOGRSRVRBRW55UkRnQmU4X3k4UHZjdlhiN3Z1MmpnRGdfVkFjaElpU28xNjlWWjc4LWthQ0lORW9tUThfdHlERF9iaW92aVVXX2xmNWh4b0RudHhIT0NDV2w3TzgtYWNBWWx2UnhFMFo2cmJmS194Z2pqYXQtaUZGbUdRTFN3OEJOc3hzUkM0OENGRzc0YWlBUm1XZzZR?oc=5",
-     "fecha": "2026-11-30T08:00:00Z",
-     "medio": "Revista Logistec"
     },
     {
      "titulo": "Banco Santander Chile : Santander Chile cierra negociación colectiva con foco en conciliación de la vida famili...",
@@ -466,18 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
      "fecha": "2026-11-21T08:00:00Z",
      "medio": "El Mostrador"
-    },
-    {
-     "titulo": "Ley 40 Horas: ¿Cuándo será la próxima reducción de la jornada laboral en Chile?",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXpmWVNTa3dsSFFqUHY0MlVXWFdwNXlzenJkeW1Od1p6QTdkYU9IU1VVRDZkRDJETE9iSGt4cnAxNVJCNmJrZ052ajRFYWZGRjlQSFFuSXFHTlVQS0Rld3VZVnBLdVVRai14SVdXbzNHR096Ykw4OTc2c1BFNkhpV3o2VXpQc1EzMlVvSzJTMXdrVVkwWnJBd0RqRVZMYnpzd0RfdXhua2dVX2Fab2FYa29PLVlpX2I0?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "Canal 13"
-    },
-    {
-     "titulo": "Ley de 40 horas en Chile: ¿Cuándo será la próxima reducción de la jornada laboral?",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYV85UFBvN2pCM3VER1FHYzc0SEFzTjI5RHg0Y195d21ZWG5wMVFOZkVQX1VkRS1PNUJKTkRjcTZiRDJSUnpDQXBXWFMyQms3NGpKZFB2TXladjBTSVVXTlRYOURhWFJKUGJOM3luYVdKczNpZk1YdUdGbkk4OWhHUndpWnlvU3RkLXMwcFVWMFRuSkNHSUIycHVnWkI5dlMxeVI4VF8zeTdfMnRueVVhYjNaU1k?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "Soy de Osorno"
     }
    ]
   }
