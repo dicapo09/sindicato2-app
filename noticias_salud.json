@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-17T19:17:58Z",
+ "actualizado": "2026-12-17T23:52:01Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
+    {
+     "titulo": "Estudio en hospitales públicos detecta demoras de hasta 6 horas y 36 minutos en la recuperación de camas tras el alta médica",
+     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ2lYaDFHRG9QamtMWThYWTRvZTBxbUFJZDBsRUs0VjQ5SHJmT2xCVTdJR2ZrdV90Yl9LaW5FWG9ZdTJuQ1RIM1BUWnVYWkp2ZmlER2t2YnRneEliN0NCQ0d1YmZ6SWNNQVJnQlUxcnFGc2t4NTFCalFTbHV6MnM2T0pvTXI0VHg4aEVmc3h3UTUyNTNXTGRXb1ZpVmtKbHRpd2pBVW9GLV9sZXBYYi1zNllkMlJfV2xldnBsYmZyR3ZCSEpXZFZxWHV0NDFhaVlKOGRSN0R4Vm5mZnFmZk5hVmVzQ0tmeUhreFNqek9QdTI5OGJKZ3dvOTFuYw?oc=5",
+     "fecha": "2026-12-14T23:28:38Z",
+     "medio": "Epicentro Chile"
+    },
     {
      "titulo": "Hospital Militar de Santiago, líder en reputación a nivel Fuerzas Armadas y de Orden",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUR3Q1JXaTRjSFo2aWo5aVVNMllqSzRwWlp4QkdXVGZBWElHQVhjUUFZS1R2Z21jLUxaVWlTNW81Zk1pbVJ3VTNjOWJHeHNUbXBLNTFNNVdCQW9UWkNRamNVb1laSnVUSjhBQk1mMmx4bkN6RFlpTndCd19wZGQ0bm5TaENOT2xPdG1rdW9fMHo4eTBhTDdZS0lwUEVHd1hucHVGWGFOdnJVbml4NWdoUzU0M3RQY1NwMlFraw?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UQzEzMVdXcnYtcXpXYXRodmlQTlJvQl9fX1o0Mk1RQ2tzMXVVNGZHbHZlTE9Cd1lENDJ3X3cxWWxzR09yWXZuY3B6U2RuZUU3WFZ0Ul9MS3ZHcnFleVR0RllWd29CekE?oc=5",
      "fecha": "2026-08-10T17:45:57Z",
      "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Estos son los hospitales mejor y peor evaluados en Chile en materia de gestión: revisa el ranking AQUÍ",
-     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb1c2SmdOY1l5QkVuR0p5X2IzMzh0alVFWTFTaWE5SmhmaHpZellxN0VTVmRDTER2ckh5ZEQ3bndPVnptZjN4Q0F6UnpZRVRXUDZGVFZGWnEtSjhJWFIwczFhbnlBdWlmbDVJdEZwN2NSR1B0RTgxRFp1eFRESjRhck8xWUlLdHd0SVJkTlBKNjd2S3UwNmxxcm9mR3lENUZNcklMQXVrMzRRWjZ2M0ZsX3JMejdrUWdaYkdFQXdWRDFBLTFTNVpHSURsQVdZRlhqak40V1RpQjJieTBYSGdwUUtlMUJaaThKLUVwV2pneFFMQm1jb3JjbXNmOWFhd2dBRVJlMg?oc=5",
-     "fecha": "2026-08-07T07:00:00Z",
-     "medio": "BioBioChile"
     }
    ]
   },
@@ -104,7 +104,7 @@
     {
      "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-17T17:14:54Z",
+     "fecha": "2026-12-17T22:55:14Z",
      "medio": "anef chile"
     },
     {
@@ -198,16 +198,16 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
+     "fecha": "2026-12-17T22:55:14Z",
+     "medio": "anef chile"
+    },
+    {
      "titulo": "“Vamos a insistir”: FA buscará reincorporar IFE para cesantes al reajuste del sector público",
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVF9IT3o2Nk4wamhyRjAyb0tHMnlxX1U1cTdCTEVoVV9scUhQLUVVZkV5U1l3Y0VreGlZY1hncjJuZ0lwZkJfOGhrZ0d0MGdsUTFVX0c1U0lMcEdRanZqUHo5ODA3RnJKcUNjenVMNFVqcHZMbTBHNDZfQmNVS09OcnpST2VYMVh5anBOZ3I3NXowWFFPNWxPZ0Vhb3k4RWw3VU9yajhXcm0wMF9LWE5IV19mU2Z2UHdtU2dwWDVkWlczVkVXdE9hZHhKSm9UeVZpTmZZ?oc=5",
      "fecha": "2026-12-17T17:48:58Z",
      "medio": "Radio Pauta 100.5"
-    },
-    {
-     "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-17T17:14:54Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "El complemento salarial del 55% para los funcionarios públicos aún no se ha aplicado a los funcionarios de nivel comunal.",
@@ -232,12 +232,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclZmNGxuRnUyYW1hVzdPMmJrUTRaUncyX0VhZGZ3WmlMcFlXMVZQZlE3Yko3X3J2TkRkelJRRmx6dWoxbGl3LW5FQ0VLT3NFYmNKMmw0LVlDbW9qZV9Ec0hTUG9zNkxjdmRpWjdFZ1lfWmhJZlBMRGV4TXAyUzNjcVlNLW92dE4yVEtwR1U0RDlLOXJ5VXJ4c2d1LW12OXlUN2c?oc=5",
      "fecha": "2026-12-17T11:20:02Z",
      "medio": "El diario de la Araucanía"
-    },
-    {
-     "titulo": "Las Cortes de Castilla y León dan luz verde a la Ley de Presupuestos 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZkNIWjRMc1BVRGNISmtzbHpaeDJURms3cTMxWGZmQkFRVGVDWkphb054VVdpc0hucWNSQmtQMGk4czA0MUQxU1FmRWYydHFQUXkwOHBIRFpZWkxiaWNXSkhJZ1dxbWlldnptMlV3NEFERjhDblduUWpja3NRMk41ekFMZjlBUEpQUUJOR2tKc3d1Zy1SQ0ZHMG1tcEJ6ODlKZUlubERlNk94VTJrN0t3ZUlwQS1JLVBYMERkSjhHc3hRRzlKYWdUS2ZucjYyWTB5WVdRaC1vSWphUzZ5MjJ3c2ZsQVhUUk0?oc=5",
-     "fecha": "2026-12-17T06:41:00Z",
-     "medio": "Artículo 14"
     },
     {
      "titulo": "Los funcionarios esperan mejores beneficios, ya que las asignaciones para los funcionarios públicos a nivel comunal se han incrementado en un 55%.",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWVDZV9YNXE0U01FRklXd1dNeGFvVEpyTlI5dWlsZ25oUWl1M3BDQ2lOU3ItYUZWYWFlMlE0NHN2WmxUUUhWYUdqRHRmVnd5c2JsZGxQU1ZHMExYb3JZU3dtaTk1S0xEX2hnWmNGdlVLOFNCYi1xcjZGdG9QZFpPWFlPd2poeU14aVlUY3g4WUVtN1dQM3ZSRGE2d0VTOEwzYjV5ZTQ1cjdtdWxHbEdTUFh30gG3AUFVX3lxTE82ZFUxNWZKYWZMYTRnU1pIVUxRWmloS3JvYXZlWldHOXpQQUJhMkxaeXBETHJpUHNwVVAxTHVlQzBMZDNqN241T1Y4NUJfM0xoQTZJZGNhYUY3TDZ6bmhpczlIRjBmRG01Q2RiYkxpZU55b1dtOHE4WVl3U1lRUGUwQTMzLV9VUWZfbHoySGYzTEZHeEFMUkVtNzJlRkhCNXhtWXlqSHBMS2o1VVFaa1BYR29nSUpGcw?oc=5",
      "fecha": "2026-12-16T18:00:00Z",
      "medio": "El Nacional - El diario de los lectores influyentes"
+    },
+    {
+     "titulo": "Reajuste salarial de funcionarios públicos inicia nueva etapa legislativa con aumento general del 4,6%",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHdBQ0tET3pET2FmVTFTNENhUWNjWFN6NkpjYnBNQ0RwSzc0Q204RjFweEIwTk1jNzNIamdJSE9la292aUlMTENHUDZSV29ibXgtZFpPSkR2anQwZVF4TXNPX0FyZ19WNWRIS3F5emcwaF90emZydFZ4aTFoZEhWRnZhNVRLcWZqOEFXdkZIRWVaakhobXdneU8xZzFmeDhyUk1hZVJOM1FzNkYydjZ1YThlOEZvMGJxb3duaDRCcmo?oc=5",
+     "fecha": "2026-12-16T11:18:19Z",
+     "medio": "Publimicro"
     }
    ]
   },
@@ -294,15 +294,27 @@
    "nombre": "Salud en La Araucanía",
    "items": [
     {
+     "titulo": "CESFAM Pueblo Nuevo recibirá inversión de $2.078 millones",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX1p4NW53bGQ0ZkpUWFNUaEdyZFpsSGt3U3RJMG4zZVVvbmszdUpGbVR0TUFkdEhNYnZNNUxzdy04Vy1VZ3VyaWdhRGx3M09QTnZNS0oyYXZKTkpxOV8zaHNDREoyYlNvRHA3b244dWJKWXlxZVU3UlBKTUxVZy12M3J3?oc=5",
+     "fecha": "2026-12-17T22:58:37Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "A cuatro años del incendio que destruyó su CESFAM: GORE Araucanía aprueba más de $2 mil millones para construir dependencias provisorias de salud en Pueblo Nuevo",
+     "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNT2gzdDV2Q1BOQ0M5aTVEWHBkeExIOFhwUHQ4VU1vTW1sdnVJUl9BR0h3cTE0c2E1cTNzMTNQa3puVUtRdXZnSGlwZGUtZVlweTlzcS1EUG9ncTBkNEpWSXpneVoyZmNGZ2twYk1rbXJ0OXdSeTZMNHBhQm9KUWVxTmU5ZGFmOEhpVS1kNWV4ZVc4RlVmblE5UFVVTnFBU0wyb3IxU3pFNUU1UVZHdERzZVI4WWxtM0pZYzlzUFFMWGlyWS04T3R5T3BlcFpDemxIRDZOOFZWV0Y4TFpzeElHcW9ObVVpeHFxcXEtS0lFRTJQVk9CTFpULTBGR1c3WVhJVE9kZ2lOOGhxcUJUX2o3dmFlRFBjN3hvaFd2c25EMEg?oc=5",
+     "fecha": "2026-12-17T20:42:58Z",
+     "medio": "Temuco Diario"
+    },
+    {
      "titulo": "Accidente laboral cobra la vida a trabajador en obras del Cesfam Milano en Temuco",
      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVRqZG4wdjB4MnFhMUI4dmhia0h0NXB4LThiUWZVZHR6YXpGYllMT3AtZHNpR0xDeVd4RzE0R2FyN0w4RE9DYVJocV9FYnF6ZWxFelhDN1BhMVhVcmRTUXRwelRsTl82RmY0YURHNklmbV9USXZlMWRYaE4wLThneGhXOUtEQ2VwMTdQbHV3enFKWlQwNWNTMHhMd1IwUQ?oc=5",
-     "fecha": "2026-12-17T17:07:09Z",
+     "fecha": "2026-12-17T17:26:41Z",
      "medio": "SoyChile.cl"
     },
     {
      "titulo": "Temuco superó los 62 mil usuarios atendidos con programas municipales de salud durante 2026",
      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnZsSW8zd2ZZV1hERzdBdzVzMTd5NWNtTVkzdFdORWVEbERuNmI1SlZvQkhvbTNTNWlhYlNLaGtpelJWTG5UWGtsVGwyQWo3YWZSckZKaWFITklFbzdpLXlydTdRcWplSXJkZnEtUnpRcUpOY3V5LTRtX2F6QUhiVk9ENkhrd1FX?oc=5",
-     "fecha": "2026-12-17T14:17:28Z",
+     "fecha": "2026-12-17T14:39:38Z",
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
@@ -316,6 +328,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU3BDamVFSnU4ZmdLU1o4bDVOT0Z0Wmk4RE5RMmQycUhnT0JMelRGVWgzbGh1bFFpT2s1cW9MQWROVWNqY1VDSE5OUWswMFA0T0NGekhKLWVyaGxwOXBfZmtjamF0Z1dzZ1hLU2huRTFfckkweEJXLW51YktBT1dueWNzdzVydUtGY3UwQ2ZJRmp0ODJaN1duR29rcTVXZk10a0FjU2hWd3haQXJjTUVkVmtCcUhMY295U1BoS0pxQ0x4N3ZlNFRFV2xFZFYxR1NCMGFXVzlOYw?oc=5",
      "fecha": "2026-12-17T05:06:28Z",
      "medio": "Temuco Diario"
+    },
+    {
+     "titulo": "Contraloría acusa que director del Servicio de Salud Araucanía Norte mintió en declaración jurada",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT25FbzZOVVFyM1FiVXNTdEc5TWFEU1NJMEVuMVM5NERLdFN2bnNDSW9jTks0ajAtUzlOUEUxN1BhX0dCSXdiZV95d0pfcVplZkFBUHJNOEZiZURlcXJVdFVQMDktT2lYdE5TSXhsa2lvR2RVSnJQWWxWRGdzQmdRR093VEJydEJGTHhjQkFZRDRGN0lQSm5wYVlsMkdzUkE?oc=5",
+     "fecha": "2026-12-17T02:32:49Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "Hospital de Villarrica atiende las 24 horas a víctimas de violencia sexual todo el año",
@@ -364,24 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYalBGN3dzR0Jyb0R2cExvWm85OUpnX2s4NkE1cHY0YTNac21lMzYzR1FEYUlBOTF0RFhibGtDVGZlaVN2aDdXRnBmbXlqQUVHa0ltZFFQTVJMQXlpY3hwd2ZaSFQ0ZGFjU194bUx2UkNWN183X19EWkR3UGo?oc=5",
      "fecha": "2026-11-23T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Tres menores resultaron intoxicados luego de consumir ramitas con cannabis en Pucón",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNEllQkl4dG9TVXY0ODZJNU5oZy1CNi1HWmZDSHR6RjF3ZjN5UGpSendXZk4zeENPU3dZWTRxR0ZfQTBneWFyWVNfZDY1YTZjSTBEUzRxd3NmWlNGTWdESXdyTC1JZ1ZjMUp2LS1OT2Y5Z1NYMko4eXFhUk5hRDQ1azBFMmFlTUlRNzJQRmhRWXBtMHUtYWw1dG5KWER2TmNaWUZZSFI5dTZJRTA?oc=5",
-     "fecha": "2026-11-20T08:00:00Z",
-     "medio": "SoyChile.cl"
-    },
-    {
-     "titulo": "Cesfam El Carmen de Temuco sufrió tres robos en una semana y municipio anuncia querella criminal",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUZqUmVhSHB5YjBWcGZtaTVIMDRWTDZTdkJIZ0ZSSHFxUWVGTnVYaHV6TWdzZVN0WkJCMTJMTThNNEhSV2FNVlV4cHRqWUExQlY0X3NVR1NFQ2t2ejhFOVJUd2dBSnpBUGFBLTI4TTdyMjhjS0VCbGFoNHB2QVF4WTRDVEt4dU1mcWZfbDFhdzZCQTg5TlF2RUQ1RFRwRHpNVDF3R1M4V0wxZUdWQmRSRk16WmYtemdRRmhjY2NhLUZtdw?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "La Opiñon.cl, Noticias de Temuco y Araucanía"
-    },
-    {
-     "titulo": "Delincuentes han robado tres veces en menos de 10 días en un Cesfam de Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUHV3a2FlUnN2eHgtVWdaSktoejZpLXNfdE5GU1MxTk5UVTZWb00yclZLUHdhaENNWmF1YWg5Y29GcmpJUjJ5ZVE3TVVyV1Z1RXpuU0JOWGtyZUN2NVJyVzRNMFRkSDFLcVl5cExCSUhRSk9uSFJLLVdMQno1VDF4Z3VlZGdqSEdlZ2VBUXJ0cWZZUTgtaUpLUmNsUWE1SnVwc295SlpHYlhIQnBpYlU2ZEdsV0x4RU03UEFRa0xCNy1FSlZGbHhNTkkzTmpSbEFHZVo3RHFwZWh2SVhRdFozamRGbWhLOUpxUkhvU0ZR0gGMAUFVX3lxTFBCSHF5MF80UmdTS3FHZUhBMnZIMklNVWs5czMzb2NwMDdiZVNSTTZIMFdiMFZJTHgwWDBwNFI1UEl2aEpTYmx0c3ZIQXZxVVBwdkdJVUIzODlKVkpaa2xQX0xtMHF6a0hFRGc2MktoNk5tai04amUxQlVHc0FxZEVGS3ZUdjI5ZWo0Mk1j?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "Cooperativa"
     }
    ]
   }

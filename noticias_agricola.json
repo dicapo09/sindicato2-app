@@ -1,10 +1,34 @@
 {
- "actualizado": "2026-12-17T19:18:02Z",
+ "actualizado": "2026-12-17T23:52:05Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Embajadora de Chile participa en foro de la OMC sobre agricultura",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSHluN0NCYlJhbzk1ck9xa3JsdWE0WVBQcEJES00wMndNaE5sSjc5dWpiTWQyZ0w3enF3SXlIMnE3WGlvXy1FdFo3MjRKdkNOS3hVdkNzcDRMSUFjUXMyVE90LUNQZUxYNmhGYlFLY2NxOEpFVzNaaDRIRjRLSVJEYVQ3UVZaWXhaTFpjXzh0aFJaWXBEaE5YQ2hidEtITHliMVo0UlJ3?oc=5",
+     "fecha": "2026-12-17T20:35:44Z",
+     "medio": "Chile en el Exterior"
+    },
+    {
+     "titulo": "INDAP ARAUCANÍA AGILIZA LA FORMALIZACIÓN DE CRÉDITOS CON FIRMA DIGITAL PARA AGRICULTORES",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2JNZWcxYjNoX1BsM1BIeHA1VktTXzc5YnB6eWpyaE14eGxRZEVIbmthZXpHNGpqb3hKUE1SWkgwSVpiaUVBLXBia3I3b2dsOHIzMm16NElYSE5ZUlN4UnBoWU1xM3M2Qjkza0V2ZURMNjBKeWVHTUl3QlJPMlhBZlJFMmt0U2JQZFNOS0J5T2xibmFyOVNzT1RUWkczaE8tRW90c0l5N0VFbGIxdldiU2dWRGRtZFgxbVl3cW54WXVLZmlXQzk5ZUpFcUhudw?oc=5",
+     "fecha": "2026-12-17T18:28:35Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Fortalecen capacidades de 25 asesores agrícolas del Maule",
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMVdndG1nU3N4X3l6SllDa1VvcDEzLWktd1BodmVNUWNFeEp3RmYzRzRyYWJ0Y3c3OGl4Rm1jcWNNdTdPb2g1dnNZanVBTlhDNG1hQk5BQTZ2WmZNeWpYOUQ3ZlJlSTFFd1JMZEJnODllMFFBVXZUUHRyaGFENGpJbVZERC1sUU1PWFhLMA?oc=5",
+     "fecha": "2026-12-17T17:05:15Z",
+     "medio": "El Maule Informa"
+    },
+    {
+     "titulo": "ENGIE Chile cierra 2026 con inversiones concretadas por más de US$ 1.700 millones y cerca de 1.300 MW de nueva capacidad energética para el país",
+     "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdXJUd09qQXZ0ZDFlMGRLNmVoS0pTTW1RbC1EZFZGYjQwNXBFZ3pMNTIySWRmSWlFeV9mbmRPNktJZExVRDJRd2l2OHdnbGk5RTFONHZJVVhFRF85bjJrSUNidUNTZVJuVllFa3QyMkc5eEpKaGg1amRocER6WTFKTFI1XzRsV0NkR3Y3RmJNMEgxYTJMSlNqbS1hQVphQ3ByZGpwanI2X05sUTZWemJkdEhPaWdZdWFzNU85LVhxaVFrbmdhbFNEdkYxcllsNVEtM0ZRdEpJUEs3T1ZFMUk1YzlkZHRlVHRab0JmckwxYnJxQzdoZXpXYktOT050NzBzUkZzWjMyZUxNbzN6VUh0bF9tWUtOMnREMWRFYjBsWHQwUQ?oc=5",
+     "fecha": "2026-12-17T17:02:14Z",
+     "medio": "Radio Agricultura"
+    },
     {
      "titulo": "Producción de palta en Chile: mayor nivel en 16 años",
      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT1VUYWdlanZkWGRuZlp1MVI0Rmo4SUE1Z3RSbUluUm0xcXZISmRRU1h5dXFPc0VVbW90X3hYdEdSVElaVE9DMmVqZW1KYU9TVkpQV0pWWkVrVjBVR1lTNExELUpPNzZGQWV1eDVlc2liTUo3dXAxNC1UQnd1d1A2UWRRZW5Pa0hZMl9EWXV1SVpVbVMta1E?oc=5",
@@ -30,6 +54,12 @@
      "medio": "Portal Agro Chile"
     },
     {
+     "titulo": "Economista apunta a la minería por recesión en Chile: “Es el principal culpable de que no hayamos crecido este año”",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNN29zaUZfRmJSOG9ZQVJfMlpKaENNeGNNeEdCM0tLbUNXS2U2NDlfWHQyY2dGUzlYX2lkOVhTOHlnMHUwZ000QlRkNDVDanRlSTBGV2dXbHlPMUZaTlFnek45SXFZeXd5QUp4eG1Vb21MR3hKdWlsY3V5akVLdUxzSXJBeXBoZGQ1V2NQYUZpZ1VwcXBFY3k0Y0ZSbHEyZ0x6WEVRVHpDcmoxS1BkUklEdnNidTg3VjM2RThUOWdjOW45ZDhfcGozNlQ1WXc0NEZ5RzdFV0RtYnlMZmlyNkNWNWRzTzVCdDdOLXJrVlFMdlVpb3pzTDdvdFhUaFRIakdiQkE?oc=5",
+     "fecha": "2026-12-17T12:11:36Z",
+     "medio": "Radio Agricultura"
+    },
+    {
      "titulo": "Agricultores atendidos por la agencia de área INDAP de Constitución recibieron recursos de emergencia para fortalecer sus emprendimientos productivos",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3JSWHlCX0wySnk0Z2RNSk5oYzByM0FRdE44eFJVRnNkeWY3OC05UFFpVEZsZUxzNk9iNDBRM2s4WjV4UzVtVThKZHJfWkNSYnlwSThvemtTQUZtc2gwajRLWUw4dDM3ek11VlBaVlhjNjB0cFROenZGS0RqUnlWbEVuWms2TlVIMlVsTUN2dlRFU19iTURZRDhpVWl6aDFCUGkwYWZuT1J0d2pNMUkya0xmNmpHWC03SVFDWVl4Q3l1UQ?oc=5",
      "fecha": "2026-12-16T20:27:01Z",
@@ -40,24 +70,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTjZuXzJQY0lIYXZVcWRDUGgydGpkWjhBRG5OeDliVzJZeG9VdlRjdWxsZVBIbzJ2QVVBVE1DYS14RV9OVzVKZGxtWVJvMkllZHpmTjVZd19neFNMc1BaLWl2cno1SWRWYWNWZGtLdVNlcVV2U2J6dmdnRTlGUVE3d2lzU09kT2ZLakF2ek9HWmMyUUh6R25ib1o1YzBkckJDV3MyRGhubTRaYTBXU254akhfU3laTG5Hd0JsQzJXeXoxNGx5MEpSVl8wY2loV2tXOWhQbA?oc=5",
      "fecha": "2026-12-16T17:34:56Z",
      "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "Desde el riego a los procesos con certificación: Nuevas obras impulsan a la agricultura familiar en Valparaíso",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGxyX0VJWkYtMzhBdW1JdVd4STZ0NDJ6Y3FSVDRPTm9WazJLWGt3M3lRR1dQODhfSWs0NU43LTU4Vm9TMTM4THkzaXdfQV9HNXYtUjU2SDM4WjU2UnJZUERBbXhMZUtkcDEyRDhBMm5JNm1CTmNQRE5sRUxCY3hhMklMZmc1d3lQV1FHZm4zTVBrQ2ZLNXBHZmJCV2RlOGlTRThoZkxVLTBxSUw0RzBTTUJQNk5Bek0?oc=5",
-     "fecha": "2026-12-16T17:01:14Z",
-     "medio": "Indap"
-    },
-    {
-     "titulo": "INDAP Y CORFO firman acuerdo que tendrá impacto en el mundo agro de la región del BioBío",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVotTURpcnZmYTV2ZEhqX1hMeVV1cnZwR1NoLVAwN0tPUUx1OXBuZkJBTkFPOWc1aUszd1BwNlRZSWhwLWd4NUxqNGNoaEZUek15dEZLOWItQkZLdURCMDVrOWdXSWYzWklzMUlubnhreWFSN1lRdnltclRpMXFXeWRLSXhjdXYzc1czbXJKcm5fNXFTYS1TaTNId0t0anRiOGUtM1daT00zcU95S1duckJzc29GbXIxQkNBVC0zZHA5OU9QLWE4cko4UQ?oc=5",
-     "fecha": "2026-12-16T15:11:00Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "INDAP conoce el Centro Espacial Nacional para impulsar la agricultura con tecnología satelital | Fuerza Aérea de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMER6MW1XRVZLOXEwZzhfLXpVOER3djhlTDhFSHlVTXVUaDNuT2ZUQ1Zqa01zdExwRE5RSEVNcm52WFc1X1MzUHpZZUhQMWJuUUdhYXZRcW84dk9BN0xWVDNNUFVHNzR0S01ZemljLWlYcEpYZF9HSkV3anVsS3hCRExLZXZDTk5NYWVJclJZM0tkWERpN0pZNVdjeHVhTGRmV2tzNzl4R3VHWFNhZ0EyX1R5bHQxLXRLTExRRU81c3M4aWotZkNpQ3NWTEFxS0xlRG5kU28yTTdDSTVzWmRfZFRZSTFHWkRlOWI2MDJvWlI?oc=5",
-     "fecha": "2026-12-16T15:07:58Z",
-     "medio": "Portal Agro Chile"
     },
     {
      "titulo": "Salfa trae a Chile tecnología satelital de SpaceX para conectar maquinaria agrícola",
@@ -78,22 +90,10 @@
      "medio": "Serena y Coquimbo"
     },
     {
-     "titulo": "¡Buenas noticias para la agricultura! SAG confirma erradicación de la mosca de la fruta en Coquimbo",
-     "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ObEtfZ3N6TGN3THVuSmlXTUl2NU5PY1BSZllBTkdaaWZVZnB4Z281X19tdmExUGpldzlyb1VYcFUzTGZOVmw0WjBkYVhpanhDUUtDQ2t2NjdYVmljcUJ6TU11X3ZNV3RKSWlHekRHMXlxOGotTldOOUQwUExoc2M?oc=5",
-     "fecha": "2026-12-15T15:42:25Z",
-     "medio": "Mi Radio"
-    },
-    {
-     "titulo": "Lluvias y Botrytis en frutales: cómo proteger la fruta",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdVllUmdqZ3hMVnpxSEFnSWhteFRMU2lHbmFxLXN3MFFxZ3lBT3E3NHpzeXdXeGdsLW1aV0NpWnhXaXVVbjAxT1V6VHdiZjJSMzQwRWZmN0U0ZlVDX2pXeXhmSHZ3ZlFBRXdvalQzQWJ1eXJvbll1dk5Xc09kc2FwRnJCSnc2N3BsS2xfOXc5RlFCdw?oc=5",
-     "fecha": "2026-12-15T14:21:05Z",
+     "titulo": "Precio del huevo registra bajas en Santiago y regiones",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnFKdlRLdTlISUhBUmhORlpZeWNYN2tRVTRPVmt3SWtRMS1JdmoyLVMyLWFYUERJa3ZpTWNMamFVRHFmSHdGdndTZVJCRjVSSS1Xdmd5a19vSnIza1lZTXI1Mi1GNmhuRUU2bVp2cXNqcEVMdnVxMmk1bkZaVmNfUTNfYkVNTHJnWHZFb042SEIwUW9sSkgwTXZRZHo3dw?oc=5",
+     "fecha": "2026-12-15T23:25:47Z",
      "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Desalinización en Chile: el desafío de compatibilizar minería, agricultura y calidad del agua",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlVVZzZ6dFhaaEl2eG9EeFl0MV9LVVdWTGVUTzVjRXdPdVFDUlMyNlNqTHdBVVVaZXRzOWR5Q0ZaNXpSOHY4UXJiNUlDM3NucU9tT2xsYzhBX0loTi1GeDV3dHNLemREcVB4RXgzcjlSLW9UZ3pJdTdSX3FpTVBwcURlSlA0SlRrWm81WDl6VlBqclRsenZPeWRjWUM1ZWVWZm85b0NsWkxlMlRDeHlGcUpFRVdjTWFJeS1Ndw?oc=5",
-     "fecha": "2026-12-15T13:58:26Z",
-     "medio": "Portal Minero"
     }
    ]
   },
@@ -106,6 +106,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2JNZWcxYjNoX1BsM1BIeHA1VktTXzc5YnB6eWpyaE14eGxRZEVIbmthZXpHNGpqb3hKUE1SWkgwSVpiaUVBLXBia3I3b2dsOHIzMm16NElYSE5ZUlN4UnBoWU1xM3M2Qjkza0V2ZURMNjBKeWVHTUl3QlJPMlhBZlJFMmt0U2JQZFNOS0J5T2xibmFyOVNzT1RUWkczaE8tRW90c0l5N0VFbGIxdldiU2dWRGRtZFgxbVl3cW54WXVLZmlXQzk5ZUpFcUhudw?oc=5",
      "fecha": "2026-12-17T18:28:35Z",
      "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "INVESTIGACIÓN CONTRA EX DIRECTOR REGIONAL DE VIALIDAD DE LA ARAUCANÍA, FINALIZÓ CON SUSPENSIÓN CONDICIONAL",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZUxrUkExR0Z0MzhZN2tvQlRTeklfazhKbTJLQ21IaHJnMmxTQy13Z2p5VHJhakM5ZHVzRjVaaGZRSUt5VVU3REhyc0xWYTF1c2dfMU5kVFlKU1kyVWc2Zlc4dldaY1B4TjQ0V1J2RXd0dnJVY3RLMWdzY0hiWDd5WFdZRkRJbWstY0NnNE5tamlGckk0eW1OcTV0NTZHTXd2SnpwdlBoV1hqdUh5UkpBY01IM1VrdURnMGgwelhNUzhaMXlRRGY4ejd5R0JqWm1tWThzSw?oc=5",
+     "fecha": "2026-12-17T08:12:11Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "Más de 6.200 jóvenes agricultores buscan abrirse camino en La Araucanía ante el envejecimiento rural",
@@ -162,6 +168,12 @@
      "medio": "Diario Tiempo21"
     },
     {
+     "titulo": "Chile (La Araucanía): Productores reclaman inversiones en papa semilla y mayores controles sanitarios",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbllnczU2T095aFE0YTFnT3l5WHQ1empxZFd0WFpNQW9SUmtEMXkyQnY1TDV1RUtoT2VhY2d5ZlNPT2RLRmxpOXJGcFotMkVkLU5CYlM5SVBQdzJ0MDV4UTFJNGIxbFkycWtTWmVWbXhWZ1R2TmUxLTBpcGVhNlFINWNKdXNieS1jbUZJVlFDQXhiZHFCcEJIZEQ5N0JhWWdZS1lnOHVtQUFfNVVlOGNRMk9MR052UmRuT05QSndYQXRNVU5IcDB3UVo0c3duYXItVW1HSFpkOVc?oc=5",
+     "fecha": "2026-12-14T18:49:38Z",
+     "medio": "ARGENPAPA"
+    },
+    {
      "titulo": "INDAP Araucanía proyecta nuevos desafíos con foco en la modernización, el seguimiento e impacto en su intervención",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFp0S01WT0tzeUlacVpVUWYwOGJWWUsxcXkwcndQRXVGRnQ3SXR4N0dxWV9zVXVTUTRUNGdIVnA5S0cyc0lRR1ZhZnMxVXZGVG9YODItNjZodmFabXB3X2h0eHVoampVVDJSWW5WVS1nRmp5dmczOF9aRnJpbVpwMDEya1ppQXZxMUh0RkRUQUpQa2Y5SXk2b1ZHc3NYNmp0ZURqUjRYQmM2ZkNFbHNfbGU0RlFpazJWS2xpZQ?oc=5",
      "fecha": "2026-12-14T18:33:55Z",
@@ -178,18 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQlpjSG1CVnpFNjZ2MDVtcVVSWm9xY0hhWGV5Q3ZYeHFKSVhibWlsaTk4amEtV2RyRS02RENQV3pxa2g1MjdlQWlaZzQzSHV0T1JlRUQyd2h3emcxTmQtV20xbllIRkk3WE1HcmRBbjYzaEtOMlVERTFSa0pzQUJSM2poWDBGSy1iMlFPeXFZUk8tMXZkemhhcHdOWVlNeWp2dkpxdDBxb3dyaDZFS2syYUowVDR6RVhYMGpCZnFpbEI5Nkd5emdqYS01b3F3RWJ3SXVxTjFaMlBZTTcx?oc=5",
      "fecha": "2026-12-14T09:17:07Z",
      "medio": "radiotemuco.com"
-    },
-    {
-     "titulo": "Más de 100 emprendedoras campesinas se reúnen en Villarrica en la 7.ª Expo Mujer Rural",
-     "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OMzM5Z0RkQzk4UGt1ZVNCWU53cmVETEI0d1lMWXhIYnNKeHJ1NTVXSTVJYTRWN2V2Zzg5WDlKVTBqcGRxUVFxNVN5RUdxbE5kLWxjVFF6c1ZjcU5MbENmMktKRWdLVklmXzZKNjNZemJtbmpnZVBmTk9B?oc=5",
-     "fecha": "2026-12-13T12:12:45Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "¿UNA REGIÓN SIN SUEÑOS?",
-     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG83SmNLUEtxRFNLdG16XzlyU0hpN0gtbzV1UEZEVXpaa0c5alVxVzgtU1Z2WjNBTjFrTWdHdVRVUWw4RkhIeFFMMGVNbjdTdXprYnc0ck5nUWt2Q1Y3T3I0cF9HSHpTUTRHdVZjV0ZPazNWbFVfNzQydEUzbWdWX1JKQQ?oc=5",
-     "fecha": "2026-12-12T23:26:33Z",
-     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   },
@@ -390,12 +390,6 @@
    "nombre": "Leyes laborales",
    "items": [
     {
-     "titulo": "STG proyecta mayor automatización logística en Chile por la Ley de 40 Horas y el e-commerce",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUlOQzBPeUhUMDZaQ203b09saXp1dUFHa01scDJUU3lyWnpTTW9IRE1uM1RwTzBBT2FLOXJhNzFPUTJDYXFVVmhlQzNpX2djN1d2MnE1VDJnRE5BbWM0RXFoSTJUdzlOSy16cGNCdnp5UzBsLTFBcmZnZ1dJMHhxV3V2Q3R2VklsaUJ3QXRlYTFDc2xhTjc5TFF2bnh2cm5hVEtYXzNPSkpzTG16WWRqUERxcnJiV3dJTGxTWDE4cmJXWkEzUzJ0MA?oc=5",
-     "fecha": "2026-12-16T16:01:41Z",
-     "medio": "Supermercado Al Día"
-    },
-    {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
      "fecha": "2026-12-16T14:01:44Z",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWlBUUdFUUc1bEVDbFJDQVBXemF0SjVzRG9OTVdETFBwREVsUlAtNk9EanFuT3ZDenhvalJWVkRzU25QdGFXQnhGNXBySlB5VGlOUllRV3p2ZWZkWEVURnU1WFRDTlJhcUNFcUlQWHpGX2RvUEFia3NPUnlUNzZRZEN2MF82N0RvZndNRVZ1X0U5LVFReWpZOWZLN3Y1UnlMeHJlNmRtS2NtZVMxV3hpcEdLcFNaWUI3dXV1UG1HbTdTMFJvX0pzVnZvbHdPbW1X?oc=5",
      "fecha": "2026-11-23T08:00:00Z",
      "medio": "Enfoque Digital TV"
+    },
+    {
+     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
+     "fecha": "2026-11-21T08:00:00Z",
+     "medio": "El Mostrador"
     }
    ]
   }

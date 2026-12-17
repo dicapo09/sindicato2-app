@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T19:17:54Z",
+ "actualizado": "2026-12-17T23:51:57Z",
  "fuentes": [
   {
    "clave": "forestal",
@@ -102,6 +102,12 @@
    "nombre": "Incendios forestales",
    "items": [
     {
+     "titulo": "Conaf presenta aeronaves para combatir incendios forestales en Ñuble",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWNWRnVLcVI2MVpJWG9Ra2hBTkg3YkdKUkRBNHNNblhPeUVObUdLUEdCVzMzWGVVQkw4SVJtLUtsdi1yTjlCUVBBRFVXd2MzZ2wyc2J2Z0ZPanA2T0FXTjIyT01oWnJBMGt2UDVjdDE3YlMtSE9nSUU2aGlkb081M2FPc29faHZYWlJ3dFBkaDNWMzdUSF9Kb1ZUUTJ1dU56ZnFn?oc=5",
+     "fecha": "2026-12-17T14:19:10Z",
+     "medio": "https://estapasando.cl/"
+    },
+    {
      "titulo": "Despiden a brigadistas mexicanos que apoyaron el combate de incendios en La Araucanía",
      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTk9QTVBfMXhGZ0tuN2lWbHVFdVFYNFFrSHZtbnFHYVVVRzJ6NmRDU3FILVQ5aUxjcU04ZEVraVg1dGsxYlZUTGRhZUZBZ3FjREM0QjAxeGlZaGVHMnFodjktMW5aYmtvdUlTS1NWby1qbWJBVE1yNkNlY0lHNHVWeFhKTQ?oc=5",
      "fecha": "2026-12-16T12:30:59Z",
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkRtOE9KcFcwVVFnVm1ibm1DcWJNZGFkQXptcmZkSU1TZnMya1RFYU9WYU5BSkkwN0JfdlZ0THM0UWtZOWFoc0lJRXZFTTRDaXViZlVZRXVELVhDdVMtN25VWGJZMUdlUzYtWlg4M1VpWEZ6TDZLUktnSkNHSGtnYVliel9KNFBvcnhNZ3dvakpkV2tQVzBB?oc=5",
      "fecha": "2026-09-16T07:00:00Z",
      "medio": "Diario Talca"
-    },
-    {
-     "titulo": "Región del Maule adelanta la implementación de brigadas forestales de la Conaf ante pronóstico de olas de calor",
-     "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObHFRTWtfSFZoSFNBNEJXN0VTQk5zUEZpQmxWQ3ZiMml6ZHJYSnRNV3B2TVpjREtPaE5Rc25tRnRxWlZBbXdPUFlpSU1US055WHozMEdsVWFiVHItRlpBX2FocUV5ZWZkME1PYnVCa2ZUdDc1ekVKNDUyeVJ5bVlmbVVDZmIyUWVhTWhwSGQyYUwzQXBXS2JPR0NxbE9hRXpwLTE3RzZJamFNSERJS0tkMnVxREdYQW14RFpyeTBhU0JpM1RzRnVnLXdIU2Z3V2RyU0daVWs2U01xOXFBR1lGSF9oX2lnQ2xIRWw0WU1zN0FHazZEZGZER2tPSG9PM0ppcVBzVHAxSk50TmVBaUo4?oc=5",
-     "fecha": "2026-09-16T07:00:00Z",
-     "medio": "VLN Radio"
     }
    ]
   },
@@ -197,12 +197,6 @@
    "clave": "araucania",
    "nombre": "Forestal en La Araucanía",
    "items": [
-    {
-     "titulo": "GOBIERNO REGIONAL LANZA ARAUCANÍA ALERTA PARA REFORZAR LA RESPUESTA ANTE INCENDIOS FORESTALES CON NUEVA TECNOLOGÍA",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGFCeVlLNWVfY2pVOWJWQTg5dGlwNjJ1d3Z0S3NxZGtIWVByb1VIMWVXS21IckN4N3R0bTBYTjlNYkd0ZU8zLXNPQ1hjNnR6SHd6UWdReDc3bW44OEUwNi1DV25iUmF1TUxLRExXd29VNjRId3cyazVJZWQ2OV9qUE1qLXdGamZ3UTUwQnBDODRTbS1vTHdSQWVsazBNZTZzX1VnUlA4cFdWeUxxV1BkaDRZNTdvS3VhYlU0VlgxOG9mWS1sclJjM0tBaGJtTkNVWVhMQXoyS3ZRLWQzUjlxVV9QNTI0ZFRCbTBaWW1PQjk?oc=5",
-     "fecha": "2026-12-11T00:34:10Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
     {
      "titulo": "La Araucanía refuerza la protección de sus comunidades educativas ante incendios forestales con programa Escuelas Preparadas",
      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0w4M1VfcXJqMjluMVFwRzFVd3BMa0pNREtqSEJyQVlxazBsY0dKeEFiQ1p0dzZpMkxqb2wyLWNlM2JwYThkZk1SbTZBTzdOUTRyQXlWRG5YclVJZnU0ZGk5aTA2UktqUlZxY3J2dWVIZGhMZHh0VG9nWC1lMm0wQUZCT0hYV1N5SXhOSUhXMlp3QTlwekdzc2V0ckJhcEVLNVE?oc=5",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNenBPZGRvZDN2RWxSVjRCT25WZ3VtMXgxcmNDYXoyd2FhMnZEei1nc2pmNXpCenZmRWRHajdMWHBFNlRZWklTR1FWV3hCOHdrZWk1cEtZYmM1YWJjWldjcE54TnQ4Z0hDN1V4UFQyQTFVX2hlUERzNTRjemFGQjdUcHNsLXBzbFBvMVZtUzJ4d1ljZmVaWHZnNno0Mm10S3BMV2U4amMzdWt1TkZYemxBUlFmLUh6NkZBaEZ0QzVkSDdYV1pQOW8zdWVHQXNsVHNFWkJHTzZEeGV4TVA2b1pGMjc4QWpxWGtIclVDNkpraw?oc=5",
      "fecha": "2026-11-28T08:00:00Z",
      "medio": "El Periódico"
+    },
+    {
+     "titulo": "Pucón realizó simulacro de incendio forestal para evaluar evacuación y respuesta de emergencia en zona rural",
+     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sLTVQOGhrQ1RDeUdJOE9mWm9VWWxfOVBPcFFqaHdKbzdURWdYakU3WW1UeDRuNkllYndORVl1c2owVjhTdFJXUHJJN3JWOVNQY0NyMGx4WE1FVkY4U2F1Y0lqRjhhR3hVZGs4eHdXUHQyNmJl?oc=5",
+     "fecha": "2026-11-26T08:00:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   },
@@ -328,12 +328,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZnR4YTdTRkpoeEhfMjhyLTBySWEzSzBVTDlPanlJcWpCSUw3RU4xdHlJNmh4X1FVLVYya05BZDhkSmxJeHY0YXRnN2lWaW9yZVRCWFF6QjZOLUVmTkl2Mmh5SmNPSEZKWm1VSlFCcE5WemU1VlVNNExxeUJZZ2IzMmtjRFZxMWF3d010VmJSVGFaR1RYT0FTSXB0QjhmU0FMc04wS25UNk5peDgyMmNKSHlrNU1BckViSmFqY3d2bHVpVlE0a0Z5NDVZdFNMbFc0OFE?oc=5",
      "fecha": "2026-10-01T07:00:00Z",
      "medio": "Tribuna de León."
-    },
-    {
-     "titulo": "CCOO alza la voz tras la muerte del trabajador forestal entre Fasgar y Salientes",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUZYSWhkVzJFMm4wdnBhZDY3UDR4dk1hWFh4aW5veTlfUnQzVll3eFFJOHNDRzlZZGtSbzRUbTcyclItZU9MRWp3VDRSQm94ei1MTm0tLXEzUzhjUzc1Y2M4T2N4em04bjZTMnRtdlBtVGdHaUc0TGRjRE1qWFVzdlJwVHBmTllpbWkwSmxGNC1ZV1kwb25vMXBhc1BueGN3MDk4U1ZobEw1bU4tT3ZQckJMUQ?oc=5",
-     "fecha": "2026-10-01T07:00:00Z",
-     "medio": "El Bierzo Digital"
     },
     {
      "titulo": "INFOEX: mañana se realiza un nuevo llamamiento de Bombero/a Forestal Conductor/a",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOWWhnYnJvdDBZa0g2MlVuWVNlLWtNMURkTGdpakZNcDNPQ25NbWQtai15YmdKQkNQWHNPRTBqUmpGMjFEbkhmdTBfU3BHSFFrUVdiUGdyOXFsNG5fbWFseDRwNVpJU0tZUlh2V2E2RUVabVM5ZlZ2YmJQbGE0VV9kYWlabVpGUkJpUFBPTl9mSUg0dlg4QUFiallEMlMtMjJ5NUNkRnoxcHRhdGFWdWJEZm10VlJtVC13bm53d05iZy1pVS0xM08xSldkck0xTm9FZGxoMFRTaEVNNlJhMGNQZEh3Skd0a2g0QjJSYmJQNmZWbUdFQ2Y5VGRuWnhKQWRiZVhadXFxWlhLMTdOeXp4SnZHeHl1c2FsdHo2aml4MTBLMjY2S0NN?oc=5",
      "fecha": "2026-07-10T07:00:00Z",
      "medio": "UGT - Servicios Públicos"
+    },
+    {
+     "titulo": "UGT atribuye a un vigilante forestal la detección temprana del incendio de Tardelcuende",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdjF5dTc3Y1FuS1N1NTFaa3VUZUhWVGdYd0JNZUlrQXZfaU5kVk9kZ09vYTRubTQtckJUVUlXdl8zcnFtSC1uYmUzVGp3OWVmdG1Oak1jcUo1TUllNVh3R1g2ZkxxRVBXbG11NlJtMzdXd19BTHVHVkdFdE54WVEyVktwNFRvdFlqYUFPM1ZETXVHTERfaU5iVFowVW9uVkdyeF92bnh5R3BldnNzam1sUk40UFNLal94cXZ2RXBFUTVkUFdGVWxrbDVSdkY?oc=5",
+     "fecha": "2026-07-02T07:00:00Z",
+     "medio": "Tribuna de Soria."
     }
    ]
   },
@@ -389,12 +389,6 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
-    {
-     "titulo": "STG proyecta mayor automatización logística en Chile por la Ley de 40 Horas y el e-commerce",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUlOQzBPeUhUMDZaQ203b09saXp1dUFHa01scDJUU3lyWnpTTW9IRE1uM1RwTzBBT2FLOXJhNzFPUTJDYXFVVmhlQzNpX2djN1d2MnE1VDJnRE5BbWM0RXFoSTJUdzlOSy16cGNCdnp5UzBsLTFBcmZnZ1dJMHhxV3V2Q3R2VklsaUJ3QXRlYTFDc2xhTjc5TFF2bnh2cm5hVEtYXzNPSkpzTG16WWRqUERxcnJiV3dJTGxTWDE4cmJXWkEzUzJ0MA?oc=5",
-     "fecha": "2026-12-16T16:01:41Z",
-     "medio": "Supermercado Al Día"
-    },
     {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWlBUUdFUUc1bEVDbFJDQVBXemF0SjVzRG9OTVdETFBwREVsUlAtNk9EanFuT3ZDenhvalJWVkRzU25QdGFXQnhGNXBySlB5VGlOUllRV3p2ZWZkWEVURnU1WFRDTlJhcUNFcUlQWHpGX2RvUEFia3NPUnlUNzZRZEN2MF82N0RvZndNRVZ1X0U5LVFReWpZOWZLN3Y1UnlMeHJlNmRtS2NtZVMxV3hpcEdLcFNaWUI3dXV1UG1HbTdTMFJvX0pzVnZvbHdPbW1X?oc=5",
      "fecha": "2026-11-23T08:00:00Z",
      "medio": "Enfoque Digital TV"
+    },
+    {
+     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
+     "fecha": "2026-11-21T08:00:00Z",
+     "medio": "El Mostrador"
     }
    ]
   }
