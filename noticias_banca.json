@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:45:00Z",
+ "actualizado": "2026-12-17T19:17:56Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -78,6 +78,12 @@
      "medio": "El Economista - Últimas noticias económicas y financieras"
     },
     {
+     "titulo": "Del Santander a BBVA: el impuesto a la banca hunde al sector",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGZfQWE0TS1wLU5McklJV05hdl9lS1czV0pPS3B6MlpJc1JRZzhPcE5rajVIS1R6QTRVejc4a2ozRGFHdXk5cXQ4N0xfMnV3aWN2eExnMllYTnVEQjFsVEN6NGh2SlBQWHZfY24tQmVMdVhtUV9JY2hqTnZKZV9kcUZMMUh2aXhxakdvZHVybXNQZjNFRDVsZWlkTm5KRDlFeFpic0FZVmZ3N0JaUjR0RmdjelIwRG8?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
+     "medio": "XTB.com"
+    },
+    {
      "titulo": "Santander Chile logra su mejor resultado en la evaluación de sostenibilidad de S&P Global",
      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdDBOamsxY0h4ck0zNG4wWUk1Z2dhT3RtLVI5VnFrZy1QYTZwWEZ4XzBaWTI0X184M1hlelVNUkUxWkU2YnV2RG1HM3NHQmhmWXNKS3JiZXlpd1lzQlFXemVLY2I3NWx1b3IybmRBanFPcjl2T2xnNS1HZ2hGdXI3bFlIWloxbzEwalg3aThBWFo5ZWZvUFp0d0JlU2hTUmRvZHVEdFUtTktLdUpyemxlS1JEaUQzQWNxTlRKWUp0MHBGMUpBOC1oVFdodjFxazJ5M3hJVjlBcnlRUTlnX2ttam9MWGdpazFMSHJMYzhsMXdyRlVfcGc?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2lkVjVKZjRGS3MweVFpRV9kWW9TSWxtOHI5MGY0LUZQSHppT0M2bUJROFp1MG5aRC1UYUV0cmpNOFN4M29VU2kzTkMxcTRSYnQ2Rm83Y3Q5X2ItSGZMTUN3ekVfbE4ydUE0SjBsczBvdUphTTBNQk5KdXJOQXc3SFlWOXBweHVrRmxPdGhCWlE1SUxYSVluOFpwNlN5NWY0OVpSQg?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
      "medio": "EL PAÍS"
-    },
-    {
-     "titulo": "Los bancos pagan hasta un 4% por los depósitos de las grandes fortunas",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcW1hdER0V2t6eHpaelpsSzhONkxOUGJSbUZXRkc2ejhwLXVBVkJ6R3JMVjgzZHd1UUZ3ZGw0Q205T0N4eEJLTFhBdUxZR1BnbGRIOUpIY18wM2dxcUxDRUhjMERkeTlfM0Y5NUI4Y25TVWJRWGJmbWlSc1R3cF9IU1AtR2JkSVpJa082Mm9UNFljVEVnX0lJREFXTVhIRDjSAZ8BQVVfeXFMUEhOSlVkVnJZendsajNIak42QnFma1NRb0hKdExtblFyU0VtcmlhRkpOYkM1ZnkyY19rWi0tNVJQeVoxM21UUnY4YUw2N2lVRGgySWdxUS1MUTlJbTJuMC1GTlB1Njh3dDl3bGE5T25RdDdXRW5RQ3lLb19KRF85cy05clJiWDVXZG5TdkY5a2JYSnNDSm13MWFOMC05TGZ3?oc=5",
-     "fecha": "2026-11-24T08:00:00Z",
-     "medio": "Expansión"
     }
    ]
   },
@@ -102,9 +102,27 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
-     "titulo": "Créditos, tarjetas y depósitos a plazo: los efectos al bolsillo del alza de tasas del Banco Central",
-     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUE9WU0NLcVpQRkFwUGJJTDQ5UXlPd3RENjBLRG1NVzhlLWFRcnkwcC1FX0hrOTlpeDFVUi1VRUk0TldWWFcwVGFuVmZDdk9CNWp1MmVRaWItdXUzT0pDOEg4MVZxTVVnS1A5QzFhM0J3LW0tZlVYRU9WdFhnanRTNm5wbEZ1Ykt3dWo5alROcjltajIyU2duT3JSNTY4Y3VRVE5OWTRfMmlXZFY4dzAtd3dwaXo4MVZTQXRNZm85Ty1EM2huNXdXVVhibHhkNkdkclk4a2VReDFObmx0WW93Rll5V01mRDZZa0hoX0Fzem91TXdVaDFMa1UyMjRqcGdPYTJnYTZKZndaRnBX?oc=5",
-     "fecha": "2026-12-17T11:08:21Z",
+     "titulo": "Banco Central Europeo sube su tasa de depósito a 2,75% en su tercera alza del año",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGE2UDZkakxfNmw4ZTNpRTFrMTRKckFWRHNFd3RjWnJ2UDFxaXp6ZWpxbWxBeWhUTnhtcVU2NGVWeU1fMFZOSVl6LVdsLWJXQVNEcWhSWGhvWC1aRjZrU0FpaWw4RnJNV0QzSWY5T2VxVEZTUE5SYUxrZVZNZkpxb2pyMjNEeVpRVEhLYzJlTWhpRWRBdE11clNPWG9tVXcyelhNSmNDTTRRY2p2WUlVRTJXQTduTms?oc=5",
+     "fecha": "2026-12-17T19:05:00Z",
+     "medio": "Canal ViaX"
+    },
+    {
+     "titulo": "Rosanna Costa en ICARE: su último IPoM y la inflación",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzI0ODZDelR0OV91Q1FOVG5EYTdDYnl0UEV2YzhxcnluLVdySkJZM1llcUdpNWlBdWFqZVhJQUR3emhNUmRjRTF1RVF0RWk5dUM4ajdYd2xsZmNlMUMyY0xpSHhvcDlxd2x5R2d5SjdrUlRzNzlLSDFYQmdsZXltT1VENzduWGNva3UyLUdmYW84WG41YlFhX3ktN3ppeGxTOG9EVW5jSlY?oc=5",
+     "fecha": "2026-12-17T17:22:28Z",
+     "medio": "Portal Innova"
+    },
+    {
+     "titulo": "El Banco Central Europeo sube tasa de interés para frenar la inflación causada por la guerra en Irán",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzlMYktRTWZ0Qkt1M280RWhIal9Ec0tCczhoTnY0c3ZZUmt5aGFpdVdHTWg4N21lVGNGRWtONjhlWVVERnJzTWczemw3MjRUeXZIaWZxclJIWXAyWkFYNnRhYm5SRnNBSHc2NEhwNWpmaVNyamxuRDh6YzFyMVJkMG9TZU1OMklSamRLM2NlXzZ4X0R2Nm1ZNWNUTEZyQmgzcDY1STlzNDhVbDBkNXZIM09iTQ?oc=5",
+     "fecha": "2026-12-17T17:07:00Z",
+     "medio": "AP News"
+    },
+    {
+     "titulo": "Banco Central Europeo sube la tasa de interés y retrasa al 2029 su meta del 2% de inflación",
+     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUFowVElveXk5dlpHLXgtOFI2eWx3TDBqMXA0S3RpYk9SLVZBbjMteUJwM05lbUh6Uzd2M0RDQ2FjbnVLem02eXVzSnJGYllRVFhqejVRNFlqOThEZUQzTEpYOGJaQlB6d181a2FnckFUZkJGRjZVeGkwdUJ6cFU2VUg0YnZjb2hoX29TNjNBQUFCLS1mN2hGZUZsQnVDV1VnV0wyRTc2Q0N3TmswOTh2c3BjUU9fbC04M091UFYwaTc2OW43dUdNRXV0NGJRZmtBa1gzVzNFRTZBLW96OWFrSF9iTlBVMjF1VHY5eXE3TzIwS2VwWVpTZXFFT1JDY0ttLUFr?oc=5",
+     "fecha": "2026-12-17T14:33:52Z",
      "medio": "BioBioChile"
     },
     {
@@ -118,12 +136,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOay01MktpQkhHWEE2YXZGM1gzWmZSeWdxbjNORHJadzJxWjVnNHhpWGFPSEdpYTM2WG4xTlBmejNocElUeWsyS25tbXFuMDVmU3RScjA5U3hMeS01Z3VqUWZlakhXLWRnNE0wWm1DWTN0a1dOeGdKejREU2xJZ3VzUjBtdnlCZ09lUkxMYXJfSFVnbXg3ODdwaWo3Z3dZcmZ5TDB6Yjl4OEd6NkR1QjJOQl9ibDB2UVVLLVZkTC1aTTZLZUtOSmd5dXhMRHVUQUhxVzB4UjdEX0NlTWVRb2tmdlBmS3ZmM1dWVWJR?oc=5",
      "fecha": "2026-12-17T08:06:56Z",
      "medio": "El Mostrador"
-    },
-    {
-     "titulo": "Dólar revierte caída inicial y cierra en $1.017,40 tras publicación del IPoM del Banco Central",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS2kyOFowLUxFZkRRTVRRdmU1ajRkM3IxbDhhYkFEbGx4VldpZUU0MW5iWmdHdEVCejdfcE00NGl2OEZmZUVHbmk2X2ZXZmJSeGNoR0NLWEE5eWE2aFRwRzV5MzhqOVBrYnUxSXJLR0dzQlhzMEdRaUY0aGx0RHZ2LV81N2JJVmpEdWJzZHMxWU5kb1ZGS3ZTZXBiQ3hiUVJEdjc5U1dPSUZERUZtQ2ljOHVPNFFUdw?oc=5",
-     "fecha": "2026-12-17T04:40:31Z",
-     "medio": "Publimicro"
     },
     {
      "titulo": "Banco Central proyecta caída de la economía chilena en 2026 y advierte inflación cercana al 5%",
@@ -168,28 +180,16 @@
      "medio": "El Observatodo"
     },
     {
+     "titulo": "Créditos, tarjetas y depósitos a plazo: los efectos al bolsillo del alza de tasas del Banco Central",
+     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUE9WU0NLcVpQRkFwUGJJTDQ5UXlPd3RENjBLRG1NVzhlLWFRcnkwcC1FX0hrOTlpeDFVUi1VRUk0TldWWFcwVGFuVmZDdk9CNWp1MmVRaWItdXUzT0pDOEg4MVZxTVVnS1A5QzFhM0J3LW0tZlVYRU9WdFhnanRTNm5wbEZ1Ykt3dWo5alROcjltajIyU2duT3JSNTY4Y3VRVE5OWTRfMmlXZFY4dzAtd3dwaXo4MVZTQXRNZm85Ty1EM2huNXdXVVhibHhkNkdkclk4a2VReDFObmx0WW93Rll5V01mRDZZa0hoX0Fzem91TXdVaDFMa1UyMjRqcGdPYTJnYTZKZndaRnBX?oc=5",
+     "fecha": "2026-12-16T20:19:04Z",
+     "medio": "BioBioChile"
+    },
+    {
      "titulo": "Miércoles 16 de diciembre: El Banco Central subió la tasa de interés en 25 puntos base, hasta un nivel de 4,75%",
      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaWVDeTJJamRIcWZlQ3VwM2FYQzF6Qk1LOWFSSHBjUkZCaDJXQXNBRlNUWHpPMFMwTF96TEEtdmNMN25hel84Z3VJWERuS1dwN2hMY2RvdWJCdjU0RzVtUjc5UENaYmtqeDYxZk5oVmtJVzNwdXJQc2JRUzE3V1JGTHhuLVFsaU03bi1TWEJudkVrM19yTXpXMDVlaFVDUHFfbWY5N0gtY3ZwMDZqQV9GZVBXYXNMUUFQU2RzLUFWbjliQXViZVhWR3BUeGFJeEY0TTJMZ2VQUF9SNmpkQ1VtTWNKa1NTa2VDSzMtWm5BenBwWEpVSnhhb0NqT2NrTmY0Yy1r?oc=5",
      "fecha": "2026-12-16T19:30:07Z",
      "medio": "Tele13 Radio"
-    },
-    {
-     "titulo": "Banco Central de Chile eleva tasa de interés a 4,75 % en primera alza desde 2022",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYzV0dzNkcU05ai1sd2NReU16TUlYdXhxd3hlRXpiMjNGOFhtUjM2MWJxUWhiZjJnRzcwZVFHRVg2NFhvTVlDVDM3N09JbDZkd3Q5WnBZbnFtN2hydF9fUDdralhDSy01NVR6SFQyWmV6SUNDa0E1bEFmZloyTnZtR21vZ0hIemtUNFBFVUxhTnNwYkpfbl9CQm5LTUE5dkxzQlYxcFRtZw?oc=5",
-     "fecha": "2026-12-16T19:27:06Z",
-     "medio": "Crónica Digital"
-    },
-    {
-     "titulo": "Dólar cierra a la baja en Chile gracias al ajuste monetario del Banco Central y resiste las fuertes compras globales",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hbWx4ZVdNZ1JhSEZLd2FLeUladDJGWGVMYmVDLW5oS194MUs2ZU82UU5LYm5uLURGMUc0STZId0xreDRxRnh2c0RsUGc1TE1JQVY0LTg0TGxGbnpMNlBsX2Vma3FZdkU?oc=5",
-     "fecha": "2026-12-16T19:03:00Z",
-     "medio": "Diario Financiero"
-    },
-    {
-     "titulo": "Banco Central eleva la tasa y anticipa nuevos ajustes ante la inflación",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2dVd0JIaFlKVlh0bnFrM05DVzIxbTlLY2VxbGRQaEJZanVyMnBZZ21naUctZk1NdDUyOXUySjdPYnRMOXlrSzdoVk4yaUxxSWY0QnZudUdtd3lXMWxGMlFqNVpGUnp2V2FpRE4zaTdZN1lVZUhVSktKVVl1TVRkUjVZM0Z3Z2hwQlFjdFpBNF9mSy1KeXVjTFFrWkFfeEtTTXlsbw?oc=5",
-     "fecha": "2026-12-16T18:58:44Z",
-     "medio": "CLG Medios"
     }
    ]
   },
@@ -264,6 +264,12 @@
      "medio": "Vietnam.vn"
     },
     {
+     "titulo": "Paro en Santander: cuándo será la medida",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFZUbjJtV0xzQm9nTXJmbC1mR2pwVTJweVRURW9vc1lzNDhuXzNFeG5yZ2FZajJNUUNReWJDUVVpbEppZmdueHJlRE1yUDhxRm5CYTd3b1dKUFBKRy1lYXFGbDhOTmVvTUdMbUZBemw3MUh0SXhKUE4yQk1DVENjbWhoWDl2QmhtanQ2b1Y2cHRZVmpGbHo5R3BSanlGdzdqNHptOFJYdzFpWVpUU1h1MXBzQUxzdHhyZzA1cE9fTzVwbzZWQUxn?oc=5",
+     "fecha": "2026-12-01T13:33:02Z",
+     "medio": "Data Diario"
+    },
+    {
      "titulo": "La Unión Bancaria promueve actividades culturales y deportivas.",
      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1pPTjhNRW5CMlpUV3JxcGc1d1oxVWxVYmRfekZZdl9wRGNIYXpDOUN3X2pSNkJTT0JkcC0yYVliYVNBYm03Q25oNjBzSm5fSjZXeXRVU2VDMEhzTUJPVUZNNkF5NEc5MVp5d044b1IxelJ6b0p3TEgyR2wzaDYtZ3lVRll5LXlw?oc=5",
      "fecha": "2026-11-30T08:00:00Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazUyWWlWQWtkQ0pLM1IxbEVTRXpnS1JUMkl5ZEpsa3Y2Sl9HdTVnbE92N2ZKYTZLNnRSV3U3RG8tbmxWbXUwZk1fdEY4QzVNRGlxQnRrenVwclk1SmpiTTU3SERFQkxBUHYwU3lZMm5CMjFFSTA3TkNabkxGWllXUnlvYjFBSm52WThndDNBYzN2WFVrRVN6N1h5UVRQNU96LWtOcm1OeHQ?oc=5",
      "fecha": "2026-11-26T08:00:00Z",
      "medio": "HolaSalta Noticias"
-    },
-    {
-     "titulo": "Paros por despidos en el Banco Santander: qué días se verá afectada la atención",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1BraDBGMHRoWUd4MVEwTDN6MExqOHUwWG1BalpVOTNJd1FuOTVwNkpYMzFCRlVyYlZKb2Y0cVJXTWtibzdKVkwwSXE3MV9kMmpnLXl4ZmhLRHFnb1ZUOHlvTDRDOEhya1EzajhNb2YwUXBIT3p4cHRZT3RFMldxZXV0T1hQWGpXS1I1SWNEM0I1bGU1SnlPT21R?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
-     "medio": "Gestión Sindical"
     }
    ]
   },
@@ -342,6 +342,12 @@
      "medio": "El Pingüino"
     },
     {
+     "titulo": "Ley 40 horas: ¿Cuándo es la próxima reducción de jornada laboral?",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
+     "fecha": "2026-12-13T18:09:09Z",
+     "medio": "En Cancha"
+    },
+    {
      "titulo": "42 horas hasta que el empleo nacional repunte",
      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
      "fecha": "2026-12-06T08:00:00Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWlBUUdFUUc1bEVDbFJDQVBXemF0SjVzRG9OTVdETFBwREVsUlAtNk9EanFuT3ZDenhvalJWVkRzU25QdGFXQnhGNXBySlB5VGlOUllRV3p2ZWZkWEVURnU1WFRDTlJhcUNFcUlQWHpGX2RvUEFia3NPUnlUNzZRZEN2MF82N0RvZndNRVZ1X0U5LVFReWpZOWZLN3Y1UnlMeHJlNmRtS2NtZVMxV3hpcEdLcFNaWUI3dXV1UG1HbTdTMFJvX0pzVnZvbHdPbW1X?oc=5",
      "fecha": "2026-11-23T08:00:00Z",
      "medio": "Enfoque Digital TV"
-    },
-    {
-     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
-     "fecha": "2026-11-21T08:00:00Z",
-     "medio": "El Mostrador"
     }
    ]
   }
