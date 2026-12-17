@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T06:34:13Z",
+ "actualizado": "2026-12-17T13:44:47Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -72,6 +72,48 @@
    "nombre": "Portal Minero",
    "items": [
     {
+     "titulo": "Proyecto de expansión de Minera Centinela alcanza un 90,6% de avance",
+     "enlace": "https://www.portalminero.com/proyecto-de-expansion-de-minera-centinela-alcanza-un-906-de-avance",
+     "fecha": "2026-12-17T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Statkraft aprueba inversión para proyecto híbrido solar y BESS en la Región de Antofagasta",
+     "enlace": "https://www.portalminero.com/statkraft-aprueba-inversion-para-proyecto-hibrido-solar-y-bess-en-la-region-de-antofagasta",
+     "fecha": "2026-12-17T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Ministerio de Minería destaca potencial de Maule, Ñuble, Biobío y La Araucanía para desarrollar industria de tierras raras",
+     "enlace": "https://www.portalminero.com/ministerio-de-mineria-destaca-potencial-de-maule-nuble-biobio-y-la-araucania-para-desarrollar-industria-de-tierras-raras",
+     "fecha": "2026-12-17T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Verano Energy da inicio a la construcción del proyecto Observatorio en la Región de O’Higgins",
+     "enlace": "https://www.portalminero.com/verano-energy-da-inicio-a-la-construccion-del-proyecto-observatorio-en-la-region-de-ohiggins",
+     "fecha": "2026-12-17T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Perú: Minem prevé aprobar proyectos de exploración minera por US$ 217 millones en el primer trimestre de 2027",
+     "enlace": "https://www.portalminero.com/peru-minem-preve-aprobar-proyectos-de-exploracion-minera-por-us-217-millones-en-el-primer-trimestre-de-2027",
+     "fecha": "2026-12-17T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "La historia de Sewell llegó a estudiantes de la Región de O´Higgins con nuevo material didáctico y armable",
+     "enlace": "https://www.portalminero.com/la-historia-de-sewell-llego-a-estudiantes-de-la-region-de-ohiggins-con-nuevo-material-didactico-y-armable",
+     "fecha": "2026-12-17T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Minería UC reúne a universidades, compañías mineras y proveedores tecnológicos para impulsar la colaboración en diseño y planificación minera",
+     "enlace": "https://www.portalminero.com/mineria-uc-reune-a-universidades-companias-mineras-y-proveedores-tecnologicos-para-impulsar-la-colaboracion-en-diseno-y-planificacion-minera",
+     "fecha": "2026-12-17T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
      "titulo": "Expertos dialogan sobre desarrollo tecnológico y de proveedores para agregar valor a la minería",
      "enlace": "https://www.portalminero.com/expertos-dialogan-sobre-desarrollo-tecnologico-y-de-proveedores-para-agregar-valor-a-la-mineria",
      "fecha": "2026-12-16T00:00:00Z",
@@ -118,48 +160,6 @@
      "enlace": "https://www.portalminero.com/engie-chile-lidera-el-sector-de-energia-y-servicios-basicos-en-ranking-merco-reputacion-2026",
      "fecha": "2026-12-16T00:00:00Z",
      "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Biministro Daniel Mas destaca aporte de Nueva Centinela al empleo y desarrollo de proveedores regionales",
-     "enlace": "https://www.portalminero.com/biministro-daniel-mas-destaca-aporte-de-nueva-centinela-al-empleo-y-desarrollo-de-proveedores-regionales",
-     "fecha": "2026-12-16T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Corporación Alta Ley y FISA abren convocatoria para el Pabellón de Innovación de Expomin 2027",
-     "enlace": "https://www.portalminero.com/corporacion-alta-ley-y-fisa-abren-convocatoria-para-el-pabellon-de-innovacion-de-expomin-2027",
-     "fecha": "2026-12-16T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "La robótica gana terreno en la industria minera",
-     "enlace": "https://www.portalminero.com/la-robotica-gana-terreno-en-la-mineria-chilena",
-     "fecha": "2026-12-16T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Chile ante la economía de la IA: el desafío energético de los data centers",
-     "enlace": "https://www.portalminero.com/chile-ante-la-economia-de-la-ia-el-desafio-energetico-de-los-data-centers",
-     "fecha": "2026-12-16T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Codelco explicó el nuevo destino que está dando a la escoria de cobre de la ex Fundición Ventanas",
-     "enlace": "https://www.portalminero.com/codelco-explico-el-nuevo-destino-que-esta-dando-a-la-escoria-de-cobre-de-la-ex-fundicion-ventanas",
-     "fecha": "2026-12-16T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Huawei trae a Chile una batería para grandes plantas solares que reduce hasta 30% los plazos de puesta en marcha",
-     "enlace": "https://www.portalminero.com/huawei-trae-a-chile-una-bateria-para-grandes-plantas-solares-que-reduce-hasta-30-los-plazos-de-puesta-en-marcha",
-     "fecha": "2026-12-16T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Más que generar datos, convertirlos en productividad: el desafío de la minería en Chile",
-     "enlace": "https://www.portalminero.com/mas-que-generar-datos-convertirlos-en-productividad-el-desafio-de-la-mineria-en-chile",
-     "fecha": "2026-12-16T00:00:00Z",
-     "medio": "Portal Minero"
     }
    ]
   },
@@ -167,6 +167,36 @@
    "clave": "mch",
    "nombre": "Minería Chilena",
    "items": [
+    {
+     "titulo": "Operación Dragón Rojo: Los resultados de la diligencia contra red de exportación de cobre robado",
+     "enlace": "https://www.mch.cl/operacion-dragon-rojo-los-resultados-de-la-diligencia-contra-red-de-exportacion-de-cobre-robado/",
+     "fecha": "2026-12-17T13:39:48Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Codelco da a conocer el nuevo destino que está dando a la escoria de cobre de la ex Fundición Ventanas",
+     "enlace": "https://www.mch.cl/codelco-da-a-conocer-el-nuevo-destino-que-esta-dando-a-la-escoria-de-cobre-de-la-ex-fundicion-ventanas/",
+     "fecha": "2026-12-17T13:11:31Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Ministerio de Minería destaca potencial de regiones del sur de Chile para desarrollar industria de tierras raras",
+     "enlace": "https://www.mch.cl/ministerio-de-mineria-destaca-potencial-de-regiones-del-sur-de-chile-para-desarrollar-industria-de-tierras-raras/",
+     "fecha": "2026-12-17T12:10:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Empresas de Atacama finalizan capacitaciones de la Plataforma de Proveedores Locales",
+     "enlace": "https://www.mch.cl/empresas-de-atacama-finalizan-capacitaciones-de-la-plataforma-de-proveedores-locales/",
+     "fecha": "2026-12-17T12:10:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Botas secas, faenas más sanas: La tecnología holandesa que redefine el bienestar en minería",
+     "enlace": "https://www.mch.cl/botas-secas-faenas-mas-sanas-la-tecnologia-holandesa-que-redefine-el-bienestar-en-mineria/",
+     "fecha": "2026-12-17T09:04:00Z",
+     "medio": "Minería Chilena"
+    },
     {
      "titulo": "Biministro Daniel Mas destaca impacto de megaproyecto minero Nueva Centinela: «El empleo lo crea la inversión»",
      "enlace": "https://www.mch.cl/biministro-daniel-mas-destaca-impacto-de-megaproyecto-minero-nueva-centinela-el-empleo-lo-crea-la-inversion/",
@@ -196,36 +226,6 @@
      "enlace": "https://www.mch.cl/region-de-valparaiso-busca-fortalecer-la-formacion-y-el-empleo-femenino-en-la-mineria/",
      "fecha": "2026-12-16T12:30:00Z",
      "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Minería UC reúne al sector para impulsar la colaboración en diseño y planificación minera",
-     "enlace": "https://www.mch.cl/mineria-uc-reune-al-sector-para-impulsar-la-colaboracion-en-diseno-y-planificacion-minera/",
-     "fecha": "2026-12-16T12:25:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Codelco encarga a la UDA seguimiento ambiental de ecosistemas altoandinos",
-     "enlace": "https://www.mch.cl/codelco-encarga-a-la-uda-seguimiento-ambiental-de-ecosistemas-altoandinos/",
-     "fecha": "2026-12-16T12:20:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Ingeniería Civil de Minas de la Universidad de Chile celebra 173 años",
-     "enlace": "https://www.mch.cl/ingenieria-civil-de-minas-de-la-universidad-de-chile-celebra-173-anos/",
-     "fecha": "2026-12-16T12:10:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Smart Mining: Inteligencia operativa para plantas concentradoras",
-     "enlace": "https://www.mch.cl/smart-mining-inteligencia-operativa-para-plantas-concentradoras/",
-     "fecha": "2026-12-16T08:57:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Tribunal Ambiental acoge reclamación de Sonami contra declaratoria del Parque Nacional Desierto Florido",
-     "enlace": "https://www.mch.cl/tribunal-ambiental-acoge-reclamacion-de-sonami-contra-declaratoria-del-parque-nacional-desierto-florido/",
-     "fecha": "2026-12-15T16:40:00Z",
-     "medio": "Minería Chilena"
     }
    ]
   },
@@ -243,6 +243,12 @@
      "titulo": "Sernageomin formula 11 cargos contra Teck por fallas de seguridad en Quebrada Blanca",
      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1Y5UGV6akl2aUl3a3lyVnBFYW9WYWpXdlAtN0E4ams4RUNCbWJ1NjZOMHBGN2wwYldSOFM2WS0tejZoX2ZoQW5lVjVkZE1Pd3lQT3VZeHE0MzlzaWhuWVV5QVd0TW9aeGtacnA4U25oQTJpYkhaTWlPdkE0aXFPSmhmVFJjWmRZdFZCWk1BN3BvajE0SktPOFJteWtZdmN1THlkQWNDaFE3OWVLeFZSeFF4LU4xdWxRRnpOYVFn?oc=5",
      "fecha": "2026-12-15T19:38:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Tribunal Ambiental anula Parque Desierto Florido por omisión de audiencia a mineras",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY2xGX2hWMUlfeE15SzJZS2ozZGMzdEJENkxMMEFJOE1HYkxTc0tvRHIxT3htYTZOeHNNWC1jeXU3SjBzNWZhY2pOaU13VkF4dHZwM3lSZjB0SDhuelo4Wl9id0Zrc2ZaNVZsdEtiV1Q3UWlXdW1JTVRBS2RhX25ZWHBfY2E3NUtoenF3aWR4bVgxaUlVZHNGS3ZZbzZRUGswcjhUdE9JUzZfMVNCaTNXT01aOTVYcWV4bGc?oc=5",
+     "fecha": "2026-12-15T18:24:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -288,12 +294,6 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Codelco contrademanda a Tandem por incumplimientos en transporte de División Salvador",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0xhQkdGbnQtblBlNG5SMVA4cjlNZmZjbFhEN2JjMUtmeExRNGFGLXJ6eWRNU1ZWVUk5NExucDVPcEE4Nk1jcVFDY2FOUHh6WDFyS3JRRE5qVDNweEdqQVVEelpWNk1aNXBGUjdPMzdlQzRhaHNtaV9NRldVcWZMUHhZbXZyVE43a2pSRUx5RUJUY0RQODZTNGpoQUxLTDhVajNIVXhlNFVfdkFSRWk2X0NR?oc=5",
-     "fecha": "2026-11-02T08:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
      "titulo": "Codelco nombra a Felipe Lagno como gerente general de División Salvador",
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWndQdVAybWlZVlVhQlI5dVgtWGdVMGRmam1mUTZIVTRrNUlwbFZSM2lqcGthNmNIUUtJOWtRZ3NBUkdKUEFVMUpYQl9lQUs3VjdNOVlrYkV2ZFBNLWIxYkplU19MNlZPcTJKamszZ1gxYnpRLUxYTkh0Uk5RZlBYTUhhaUpSQ3k0U2VWd1ZIc2h3OGEzMy1RWWlpYWN5VTBuUk9fQWNBOEtqVXh4?oc=5",
      "fecha": "2026-10-29T07:00:00Z",
@@ -332,7 +332,7 @@
     {
      "titulo": "Denuncia contra Kristine Tompkins reabre disputa por proyecto minero en Aysén",
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzF5SlFjdjNSSFBaVEVpcWJkcldZNHFzcUNrSkh4dmFSbXFGTmltdHJwREJUQmdIcXU1aWJKa0pVOFpaWWNjZDdfZGpmRGxmUE5wT0tDMkc3V0NLZ0RKRnhWa2ttVG9ycU0yWk1GX3M2eFRlZlNLUUVob3o0U2Ezc0EwM2ZWa1A3aS1JdlF3STFaNUdYWjY0d1BZaGhBcFg5WXBqQ01vUVJ2ZUNNNzdsanhwZXY?oc=5",
-     "fecha": "2026-12-04T02:55:56Z",
+     "fecha": "2026-12-03T08:00:00Z",
      "medio": "El Periodista"
     },
     {
@@ -358,6 +358,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZIRFEtb3Bqc0pXOWJ3WWxwcVpxaW5UMWNNSU9zeGliZWh6TW1JTDhaUWR4T1RwVm0zMExnU09yQ1NUd3ZFZEpMMmRBRWhXQzNQRTZ6anVqcG5xZHlCMFVLRmpaNGlacTBqYldpRWRLYS1ZYVFQUUJZampEbjk1cEh0c1ZXWGxXVTI0cWVHODJadEVKVEU5MV9wdGVnM0pyVlpkazZhRW1KLV82MmU0R0RnSUNNZDJJTUx4b0ZKS0kyaXl2WWtVajdYbFgzdmhHN2lXZEFxMA?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "El Desconcierto"
+    },
+    {
+     "titulo": "[El Desconcierto] Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVGg0WkRSOVo1dG5rcGNGZC1MOENBb0NjcVlZek9Tek5mdGdJSFpJUWtGUmFqZkx0M2VwcTNRZUlQSnVmbU12UFlrUUJ3M0g4YUota1VQV1hRTmxNSUxBa2JyNThjb1Via3JKS3ktZUlrVUwtNjJ3d3dubVNmT05xVkxRN1Q5R1ZITzhzaENPazZiSUROSnV2ZmxDWTF0TlpvakhvVS1GcEpEQXU4Q05EU1MzMFJvRFRuRktpYjg0a3pYNzJaSkw4V0JyTjVqeU1SbExmQ2dn?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
+     "medio": "Fundación Terram"
     },
     {
      "titulo": "Director nacional de Sernageomin visita Aysén para reforzar fiscalización y seguridad minera",
@@ -411,12 +417,6 @@
      "titulo": "Estudiantes de Aysén podrán formarse por primera vez como monitores de seguridad minera",
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3dCeVFtSklnMVFnR01PR3ZCMjJnSThRTTktd3RGUHVSQ0dkRWhSYVlrY0YzVC1LZ0ZiR3JpZl9jNkxnMmNjekxrRDZQMEo5YXBCT3BKVk1TanY2S1ZQdmxFbnMzTjd5WDBmVFliNGFTRlRZMmpySlFuUzBJZmxDN1NGLUdmNjhpNlBXbzJkOWRGbHhIOUZuSnp3N3B2aGdpZHF0NjN0R3RVTTBlWG1wZk1ad01YdWJTelhNZ1MzWVpKV0dSNGxCMDZUdkd6ZUZUWUlidVJBaWNpaXpxU3dDVlV0Zw?oc=5",
      "fecha": "2026-09-22T07:00:00Z",
-     "medio": "Diario Regional Aysén"
-    },
-    {
-     "titulo": "Abren convocatoria a cursos gratuitos de minería en línea para personas de Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR2hrRmY2RTZDanhFUkFoVkNlRWpacjdCWEFUNWJKTFpuaVZPRGhkczFKX0hOZTQ4OTM5ZWlWRTdUd1hSUmNjOEJESFBxWU4xRzlPOUNLYlVadTdybFh6UXpUZG5LTEc5QnQyNW9GOTZWNjJpWngtNElNT01uZnl5ZWpUakpURWxyRlA0WUlkbVEzdzZ3cU9IRkpqa0E0ZF9HZEFobGdRMVBYTFJWWlQtb2V1RkxtLXN3NmFhWHFEN2NIR0JIY1JIRGpvNjNxNGxkS0I1TDBSM2ozUQ?oc=5",
-     "fecha": "2026-07-22T07:00:00Z",
      "medio": "Diario Regional Aysén"
     }
    ]
@@ -492,16 +492,16 @@
      "medio": "Rumbo Minero"
     },
     {
-     "titulo": "Sindicatos de Minera Centinela inician huelga y advierten que \"impactará progresivamente\" en la producción de cobre",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1NSSFV5Q1RYSTN4M3ZLQk1DRTl1eFNoT255QXltMGdsVV90bW1seFhWSmswZ3hOdWs1UGFkVmpkeE5tOHlRY25menBsRnhVQU84Mi1mdE5TekJxU3FwMm9SZUtzWGZlcEFyQjNhN2NKOWU0WUF5aWozbkxONVl4RU5lVGxDbVNsM0ZjdVgzaw?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "elciudadano.com"
-    },
-    {
      "titulo": "Antofagasta: Se hace efectiva huelga tras fracaso de mediación en Minera Centinela",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ25NR2RsWkpMeVB0aUtRbUF5NGtSVUctdnV5Smx6VmxYcndCbDlndDBwTUViQUhlRUJkRXpPWmF6WFktNU9PQzdNTUJsREhuRzUyNTZBX1dmZWhiTFpzUjVoTjVtN1ZmWVFMejQ1eFhEZm5wNHhkUGRHZ0FmUFMzU2hjWDhJS3lpSm5SZngxRXdHaEliNzNEdjdvQWNtWHI3TnpSd1ZsVkM5aUp1SXRmcF9ycGVTTnZrbWxMY05tb0VSM0NQaUtHd2NGZTd2dmxBNlkwLUpidEdJYmNoT2llT1VUcmtXUnY1dUs5NHRR0gGMAUFVX3lxTFBsUVNfWmZPWFdEUklsWTRoQV9QdE1La2J4cXlWRko0bTl2NFprbjAwYzhzX3c5Ym5PUXJ2R0s3OU83MERSc1RSVTd0N2o1OXNhalVTaXRCbThSY050NnZIcEdtRTh0dTNoamZrbDFzX3dZWTFSbkZZRzlDZ3NpbC1vdXkzeFZ2Z3hyTERx?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
      "medio": "Cooperativa"
+    },
+    {
+     "titulo": "Sindicatos de Minera Centinela inician huelga y advierten que \"impactará progresivamente\" en la producción de cobre",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1NSSFV5Q1RYSTN4M3ZLQk1DRTl1eFNoT255QXltMGdsVV90bW1seFhWSmswZ3hOdWs1UGFkVmpkeE5tOHlRY25menBsRnhVQU84Mi1mdE5TekJxU3FwMm9SZUtzWGZlcEFyQjNhN2NKOWU0WUF5aWozbkxONVl4RU5lVGxDbVNsM0ZjdVgzaw?oc=5",
+     "fecha": "2026-10-07T07:00:00Z",
+     "medio": "elciudadano.com"
     },
     {
      "titulo": "Chile. Arranca huelga minera en Centinela de grupo Luksic: Empresa niega igualdad de condiciones para trabajadores que cumplen mismas tareas",

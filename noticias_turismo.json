@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-17T06:34:29Z",
+ "actualizado": "2026-12-17T13:45:04Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Turismo en Tigre: Julio Zamora lanzó la temporada 2027 junto a prestadores y agencias",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjdGd3V3MmYxVGZ2NUNuYzBESlVxdUlRb09HY3RoaXJzZ0tKeGQtb281TkJvV3FTOF9iR0c2LVdFWDUyVU1JMWc2MnkzRll6Z1FQRFZjOVRSOHFOd0FJeDkxUGpJeEFWWnJndlEwLXhUeV9VcWxpaU5jcU0zakpUdEx0SEF5eks1a254VGV6dTZBOEJxWU9FZGdoNzhvVUtnNURqVHkzd0xFdzZkbXBDc2V0SGRyV2Rqa05fTw?oc=5",
+     "fecha": "2026-12-17T12:37:23Z",
+     "medio": "Zona Norte Hoy"
+    },
+    {
+     "titulo": "La Región del Biobío de Chile presentará este jueves su oferta turística en Neuquén",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR18zSVNrY05yOTAwWG96alVRbktDTm9aWks4SVR6OXRKVUxfc3Q4QUtRVXBnLVRwRWpnYk1IQ1pZR1Y1VGhjZ2hIRlpKSnpHaFlqM3AyMWtONTVVc00wWlRfMW13X25LUmRFcDVlQlBZYnc3dmNvdEwzdEU0bE1UcGpHVjY5dU00NTNXQUhPNU16cjB3OFh6LVhBUWpLQk5sOHFtY3otSlUxVXRKcERUVnpkNHVQcElHaS1pR1gtTEFjZ0t4TkpGby1iZHNYZW00NS0ydy00OG_SAd4BQVVfeXFMUEhqQ0Ruc0VGdGs4V0VWeWEtajNwOXdUamdZbDJBTXYxZlhCYUdQWjBfZzZ3dnhqbU5mUTY3c1NhZzUzV1VzZG1IREdBRGI2cDQ1SXpBbnl0N2t1Rl8yMElBanp4Ty0yc1ZfR0s0cVZFbGlIMS1yWm5lUGFVTEYzRXoxWGk1X2FvbWhkbUEwakRjeHNQbzY4YlhFSFZLWDZXd3NtQjJLNVJYNkE5WXBJUWRDMkk2U2pCRVFUUUxJQW9ReEl0Z0Q2TUVlZ1lnMGJCTTg4ZG56RUJUb3h4TkVn?oc=5",
+     "fecha": "2026-12-17T12:09:14Z",
+     "medio": "NoticiasNQN"
+    },
     {
      "titulo": "Fedetur: Chile debe convertir su liderazgo turístico en crecimiento",
      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWNoT3NWdFZvWWpVZ0h1NzhNY0Q2MmpJMERGVmkzWlpGYUxDQ2dpa1VfZTFsU2E5aWotWmFyaXYzc3JzR2twRFZ1cTh1cDZYdjhJUVQ1a0FuNUVQT1hPaFFBb3JkNjJyOVBELUJjb01vMEd0VUd6c2c0dmxQUG5yZHY3QTN3V1N2Yl9BVk43X0NMWWN3djNaX3llM0ZRN2c?oc=5",
@@ -30,24 +42,6 @@
      "medio": "TVN"
     },
     {
-     "titulo": "Misiones presentó en Buenos Aires su propuesta turística para la temporada de verano 2026/2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRFhmREItYk5pVEdkSm5iRTFubU51dWs3QjJXQTZKdmtrS0JjaFZTaVhkWXpQMENCNzROQXJRSlNNYzZjTVUwTWg3Q3JXYTR0NkFjM3R5d29qM1V3Q1ozX1BBdE5iM2VjLXFWUzhUVmVQcUZtMFozNm1HZUdSUVU1MUV5anQ4WGRlbFU2R1pPTktiNllsSktmSEIzT3lBRHQwSDM3NnA1bzBWX0hDTFB6TFBWQ3VnRkxHVDFmUTNGNnBfbFJvaXlQZTBGQQ?oc=5",
-     "fecha": "2026-12-16T15:20:38Z",
-     "medio": "Ministerio de Turismo | Misiones"
-    },
-    {
-     "titulo": "Esta es la cifra de visitantes que espera recibir Cartagena en la temporada de fin de año",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWEhRVUZUODl2ZmVibG5VeHNvTkF0TU1xYWZzN3JhTll6MnhBa1NZQVpaQlRWWGhmSnYtX3Y2akVPcWt6M0xJNUlZNXFWRXprNTdqdndEMWRWUHRHNm16V2FfWXhXaVRuNHNQMnIyem0yYTlhRkJfZ1o2ME0ydmY3LURNNUtJMmlZaW13ZmZxZWpFUHBSTjFJZHVnRGhwZDdhMmdsNnVIR3hvclpDXzlhTnhwQjN6ZXdZMXEtNlVkLXA5MXcxSjFnaFN3cFEtWkd3dFJR?oc=5",
-     "fecha": "2026-12-16T14:44:11Z",
-     "medio": "Revista Semana"
-    },
-    {
-     "titulo": "Costa Rica inaugura nueva ruta directa entre Vancouver y Guanacaste ante el crecimiento del turismo canadiense",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU2NJSHdHeE1DUDF0bk1iTUVjeUZXam5yazJSUFl5YXpzNEl1NTdGSzNwR1dtZ3lQdTNDN01GY3luRWNRaXRQNjhRSXhMV3JhOE8zUmZRYXJYLW9GVTVPWGJTelhjSFBUUUNTODI5WkM0WnNvZlhkdFEtM2ZidDc1UGt2VDNYa0ZDUzhZek9Qdk80V1JqVWh0YzdXbjFUSVU5NF9mdUJnTzV2Uk1DNzFDdmZTZEowdVdJM1dCMGZWVUJSV2stanVDQWRiUmN6YllJc3RVeFhFd3czalJyY1JUaVZUTjhiOW53U3QyTUVn0gGIAkFVX3lxTFBHRHJOTHFYLUJUak5OUUdaSmpmMUx2VF9hQUZySEZfb0E0dzRMRk54UEpzSm9zUlRocFhPcDNpYnZjcmVrelN0V0pPcGUtNGJmUm1QWEdjNFRiNmtZNWI2dkZHZTJkRzVIOTROZEhWX291SzlKMHp4T09VeE1Ha1B2alFaSXBWWGs3R1Rwb0pSRUJPWXU3SjdIZjdGVDBMb2JUUVAzRXNjN3p4QnR6VHBmWGpyMTZWdjFWSUYwNHpuLXpHY0FEeW4taDU3TktJTHM2RXV5MWFBSXoxVDdmUE9wQTB1U3hnMy1WZjJibm9Reng0M0lGRlZfa0N4MnNSM1V6RE9GUmxQUw?oc=5",
-     "fecha": "2026-12-16T12:14:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "Chile se corona por octava vez como el Mejor Destino de Turismo Aventura del Mundo",
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQW5mZk1sV1ZrMGF2emduOFdHZi1iTTFwMTczbXZUUENxZkVCWFR1VVoxRUg1aVc1UkVudkFZQWw3cFlUYldfeVNzUFdKYl9TN1hORnpJWXJzN1NFYVVfTmtIdlVPdWpnM3hMVUZPaUh0Rm94ODlYQndoS01vQWhxRExPUE5IVmxBLWNTTzNOaGJHRXBQUWVCUHUtazlqZVMtYUhJYXgtclE?oc=5",
      "fecha": "2026-12-15T19:23:17Z",
@@ -58,18 +52,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObWpObVQyd09IU18wRW1pRmhld2J5Njk2ay16dXl2NzhPUnRReVlweXJuUnpJZEFPTnVjQ1UxbngySjJLWjVpQ0J3aGNCYnZJaGxQenVRZXFhRDNya3hMZXJhZjJRanRaN0JfRU1BNWRaNDgtTHcycWJnQlNYX3dfTmdKSThtUGZmN2FCZVgtRXotT1JWWUxOVWw3bjMyNDRmcDNKM2QtXzNWRi1YelYyeTgtdllzUGZQVXFyb0VZYkU0U1czSk1HeDkxTjJraUw4ZUYxbFRiSVpxY2Rmd0o1SHBDQ040cXBuNDJpV0NoVnB4clhOWTZuUV9yMDFvc0lySmk5YVZaOTA0UQ?oc=5",
      "fecha": "2026-12-15T15:33:36Z",
      "medio": "NOSTÁLGICA cl"
-    },
-    {
-     "titulo": "Chile obtiene cuatro premios mundiales en los Óscar del Turismo",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUUyQTYza2VUNFVWTlV1YWMyR3Z5OWlickd1c244cnBSanNJVjVJT3RpV3dfekVKOTNNanNQNFNKa0YwME5tQzJzVl9GM3IySHVQWHR3dGlyal81ekh4bXg3dDRPR1lwelJUVngxdkRFWEozcVdnUzFUaFFBZWExakVHRDNrbnpBNlZoVU5WMA?oc=5",
-     "fecha": "2026-12-14T23:00:00Z",
-     "medio": "FM Plus"
-    },
-    {
-     "titulo": "La Región del Biobío de Chile presentará su oferta turística en Neuquén",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3RsWlMwMTN6cmhYc3dobkVqZWxnQ3l4X0szUTRkWVlkNDU1UE5oREVFVWpwRDdoUHZOLXEtUFNVSVB6TUs2QXRnaHdVc1g1OVAxc1MzajdhY09yRXlXdW5fekNhUm5jSUlQVkg1bkZkOEhvb0U0RXZSdHM3UHJhUVJRWUJLaHBMYVpuUld0aFA4T2p4ZHV3a2ZmYTBNeWh5R2lSMEdPX2RmbGtQSFAwazZHdHRnemRWSnN0S2JsOVBTRFQybmdrbNIBzgFBVV95cUxPdXNVOGptem1nRHhucnotSmdqUzFwM01TeGdNTUJiWjFQZGgtazZMTUtpem02Z2RITW1IcVBveTZ2SVBYOThTYkV4S1duZXBxTGt3SUQwa1dCZENmVWxxZEVoX2ZKSVpSRVI5eE9KYXBvQTFPYjhFOHBSWG5QNWNqMl9vWWxkVWR0bW44VUh5bkl1SnFrUmJIWnR4UlBuT29kQWV1VG5seV94LUF3T28zRHg4b28tUl9VQmwxNVdEcDBpZTQ2YVYyYnVyNEprUQ?oc=5",
-     "fecha": "2026-12-14T18:25:29Z",
-     "medio": "NoticiasNQN"
     },
     {
      "titulo": "¡Por octava vez! Chile conquista el premio mundial de turismo aventura",
@@ -94,6 +76,24 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTU1LYV9uNExCMGlHZVYtU19RLUN6anVSQnZmRHE4NFg3WEUwVHVmbDlqd0NlLVV5QkpaOWRkejBBNnVQLW9ZMklWb3BhUEhNZ2tnTHlvb1VoeUtrdzNWLWFveFVQV3lGYU04M3NjUFQzbzc4UE50VmJ0NUVWLVgzSmdvNEJ6eXJsY2ZVUE5wLVR4c2VkOEJQN2FTeG5nM0VBTXJDb05Rb3VWTkZtWGFXUS13dmphZks5NW90WDN6Y0xFYkhQZDBQU2h0NzYtQjRRQ0l4dV85V2FvNTZ5RS1Zc2RmSXNqTWE3a0ItZUNtYVI?oc=5",
      "fecha": "2026-12-13T03:02:33Z",
      "medio": "El Mostrador"
+    },
+    {
+     "titulo": "Subsecretaría de Turismo, Sernatur e INN ponen a disposición de la ciudadanía normas actualizadas de Turismo Aventura",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNGVmOGdRWF9Oa3JXWTkwVmFXd2dJdUt2ZHd2T29BaENLOFRRazJFSXd3RzN3QzhvaFc3MjFYbWlSMDFfckx1QkE3X0s1UjVBOTc0NjA3LW9vSldua1RJbUUwRHYwM0JJS1ZjUDNLNkVsQVlOSkdJMzVtVHJzekZzTlRoLUNteENzUWNhcFVlX0huVVlFRkZROS1qS2M3QUlXZ1FHVXdOcmVzTWtTYW92S3MtOWZvd194cy1XWDBqbzBmNVYzRERKOEVNZmlnN2d0Z25MVy1lVW8xS0hCYkYtdUFubGE?oc=5",
+     "fecha": "2026-12-10T16:05:11Z",
+     "medio": "G5noticias"
+    },
+    {
+     "titulo": "Sernatur presenta nuevas normas de turismo aventura: revisa cuáles son y cómo acceder a ellas",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMlpzcWpwWDFFT05XWDgzX2h4WTVraHRIdHE0X0NKMEtXUE50b0dVTEdUd1JVTE84ZDRQT0FYU1RiMHdHY0luQkRNT3pzSHBlcE9GaWt6X05BVzk1OXdnVG9BTUpxRlRpYS10VEJzUGxSMVRwdTVjc0MyS0s4Qk9uSF80SmF2OFUzMTB1TmxoS0FOR0oxWVlkei04N2VQb2stZ0NDLVFJc05MNFVyR1RQT0d6VS15TFBQUEJORWpScHZpM0wxWjFtdlQwTFptQlZXem91M19pYw?oc=5",
+     "fecha": "2026-12-10T15:10:01Z",
+     "medio": "Radio Pauta 100.5"
+    },
+    {
+     "titulo": "Cruce Andino convoca a la industria turística para fortalecer el turismo binacional",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcDZWZ0lKd3dNQ3lLdVJaVExCNm84MndpWTdyQkZCOXE5eW5PVUlkSlRLUTg3bHdFOFVma3JkNHlvUGlld2NkZzlIbFBybVc2LXJKTUVEZW40bjZrUjlxYWJuUGZBcFQ0WGxyei1MZ1Y2TklKaHJLYkYwc3p4aGQxMUxFTDA5ZXBMY3o3ZTZsUDQwSWgwU0RnNE9HOExGUng2aFhtT2g3YTViUEdIZlJmUnF2Tjg4VWcycEJDYWJpMVhMZXpNaW9r?oc=5",
+     "fecha": "2026-12-09T15:15:15Z",
+     "medio": "Marca Chile"
     }
    ]
   },
@@ -198,6 +198,12 @@
    "nombre": "Hotelería y gastronomía",
    "items": [
     {
+     "titulo": "Sodexo busca trabajadores en Chile: revisa ofertas para minería, alimentación, aseo y mantenimiento",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSG5Yc3ROSmM3dGdiSFlNdDVmTXpTb2diQWgwNHpDMHZ5SVFvMmxSN04yYXI1cldKYmRFTks0d3AweVpkWGZfUmZzbjZVOFF3RzY5MDBqWk13bVBoR1JacWtOUU1FWHdlaWI1Y0liSUJxNHZDTW5IVnk5MlVBd0ltOGRSS1M1WVk5R1ZyUkFYV0d5LXp6ZGdSZU5OQWwzeDI4Zk1QQjBiRF9fWDNwWDEtaUpDUzdVUWpiQUpR?oc=5",
+     "fecha": "2026-11-01T07:00:00Z",
+     "medio": "Revista Digital Minera REDIMIN"
+    },
+    {
      "titulo": "Sodexo busca trabajadores en Chile: revisa vacantes para minería, alimentación, bodegas y mantenimiento",
      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTm5TcTE1YTdiVk1iVFE2bTVCYWlUUm1scHlfeDZ6WmlDcnkzdnZRcHI1QjBVcTNqVW93NlBCdW1rNWx2b3p4NnRsMDZIUXYtdW9kOGlQc2hZby01c3QyWkt3TWFRZmxEVE1qNVoxd2xYZUhCOXBaa1Y4QzZkNFZLN044OXJsNEo1NTI4VHVYdXVNeEJ1QXN4X3FOSmZRbDNEdjNaMmVkZGE5aEpfN01lV2g0ajNrZll3cXJlM2lSdmY?oc=5",
      "fecha": "2026-10-12T07:00:00Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1g5dUc0UUJ2Y2F5UEFldFhzSVVqTUN3R0s0cUlpM1R6MkpLb2VVeHZQWkVVYkpaS296Um1NLTA3ekNtVUNrbHoxRXZOVTNFSVF2WU0zalYyQ09hbU5HR1BPWVJmU1FQa2V0c0NLRzhJM0VtcW1RQkwwdU1ZVHJMYlU5TmktMVZxZnNsUVVaRFdhU0UwLVZablpSaE9jZ1pWS3BwUFlnNk14RTJjVkN5aGYzeklPWFhZdUFtU0NaM1lmaW9IRHVZ?oc=5",
      "fecha": "2026-02-15T08:00:00Z",
      "medio": "elrancahuaso.cl"
-    },
-    {
-     "titulo": "Marina del Sol Chillán firma un convenio colectivo con sus empleados por tres años",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2pwcWU5VEFNdW5UVG1wN3JmYlFSWURfcDNiaEItWlVERnhieXZieXpybEZIU2F5VmpSS3BhOVl3Wl9TNktoNDVoU0RKR2NrRWFyaXlkblM3NXZEMmtPSWZ1a0FYRDNBNWppQzhfNXNuOGp3UlRyWFNFSExGVlVwemFuaFFBdDgyQzBmRFpUeWViZw?oc=5",
-     "fecha": "2025-04-14T07:00:00Z",
-     "medio": "GI Español"
     }
    ]
   },
@@ -438,12 +438,6 @@
      "medio": "El Pingüino"
     },
     {
-     "titulo": "Ley 40 horas: ¿Cuándo es la próxima reducción de jornada laboral?",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
-     "fecha": "2026-12-13T18:09:09Z",
-     "medio": "En Cancha"
-    },
-    {
      "titulo": "42 horas hasta que el empleo nacional repunte",
      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
      "fecha": "2026-12-06T08:00:00Z",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWlBUUdFUUc1bEVDbFJDQVBXemF0SjVzRG9OTVdETFBwREVsUlAtNk9EanFuT3ZDenhvalJWVkRzU25QdGFXQnhGNXBySlB5VGlOUllRV3p2ZWZkWEVURnU1WFRDTlJhcUNFcUlQWHpGX2RvUEFia3NPUnlUNzZRZEN2MF82N0RvZndNRVZ1X0U5LVFReWpZOWZLN3Y1UnlMeHJlNmRtS2NtZVMxV3hpcEdLcFNaWUI3dXV1UG1HbTdTMFJvX0pzVnZvbHdPbW1X?oc=5",
      "fecha": "2026-11-23T08:00:00Z",
      "medio": "Enfoque Digital TV"
+    },
+    {
+     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
+     "fecha": "2026-11-21T08:00:00Z",
+     "medio": "El Mostrador"
     }
    ]
   }
