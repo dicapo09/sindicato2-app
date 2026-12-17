@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-16T23:15:14Z",
+ "actualizado": "2026-12-17T06:34:27Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
+    {
+     "titulo": "Estudio en hospitales públicos detecta demoras de hasta 6 horas y 36 minutos en la recuperación de camas tras el alta médica",
+     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ2lYaDFHRG9QamtMWThYWTRvZTBxbUFJZDBsRUs0VjQ5SHJmT2xCVTdJR2ZrdV90Yl9LaW5FWG9ZdTJuQ1RIM1BUWnVYWkp2ZmlER2t2YnRneEliN0NCQ0d1YmZ6SWNNQVJnQlUxcnFGc2t4NTFCalFTbHV6MnM2T0pvTXI0VHg4aEVmc3h3UTUyNTNXTGRXb1ZpVmtKbHRpd2pBVW9GLV9sZXBYYi1zNllkMlJfV2xldnBsYmZyR3ZCSEpXZFZxWHV0NDFhaVlKOGRSN0R4Vm5mZnFmZk5hVmVzQ0tmeUhreFNqek9QdTI5OGJKZ3dvOTFuYw?oc=5",
+     "fecha": "2026-12-14T23:28:38Z",
+     "medio": "Epicentro Chile"
+    },
     {
      "titulo": "Hospital Militar de Santiago, líder en reputación a nivel Fuerzas Armadas y de Orden",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUR3Q1JXaTRjSFo2aWo5aVVNMllqSzRwWlp4QkdXVGZBWElHQVhjUUFZS1R2Z21jLUxaVWlTNW81Zk1pbVJ3VTNjOWJHeHNUbXBLNTFNNVdCQW9UWkNRamNVb1laSnVUSjhBQk1mMmx4bkN6RFlpTndCd19wZGQ0bm5TaENOT2xPdG1rdW9fMHo4eTBhTDdZS0lwUEVHd1hucHVGWGFOdnJVbml4NWdoUzU0M3RQY1NwMlFraw?oc=5",
@@ -16,6 +22,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmRkQnRjUnNJU2dqdDI4UFZOa3lFWk9kMHR6WG1TWjdCUk9QRnR6Qkd5NVlHcVZJV2c3UVN2ZktHTlFBalNDZHM0Sy04RUYzYlJqV0RWTnAwRDNWaFFiSng3bFhHZTVVamo0YzJ4dzVtZWNhMFhqLXU0NjRmNGJfYjRJa0dJLTdWcFlOUWxFY05obTdCeFRoZzU3NDlOaWRzemtQcWNPdW1qMHRJUE1aU3ljNHNteC1EcEViS3JmZGdCNFhNQUN4b2lpeHdPd21yMENCRngtUTk4eGZ0?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
      "medio": "Diario Constitucional"
+    },
+    {
+     "titulo": "Minsal publica detrás de cámaras de polémica campaña contra el tabaco y deja nuevas dudas",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZnROck40US05UUhrSnkyaC1ydU9ETU42SmM0WjBWNkhkaUZEaURsb1k3dkpreFk5LVp4a2xWTEUwdndkMzJYSy1EMGxBTllZUmRUdVpNczZ5Q1g0OTRFekFSYWtaRGtLNFVCb3Z1dl9ST2t1dU1ic2xnUXlRQVljU29PaWpFa3A1d3dRNnU5SWFtZG5rZHd1VE51ZUhmUGltSUE1S3V3Z1lTTlBfd2w5NkVWVEYwZUlyWkM4NW51Y1JaSVJ3WHlQZ0VSZE8xMWo5cmd2ZGVIS0hZMk55NlNxa2UtZzlvNUo2eV9vdkZn?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
+     "medio": "BioBioChile"
     },
     {
      "titulo": "Hospital Las Higueras es el primero en la región y el tercero en Chile con mejor reputación según ranking Merco salud",
@@ -30,12 +42,6 @@
      "medio": "Diario Sustentable"
     },
     {
-     "titulo": "EXCLUSIVO| Contraloría corrige sistema que permitía a médicos ausentarse hasta 10 meses y medio con sueldo en hospitales públicos",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlhVei1sbEFLUHJGRUtRZkxSLW41aHZaWDl4eFpNb2pfMVdHcXFFcTB3Y3VSWS1QMzdHQ0YybG1YYThzNEItLVBSMnc0aXZUblNTaWZNY1kxTzNrSWRQN0ZpYU1Vb1lRQW9CQUJFVnVtMzM4TGszWkFQNFl1ZjJhLXZYTDcxMUtqTnZTVldNRXNtQjlIRFVjemgxSlA0TUJtcjlMbVRsdmloRWxTZ24ycGFNWVJLbXpUeGZwUtIBwgFBVV95cUxPYk92a3ozNl9Md25XTVZoRmFxbWdzRW14ZkpMT3pzTHllUEE5Qlh0ZW4taTkzdkdVYTVNek94QjRiU0RoVnVJV04tUF9KbEtQczItT0xfdEJTRHlvNi1BeDBVb2lDWjhxMWc4eDJDWFFXSHU1MHI1YUtrclJiRVZnVEZfRjk5c3ZIZ1BEbFpLb3BWQWwwTTFSWlpRcmI0UU5Lb2o4SThSeXktY0lZS1Z4WUN2YUVoTjA3LTVnUnBNcGR2Zw?oc=5",
-     "fecha": "2026-11-12T08:00:00Z",
-     "medio": "Meganoticias"
-    },
-    {
      "titulo": "Con apoyo de ProChile, empresa chilena llevará soluciones inteligentes a hospitales de Costa Rica",
      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdkxLNVdMNXB0MEJnTFpsTEt3ZVFIM2o3X1VwOTdqdXJrNnZNalh6TUdzRV9GWmNOWEhRRUJWc3VqV2EtM0o1M0E0WU0wLTdBMDJ5R2JvU0JjSzVtd3VLa2tycGxOWTZuQXcxUkc3eUNIbDNQRW11UGlrakJuOUk4bC1KNTJZV3NscDNUSW41WHphOGs0dG5MTWhqSHNveDVpSzgwRFZmcE1YamJLWi0yd294ZlJwdVVCNExOQS0wQUp1Y2IybmNoOXM0TTN5V1Yxd0ZOUmpWbjdaYUlaY1ZJNmRreUpCRFVzRzdIbjR4VXV1VUlkbU5Dczh3?oc=5",
      "fecha": "2026-10-26T07:00:00Z",
@@ -46,6 +52,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRmxZcmd6M1lFU2wwVjFCUXZEenVmQnB6RktERGVrQ0JvcVBmRWhnd2RLaGxwZkliUHZ6N2FxWWRRWHNWZmVhOEt1VDZrblBiM20xQkMtb09fOG14QkNNT1J2dDRnQ1ZhNl9fNUlXaUlfWlNJS3UwanN3SjZ4OFdvVlc5dElqOHFFemtfcVVfQkFaUU1WNDAzVVdPOVhqUHpzb0E?oc=5",
      "fecha": "2026-10-15T07:00:00Z",
      "medio": "Universidad de Chile"
+    },
+    {
+     "titulo": "Minsal y Caja Los Héroes firman convenio para reducir listas de espera No GES en red pública de salud",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVkZuaENfQUdGNElvRnBFOE5HLWszS0N0cm1LTmVUMkdmSUZVZ0h1c2d5WTI2cUdNbmJPRV9COWpzelFKMVpwTHl1bmZqWFk1SHh6OVF5SW5PcDBjNnNjdXJrX1JFU3RtaHpmOGhaRWFnOTlqcmg5T0JkaDluazMxU0pOOHhjWHI5V0g4bTgwM25rMkMtbXp2VGV6cDEyOTdpRlFvTmpsX3FrSVRUTmRQRHVDOGN2Sk5vNGRlTDZZakgyZW5JZHZydlNJT3RoTTFOZFd5dEZXT0owVmpzbnZuV25RWDF4eXFjQUptb1pwLVVfTnIySlI3RHpjRTkxUQ?oc=5",
+     "fecha": "2026-09-28T07:00:00Z",
+     "medio": "BioBioChile"
     },
     {
      "titulo": "Cerca de 200 mil personas viven con demencia en Chile: impulsan plataforma médica en siete hospitales públicos",
@@ -82,18 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb1c2SmdOY1l5QkVuR0p5X2IzMzh0alVFWTFTaWE5SmhmaHpZellxN0VTVmRDTER2ckh5ZEQ3bndPVnptZjN4Q0F6UnpZRVRXUDZGVFZGWnEtSjhJWFIwczFhbnlBdWlmbDVJdEZwN2NSR1B0RTgxRFp1eFRESjRhck8xWUlLdHd0SVJkTlBKNjd2S3UwNmxxcm9mR3lENUZNcklMQXVrMzRRWjZ2M0ZsX3JMejdrUWdaYkdFQXdWRDFBLTFTNVpHSURsQVdZRlhqak40V1RpQjJieTBYSGdwUUtlMUJaaThKLUVwV2pneFFMQm1jb3JjbXNmOWFhd2dBRVJlMg?oc=5",
      "fecha": "2026-08-07T07:00:00Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Hospital de Urgencia Asistencia Pública lidera ranking de gestión entre los 62 hospitales de mayor complejidad",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHBhZTJkTEt0RHlONmxJNDRPQjJYOXNfYlYxQTMwc2VYYXZjOFBWRHBndHgtcmVXSFRyZnlNOFVnX2twbm5UcjBNMThNSXNKOU1MdGI3bzh6WG9oWlFDbXJ3WGUwbG1iNUszSU9HcTFpbzRMZG83a0pNM2c5QV9YaEl5LVd5MVFaOVluUENoSHJBRTZXTHFaVzdBMkhuUzQ1R044SkdURXIxc1JxdGVTak1feVZMMk1zVG0wa1BVSjhrc1pjb2dpbDNiS3VFUQ?oc=5",
-     "fecha": "2026-08-04T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Ranking de los mejores hospitales públicos de Chile en 2025: La Posta Central lidera la evaluación",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYzdtZFVlTTZEcm5UU0U2V09hbnhQcmZPTWFvTzQ4RlhUU3JmcWVWb1FZVzZDY1pHVGwyekFBN0gwdi02UHhlMmZJNkowdDdPSFF4Q0dzNzF3U082WFpxdjJKRVZpUFk3WXgxSFZ0anVSVWhCUjNJZ21MMWFoejY0LXhzYTdSZl80YmRJOWJZV1YwTDgzRDdCVmJ3Zzk2NTB5WGt6UDYtdVhJTVpLdFdxMTRuUmNZdm5uQnl4bNIBwgFBVV95cUxNdUpwRmNzNGdMSWJLQnJkNmxIYkduczdZTVJzRXNiTHZlMGZyU1FxVld5Qnp5emZxQUl3Q2VKZGF1OGVlYnlKSjB2a0FjRmoxWGNSQWVLREx6eEVMOXZ3eHgyVUNmdzBGb3V0aEczWGVYTEJ1dWhLVWdEUWpoTFlqaVlKWjVyVHh1R0p2cy10TjlwYTlBaXFaRTBPZnNTR1RqVVVIc1dyMGQ1YVpwanZOY05ZVXZ5TkRPSFExVmVYUHprZw?oc=5",
-     "fecha": "2026-08-04T07:00:00Z",
-     "medio": "Meganoticias"
     }
    ]
   },
@@ -104,8 +104,14 @@
     {
      "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-16T22:39:16Z",
+     "fecha": "2026-12-17T04:42:25Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "PRESIDENTA REGIONAL DE LA ANEF ADVIERTE PREOCUPACIÓN POR DESPIDOS EN EL SECTOR PÚBLICO Y CUESTIONA CAMBIOS IMPULSADOS POR EL GOBIERNO",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcXJEV1htb2VWclNjd2l2OGVKQUxCTUFlQi1xMWZ4b0ZNcmZFeEp5SVpFQUdING1uTUVBeFJwTG11OHFTRGVWZVZVVXo0djZpLUJKOTBzOWVHbmcwdTZLMlk3RWU1eGhPU2dTSWhxWWNvcTFLWWFReEVma21fQ1poRWN2bmRCNWVwcTJVQW5fTlV0eDRqbHBfNExjRzJFUkpDbkE2cjFZRUhvTjdEX3dneWctbTl6dTFNTVl1TG1lUENBaHpDbjNIS09QeEJkVnZS?oc=5",
+     "fecha": "2026-12-17T00:30:00Z",
+     "medio": "Radio Polar"
     },
     {
      "titulo": "ANEF Coquimbo respalda a las y los trabajadores de la JUNJI en movilización",
@@ -180,16 +186,10 @@
      "medio": "anef chile"
     },
     {
-     "titulo": "ANEF Aysén acusa maltrato laboral y encubrimiento en la Municipalidad de Coyhaique",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODhYa1M2WGFWMFgzYi12S1laSDJtbEZ1YWZ3Xy1VX0xLMXdjMW1GR3RuMDc3cHdTTWYzTWtEY3N2SlBMeHE3UlpRZEhoSm83eHVxVlJPNjhnVFM1aHVxdHZodVdodVk0VmYwSTdySUF3TE5kcFp2YS1yOW1keWhCYUJRRkFxSi1UMTZUQkdBbFRYS0VHVHRUVVhaYlJJRGh6?oc=5",
-     "fecha": "2026-12-13T19:56:15Z",
+     "titulo": "ANEF Arica y ANFUR plantean al ministro la crisis en el Servicio de Reinserción Social Juvenil",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaEx5OWpHdFd0UW0zblh3dlZmTlJMQkZUVHkzQzVHNThXZ1ZTY0pxdm5tbEwyYXU1ak9pMGs5dmxmTmxmX0pYd2lZSzhZSXNneWw4d3R6M2p0clQweHFtM01BbTcwYlNMNlptLU4yRngtNGhzYm5ubUhaZzFhNllISTBHOXZRUGZfVVpsSWx2d2ljNlZPVXV0dGZyaUg0Zl9NemZsZHV0VDhvVHBZWFRVYg?oc=5",
+     "fecha": "2026-12-14T14:55:12Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "Unos dos mil despidos por no renovación de contratos avanzan en el sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZWFJRnNvaGg5M3RldzVhbEx0MmdUb1NJUGprR0FabF9PTlRBUFJSTHBvLXpxVU1qNXhwZ1BjMU9IdWJwWnpRNlptcGd5bFhueDJkTmRYSHBaZ0NKOXIzZkVGcGJkbDU3cWoxYXBsN0Z0Z3JkOUFMN09vV1VXSklKUUF4MmJfS210NlUwZVE2SXZSb0ZVcFdCdnA1Z05pOW53ZzNkLTEwYWNhbUFqeFp4Q1k4X3Vzb09iSGZETXNxMVJvRFpGQXBiN1ExNjJDRUxKQ1ppS2VMakotb0s3czNVcWZKc0hOdkxBVGJ5RG9mRjI0YXR1Y0E?oc=5",
-     "fecha": "2026-12-13T18:45:21Z",
-     "medio": "El Clarin de Chile"
     }
    ]
   },
@@ -198,10 +198,52 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Los funcionarios esperan mejores beneficios, ya que las asignaciones para los funcionarios públicos a nivel comunal se han incrementado en un 55%.",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNllGOHQwSmd0NWVWWFRNdnFOYjVNTE5kUm9GLWZTNDBBd3lkY3NmZUhzcEpMc2ZhdkNGVTZneTFOSkRfNWhZdUQ3M2N5RGxwMmt5a2VUZkpwemtPQUZuUUlweUVnZnBOeXB3Y0Rvam5yay1xMVNMTzh6Q0tCcWNoUVhiQXVfVDhRWWtJN0FtRm1USEwxZ1I3bC1NVHB1UTQ?oc=5",
+     "fecha": "2026-12-17T05:29:32Z",
+     "medio": "Vietnam.vn"
+    },
+    {
+     "titulo": "El Ministerio del Interior propone gestionar a los funcionarios públicos en función de sus puestos de trabajo a partir del 1 de enero de 2027.",
+     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1JXemh6XzNMeFJNRTdnUjVYT2lHMFk3VnFFV3d4TWJnU01QUmhxWk1PcTdUZE1ycFRpRUFreFdHOFIxZUhnV2wxQmV1NTF0UjJNb2w3U1diel93Smx3R2s5WWs0RjVuMkVxY2tBNnU5NE04SWFZRUYxbnhqZ2VmU0lMTXZVdzd0OXJGcHc3N2tLSVpreWpOYkt5UEUwOXZR?oc=5",
+     "fecha": "2026-12-17T05:19:27Z",
+     "medio": "Vietnam.vn"
+    },
+    {
+     "titulo": "Propuesta de puestos de funcionarios públicos a nivel comunal.",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS0JzY2JDRFNXRi1xTUQxRXRYeTBEMWlXV21XeVNGRTdyX0VkUnNNNGRfNmhhNmFoeUhxVUJhYlVnSzNJa08xMHFHdlRiTDc4aWVGX1hrSXFqZkhadlVkVGV4aTF5aV84c1RoNk1UTUpTMkViRkJJRnY1RkJNUFdVRGFHV1NGbEk2djh0NTl3?oc=5",
+     "fecha": "2026-12-17T05:08:56Z",
+     "medio": "Vietnam.vn"
+    },
+    {
      "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-16T22:39:16Z",
+     "fecha": "2026-12-17T04:42:25Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "Ministro Quiroz valora avance del Reajuste del Sector Público: \"Muy buen segundo trámite en el Senado\"",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGF3YVNWVS15a0E2TmxqdDJVQzFRMTdURFJpUTdqU21HRjN1aUl5bm15eF8xSFJKenFkQlFXelhjY2hBak41NlhnWXJTamVzR0hBVFdwa2dRUjlvbFlrdUtXUFhmdWRhc1hCZjViSlhaSFhxM2xWLXZ2QkVoOEFkLUNYNy12VThZNnZRSDJ4cU5UX3UtNUpSaGVEOHBTaDdUeDBmYTJ3Z1jSAa4BQVVfeXFMT2RlaWYtUjNVc0pFU3phMUJwcklTMkY2djYtUFp2QmNkWUZoNElZTUtyOFJXdVlMSnlhSVJja3R4WkwtV0drVDQ5QlRKODA1bzJQNVdwTnJod0tPcG82MVpJbEhLQWtMZjlyUWV0SkMxeG0xOXJYNjU5eUl4WHN6c2pxci1fdmZuSHNwbTZnRFQ1b2RRYU9rajd6bG9XZzU5WjJjbzZxUkVoYmtfUmVR?oc=5",
+     "fecha": "2026-12-17T03:33:00Z",
+     "medio": "24horas"
+    },
+    {
+     "titulo": "Reajuste del sector público: 4,6%, fechas y tercer trámite",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM3NSdHpEUUZOeUJNSTZ6VWlfWGQxaDZpVHRqNllrY1dNaHVMdHB1blh2d1B5ZktpUHU4djlpZ0d3NDhhd2RCcHA4eXdtY3hxajh6c1FZbDgxdnJuMjA0QTlXOVhHNlFKT3FUX3ltQkktQjI0OEljUklKMXhlVUh5OG9XZUhrZGJ0ZFJrVXZWaHJkR1VoUEFGR2o5TmJyVGxYczhlWTNxdHZtSE9PaHpHNDBSLW00ZE1OVEZQUUpR?oc=5",
+     "fecha": "2026-12-17T03:13:45Z",
+     "medio": "DUPLOS.CL"
+    },
+    {
+     "titulo": "Senado despacha a tercer trámite Proyecto de Reajuste del Sector Público",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTczQkM3NzJmZVBHMl9lS0ZUc1JWalBvQVZrRzltVjhuM3NkTVZEWU5vbnlKV2lhbHZLTzJidlhHNHBpRGJJUDFheG9pRHZHSlRyclNQWjdoX3pPLWpJU0xUZjFPUXRLS04wZDc4T3k3dXBDZkFUVXJGRXNDcTlKQ09Ua0QyR1QxTWVZQk5pUFZneWxGbjVzcjdBdldTdw?oc=5",
+     "fecha": "2026-12-17T02:55:00Z",
+     "medio": "24horas"
+    },
+    {
+     "titulo": "Senado rechaza propuestas de IFE para cesantes y reajuste del sector público vuelve a la Cámara",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSHJEb1lhV0ZSOHNmUlA1Rll0SW9zRmxWUHo3UXg4NGR5MFdxMkc0X3hrWXU2cWxKbmZlS1NVTUZVX2JQVWZyN2c2V1loLUhkajd4dHNDZmVkVlJoUjg2OVVTZUo3RnB2X1hoSW5XYlJsZzlCOEppUUNxcWotZlA4STlqZXl0V0dRMGZ0bEhFOVZkaUEzNmpOVWxuem5OMmR2WksyUWEtcklHa1ozXzJRWmRoam80S2dlUDI1WWNCdEdVQXZES2VYbmN5blM?oc=5",
+     "fecha": "2026-12-17T02:01:29Z",
+     "medio": "musicaynoticias.cl"
     },
     {
      "titulo": "Se hicieron pasar por funcionarios públicos y engañaron a adulta mayor para robar más de $150 millones en Bogotá",
@@ -216,6 +258,18 @@
      "medio": "El Observatodo"
     },
     {
+     "titulo": "Las Cortes de Castilla y León dan luz verde a la Ley de Presupuestos 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZkNIWjRMc1BVRGNISmtzbHpaeDJURms3cTMxWGZmQkFRVGVDWkphb054VVdpc0hucWNSQmtQMGk4czA0MUQxU1FmRWYydHFQUXkwOHBIRFpZWkxiaWNXSkhJZ1dxbWlldnptMlV3NEFERjhDblduUWpja3NRMk41ekFMZjlBUEpQUUJOR2tKc3d1Zy1SQ0ZHMG1tcEJ6ODlKZUlubERlNk94VTJrN0t3ZUlwQS1JLVBYMERkSjhHc3hRRzlKYWdUS2ZucjYyWTB5WVdRaC1vSWphUzZ5MjJ3c2ZsQVhUUk0?oc=5",
+     "fecha": "2026-12-16T19:48:00Z",
+     "medio": "Artículo 14"
+    },
+    {
+     "titulo": "Gobierno inició pago de aguinaldo a funcionarios públicos por USD 837 millones",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWVDZV9YNXE0U01FRklXd1dNeGFvVEpyTlI5dWlsZ25oUWl1M3BDQ2lOU3ItYUZWYWFlMlE0NHN2WmxUUUhWYUdqRHRmVnd5c2JsZGxQU1ZHMExYb3JZU3dtaTk1S0xEX2hnWmNGdlVLOFNCYi1xcjZGdG9QZFpPWFlPd2poeU14aVlUY3g4WUVtN1dQM3ZSRGE2d0VTOEwzYjV5ZTQ1cjdtdWxHbEdTUFh30gG3AUFVX3lxTE82ZFUxNWZKYWZMYTRnU1pIVUxRWmloS3JvYXZlWldHOXpQQUJhMkxaeXBETHJpUHNwVVAxTHVlQzBMZDNqN241T1Y4NUJfM0xoQTZJZGNhYUY3TDZ6bmhpczlIRjBmRG01Q2RiYkxpZU55b1dtOHE4WVl3U1lRUGUwQTMzLV9VUWZfbHoySGYzTEZHeEFMUkVtNzJlRkhCNXhtWXlqSHBMS2o1VVFaa1BYR29nSUpGcw?oc=5",
+     "fecha": "2026-12-16T18:00:00Z",
+     "medio": "El Nacional - El diario de los lectores influyentes"
+    },
+    {
      "titulo": "Funcionarios públicos empiezan a cobrar sus aguinaldos",
      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLThTQkRTbFIydGU4aDFSVVg1M1phdllIV0IyX1daOHc3U1JSVmxLUWZXSkFjT25pSWtkb252LWJuX1RtaE1YM2JpemNTNE9tcGZibXpEaEhLSzNMT1phbWdXblNHLUgwMm1DNW5KemxmNGc2SGtxRm9mLXVsV2xaakViSER1ZFNXeHFTQTBB?oc=5",
      "fecha": "2026-12-16T14:24:08Z",
@@ -228,63 +282,9 @@
      "medio": "Publimicro"
     },
     {
-     "titulo": "Anuncio relativo a la suspensión temporal de la contratación de funcionarios públicos en la segunda fase de 2026.",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM2c3YTNxQVlNMXJ0OTg5YVFCaTFILVVRMmNmMEp0LXFTaGhKUkVJbnFNLXJEWG9odUJDSnNPbWFHY1poMnpxeFh6SE11dXplSzR0MGtial9UYVlkelE2R2RKTFVDOTQ4alZXdl8xT2g5YmxZQ0FSYzlHdklCNnJKcjBCVnlLS0lh?oc=5",
-     "fecha": "2026-12-16T10:55:48Z",
-     "medio": "Vietnam.vn"
-    },
-    {
-     "titulo": "Se prevé que los funcionarios públicos sean asignados a puestos de trabajo específicos a partir del 1 de enero de 2027.",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWNfdzJ5djQ3aFJkTzBnRWtwclMyc0VRQnhwTXNmdHlMMm1oeS1jQkU5WHRCQnBJX1c5eGs2R0VNSy1wa2VvR1pPSjJYSHhHZmxtMDRSaDN1aW5EcWJUa0p6REhfLWR1YXliWVdyYzZlTWphVFFmVjZ0SEl3NVVlSVc5dWtGUzJGNnp3N2xEQUNyc2c?oc=5",
-     "fecha": "2026-12-16T07:46:34Z",
-     "medio": "Vietnam.vn"
-    },
-    {
      "titulo": "Reajuste del sector público: comisión de Hacienda del Senado elimina el IFE para cesantes y visa ampliación de la invariabilidad tributaria de la Ley de Reconstrucción",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZUQ2bVRiZ0hiNDRvU3dHeE9VNGlLV2w2Q2Y1LXozQlVJWGNQX3dYZmhSSXdnRmV5VTNldjh4elFkNGFRMHk2NFRiZEpsZWhYcURkT0NGS3JjSmE5dzhvWFdhQUtKQnQ1SzRKT1d4MkdPUXRRS183Rl9IdWFDdFE3X25OdXZ5bWd0UDdtSW8wVlZqWXlvazVxbXhsUWhqMmFzVUl5NmlBLVFfZlgyQzNNQlV3NHk5V21YLXBaTHh3NlM2V055Zm82OQ?oc=5",
      "fecha": "2026-12-15T22:37:00Z",
-     "medio": "Diario Financiero"
-    },
-    {
-     "titulo": "Hacienda incluye en reajuste del sector público indicación para ampliar los sectores que puedan acogerse a la invariabilidad tributaria",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzRyOVhJd0MtT2xtLTM5dC1EUDViUWFyRXh6UzQwWjMxZngzYlRhY0NyUHFyOWpSYzZ2S2tTTnBXSmVIaDVMQ3B0ZlZUMWpZOGxkX1cyODliN3NTbm9hQ0pqVlptOHhqd1ctM29hU2dzbnE0Q3FWUU5fbFVsWFBVamZGTF9jaGE0dGFGX3Zpak54b3Y3S0dwVXRteHRoY1ZvRW1JN0xrbFRLblgwVllYNVVjVQ?oc=5",
-     "fecha": "2026-12-15T17:42:17Z",
-     "medio": "El Conquistador FM"
-    },
-    {
-     "titulo": "Hacienda incluye en el reajuste del sector público indicación para sumar más sectores a invariabilidad tributaria",
-     "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWjFYei1iN01DV0s2Zm9hXzg0anNnMnloeFlENjkzcHp0THYzREZxVlQtcTZpOHdqRkFMVHpDczRWTk5yX2dNTl8xUXlKRG5sUE5iZ2dZTEVQN3RwMkcyNFN0MHZSNHAwM29VS012YUEzREtiSWZ0S1ZNYjMteVpFbUh5T1FwMkhmOFp2NnRyNmR4NG1uckdYN2dGbnI2ZVd6dmhOTkQ1VzBHUDUyNTZxWEt1R0JfZjlRajFFbVl4UzVWRU5ody1EWVdoeTNHSngyWlVHdG5LUzl5OWZqWVdkR0hjZVV5MzdieDdUcWM0WVAyMkhFRkNZMEFxNmp3d2JRdVdlcXIxTQ?oc=5",
-     "fecha": "2026-12-15T17:21:15Z",
-     "medio": "La Tercera"
-    },
-    {
-     "titulo": "Cámara aprueba reajuste del sector público con indicación que crea un IFE para cesantes: Gobierno anuncia reserva de constitucionalidad",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU1VmNU5HQm9NcVBLbl91dmw1RlotY3ZfMEEtcFR6bFZuVzdic01ENnk0dzk2eDd0YXAzMUh6ZHJTNWVWVXlvVzlFNmRLLUw4bU5TLU5SNGx5UjRhV0h0aW9oVFdnLUFCRHVtQng5T0tsMldNNWR2U25RNllYRmdCejVZdkY0MnhpdFBqVFh2LVFXMTQzMG42Q2RlTWJheFdlVEhzMXlGd3RvNTN2d0ozUUU1Y05ZZEJmOWxYXzBxckQzRUg3WGc0dGx4aXVyLWFLUzMxamtpMlNRcG9iUS01ZHJHSm1CeGUteWx6eXBCckU5eTBGcmRKOEV1a0xGenRmaWkyVy1B0gGLAkFVX3lxTE9kRUNpRkM0UGhoeEI4MkVqV1FGQlRzdVFhQ2JSQlhzRlJWaUQ3aVFKMkk0am5wRS01YVo1Nm9HWUJWbzFkTmRZcmFuY1Y1VlU1NDRza0g5XzBwSk84anhPT2NrQXM3QUI4aGdCSnlTRGxSbUctNDliUGI5eEZvd0NSTHpKWmNHaldBV0hFR0tsS3ZnMXdnUk10RmsxRzRDVGdSR2pxQmVNQ1llUmVBbV9ZUzIzRWFmTU80VW9CRTdlNHRtQ1R5dXg4bHFJZk0tNkx4X3V2eWZKNW8zYnVzVi1UdURmSGlNeG9vM3g2QXdmUFN2enlOVDdZU0xYRWZqZnlKTmRxVDBYNnQxRQ?oc=5",
-     "fecha": "2026-12-15T14:39:17Z",
-     "medio": "Diario El Pulso"
-    },
-    {
-     "titulo": "Cámara aprueba reajuste del sector público del 4,6%: ¿Qué falta para que comience a pagarse?",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQblhydF81OHpJSklVazh6OEtKaVJLRmRMMkNWWlZyNWMwRjJDc2VHbGI3Vll6WUhsM0xSMm9hb0c2MjhTeHJrTEZWRU5PTjN2VjR5SzBsUEROZ0JaQmU2Y2cwYjlRN1lKMFVvTWZJR184NVJQN19NUUxaSnNOZ0VHeW9MVFZKaE1KSkJ5ZVNiOUtKNExLaHkxak90aW5NOTlzRV9CSDFJLTZUc0pVcWdTRGVaZnVyWndCOThGQVc5VXN6RE1EU19iNA?oc=5",
-     "fecha": "2026-12-15T11:56:22Z",
-     "medio": "El Observatodo"
-    },
-    {
-     "titulo": "Reajuste del sector público avanza en el Congreso, pero comisión rechaza nuevos recursos para TVN",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk1kdk50N2F2Ulhub2NzcXN0ODQ0TE1ocERwTW5mdkt5alR3NE9oV0dHVnV1aXFLOGRXaENraHA5eW1RLUJtRVdPVWE3VUZTYmNia29KVUl4enNaSWY2VFlIX1dtbTgxajJqTlFTM2phcldybzVYT1pVaUpNd1JjVGtlWHZTRlhSUEs1WHhYV1M5WFhVLWRHQ1lSUC14dGlxMTBLZVRvbWdURmp0U1NaejhSOWFOUWtMVHV3?oc=5",
-     "fecha": "2026-12-15T11:02:37Z",
-     "medio": "Publimicro"
-    },
-    {
-     "titulo": "Diputada Sofía González criticó que el gobierno haya utilizado el proyecto de reajuste del sector público para impedir la reconexión de servicios básicos ante una catástrofe",
-     "enlace": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNSFhtbTVHWmRBX0o4NDhNWktKLUJwVjlMZjc2MnVycDE4ZS1iSkNxanl0NEF0dlh0YlBjblhncl9VeU5oMXFCZS0taEhjLWhSdzZEWkJ1cXkzZnNFenpFSkpfbkRqRk9Xa0hYaVNUMVUzODVwcUlFREQyWjFRWm5yYVhQMTgzLWhRMjhuWFczLTMyOU1nQnRrbzlyLUdMRW8tYTJmMzVjakN6UFRNY1RvT0lNbEU2RFI2dS1qaktOdTdvNm41WnUxSnJIU0dCYkVPRWx5OTUzRUxNYmhrV1VGUVNLMDhQRmM2MXdKck5vVXJZT1NWbWNUdmM3T3VabS1xNFFlVjY1Z3A0QW5VS09pYm8zVXdtYkJTMEQ2bGNYZ2lxdkNFdTJDN3FEVEEzUXBK?oc=5",
-     "fecha": "2026-12-15T02:48:47Z",
-     "medio": "G5noticias"
-    },
-    {
-     "titulo": "Avanza el reajuste del sector público: la Cámara despacha al Senado el proyecto y aprueba un nuevo IFE para desempleados",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZXdQSVJfaG5lN3BNLTNMakZYUkgwSDFPX1ZrOGZmdXJZMXVSallVQTlYQV9SMlJ5V0NXTUl5LWE4VFZGUVRHSFFnWWVzU2JOVkZ5M2RHRHJpYWtaQlZmSk82Sm9IU3YwdzVacXdaWmo1R1pSMkt6Z1RlQ3RDWVBaeVFBbXowb0dvdHd0ZVJFSS1ObTNkaER4M0ZfOHJRRmMxMUF3VWVJR1lYZ1lNVHpTV2xRRkExRExqY1dIZEZ3NU1SYk5UY2c?oc=5",
-     "fecha": "2026-12-14T23:40:00Z",
      "medio": "Diario Financiero"
     }
    ]
@@ -295,9 +295,9 @@
    "items": [
     {
      "titulo": "Más y mejor salud para todas y todos: Este año Temuco llegó a más de 62 mil usuarios con “Aló Red” y “+ Cesfam”",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMHktaEtwMEhueHE2LTFpQTdmOWlkZHI4YUlORGlOLWs2UXF1SEdaNFdnQ3BFNDBlenN4VVZkYUJhb1F1c2NYU2Q3d201Wl9peEFwMVFjdWZ4YVluTWxDU1dTNWxBZTl3eWJsdXFISEQtS1ZNTy1USWJmMGFhSkFVaXpYWmhIazFWWDR0VDhaLUYyQXZKSUlTOEFRcU9hNUNwVzEwMXF1bVRiR1djaWNGdEIyMkU1bGJPcFhTTjE3Tl84YVBuSUE?oc=5",
-     "fecha": "2026-12-16T18:59:01Z",
-     "medio": "Municipalidad de Temuco"
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU3BDamVFSnU4ZmdLU1o4bDVOT0Z0Wmk4RE5RMmQycUhnT0JMelRGVWgzbGh1bFFpT2s1cW9MQWROVWNqY1VDSE5OUWswMFA0T0NGekhKLWVyaGxwOXBfZmtjamF0Z1dzZ1hLU2huRTFfckkweEJXLW51YktBT1dueWNzdzVydUtGY3UwQ2ZJRmp0ODJaN1duR29rcTVXZk10a0FjU2hWd3haQXJjTUVkVmtCcUhMY295U1BoS0pxQ0x4N3ZlNFRFV2xFZFYxR1NCMGFXVzlOYw?oc=5",
+     "fecha": "2026-12-17T05:03:45Z",
+     "medio": "Temuco Diario"
     },
     {
      "titulo": "Hospital de Villarrica atiende las 24 horas a víctimas de violencia sexual todo el año",
@@ -360,6 +360,12 @@
      "medio": "Cooperativa"
     },
     {
+     "titulo": "Tres robos en una semana afectan al CESFAM El Carmen: farmacia permanecerá cerrada tras destrozos",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWtua3lFbzdxTXVTbU1DLUY0aVo3b3otT0tmYmFRLWhMYk1DQTg5MHdvNngtQzd2ck5FUTI5TjRtcElFRHlWU29XaVltTzFQV3FXWW1OamRtbU5EV21hZXBSRGtvN2JnRldpR2dJcEJWcEUwaWV0QTlqdEZPN1ZRU1NidU1iUQ?oc=5",
+     "fecha": "2026-11-15T14:11:08Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
      "titulo": "El Cesfam El Carmen de Temuco sufre un tercer asalto en menos de una semana",
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1ZfdDBSNTQxRXBvMjRZYTViQ1pHYTZGaGxsdFFuOHFXc0loX0ZNbE00OWVkbkpWcWtpS1Nad0hQZlhONEpGUTRIVDJuczAyaWM1QXdaZlI2cmpCaklmcERxOE0zQ1RGS28zRk8tZUxNOUs5M2RwQTR0MnVEcURVREFzbXMwdDE4XzNHTzdRWnB3ME1wNmtIdXVJcGMtelllSUU5ejRXdm0wZ2c?oc=5",
      "fecha": "2026-11-15T08:00:00Z",
@@ -370,12 +376,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMC01ZjVJMW1tZE5ham9VaEtGbTJheVNqRHJIb1VpSkxLMWhMdVJ1ODJObm5selY0RDJ0aHV3YlBvSklOTTFwVjl1RTBvV1l1Q0cxZ2ZUWVBrTkl6cHJFS3Uyenp0X2ZIUENzVFVVQmdkRWdvU3V4aEl5d2xNZ2RXSndYU0JsTlRONENwM1BHSjlha2hmQ1JQaHFWR0Rvb3p6WXRfcEpVUEVtNktFR292UTY0b1d4azhhZFRUMTh3bDF0VGFsZ09tSEd5QzB2aFlFdFkwUXZkZkRfekdoTXdVamdvQQ?oc=5",
      "fecha": "2026-11-15T08:00:00Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Tres robos en una semana afectan al CESFAM El Carmen: farmacia permanecerá cerrada tras destrozos",
-     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWtua3lFbzdxTXVTbU1DLUY0aVo3b3otT0tmYmFRLWhMYk1DQTg5MHdvNngtQzd2ck5FUTI5TjRtcElFRHlWU29XaVltTzFQV3FXWW1OamRtbU5EV21hZXBSRGtvN2JnRldpR2dJcEJWcEUwaWV0QTlqdEZPN1ZRU1NidU1iUQ?oc=5",
-     "fecha": "2026-11-15T08:00:00Z",
-     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "Delincuentes ingresan a robar al Cesfam Fundo El Carmen de Temuco: denuncian reiterados robos durante el último mes",
