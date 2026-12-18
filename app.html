@@ -71,7 +71,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .cal .dh{font-size:12px;color:var(--muted);padding:8px 6px;background:#f4f7f6}
 .cal .d{min-height:54px;padding:6px;border-top:1px solid #eef2f1;border-left:1px solid #eef2f1;font-size:14px;text-align:left;position:relative}
 .cal .d.o{color:#b8c6c2;background:#fafbfb}.cal .d.today{background:#dff3d8;font-weight:800}.cal .d.sel{outline:2px solid var(--brand2);outline-offset:-2px}
-.cal .d .bars{position:absolute;left:5px;right:5px;bottom:6px;display:flex;flex-direction:column;gap:2px}.cal .d .bars i{height:5px;border-radius:3px;background:#2fd3a2}.cal .d .bars i.p{background:#c56cf0}
+.cal .d .bars{position:absolute;left:5px;right:5px;bottom:6px;display:flex;flex-direction:column;gap:2px}.cal .d .bars i{height:5px;border-radius:3px;background:#2fd3a2}.cal .d .bars i.p{background:#c56cf0}.cal .d.fer{color:#c0392b;font-weight:800}.cal .d.o.fer{color:#e3a29b}.cal .d .bars i.f{background:#e5484d}.ev.fer{border-left-color:#e5484d}
 .ev{background:#fff;border:1px solid var(--line);border-left:5px solid #2fd3a2;border-radius:10px;padding:12px 14px;margin-top:10px}.ev.p{border-left-color:#c56cf0}
 .ev small{color:var(--muted);font-size:12px}.ev h4{margin:3px 0;font-size:16px}
 /* biblioteca */
@@ -219,7 +219,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
   <div class="cal" id="cal"></div>
   <div id="dayList"></div>
   <button class="btn green" onclick="openEvent()">📅 Agendar actividad para este día</button>
-  <p class="meta" style="margin-top:8px"><span style="color:#2fd3a2">■</span> Actividad del sindicato &nbsp; <span style="color:#c56cf0">■</span> Mi calendario personal</p>
+  <p class="meta" style="margin-top:8px"><span style="color:#2fd3a2">■</span> Actividad del sindicato &nbsp; <span style="color:#c56cf0">■</span> Mi calendario personal &nbsp; <span style="color:#e5484d">■</span> Feriado en Chile</p>
 </section>
 <section class="page" id="biblioteca">
   <div class="search"><span>📚</span><input id="libQ" placeholder="Buscar: contrato, estatutos, formulario..." type="search" oninput="renderLib()"/></div>
@@ -318,7 +318,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 
 <script>
 (function(){'use strict';
-var APP_VER=23;var VERSION='3.6';
+var APP_VER=24;var VERSION='3.8';
 function reboot(){if(typeof window.__sin2Boot==='function')window.__sin2Boot();else location.reload()}
 var REPO_RAW='https://raw.githubusercontent.com/dicapo09/sindicato2-app/main/';
 function apkVer(){try{return +localStorage.getItem('sin2_apk_ver')||0}catch(_){return 0}}
@@ -533,19 +533,21 @@ function renderNotif(){var l=[];A('informativos').forEach(function(x){if(isNew(x
 var calY,calM,calSel=today();(function(){var d=new Date();calY=d.getFullYear();calM=d.getMonth()})();
 function personal(){var a=load('sin2_events',[]);return Array.isArray(a)?a:[]}
 function allEv(){return A('eventos').map(function(e){return {id:e.id,fecha:e.fecha,hora:e.hora,titulo:e.titulo,det:[e.lugar,e.detalle].filter(Boolean).join(' · '),of:true,ej:e.ejemplo}}).concat(personal().map(function(e){return {id:e.id,fecha:e.date,hora:e.time+(e.time2?' a '+e.time2:''),titulo:e.title,det:e.note,of:false}}))}
+var FER={'2026-01-01':['Año Nuevo',1],'2026-04-03':['Viernes Santo',0],'2026-04-04':['Sábado Santo',0],'2026-05-01':['Día Nacional del Trabajo',1],'2026-05-21':['Día de las Glorias Navales',0],'2026-06-21':['Día Nacional de los Pueblos Indígenas',0],'2026-06-29':['San Pedro y San Pablo',0],'2026-07-16':['Día de la Virgen del Carmen',0],'2026-08-15':['Asunción de la Virgen',0],'2026-09-18':['Independencia Nacional',1],'2026-09-19':['Día de las Glorias del Ejército',1],'2026-10-12':['Encuentro de Dos Mundos',0],'2026-10-31':['Día de las Iglesias Evangélicas y Protestantes',0],'2026-11-01':['Día de Todos los Santos',0],'2026-12-08':['Inmaculada Concepción',0],'2026-12-25':['Navidad',1],'2027-01-01':['Año Nuevo',1],'2027-03-26':['Viernes Santo',0],'2027-03-27':['Sábado Santo',0],'2027-05-01':['Día Nacional del Trabajo',1],'2027-05-21':['Día de las Glorias Navales',0],'2027-06-21':['Día Nacional de los Pueblos Indígenas',0],'2027-06-28':['San Pedro y San Pablo',0],'2027-07-16':['Día de la Virgen del Carmen',0],'2027-08-15':['Asunción de la Virgen',0],'2027-09-17':['Feriado adicional Fiestas Patrias',0],'2027-09-18':['Independencia Nacional',1],'2027-09-19':['Día de las Glorias del Ejército',1],'2027-10-11':['Encuentro de Dos Mundos',0],'2027-10-31':['Día de las Iglesias Evangélicas y Protestantes',0],'2027-11-01':['Día de Todos los Santos',0],'2027-12-08':['Inmaculada Concepción',0],'2027-12-25':['Navidad',1]};
+function ferEv(){return Object.keys(FER).map(function(k){return {id:'fer-'+k,fecha:k,hora:'',titulo:'🇨🇱 '+FER[k][0],det:FER[k][1]?'Feriado irrenunciable':'Feriado nacional',of:true,fer:true}})}
 window.calMove=function(n){calM+=n;if(calM<0){calM=11;calY--}if(calM>11){calM=0;calY++}renderCal()};
 window.calPick=function(d){calSel=d;renderCal()};
 function renderCal(){var first=new Date(calY,calM,1),start=(first.getDay()+6)%7,days=new Date(calY,calM+1,0).getDate();
  $('calTitle').innerHTML=esc(first.toLocaleDateString('es-CL',{month:'long'}))+' <small>'+calY+'</small>';
- var ev=allEv(),h=['lun','mar','mie','jue','vie','sab','dom'].map(function(d){return '<div class="dh">'+d+'</div>'}).join('');
+ var ev=allEv().concat(ferEv()),h=['lun','mar','mie','jue','vie','sab','dom'].map(function(d){return '<div class="dh">'+d+'</div>'}).join('');
  var t=today(),cells=Math.ceil((start+days)/7)*7;
  for(var i=0;i<cells;i++){var d=new Date(calY,calM,1-start+i),k=iso(d),o=d.getMonth()!==calM;var de=ev.filter(function(e){return e.fecha===k}).slice(0,3);
-  h+='<button class="d'+(o?' o':'')+(k===t?' today':'')+(k===calSel?' sel':'')+'" onclick="calPick(\''+k+'\')">'+d.getDate()+(k===t?'<br/><small style="font-size:10px;font-weight:600">(Hoy)</small>':'')+'<span class="bars">'+de.map(function(e){return '<i class="'+(e.of?'':'p')+'"></i>'}).join('')+'</span></button>'}
+  h+='<button class="d'+(o?' o':'')+(FER[k]?' fer':'')+(k===t?' today':'')+(k===calSel?' sel':'')+'" onclick="calPick(\''+k+'\')">'+d.getDate()+(k===t?'<br/><small style="font-size:10px;font-weight:600">(Hoy)</small>':'')+'<span class="bars">'+de.map(function(e){return '<i class="'+(e.fer?'f':e.of?'':'p')+'"></i>'}).join('')+'</span></button>'}
  $('cal').innerHTML=h;
  var mk=calY+'-'+String(calM+1).padStart(2,'0');var list=ev.filter(function(e){return e.fecha===calSel});
  if(!list.length)list=ev.filter(function(e){return String(e.fecha).slice(0,7)===mk});
  list.sort(function(a,b){return String(a.fecha+a.hora).localeCompare(String(b.fecha+b.hora))});
- $('dayList').innerHTML=list.length?list.map(function(e){return '<div class="ev'+(e.of?'':' p')+'"><small>📅 '+(e.of?'Calendario del sindicato':'Calendario personal')+(e.ej?' · ejemplo':'')+'</small><h4>'+esc(e.titulo)+'</h4><small>🕑 '+fd(e.fecha)+(e.hora?' · '+esc(e.hora)+' hrs.':'')+'</small>'+(e.det?'<p class="meta" style="margin:4px 0 0">'+esc(e.det)+'</p>':'')+(e.of?'':'<div style="text-align:right"><button class="pill red" onclick="delEvent(\''+esc(e.id)+'\')">Eliminar</button></div>')+'</div>'}).join(''):'<div class="ev" style="border-left-color:#ccc;text-align:center"><small>No se encontraron actividades para el mes de '+esc(first.toLocaleDateString('es-CL',{month:'long'}))+'</small></div>'}
+ $('dayList').innerHTML=list.length?list.map(function(e){return '<div class="ev'+(e.fer?' fer':e.of?'':' p')+'"><small>📅 '+(e.fer?'Feriado en Chile':e.of?'Calendario del sindicato':'Calendario personal')+(e.ej?' · ejemplo':'')+'</small><h4>'+esc(e.titulo)+'</h4><small>🕑 '+fd(e.fecha)+(e.hora?' · '+esc(e.hora)+' hrs.':'')+'</small>'+(e.det?'<p class="meta" style="margin:4px 0 0">'+esc(e.det)+'</p>':'')+(e.of?'':'<div style="text-align:right"><button class="pill red" onclick="delEvent(\''+esc(e.id)+'\')">Eliminar</button></div>')+'</div>'}).join(''):'<div class="ev" style="border-left-color:#ccc;text-align:center"><small>No se encontraron actividades para el mes de '+esc(first.toLocaleDateString('es-CL',{month:'long'}))+'</small></div>'}
 window.openEvent=function(){$('evDay').textContent=fd(calSel);['evT','evH','evH2','evN'].forEach(function(i){$(i).value=''});$('evDlg').classList.add('open')};
 window.saveEvent=function(){var t=$('evT').value.trim();if(!t){toast('Escribe el nombre de la actividad');return}var a=personal();a.push({id:uid(),title:t,date:calSel,time:$('evH').value,time2:$('evH2').value,note:$('evN').value.trim()});store('sin2_events',a);closeDlg('evDlg');renderCal();toast('Actividad agendada')};
 window.delEvent=function(id){if(!confirm('¿Eliminar esta actividad?'))return;store('sin2_events',personal().filter(function(e){return e.id!==id}));renderCal()};
