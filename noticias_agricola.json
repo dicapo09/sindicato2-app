@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-18T05:53:36Z",
+ "actualizado": "2026-12-18T13:20:49Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Agricultores firman créditos más rápido con firma digital en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ0J0QXVyN3lSYTdmUVMxbUpkS2lQSjU5NWdNZUMxOFNMWkw0TWt4bnBRaUVSNHRXbjB6LUctWldUa3JOYjZHeDFRSzBqT1RDb1pRbktfYTNVbmZNVi1MMHVqRm81Z0x6R2txRFJzZjNpXzdpaHdCRGx3Q1d3Qk1zRkprejhaRmp6N0JN?oc=5",
+     "fecha": "2026-12-18T11:01:00Z",
+     "medio": "SanCarlosOnline"
+    },
     {
      "titulo": "Desde el riego a los procesos con certificación: Nuevas obras impulsan a la agricultura familiar en Valparaíso",
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2h1ZUJxZFFuWTJOYUJzMm5iZ2ZQcGFfS3ZLMDEyZVU4aXpIR1RtMnBSTlVVb2ZUQUN4Q2hLQ2ZmSHUxTnBhSjFWeGZlbnNYZmV2VS16WmVpYmlhZ2lVUjRjNWVIODJpUXNjWWJYdm45VnFqQl9HSWpKRW5FNWYwdjRXRjB4OVJQREd0LWVyZS10cnA2ZlBMNGhWTVdCMU1sVUVJZTkwUkRmSHpVUjBFLURST2xXdHdtWUM1YjJsZDBXdXl4blV3czduMXhFamtrLUltWHZGeTBGV04tMjNWbWpIbnBYN1U?oc=5",
@@ -84,15 +90,9 @@
      "medio": "Indap"
     },
     {
-     "titulo": "INDAP FORTALECE OPORTUNIDADES DE DESARROLLO PARA MÁS DE 6.200 JÓVENES RURALES DE LA ARAUCANÍA",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTjZuXzJQY0lIYXZVcWRDUGgydGpkWjhBRG5OeDliVzJZeG9VdlRjdWxsZVBIbzJ2QVVBVE1DYS14RV9OVzVKZGxtWVJvMkllZHpmTjVZd19neFNMc1BaLWl2cno1SWRWYWNWZGtLdVNlcVV2U2J6dmdnRTlGUVE3d2lzU09kT2ZLakF2ek9HWmMyUUh6R25ib1o1YzBkckJDV3MyRGhubTRaYTBXU254akhfU3laTG5Hd0JsQzJXeXoxNGx5MEpSVl8wY2loV2tXOWhQbA?oc=5",
-     "fecha": "2026-12-16T17:34:56Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "Salfa trae a Chile tecnología satelital de SpaceX para conectar maquinaria agrícola",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDZrakpkalZoY3VPcmRGX0N6Zk1Ia2U2cDlQbHJvMnljV2QtUEZneE50ZTFmVmx0NDd1VkpUa2F2bVlHMU5BeVFZYzJIQk9wcEd4cmIzQmowcHp3bWdiZ3I2aGktdmRRZjBZYnBJb0FVUmJGdi0tZ1ltWkRWZkdLT3BCTWJtZDRDc09uVExtT1B5M3dPUjQ0M3JidTZHckxxQnc1R3hYY0h0d09MUURpazlsNEN6N1BsQ0ljSDRzZ1NGaUNo?oc=5",
-     "fecha": "2026-12-16T12:06:51Z",
+     "titulo": "INDAP Y CORFO firman acuerdo que tendrá impacto en el mundo agro de la región del BioBío",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVotTURpcnZmYTV2ZEhqX1hMeVV1cnZwR1NoLVAwN0tPUUx1OXBuZkJBTkFPOWc1aUszd1BwNlRZSWhwLWd4NUxqNGNoaEZUek15dEZLOWItQkZLdURCMDVrOWdXSWYzWklzMUlubnhreWFSN1lRdnltclRpMXFXeWRLSXhjdXYzc1czbXJKcm5fNXFTYS1TaTNId0t0anRiOGUtM1daT00zcU95S1duckJzc29GbXIxQkNBVC0zZHA5OU9QLWE4cko4UQ?oc=5",
+     "fecha": "2026-12-16T15:11:00Z",
      "medio": "Portal Agro Chile"
     }
    ]
@@ -162,12 +162,6 @@
      "medio": "Diario Tiempo21"
     },
     {
-     "titulo": "Chile (La Araucanía): Productores reclaman inversiones en papa semilla y mayores controles sanitarios",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbllnczU2T095aFE0YTFnT3l5WHQ1empxZFd0WFpNQW9SUmtEMXkyQnY1TDV1RUtoT2VhY2d5ZlNPT2RLRmxpOXJGcFotMkVkLU5CYlM5SVBQdzJ0MDV4UTFJNGIxbFkycWtTWmVWbXhWZ1R2TmUxLTBpcGVhNlFINWNKdXNieS1jbUZJVlFDQXhiZHFCcEJIZEQ5N0JhWWdZS1lnOHVtQUFfNVVlOGNRMk9MR052UmRuT05QSndYQXRNVU5IcDB3UVo0c3duYXItVW1HSFpkOVc?oc=5",
-     "fecha": "2026-12-14T18:49:38Z",
-     "medio": "ARGENPAPA"
-    },
-    {
      "titulo": "INDAP Araucanía proyecta nuevos desafíos con foco en la modernización, el seguimiento e impacto en su intervención",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFp0S01WT0tzeUlacVpVUWYwOGJWWUsxcXkwcndQRXVGRnQ3SXR4N0dxWV9zVXVTUTRUNGdIVnA5S0cyc0lRR1ZhZnMxVXZGVG9YODItNjZodmFabXB3X2h0eHVoampVVDJSWW5WVS1nRmp5dmczOF9aRnJpbVpwMDEya1ppQXZxMUh0RkRUQUpQa2Y5SXk2b1ZHc3NYNmp0ZURqUjRYQmM2ZkNFbHNfbGU0RlFpazJWS2xpZQ?oc=5",
      "fecha": "2026-12-14T18:33:55Z",
@@ -189,6 +183,12 @@
      "titulo": "Más de 100 emprendedoras campesinas se reúnen en Villarrica en la 7.ª Expo Mujer Rural",
      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OMzM5Z0RkQzk4UGt1ZVNCWU53cmVETEI0d1lMWXhIYnNKeHJ1NTVXSTVJYTRWN2V2Zzg5WDlKVTBqcGRxUVFxNVN5RUdxbE5kLWxjVFF6c1ZjcU5MbENmMktKRWdLVklmXzZKNjNZemJtbmpnZVBmTk9B?oc=5",
      "fecha": "2026-12-13T12:12:45Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "¿UNA REGIÓN SIN SUEÑOS?",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG83SmNLUEtxRFNLdG16XzlyU0hpN0gtbzV1UEZEVXpaa0c5alVxVzgtU1Z2WjNBTjFrTWdHdVRVUWw4RkhIeFFMMGVNbjdTdXprYnc0ck5nUWt2Q1Y3T3I0cF9HSHpTUTRHdVZjV0ZPazNWbFVfNzQydEUzbWdWX1JKQQ?oc=5",
+     "fecha": "2026-12-12T23:26:33Z",
      "medio": "Alerta Noticias Temuco.cl"
     }
    ]
@@ -390,22 +390,16 @@
    "nombre": "Leyes laborales",
    "items": [
     {
+     "titulo": "STG proyecta mayor automatización logística en Chile por la Ley de 40 Horas y el e-commerce",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUlOQzBPeUhUMDZaQ203b09saXp1dUFHa01scDJUU3lyWnpTTW9IRE1uM1RwTzBBT2FLOXJhNzFPUTJDYXFVVmhlQzNpX2djN1d2MnE1VDJnRE5BbWM0RXFoSTJUdzlOSy16cGNCdnp5UzBsLTFBcmZnZ1dJMHhxV3V2Q3R2VklsaUJ3QXRlYTFDc2xhTjc5TFF2bnh2cm5hVEtYXzNPSkpzTG16WWRqUERxcnJiV3dJTGxTWDE4cmJXWkEzUzJ0MA?oc=5",
+     "fecha": "2026-12-16T16:01:41Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
      "fecha": "2026-12-16T14:01:44Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Senador Miguel Becker propone revertir la Ley de 40 Horas y restablecer la jornada laboral de 45 horas en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0otRExKYUtBV0c0cl9oVWtvUHhRei1qTVdOQXB2b3BGMmdHS080Vk5nTEdjY2tvcnlfaGdheUdQYndFenMyM09DSlJnX1UzMUt2M1RQZG8tdDBDY1NRZHZyWjZGQV94SE1Cb1ZOWWt4ZGJuZl9nR2Vlbm9sVGhaNFltUTBCRmlndVE1TmZ1dG9OSEwtdHdyZkFPQ3Jsc2RjM2Z6UF9rMzlCV3I4NWFQSjBlNG9BejdyQ2JyRFdZN3V2UmhEcFZrblE5STR5eUU?oc=5",
-     "fecha": "2026-12-16T13:39:43Z",
-     "medio": "Publimicro"
-    },
-    {
-     "titulo": "Becker plantea revertir la jornada de 40 horas y recuerda que Alemania trabajó hasta 100 para reconstruirse",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT1pkbkZpRXJ4NllIY2k0aDNCSWZMMEhoTGgyRGd1TjR4UVk5OTlzaXZPbXdMMzlTM3ZiME93c2dZRlBsMWZDelQtelNMUTh2RWZOSEI3bGZaUGtmVzFNbnF6eHlfVXpmYlNlYzhiTGNJZWpJcGlzbkNnVzRLbXd2c0VGT1lUZjZxeFFZeE9pU2dSNGJEY0dEMXlBN0Q1ZlJaQS1ISFpJTkFodTM1RnNjZnRFczBRWDBsWE4tMGpwQXFLUVVMTE1vcEhsSXJKbVpuNFNDUUlxbDJpN0lm?oc=5",
-     "fecha": "2026-12-15T22:35:55Z",
-     "medio": "Canal 9 Bío Bío Televisión"
     },
     {
      "titulo": "Becker propone revertir las 40 horas y dice que Alemania trabajaba hasta 100 horas para reconstruirse",
@@ -442,6 +436,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
      "fecha": "2026-12-13T18:09:09Z",
      "medio": "En Cancha"
+    },
+    {
+     "titulo": "Ley de 40 horas en Chile: cuándo será la próxima reducción de jornada laboral y qué pasará con los turnos 7x7",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGNMVHNkYUdVeHZvNTdXSGdwc29NVVFQSXc4Xzl0elYxOUNaQVBEMnhUV19sbkhpYVVuVzl6OS14Zy1WZE54a3EwU0FqLU9HN1J2WXNrY3VtOEF3MFpocVVsVXZVM1NaeVgyeTBOMjI3djczVTVQdXJoV3UtYnI5OExBVmpFLWJZTnNQX0wtbXJzZnZWcUdzWnEwbW9nV2JzQjlKR3RGTmZ4c21YaDV1eFkyVGh3LWt3enVTWjJFN2RzSUZvYzRnTkVZTQ?oc=5",
+     "fecha": "2026-12-10T17:17:12Z",
+     "medio": "Revista Digital Minera REDIMIN"
     },
     {
      "titulo": "42 horas hasta que el empleo nacional repunte",

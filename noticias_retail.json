@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T05:53:25Z",
+ "actualizado": "2026-12-18T13:20:39Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -27,6 +27,12 @@
      "titulo": "Capacitaciones Caja Walmart Renca - Supermercado Renca Ingreso Inmediato en Adecco Chile",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUV3RmpQWllRRmF2Ul9SOHFVTnVEekMyai1DanRNTUdyRUFMNnZFX1EweUNmQUhwZ19jT1dlRDNJUndtY1hZWWJ2bXJpNjVZVFNCYk5fSHAxeTd6M1VtY3ZXVk9uYjRUVEJmRFpJd1h4a19RNWR3QThHd3NuZkZBZlgtU1ZEdVN6RU03Q2hoOWtfM29VVlRQUGJDb1ZZTGJHWXNFUFZtOG5Db1dVMG9sQjhyZmU3Y3dVX0txQ2hZUlY5TFgwZ0Zhcg?oc=5",
      "fecha": "2026-12-12T03:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "Walmart Chile sube nueve puestos y entra al top 10 del ranking de reputación Ipsos-INC",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHQ0bGktVlQ1Zjl2Q05lSVdUOWVzb3loTUdSVDBoaDRTbmRvQ3EyaTlHNDN1OUlKeEtjVi13YzlMcWF4Y1JhdE1pZ0JzTUx6N3dIeTIyZjNpamVXZWYyRlp2NnlDNUtOLTBCRVMtb1VmbnpnWm5ESVNKbnZRc1RQTzQxZS1Lc0V5LUJhMzF6bjRTM2ExR2dOQjA4RjktV0dXbGlMbVJsaDJsUGFHelVmWjY1RlRvbDBQVktrZDhrcC1DQQ?oc=5",
+     "fecha": "2026-12-08T12:23:56Z",
      "medio": "Supermercado Al Día"
     },
     {
@@ -78,22 +84,16 @@
      "medio": "ADN Radio"
     },
     {
-     "titulo": "Colusión de los pollos en Chile: ¿quiénes podrán recibir la indemnización que deberán pagar Cencosud y Walmart?",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "ADN Radio"
-    },
-    {
      "titulo": "Walmart Chile abrirá en 2027 convocatoria para proveedores de Valparaíso",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Jumbo lidera en reputación y confianza entre los supermercados chilenos",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXNUa0pzekQ5N0MwV1F6SWw5SVdIalZfY0xEdkFhREVRbUpINEg1cVF0aWZyNUlvckdVTFdTTDM1Y2JmbXNpNElsNzBOeTZsODBPWWhPSV9TUm94Z09mUlQ1TTM5dWNLQTVIMGJVNTFUMV80RmZIVmJxNVRJLWRWX2VyTXRFNWo0Uzgwb25FMDlTejBjanN2elNHU09JdUw1VS1qdVJGWmVETktsakE?oc=5",
+     "titulo": "Colusión de los pollos en Chile: ¿quiénes podrán recibir la indemnización que deberán pagar Cencosud y Walmart?",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Supermercado Al Día"
+     "medio": "ADN Radio"
     }
    ]
   },
@@ -187,7 +187,7 @@
     },
     {
      "titulo": "La Justicia intervino el sindicato de trabajadores rurales y apartó a Voytenco en medio de graves denuncias",
-     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcDNzYnFHYzdWaVlJR1NkRDMyNHJablY0WnpyaVFYdTEtSlRXM3JTRnkySm0xaDN3ZEdtZTF2eEN2bEltdV82dkhFSGxIZURvMGF5aFhFZjJwSmhoa1ZycXZSUnJneXZITlRfN3ZwQUNCTlJiVlVHZnV3TEdjdi1CN3k2SU5fQjdZaXVuN3VldUQ0QWZQYzUzZGRKbkpYb21pV1BzYXpndlN4OEFxazRmRFVodHFCOXNRSUZvU0dKcUZTTnM5M2h1SXlFMUVmdHFfUHhLazFoTHFvVVB1Mkw4NHRucnMtMXVZUmfSAYQCQVVfeXFMTUlMYVBjR2xaS2RJYldUU183dUJDZnNvUHllczctUElVLVl1U1dyRTlTd2dwY1pUelVxLU41QkdoWXNkcTNEWTNvbHFJRmR2SC13ZVRvLTVmVFVQM3YxQUxIVmNSTG5QS0RjNWVmRmVJLUFjV0JBSy1BRFZHZXZaSGtOLXptVDU3UmFZMU5JNUR1akZVdkpFQVhQVUk2Wm9kYU4tNTRfamw1NG1QVTBvdnlJMDBiTFhiSUlPNkU0eVo2ZXlKanAxMFFydkJlcEYyd2x2SDVlMmRxR1FENUdpd3Q4RU5yZ1pMR0RhWU5vSzUweVlCUnBTUFNkdURLMG4xY3ktNFA?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcDNzYnFHYzdWaVlJR1NkRDMyNHJablY0WnpyaVFYdTEtSlRXM3JTRnkySm0xaDN3ZEdtZTF2eEN2bEltdV82dkhFSGxIZURvMGF5aFhFZjJwSmhoa1ZycXZSUnJneXZITlRfN3ZwQUNCTlJiVlVHZnV3TEdjdi1CN3k2SU5fQjdZaXVuN3VldUQ0QWZQYzUzZGRKbkpYb21pV1BzYXpndlN4OEFxazRmRFVodHFCOXNRSUZvU0dKcUZTTnM5M2h1SXlFMUVmdHFfUHhLazFoTHFvVVB1Mkw4NHRucnMtMXVZUmc?oc=5",
      "fecha": "2026-12-07T08:00:00Z",
      "medio": "Infobae"
     }
@@ -270,6 +270,12 @@
      "medio": "AS Chile"
     },
     {
+     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
+     "fecha": "2026-06-10T07:00:00Z",
+     "medio": "CNN Chile"
+    },
+    {
      "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3BWWjI3ak5jZzVjMFZ4Y2V4Nk1XcmY5Z1AxZjFPVkh3QmRwZXBITkZfSDRvb1REZmJHOER4YXFQdzhPMVVOTUZYZW5QS2diZ2NWMXJROGR4RTJ0WGVxN1F5MDlwcS1DYUlHZzhQRkVERUR5WC1BNEZUVnlESGtlS3ByRlpiMHhPb2oyUDlOQnhHMURRUEwzRFdRU3Z3N1ZTSWJ4TmVhMHJwTjRkYmN2WG8ySURjdVJTaHBfM2RYdEwyLXVnNzV2aGQ0a1lPMXZJRnpfYTRCZmJlcUlqTTNWdy0ya27SAeoBQVVfeXFMTkNoNXNTa0ZRU3JjYTBlMTVyVTZzd1VlRTI2eFFwalVhdFcyOEdFd29QckViekl4Um8xZU4yLW03WVBuTVdkaDVzSWxVaS1QUGcxcXFWNFZLNnUtTE9OWWJEZ3Nic1JMZXJ2dm5hdzd4dlRHaHZWbEYzS0FhMUJSdjFXQ2VxbjJ3Q3FXNFBWSlZ2ektIRWtJMTRCeklWY25tckgyb1B4bHFqS0J2X3NuOVZCdTVQV2JDWURnbXRFcjZRNV9oVzhkSElGb0tZYmJMUi1WeURfSU9ncXoxSVJneVZrazZsang4NnRB?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
      "medio": "Radio Pudahuel"
-    },
-    {
-     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
-     "fecha": "2026-06-10T07:00:00Z",
-     "medio": "CNN Chile"
     }
    ]
   },
@@ -354,10 +354,22 @@
      "medio": "Agenda Logística"
     },
     {
+     "titulo": "Municipio retira puestos de comida rápida ilegales tras denuncias por amenazas en el centro de Temuco",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV28wQ1lLdEdsOXc4UTZqdXRJNHRoRC16X2Z5VUUyMjR2dUVlMFdZcnFLcEY4M1pyVmk3MzVBbnh4QzhGb3dqdkNFQUNwc2xDbU5RdW9XREoxZFF3TW1vMC1aVk10dFlaTE9GajRZcWRiMzVoVUlUWV9EYm9PRzFPYXhYMHBTUQ?oc=5",
+     "fecha": "2026-12-05T07:06:40Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
      "titulo": "DIPUTADO TOMÁS KAST Y ALCALDES GESTIONAN CAJEROS AUTOMÁTICOS PARA LOCALIDADES RURALES DE LA ARAUCANÍA",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbHYtNDhfb0wtOWMzNlY1LVJ4RmlIazFXd29ERnBlZDBxNTA1aFFmSnRRNHRuWXNEeENPbW81Uk1NcTU3bGhOQlNHNkJRb19GUWtaeVlwTUJzQlJuZFBpdFhGcFFJV29aMHYzVFNieW82TTJzNkx5STlTcXBMLVprYzc2bTFYcnRKTmNrbVY3cEoyUXc3NE0ta25OQWNfb0M5SFlhMFlUWnRkdGZtMzRGOHhnaGtKZ3YwcVpsekZYYmQwbG5jbngySjF5eW1ocXJjRVVYOGNvQlNEcF9FalNZ?oc=5",
      "fecha": "2026-12-04T23:49:39Z",
      "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "MercadoCunco.cl: la plataforma que está transformando el comercio, empleo y turismo en Cunco",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWZWSWw4RWJyZTl0YzY4QkU5R2FCaGZxeUZwdnhyWmR1WDI0cXM4LW5wSDNNaExuYUY2VUZ1SlNZU0cyNTE5bnJMVUU4OHdnRjVEZWVHUkRwQXg1T1dGT3FXQnVYMkRYRUV4bjhOa2pFQVQ1WUFzcG5INXAtVGhZUjV3NFBsZEtaZnRpakU3dw?oc=5",
+     "fecha": "2026-12-04T17:04:58Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "Mesa Comex: piloto ferroviario conectará el Biobío, Araucanía y Neuquén",
@@ -370,18 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2xHajhFZFMxX2pBdXB0OTZVZ0VzQm5FWFFZQTF1bVdGek5IWko3djNxZmpzSTJtRXBVVk9rYy1YZjFsTVFOdVJzdndUWWEwTmY5WEd0dWdPbjNJdEVhZVlPSzZUS203X0diV2wwQVpVLUNHNTMxN3BMd1R0ektFZWFRTlJJVklvYnhtc19yV2Ywd9IBlwFBVV95cUxQLWE5eUZxNVR2NDBwTG9LU2lhWjV2SDQwY1cyN0x4ZWRLTllzanZYUlZkMlZRVnVIVWZQS212NlVPNTBhNFJwOHR5enNQSHB3cDRiYlhfazBMOGh3SVpyVmxhMExQdi0tand0MnFwZGkwVEtVX0hXSUUzZUdMQnNvX2hBQ082OFg3d25WTEUwZ19TeHdiRTVV?oc=5",
      "fecha": "2026-12-04T08:00:00Z",
      "medio": "Meganoticias"
-    },
-    {
-     "titulo": "VICTORIA’S SECRET ABRE SU NUEVA TIENDA EN PORTAL TEMUCO",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXpwMjJvblplTW5KdWU4aU8xSjFaX05iT1BiQ2J0ZnlwRDVfS3RyN21MekcwSjdVU0JSSWdLVUlCcVZJUDBTQ21FeTZQNXVVQ2ViVkY3b3lsQ0lYX0NkYk5pYXdYYVdpSGY0MFF4dVlkS0FiNWVQQS1oUGhlRDdzRjNvUkNtSVA0c2l1Y3hhcG1iYWVTQVZra1Y5YmRRQVJS?oc=5",
-     "fecha": "2026-12-02T23:47:41Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "CAFÉ DE ESPECIALIDAD, MÚSICA EN VIVO Y JUEGOS INFANTILES GRATUITOS OFRECERÁ BAZARCAFÉ EN TEMUCO",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVl9oQ01KY3FlbmxJX3VtQlV4YTNHbnV6NExLQ1F3SEJTaWRleUxHTjRvQVNXdFA4aUw3Q204QWxQenNDUlFWZElyZUI1cHo3MGpadkJIbEhzXy15QmQxSXRnU2xSaHF0UVZoaWctdTk0czNDZFpoRlJYaHNMTkllMm4xbi04MjhrSzJRbndGQXd1bDdYTFFOb296OUR0NWNLSnRCMjdTbVNEei1LTVBYT2NSQmZGVTE0OGJxbTVyMzBmTUxsVkJnY1A5eEh6anVJeFJ5Z1dn?oc=5",
-     "fecha": "2026-12-01T08:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -390,22 +390,16 @@
    "nombre": "Leyes laborales",
    "items": [
     {
+     "titulo": "STG proyecta mayor automatización logística en Chile por la Ley de 40 Horas y el e-commerce",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUlOQzBPeUhUMDZaQ203b09saXp1dUFHa01scDJUU3lyWnpTTW9IRE1uM1RwTzBBT2FLOXJhNzFPUTJDYXFVVmhlQzNpX2djN1d2MnE1VDJnRE5BbWM0RXFoSTJUdzlOSy16cGNCdnp5UzBsLTFBcmZnZ1dJMHhxV3V2Q3R2VklsaUJ3QXRlYTFDc2xhTjc5TFF2bnh2cm5hVEtYXzNPSkpzTG16WWRqUERxcnJiV3dJTGxTWDE4cmJXWkEzUzJ0MA?oc=5",
+     "fecha": "2026-12-16T16:01:41Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
      "fecha": "2026-12-16T14:01:44Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Senador Miguel Becker propone revertir la Ley de 40 Horas y restablecer la jornada laboral de 45 horas en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc0otRExKYUtBV0c0cl9oVWtvUHhRei1qTVdOQXB2b3BGMmdHS080Vk5nTEdjY2tvcnlfaGdheUdQYndFenMyM09DSlJnX1UzMUt2M1RQZG8tdDBDY1NRZHZyWjZGQV94SE1Cb1ZOWWt4ZGJuZl9nR2Vlbm9sVGhaNFltUTBCRmlndVE1TmZ1dG9OSEwtdHdyZkFPQ3Jsc2RjM2Z6UF9rMzlCV3I4NWFQSjBlNG9BejdyQ2JyRFdZN3V2UmhEcFZrblE5STR5eUU?oc=5",
-     "fecha": "2026-12-16T13:39:43Z",
-     "medio": "Publimicro"
-    },
-    {
-     "titulo": "Becker plantea revertir la jornada de 40 horas y recuerda que Alemania trabajó hasta 100 para reconstruirse",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT1pkbkZpRXJ4NllIY2k0aDNCSWZMMEhoTGgyRGd1TjR4UVk5OTlzaXZPbXdMMzlTM3ZiME93c2dZRlBsMWZDelQtelNMUTh2RWZOSEI3bGZaUGtmVzFNbnF6eHlfVXpmYlNlYzhiTGNJZWpJcGlzbkNnVzRLbXd2c0VGT1lUZjZxeFFZeE9pU2dSNGJEY0dEMXlBN0Q1ZlJaQS1ISFpJTkFodTM1RnNjZnRFczBRWDBsWE4tMGpwQXFLUVVMTE1vcEhsSXJKbVpuNFNDUUlxbDJpN0lm?oc=5",
-     "fecha": "2026-12-15T22:35:55Z",
-     "medio": "Canal 9 Bío Bío Televisión"
     },
     {
      "titulo": "Becker propone revertir las 40 horas y dice que Alemania trabajaba hasta 100 horas para reconstruirse",
@@ -442,6 +436,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
      "fecha": "2026-12-13T18:09:09Z",
      "medio": "En Cancha"
+    },
+    {
+     "titulo": "Ley de 40 horas en Chile: cuándo será la próxima reducción de jornada laboral y qué pasará con los turnos 7x7",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGNMVHNkYUdVeHZvNTdXSGdwc29NVVFQSXc4Xzl0elYxOUNaQVBEMnhUV19sbkhpYVVuVzl6OS14Zy1WZE54a3EwU0FqLU9HN1J2WXNrY3VtOEF3MFpocVVsVXZVM1NaeVgyeTBOMjI3djczVTVQdXJoV3UtYnI5OExBVmpFLWJZTnNQX0wtbXJzZnZWcUdzWnEwbW9nV2JzQjlKR3RGTmZ4c21YaDV1eFkyVGh3LWt3enVTWjJFN2RzSUZvYzRnTkVZTQ?oc=5",
+     "fecha": "2026-12-10T17:17:12Z",
+     "medio": "Revista Digital Minera REDIMIN"
     },
     {
      "titulo": "42 horas hasta que el empleo nacional repunte",
