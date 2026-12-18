@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T19:14:50Z",
+ "actualizado": "2026-12-18T23:52:50Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -60,6 +60,12 @@
      "medio": "El Ecosistema Startup"
     },
     {
+     "titulo": "Tres líderes de Falabella integran el Thought Leaders 100 Chile 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUZPX1VJWTQwYXRYY3E4S2R1S19PYVlUTkxaUXpsSE5vOWgxQ3B1SG9lZWowbnNOd2R1eVJUUzVVQXZjZVpQTU00QjZ3WmhBMGgwUTF0aTRuSmF4R3RLVGJ5U3oxd2tFY3loYXQxWWVYazMwNXF3N08zRFFVQ3FVd1BXYmM3Y2FDdkdEYnIzdHEwWjkzMWxqUmtHTkhnWWxzTzFiX19od0NDQQ?oc=5",
+     "fecha": "2026-11-30T08:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "Entre 2008 y 2011 restringieron las ofertas de pollo en Chile y ahora deberán pagar US$67 millones: el fallo contra Walmart y Cencosud",
      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU2hWUzZ6NWdSU2RZcFBjNzFhWHQtVEYyeTlwbkhzWURHYkNzeENMZnAxaThyWHpDRWdodFpvLV9pamRDM0pEU0o2YnRQUTVnaGY5Um56dTYwV1NTVVVQTFV3Z0xlS2UtRW13NG8xQnA2OFJnOUFKNFQyZ3pvWm8tWTI4UUJ3eHB1bGViLVY0WWdXODN6UWtlYmFqUDRuWGd6VkVrOGJ1Y2FYS19lT3lvM01KcUtrU3hJM0NPN0FJLVpLbzNkeVl2dEQ2ejQ3ZXNuaExIV0JrODVhaHZNam05ZW1NRUlsVzBncVRZRGRQdnF6UjJOczVFSmc5SWZpRnhVdFFra09oTDdXSEx1WnZ5WWx3?oc=5",
      "fecha": "2026-11-28T08:00:00Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "TDLC fija indemnizaciones a consumidores en caso del pollo fresco",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSENLVXo5WW5PbnBJUk55X0NqQnNLd1lwejV3anU2S3g0YUo0WjZZbGswUlJwVnk1Rk9aZFkybXRDYlFQekw4Z25pWkg3V2FHVEhCemxtQlU1TVZjTVFweThiV0JzeHdHOVl2ZTA4MmwwWVZDS1QxYlAwM0FtR3psMlVfNVNrS1huYllDOHVGUFJyNS1lbkdYNEhER1plcU80X1VNNzFn?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Supermercado Al Día"
     }
    ]
   },
@@ -102,10 +102,16 @@
    "nombre": "Mundo sindical",
    "items": [
     {
-     "titulo": "En operativo conjunto, captura Fiscalía de Oaxaca a “El Aburto”, presunto líder de red de distribución de droga en la Sierra Sur, Costa y región Chatina; aseguran pistola “matapolicías”",
-     "enlace": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNT0c4UGNvcnpCQ0Rwbjk0aXQ4TDUzaFZzT3o4dmZfMmR1RFlDWXhLRVkzbTM2cTZUTWZwZzdVQ045Y0NiakN5b3ZvWXlYVjlteUlfY1VGUFhHczJfajVCSlowZGVfeldhY1dDaEwxVWdlaTNESVp1VHdZc1FJd1JUbGhiMl9KQ3d4ajdjQ2FCbktqZmtNZ29PTC05Uzc0QkVISWMtOTlSYnl3dHI0bEZGcmtQWURvYUhKc3JKdEZwbVB6RlRKY2xhYzJZTzhaMHh1bUhkVmZONUljYzYxRDJqV3lsR1EtYTlrdnJObEl0N2VONV9BWi02QllTYnV4ZHcyWklPSzJ4X24zbUZDdVVDZzRBLXliMnRCR0ZsS0t6bFZtUW02bjgtZDRLb3ZKVkxLMXNJaXgyTkxyY0EwZGc?oc=5",
-     "fecha": "2026-12-18T15:45:41Z",
-     "medio": "Primera Línea"
+     "titulo": "Sigue la tercera jornada de formalización contra cúpula de sindicato minero vinculado a red criminal",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS1VuQXNPNE9idTBhVTVsYkIzQUQ4YlJMWGRDRnBDX08yZWVVUlowSGF5UktQYWs4Sl8tdFE2dEpETFJQYnV5QUthWDV1bk5LR3locTYzaVdEelFpZG5VWkV5NnlicG9hdkxpM3UzR0hyMGpwekZEMkRfWWg5eVJqMTFFLVdmZkUtYUp3aEdBWGV0bTRvblNoVWdmRFdleWlSaWhWdGpyN09IbDFBRm50UGM3S1R4eU5MV1lkbGFqalRLWWhzV2Qxd2xYLUVXeThuQ1pJU3FKTGpvOFk?oc=5",
+     "fecha": "2026-12-18T19:35:51Z",
+     "medio": "Atacama Noticias"
+    },
+    {
+     "titulo": "Líder del \"sindicato mafioso\" en el Biobío pretendía construir un estadio en Arauco",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOODQzcGdxT0YxXzFxOWFfR0cyZzBPV2pGUVdUNHZwdGR2QlkwdG5SbHJ5TTZydWNvbm1hdkhTcFMtX09ob1BDVElrRmFhNFFVRVBTNEJ2ZE94bTVvZUZOYzNvNXNjaTVtaVc1SVNiQXhUczNwdmcxcXF4d01ubnJDVE1HWW1BZm02a0hDNlltQU1vYTFDMDhkYnZqaHhyeWpmZVBxMzkxdjJDZHVTTWN4dHVqSDBxdm9hbjcwYnNjMFNhVEdnTGo3MjdfYmhReVdqQjlxZk1WdUJlc1dELUHSAYwBQVVfeXFMTzhldTBBd0xOMUt1VTAtM3BESzB1czNCbVBLQUhuSmFHS29PVFBESUZ2RkNRZmd2VEhnV0FibFdXLTZNMWY2Mmw2dVBwSHpOZXdqcmlnY014bGtqN1J3S3lxZk1QUmdkSEVOM0hXZHV0b0V1UUN2NEpMbWpqajUzeGtoUUItZy1nRnREdGQ?oc=5",
+     "fecha": "2026-12-18T19:08:00Z",
+     "medio": "Cooperativa"
     },
     {
      "titulo": "Alcanza Ray Chagoya acuerdos con integrantes del Sindicato 3 de Marzo mediante el diálogo",
@@ -118,12 +124,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVFZDcDVhZnZ1elpkc0pIVDZrZHA5Rndwd1MxSjV6Zm0tLXJOQ3gteUk4al8wekNZRk5FVFFDVkthUG5wQWl2TEwzbDc1Y0JwVVF2aUlSckR3aVh4Y0RpZTRPQ0FoeEdXWDYtalJ1VUhrSEVZR0NoUW5tQ3BzQ1hwd2dSZGNEbjZleE1VRTA1ZllZc0p1NDZsVy1FZGh6UXRyUTZ5b3Rxdlg0MEFSU2VhanpHbnZDbmRQT05kNXFrWEpiWThPUnlieGZRQnhmaUZqM1dGZUtvSFJyTjJXR1FJbU9nRHZxRlItR3pDTnZFYjhhVTFlVjdfLXV5Sm9LeU1wRmh3U2pkUnlaVHVfM3c?oc=5",
      "fecha": "2026-12-18T13:02:14Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Fiscalía contra el Lavado de Dinero allanó la Casa del Maestro del sindicato de profesores más grande de Guatemala",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcVkxcHBRaTBUamFRZ3lpb1JGNGwxdkhHRkFfa1kwU2ZiZTUyX3hDUFdHUFRIOUV2S24yRGF5TmN4NGM4TGxJeEcwNGszalNheHpuZnpFR2dxV21lbEs4T2t6WnZReWthWkQ5U2ZvMkNTZm1OeUhtSzIwN1BtWnZMTnU2NVRJM3huakpjaFZHcTc0cS1qaXFzVElBWE1SaWRKWjd5cDFzM19LeVRjNUdmT0dJU2xMcU40WkVrWXJYcDVpc015X1dsRm5yWXlNODVhMk92SEFoUWZfS0JYeEFYaFhEUVJsUXdCS0dnUXRkckJkQdIBjAJBVV95cUxQUVJ3XzBNSmJVVGdHOE95ejF3aEFhM3ZoUi1jTHpuT2RKYnROX1JIdjF0RUFHQ1ZpdzFjM1IyZE5kVnQzVW1wZnFvck1vQzQ1aFJSOTBuSkFKZm13a2EtWDVxRXoyd1NlOHVObFNlVWpoUVRLR1lEWXdkMzViM2tZczBpWkR1NVZlYzdrZS1jcllxSjlBaFg4MU55VzJ2R3pXUVVkYVpnUUVpTlZndkhvUGpEN19uVUxkdmNaMGxCVUhRdHZNNUtCcGhaaUM0S21xMkVISXgxazRYOVNQMU1udXNLcGZGZmhraG5RRHoxOG9qaXlmNXZpWk9GV1ZoMDQ2c2pwcjFFeW4xUFhK?oc=5",
-     "fecha": "2026-12-18T03:57:00Z",
-     "medio": "Infobae"
     },
     {
      "titulo": "Sindicato 3 de Marzo continúa en protesta, afirma su líder; pagos no han sido liberados, dice",
@@ -270,6 +270,12 @@
      "medio": "AS Chile"
     },
     {
+     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
+     "fecha": "2026-06-10T07:00:00Z",
+     "medio": "CNN Chile"
+    },
+    {
      "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3BWWjI3ak5jZzVjMFZ4Y2V4Nk1XcmY5Z1AxZjFPVkh3QmRwZXBITkZfSDRvb1REZmJHOER4YXFQdzhPMVVOTUZYZW5QS2diZ2NWMXJROGR4RTJ0WGVxN1F5MDlwcS1DYUlHZzhQRkVERUR5WC1BNEZUVnlESGtlS3ByRlpiMHhPb2oyUDlOQnhHMURRUEwzRFdRU3Z3N1ZTSWJ4TmVhMHJwTjRkYmN2WG8ySURjdVJTaHBfM2RYdEwyLXVnNzV2aGQ0a1lPMXZJRnpfYTRCZmJlcUlqTTNWdy0ya27SAeoBQVVfeXFMTkNoNXNTa0ZRU3JjYTBlMTVyVTZzd1VlRTI2eFFwalVhdFcyOEdFd29QckViekl4Um8xZU4yLW03WVBuTVdkaDVzSWxVaS1QUGcxcXFWNFZLNnUtTE9OWWJEZ3Nic1JMZXJ2dm5hdzd4dlRHaHZWbEYzS0FhMUJSdjFXQ2VxbjJ3Q3FXNFBWSlZ2ektIRWtJMTRCeklWY25tckgyb1B4bHFqS0J2X3NuOVZCdTVQV2JDWURnbXRFcjZRNV9oVzhkSElGb0tZYmJMUi1WeURfSU9ncXoxSVJneVZrazZsang4NnRB?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
      "medio": "Radio Pudahuel"
-    },
-    {
-     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
-     "fecha": "2026-06-10T07:00:00Z",
-     "medio": "CNN Chile"
     }
    ]
   },
@@ -294,15 +294,27 @@
    "nombre": "Comercio en La Araucanía",
    "items": [
     {
-     "titulo": "SEREMI DE SALUD RETIENE MÁS DE 200 JUGUETES POR INCUMPLIR LA NORMATIVA SANITARIA EN LA ARAUCANÍA",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQek1EWHhIWlFianE5aG1WTU1ObFpYYWhMYmpnT3lmNkdfY3lRZDU3eXRzZHBRS2tYMTR2dmRHbmF1VWU0MUFXWjM2YkVTb2F5YnRieXREZVYxa2plRl9uOXJMME00YUQ4cHdNd0VIdWZhRGVQRWhINlJ4NTNHaW9Hai1SZHphQW43cmZnOE0xSVY3akItcHByaDNyU2lDNEZhbVNUSzJXcDE1WmZPUllmUktRNWNfZHhMazlmV3NPQVdkdHFST0NLc0tHUzBTM2M1RXZ2czRPdDk?oc=5",
-     "fecha": "2026-12-17T20:50:37Z",
+     "titulo": "CÁMARA DE COMERCIO DE LA ARAUCANÍA ADVIERTE SOBRE EL COMPLEJO ESCENARIO QUE VIVEN LAS VENTAS DEL SECTOR",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQkdKcDFyTDZCSnVSbkpKZlN2WjlKREd5WjdRLUJJZVprT3dkbDJENGI2bUw3TEJ5SHUwbXBjVTgxVVRWc3Z1Q056MElYXy1uRXBXMmxSeWdZM00yZ2tKTXo3dGFvQU9yOGpDSy1xaWs0ZG9QOExBb0hPQ0hPc1VueTVKQnp5M1JyeG5KRVFhc0pUMUxzaWtkTHRTZjZkbFJBSjNNa19tQzlSalhXNjZLSUNkRXRMdjBHVHhDdzJsZ0t5MGhobjU0VnVUa0dLTmRyOGVINTFyNmgxMXhQM0syOENR?oc=5",
+     "fecha": "2026-12-18T23:01:04Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "TEMUCO REVIVE SU CENTRO HISTÓRICO CON LA RESTAURACIÓN DE FACHADAS Y EL REINICIO DE OBRAS DEL MERCADO",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGxnbmI1Vm5fQjdFdW1FT0JNX293YUx6ZTJnQ1k4REdxNjVGZWt4S3p4X0VDV2diRmFyaEk2eVFzczVsYThPZ21wQ3NwenlDM1AwaDFfZFNnRkJVcFdXc0xOR0JDRVE3Q2ZlZEhQUlduX2p3bDFTS2ZGUFBFSHJiSHd3Z3VDVDhRdlZGcHQ4cEhIMnpHZ2RvZzJZR3lvTm5hN01vSHhFcXJVbVJlVUFrVTNualc3S2t5RVo0S0dpY3RkcldXZGtFWWNxYzZUOWZ1SmRjSG5zb25hU1RubkE?oc=5",
-     "fecha": "2026-12-17T18:49:47Z",
+     "titulo": "Cámara de Comercio de La Araucanía se queja por complejo escenario en las ventas del retail y llama a abordar factores que debilitan el consumo regional",
+     "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVjVJWDdHVGNOVkdDX2ZZQnUzOUlEODNOYVBkYTNkMHhIWkZYQWdsci1lLXFweEwyaHY1TWFIWkl4WTJNd2dSbDFSbDhMc0Z4Mm45X1d3NmJ4bHJOWDE5emFBbjRiMlI1cU8ySnR0bWw3TGVVUVZWNHdSMEhKbjg4aWFRSnQ4Mml1NXo0WS1reG5WeU9FSFpjd1RGZ2d0VVZuamhzeFNMWjNrRDRIWk5VR3lFVTNOSkdBeVpsemJaQld4RlBUTGFsOHZydjJXdmRhaldTcld6bVNGNzBUeHlzSHJubE1jaEdDRmh0eFNxaXpTRXlEWm96ZjBLRkJaV3ZmMXotWkh6dw?oc=5",
+     "fecha": "2026-12-18T21:11:23Z",
+     "medio": "El Periódico"
+    },
+    {
+     "titulo": "Temuco revive su centro histórico con restauración de fachadas, nuevos paraderos techados y el reinicio de obras del Mercado",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaXRTZTA1QWs4U2VPZE9TYWpIZEZ5TFowRG1xV1RiSm9zNFNBeWRsR0M4MWU5X0o4bWNiYXk2REo3RzEwWnEwSkMybGlLVFQwRy1hQ1RFbjFJSjBjWWljYWtpdFVOUjY2VUNCRnVOYTFtak9XcmU1YV9CWXFWVjRRbVVldFlwaTZZeHZXWlc1a3FkZW42SmpGbUxGcHNRdWtPeGpLYW1mWnkxXzE1aGYxWmpOSGpOU2tfbzhWSE9yaHNTQ2lQakhwbXRycVEtSnlyU0xSRHFRQ1Y0RkZvWlJMWjk0UHdCZXp4YnF0NFFzeVo?oc=5",
+     "fecha": "2026-12-18T09:54:03Z",
+     "medio": "Temuco Diario"
+    },
+    {
+     "titulo": "SEREMI DE SALUD RETIENE MÁS DE 200 JUGUETES POR INCUMPLIR LA NORMATIVA SANITARIA EN LA ARAUCANÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQek1EWHhIWlFianE5aG1WTU1ObFpYYWhMYmpnT3lmNkdfY3lRZDU3eXRzZHBRS2tYMTR2dmRHbmF1VWU0MUFXWjM2YkVTb2F5YnRieXREZVYxa2plRl9uOXJMME00YUQ4cHdNd0VIdWZhRGVQRWhINlJ4NTNHaW9Hai1SZHphQW43cmZnOE0xSVY3akItcHByaDNyU2lDNEZhbVNUSzJXcDE1WmZPUllmUktRNWNfZHhMazlmV3NPQVdkdHFST0NLc0tHUzBTM2M1RXZ2czRPdDk?oc=5",
+     "fecha": "2026-12-17T20:50:37Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
@@ -348,6 +360,12 @@
      "medio": "Agenda Logística"
     },
     {
+     "titulo": "Cenco Temuco suma 69 locales con ampliación de 16.600 m² y llega a 223 tiendas",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEtZQUdzblFlaUNwVTBaX2hwRUNhVTlKbnhIS1RJNmhlb2tvdlozMVE2M2lrX3pxazNiUTRTVl83VmgwTW1vajBtUHlHSnBkOHpYSHZLNFhTWk1oWkhjV0NaRTB3ZHRRcHRRUUNGT2tfZkZObTB1MXVBZEtoUFc1eXVXVnJER29vTGRQUVNYcE04Q1hzb01ZVkxOWUFpYXhuQWxibWxBQVMtZzMtNEZxdldMeFNZZw?oc=5",
+     "fecha": "2026-12-07T18:26:50Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "Municipio retira puestos de comida rápida ilegales tras denuncias por amenazas en el centro de Temuco",
      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV28wQ1lLdEdsOXc4UTZqdXRJNHRoRC16X2Z5VUUyMjR2dUVlMFdZcnFLcEY4M1pyVmk3MzVBbnh4QzhGb3dqdkNFQUNwc2xDbU5RdW9XREoxZFF3TW1vMC1aVk10dFlaTE9GajRZcWRiMzVoVUlUWV9EYm9PRzFPYXhYMHBTUQ?oc=5",
      "fecha": "2026-12-05T07:06:40Z",
@@ -364,24 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLWZWSWw4RWJyZTl0YzY4QkU5R2FCaGZxeUZwdnhyWmR1WDI0cXM4LW5wSDNNaExuYUY2VUZ1SlNZU0cyNTE5bnJMVUU4OHdnRjVEZWVHUkRwQXg1T1dGT3FXQnVYMkRYRUV4bjhOa2pFQVQ1WUFzcG5INXAtVGhZUjV3NFBsZEtaZnRpakU3dw?oc=5",
      "fecha": "2026-12-04T17:04:58Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Mesa Comex: piloto ferroviario conectará el Biobío, Araucanía y Neuquén",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0YyTHdCdXBaVkN3LU9jU3hTMC1QTnJDZkI2VlFVRC1xTGZmNjhSU3pyWE9xakxDV1YxRmJBLVQ1OGpZOUkwdVZGLWJoREpTblBfX3Fxd3puM3ZLVFVMNU91QW93WU9oS3cyM2lnUnNyM2x5d2R2OG95cG12WXZoRU5JcFZIR3V3OVVSQUhwRVRqdGRINkFaSEhvdngta2ZEZy16V3ZHTHhvbWJBMDVxSEFKZEZrcTJsVFhGNU51N0VVc3lnWDcxbGFnQQ?oc=5",
-     "fecha": "2026-12-04T08:00:00Z",
-     "medio": "Agenda Logística"
-    },
-    {
-     "titulo": "Decathlon abre en Cenco Temuco su primera tienda en La Araucanía y llega a 20 locales en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGNVVjBaUlNzaUxfOWRveEMxY0Q1SF9MOGl5VTkwcVVfdWp4TkdRb19tcHJmaTVIRmFGdmVGdHBta2Flem9XSm1EUFN3dnBYcUNiQ1JIT3Mydk83cE5vVUZ3a2FrVVJfMEd1Y25HYXctbjg1VzkxMVBydEhoZXZoSlNVOGY2Q3pJT0VDRm1VaVo5TEl5S0lOWkEycUhPZ0luR3hvSGtLNldlOWhWYkdUb2c4RTVMU3BkSU9nLXpMN0pGczZCaldlN0ZTTk0?oc=5",
-     "fecha": "2026-12-04T08:00:00Z",
-     "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Tienda deportiva llega por primera vez a ciudad del sur de Chile: Es la quinta sucursal que inauguran este 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU2xHajhFZFMxX2pBdXB0OTZVZ0VzQm5FWFFZQTF1bVdGek5IWko3djNxZmpzSTJtRXBVVk9rYy1YZjFsTVFOdVJzdndUWWEwTmY5WEd0dWdPbjNJdEVhZVlPSzZUS203X0diV2wwQVpVLUNHNTMxN3BMd1R0ektFZWFRTlJJVklvYnhtc19yV2Ywd9IBlwFBVV95cUxQLWE5eUZxNVR2NDBwTG9LU2lhWjV2SDQwY1cyN0x4ZWRLTllzanZYUlZkMlZRVnVIVWZQS212NlVPNTBhNFJwOHR5enNQSHB3cDRiYlhfazBMOGh3SVpyVmxhMExQdi0tand0MnFwZGkwVEtVX0hXSUUzZUdMQnNvX2hBQ082OFg3d25WTEUwZ19TeHdiRTVV?oc=5",
-     "fecha": "2026-12-04T08:00:00Z",
-     "medio": "Meganoticias"
     }
    ]
   },
@@ -474,10 +474,10 @@
      "medio": "Dirección del Trabajo"
     },
     {
-     "titulo": "Banco Santander Chile sella histórica negociación colectiva con millonarios beneficios para sus trabajadores",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWlBUUdFUUc1bEVDbFJDQVBXemF0SjVzRG9OTVdETFBwREVsUlAtNk9EanFuT3ZDenhvalJWVkRzU25QdGFXQnhGNXBySlB5VGlOUllRV3p2ZWZkWEVURnU1WFRDTlJhcUNFcUlQWHpGX2RvUEFia3NPUnlUNzZRZEN2MF82N0RvZndNRVZ1X0U5LVFReWpZOWZLN3Y1UnlMeHJlNmRtS2NtZVMxV3hpcEdLcFNaWUI3dXV1UG1HbTdTMFJvX0pzVnZvbHdPbW1X?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Enfoque Digital TV"
+     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
+     "fecha": "2026-11-21T08:00:00Z",
+     "medio": "El Mostrador"
     }
    ]
   }
