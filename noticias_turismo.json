@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-17T23:52:03Z",
+ "actualizado": "2026-12-18T05:53:34Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "La Temporada turística en Huacalera inicia el 9 de enero",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnFGdjBESFV0dE9tejV6VEM3OUU0NlJJSHJKU1Y5UUdjWHh6YlI0QTRoZ2dHSC1JTE5oQm9RTDEzVHBaNDVVZWJwMUIzZlhaSTQ3eWNjTUtTcG1wRFJZX2pQeU5OM3hXQlBtTklZRVhnaDlHU0FCYVo1OWhMUHFlOEJxSkJha1pBenZRR21fa0RtMUl2WEhzTG1fVDh4azQ1OGlzd01aOUU4Q2NPckJ6WnZXcUdBd9IBuwFBVV95cUxOLVFkVjFjRlZkaUJqMnpTRVAzellhQXRZOGotR3psT3RDVl9YRUJzaXVnY25Tekl3TUhLNjZNYW5tbVA0WlNVd1l4cWZRWU5xck44LVE1bXI2R18zamZCanFlVXVaZXFtUXNlUElsVHpqT2VpWlpYZE5iNmJiVjM3OHplRGhNS2FmX3V2NHV6bGRqYlZRN2RZdFZwVUY0SEIwMDA4R1IzRlQyYW1EUTR4QnY4UTNEWFB3dVo0?oc=5",
+     "fecha": "2026-12-18T02:04:04Z",
+     "medio": "El Tribuno de Jujuy"
+    },
     {
      "titulo": "Tres municipios del Valle del Cauca para conocer en la temporada de fin de año",
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT1FRRXk2MW81LVF4RXpQLVpuOEhjMlJTMWhqaGpvRWo2Zi1ha3dRY2lITlVHZGk4b25wdEtoWjAzbUx3VllQcmZMLW9pZFBwREJ4QVRuM09vQWVZYlFvYi1Xd2dwa0w3WHBVQnlNdGdJTmhkbmpwNkNFWnhETHBmblJqRWlHbGZzZk5lcHVDLXVYZzhOaEdDd3JDQnZhaFo4QXRqempJcjhLN1diMzNtSldPU1hHdVlyOHIyZXN2aFVZRDlr?oc=5",
@@ -16,24 +22,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUM2eUsxaFZ5dWYzeDJCUFMwR0stczdMV2FwZ1R1NGxYOWpYOExYRzlFV0JNRHpkTnlPVy1YRU1pSWFfLXJYU3JEcWVPcVZpMC1GUzhmRkJCT0RFTlh5R1AwWVhjSnJZRVpqSFpEUEVLQmUzdi10MlJNXzJyQ0FKLUhPY21xdG5VQy15QlR2dDBSY2RDbHYxWkp5S3c4VFJJLWdtM2stQzdzZ0x4dkhVaEhMZjZCWUM5ZVNORXNRaDZHcS04NTRQUXFVSjBQOW1VWkdwdW9R?oc=5",
      "fecha": "2026-12-17T20:55:43Z",
      "medio": "Revista Semana"
-    },
-    {
-     "titulo": "Puerto Vallarta alcanzaría recuperación turística total tras temporada alta invernal",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFJKUEZZMFdPVmE1MVhuc1ZyNEdzUTFoLTlDQzdSWWpsZGNnTlVtb2paSXJDLWZwZy1TZEhJQ09UR2NYZy0xbHVOZVB0bTUwcWtSa3Yza29sR1dTdlRPSFhZVU5qOFVpWWplc3dmVllVT1o4Vm1kT0twLWxnUUVSNElnWGZqMlRBcWdXQU5KQmJpeGtHRjNoV3VOUEQ?oc=5",
-     "fecha": "2026-12-17T20:29:35Z",
-     "medio": "Tribuna de la Bahia"
-    },
-    {
-     "titulo": "El Gran Jujuy lanza hoy su temporada turística 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXlpSlcxVU1OY1l1OWotRWpQUHlEeUd3YUQ1emptWFVGNDVwM3NlQ3lJbE9LTWdsd09NWlpPRndaMWR6TWZlcFNXNHd5amV4LVBjOE9NYU1QeEt0TXBubDBOZ0ZBc3JnTHBlejJIN285MFM4cW5sVEQtZ29DYU1uX0R0bHVPeWZhTk5maXU2X3BJelNhdWxBTXBMU3dEdW51MzBBQXExdzlZcFJ6Q2dKVlo2dm5GcDE1U1HSAb8BQVVfeXFMTWdxWUM4ai1rdXoyODZfbDVJb2loLW0tQ20zMlZ4aDROMXdITExTaDNjYzhHTGJHSlVic3hkUWFKNEFPMm1pRXdMLTMxWGZIZF9zb01GdXgzdWozeF8xbk1IaFFvZWpjczBfczFvWmVxWHIyVkRUM29wSnlKWFdvcFhNdk1nOWdqU2FOV1FVU3owcmdLNVl3dktSbENJdjk4SExqWmdNRWRwYlhtSk1zWWhyNEVvMUpYSHhPeS15dmM?oc=5",
-     "fecha": "2026-12-17T20:17:43Z",
-     "medio": "El Tribuno de Jujuy"
-    },
-    {
-     "titulo": "La Provincia y empresarios turísticos del norte avanzan en una estrategia conjunta para impulsar el desarrollo del sector",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOW83OVpld0tsVGl4TG9Cd2lCaXF6Q0JJMDkyUEl2SVlFaVhCRGRwSGpMa2hBUEl6dEFLYUJfX2Z6cU5kTlJRVFd3ZFg0dVh6c1BJdGxBYzlxQ25YbHdPdFRrNGlZdVdQd2lJZERHWHBUS3lPS0RYeFdnMjdCNllDb0VBRjZvRnBsMzhiaVM0R2ZKTXc4ZG1oOE5McmlrdThP?oc=5",
-     "fecha": "2026-12-17T19:58:00Z",
-     "medio": "Canal Doce Misiones"
     },
     {
      "titulo": "Brasil prevé ingresos récord por turismo en la próxima temporada alta: estiman más de USD 41.000 millones",
@@ -75,7 +63,7 @@
      "titulo": "\"Chile Conectado\" recibe un nuevo premio por su contribución al turismo, el patrimonio, la cultura y las tradiciones",
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjFVWnc2ak42X3VZM2NaY0pDVXBkY3AxajMybGdtYWlnOVRON29udVViSll4aVdwV3pPNFlLQ0NxM1Ryam1JSDBodFM4ek1GdXVPRTBDSXV0aFZ0YmNsY2NrS0RKWlpFNkFOemRRTllSU01YcmlqLUhpR3ZSbEo3ZklHWW1YTmpMeE94R1RvVGdNQXRiWnIyVVEzLWs4YXhW0gGmAUFVX3lxTFBUaWJDU3VlSlF2ZkJlU3ZjbDUxcE9nWjJBcTE3QVliRnpDNU5qdHIwYklQNlFrVzFtdFM1eWxHbUs1Y0t5RHY3UzVpWTJVQTczRDdNXy1sYlA4S1JTT0xWMFpYQXJQV011UU1IQmhKd016QUxOMi1kN1FkTjFJek5vdlpqNW1fX0E3NlRZeVBHZXJvT3I3TUZNV3ZnSHlSLTdoWU1BeVE?oc=5",
      "fecha": "2026-12-16T17:03:00Z",
-     "medio": "TVN"
+     "medio": "Señal En VIVO TVN"
     },
     {
      "titulo": "Chile se corona por octava vez como el Mejor Destino de Turismo Aventura del Mundo",
@@ -94,6 +82,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUUyQTYza2VUNFVWTlV1YWMyR3Z5OWlickd1c244cnBSanNJVjVJT3RpV3dfekVKOTNNanNQNFNKa0YwME5tQzJzVl9GM3IySHVQWHR3dGlyal81ekh4bXg3dDRPR1lwelJUVngxdkRFWEozcVdnUzFUaFFBZWExakVHRDNrbnpBNlZoVU5WMA?oc=5",
      "fecha": "2026-12-14T23:00:00Z",
      "medio": "FM Plus"
+    },
+    {
+     "titulo": "¡Por octava vez! Chile conquista el premio mundial de turismo aventura",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVC1id0ppMy1VSmJsbHg2dHdGQVFSeGp6RktQOWw0ZHB4TnFIRm5wMjlZdmRSMTgwcG0zZ3p1bzhCbnlYcEc2LWRvbERLWVA5elZlZzNLWURyOF85b1h1MUJSQmx6NUF5NzVZOWwwQkwzdS14a1Njb2RZZXA5Z0RGeTZhdkw5aFVnNkc4aVVhaDVUREJYcldtZjZxYlVVSzNMMmMxMU8zei14aFVKMUZF?oc=5",
+     "fecha": "2026-12-13T19:00:00Z",
+     "medio": "Diario El Centro"
+    },
+    {
+     "titulo": "Los «Óscar del Turismo» vuelven a coronar a Chile en aventura, por segunda vez consecutiva",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGVTbkxYLTBUNWQ4aGhqTGZKU3BSV3RqV2pUWXhMNk1WSVp0bFZVNTlMUjk3Wnk4RTNyWkh6YUhZM1l0TjdTajM3eWZSVmtHNDIxd3BpYnR4Y2ZCY3VTRXh0dzQ3cC1IZTctSVU0d1U3NnZlQTFINTNMb2I5WHk0bDJwaGpWS1VmZGFVU1AzajZkbldaRmVpU0szd19ldWJKOGNvQ3llYmZQY3h6Y0xtS1lfUkVqQjRmMlE0bHQ0X2s1VjQ4cUo1NUd3?oc=5",
+     "fecha": "2026-12-13T15:12:46Z",
+     "medio": "Canal 9 Bío Bío Televisión"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "lacustre",
    "nombre": "Villarrica y Pucón",
    "items": [
+    {
+     "titulo": "Crece el rechazo político al proyecto de Aguas Araucanía en Licán Ray ante el riesgo para el lago Calafquén",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWNkZVpoNmZXcUQyaDBrellqdkQ3dEd6ZWFJYW9wNWxZLTJId2N2d0R4ampZdVNxMnBJbmRaWC0xdmtPOEktX2dfQ2drMFViUkJXOUFMSDJ0ZDRZTjl5d1cxblpDYm5MTDhlUnk1aTBuUDBTbHBVUzhJalBZaTNPOEpOT2FVWVVENVZQTDQ3N1NtWmppV1ZVZNIBmAFBVV95cUxOcWNkZVpoNmZXcUQyaDBrellqdkQ3dEd6ZWFJYW9wNWxZLTJId2N2d0R4ampZdVNxMnBJbmRaWC0xdmtPOEktX2dfQ2drMFViUkJXOUFMSDJ0ZDRZTjl5d1cxblpDYm5MTDhlUnk1aTBuUDBTbHBVUzhJalBZaTNPOEpOT2FVWVVENVZQTDQ3N1NtWmppV1ZVZA?oc=5",
+     "fecha": "2026-12-17T23:51:27Z",
+     "medio": "Loncoche Informado"
+    },
     {
      "titulo": "¡Vuelve el Festival Noche del Lago! Villarrica y Lican Ray dan el puntapié inicial a la Temporada Estival 2026-2027",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FNVkNqeGpDdndXLVM1Q3huS044cFFraC1aVUtkZHdCV1pxRzI3VFZScGFQNjJveW50OXJSenhpdW5JUG9WTTZKcVIwUGlzYk1sTVZHLUw0RlJwLXdiR1ZfbXZfU1dQLWVmYXhrYVdLUk5PclRkY2xuWXEwZXdJdTV3OE1JRmtmckU3elgwTU5TWXl0ZFllcTR2NzhOYmVSdkJLVms3b1AtdmF4YjlhVThSSExiOUhsSGNia1ZjNDM3QQ?oc=5",
@@ -118,12 +124,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb2QtdnYwRDBxc0MtX2Fta2FMS3hwbTdldkFQdGhnMmppUDNwcGpPN0s5N09rYkVkUTNGU28wc3FjdHdsTmI3cnFOZU05Q2xfUlNqOXIwOFRXSVNENHF4MVFHYjhiM2N0a1E1T0V3cWxIaTBEcDdjczRmSmtiZV9ndjR5aHV0NWZqeHh5NWNNc2lBS3RTcWxvU2ZKSmxtSDlXZTI5bmdsem9NdEtIS0tvSEx0cmI0XzFCcV9LSFBGSlZNNlNna1hESlI1QllLcFc4WlZGNTRMbU9lVTExdE1r?oc=5",
      "fecha": "2026-12-10T19:09:09Z",
      "medio": "Novena Digital"
-    },
-    {
-     "titulo": "PRIMERA REUNIÓN DE PARTICIPACIÓN CIUDADANA PARA EL MEJORAMIENTO DE PLAYA PUCARA EN VILLARRICA",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWlV5TDRhUGlRZEp0VTQtdVpVVVFBM3dRTWJWZjJqZk52QXZVdDFQbl8xM1hKX1hVNlFQUGM1a1ZsYngtaHhCdy1HV0NxS2RRQVBYWVVRYmMxUlhZckxIY0p5SWV0SDRQeExLR0xrU3dqUFlkVXV1OU0yU1NvaUt4Z0ItcWNLYURRQjByOTVaVUtoSlpKS3hYelM5T09QTkhKbU1qdnhsRFpqRXlKNFM0eDVtd0lDZW9GMl83MUtaNTJaaS1rUGVTTkNnNVhObGVMWXVJVg?oc=5",
-     "fecha": "2026-12-04T00:23:22Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "PROYECTAN MEJORAS EN ESPIGONES DE PLAYA PUCARA Y ESPACIOS COSTEROS DE VILLARRICA Y LICAN RAY",
@@ -240,6 +240,12 @@
      "medio": "Meganoticias"
     },
     {
+     "titulo": "Escándalo en un centro de ski chileno: una influencer brasileña denunció a un instructor argentino por xenofobia",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVk1lRG1qY3Z1eTFSazMtdFFZdjExV0ZINVFrV25jalNiTU1JTTJrV0lTdk8ydnA5T2JDaWNUTUppaEdYVGNpS2xVZkVqTW0wZGMxR2hXTUhETVdsc2MteEZON1YwdTBzZUVKa0M1T3puNWJVZ1JrWjdLYk0yQ21tR3FCR2VkSTBrdElLT2xUQlBWMFRLU084ZW9mM2lpeW9SZWJQZXJGYzlXVzV6eDRlYlUxSC1MNFpNRWVseUM1Y2UyTWZWR1V5SVQ1MUYtV3pUTkFzVnJVWVU1bThQRzZoNVJoSGI0eG1IbU1wenFZbUZsalYwZllFSE5PVGFNbDTSAZoCQVVfeXFMUDh4RUgyVHR4ZTUxeFQ0N1hYUE1VQjM3bDlrb2k3WVBPWnAwUkhiWk1NY092N095YlNRMEFMMHIxdHd3bFJvUTRGcFlkLVNMWnIyVGJ2elJDVm9JckM5Q3JUZ0pWWHRHcUZwbUtTMWl4WFVBb0Y2VThsUmdXN0lWaFNaN1BuTHVxNGNfdE1KUGZCbkY3N3NiUUROUnlzS0Y4T2oxZXdaQloxNXRfSGY4SDU5RnJ0TGZJNWR6MkVmRXgwazNCcWE1MTQ4YVluUXNqa2JpTXNXQXIxQUVUODZsd0ZWMUlvYm51Zk10S3FzRE9nZXJoQXRWS3U3QmQwYnY4NkFkSGZlMVMwb3c1ci05ZnZOMzN2TVNkSTlB?oc=5",
+     "fecha": "2026-07-29T07:00:00Z",
+     "medio": "Infobae"
+    },
+    {
      "titulo": "Con sueldos de hasta $1,2 millones: ofrecen más de 3.700 vacantes de trabajo en Chile (y así se postula)",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmloSnY4eGJSSTVXNzBoMXc0aVA2Ry1ra21YbkJDV0tnOUZ5NGNmWU1BdnNhbEtuWE5fYmEyNVY0NDFOcmFTeGEzSlhNbG1adUhweDFfRlNReVdwZ1VHcVFjWkU1N2hsMXpNX2VHWWxPSjlqZmtiQXN4NWVKaU1vV3lZc0xtVXJ6dkk5NWJ3Zll1bnBjSm5iMmxtYUZ2d2RDU1RHS3FOTXhJdDFwNEdPc0hFU2FPM3draU9idWVYZHIxa3g0VGxyem15SWs1WFnSAeMBQVVfeXFMTmhRX1pKT25HbFYya0FUOGxsX0E2S1k4OXJqeWxoaVo5LU1xRDFLUVVEVGdtUzEycngtUjJKelZBejBaZ2lmYkZqUDZucFNCVVBlRDdTazNtZFliZHZOSk5IRFFaVE1ud3ZqUWV6Sl9LbF9BLURVS1E5WUpVTjZsMlpFbVZJbHZYN3NjQnNJcmN4Yi1CWjhqQjlabWtLNXFpNVdQcUJIMElRbktqYlFZNlFaTFo3Ull1V0REU1p5Q3pjZGs0VC1wbllLZlpRSDB0TDNYcnRCMGd5djBOWTZVQVgwR00?oc=5",
      "fecha": "2026-07-09T07:00:00Z",
@@ -274,12 +280,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQXzRtLUthblF4S3lydnRmckJhaGM1cGhEeU0yWVV0dTEzYU0zdmtCV0w4clo1dVN5TDZZczR3eTZGLTZTVjktU2R2TWt1SlVYMEdMcG4zblFDUk1VazhpcUsycW10OWdCdVJKMzFwZXM4c3QxRlRpUUpqak5QSUdTVWJoQUF5SVFoMnk3ai1fWHZqdWo0VU5CN0hLUV8xbGRVWlNudlk2VHc3SlhXaE13SjhPb1ExZzFlaTJ3dTRjTE9WUTI0RDBxcHVmdEZ3a1dnVER2MzNDTnFDNEsxamhmb2J5VG5ySWw0X3dVdjBBcVhjY3ptZjFMZFZrOA?oc=5",
      "fecha": "2026-04-07T07:00:00Z",
      "medio": "El Mostrador"
-    },
-    {
-     "titulo": "Aramark busca trabajadores con urgencia en varias regiones de Chile: así puedes enviar tu CV",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlRPcWxDMGQ2bzVfN3NjVE5aREp3bVAxc20xYUdacVA4dkFIM00wTXpQSXg0cHlXT3BIQWtQNlJBR3hFeDBVVW9PZXNrNXV3UGR2OUFYYTMyMldJdHE5RjdIRUhBTUc4Q2VnZ2F1Slk5WllRSWF4cDlGeW80eUxMaUZLbG9Da2x5bVJoMkRvWFp1aGQwdkRjcHJtSnBvaUR6T2RnZHNhRWZ5cGJmUXZObTdQVGRnU1ZySlFrdkk4eHBPdHJMZl9acg?oc=5",
-     "fecha": "2026-03-03T08:00:00Z",
-     "medio": "elconcecuente.cl"
     },
     {
      "titulo": "Aramark inicia reclutamiento laboral urgente en 5 regiones de Chile: Revisa los cargos disponibles",
@@ -426,6 +426,12 @@
      "medio": "SoyChile.cl"
     },
     {
+     "titulo": "Ramírez (PDG) rechaza postergación de las 40 horas: \"Las grandes empresas tuvieron tiempo necesario para adaptarse\"",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdmJXMEpTQVJveUJTcHFIcndEUk1kcVVVWExOMjBsZnRCckxnUFNLNkV6QVc1QWNTZEp2OGo2WHJGd0ZMSkZxOTBfX0dMMU5jX0o3aHhIMjQ4WnVTVC1SRVUxazBsYWpxUXh0bk1wMXlHVWEtZlgxcDhac0hacnZpODFVNkF1Y1QzNE1vcHg5V0RELTdrRlM3ZXZHa1VvdXhkTWFDSUlvdk1DRnhrMmhfVXVneTlEb0NPTWVVbVg4N0ZPTXN5aHpOVGI2UlEyemo1RklreFVPTzNLVzltMHVV?oc=5",
+     "fecha": "2026-12-14T16:04:35Z",
+     "medio": "Universidad de Chile"
+    },
+    {
      "titulo": "Debate por postergar la reducción final a 40 horas laborales gana respaldo tras alza del desempleo al 10% en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPemhOeVF5QU1lUS12UWV2S082NjcyMUVpd3JxN0kxazVIeWd3Vm1Kdi1RUE9wZzJ6SWM5Z19LcHo2clRiMklCQ1Z2SHppU1p4MGl2M0Z6a0xZV0twbWZyb1ZJY2M4OWI4Q2dzQVdobkxZLVJ3a2NBcW1vM3JNQTJkZEpDZmFFNDdrdHRGUjlBdHhCaHpwU2otWWF4dG5KSHczNWZpd08xV1RfdEZ1UF81UVhON0MxSEhWUktYdzBjbm1GWkpmaHlWOFMxTXpGcWJBeVFzQm9fR2V2c01FSWZOUC1XYVM?oc=5",
      "fecha": "2026-12-14T14:10:21Z",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWlBUUdFUUc1bEVDbFJDQVBXemF0SjVzRG9OTVdETFBwREVsUlAtNk9EanFuT3ZDenhvalJWVkRzU25QdGFXQnhGNXBySlB5VGlOUllRV3p2ZWZkWEVURnU1WFRDTlJhcUNFcUlQWHpGX2RvUEFia3NPUnlUNzZRZEN2MF82N0RvZndNRVZ1X0U5LVFReWpZOWZLN3Y1UnlMeHJlNmRtS2NtZVMxV3hpcEdLcFNaWUI3dXV1UG1HbTdTMFJvX0pzVnZvbHdPbW1X?oc=5",
      "fecha": "2026-11-23T08:00:00Z",
      "medio": "Enfoque Digital TV"
-    },
-    {
-     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
-     "fecha": "2026-11-21T08:00:00Z",
-     "medio": "El Mostrador"
     }
    ]
   }

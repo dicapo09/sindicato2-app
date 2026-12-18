@@ -1,10 +1,28 @@
 {
- "actualizado": "2026-12-17T23:52:05Z",
+ "actualizado": "2026-12-18T05:53:36Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Desde el riego a los procesos con certificación: Nuevas obras impulsan a la agricultura familiar en Valparaíso",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2h1ZUJxZFFuWTJOYUJzMm5iZ2ZQcGFfS3ZLMDEyZVU4aXpIR1RtMnBSTlVVb2ZUQUN4Q2hLQ2ZmSHUxTnBhSjFWeGZlbnNYZmV2VS16WmVpYmlhZ2lVUjRjNWVIODJpUXNjWWJYdm45VnFqQl9HSWpKRW5FNWYwdjRXRjB4OVJQREd0LWVyZS10cnA2ZlBMNGhWTVdCMU1sVUVJZTkwUkRmSHpVUjBFLURST2xXdHdtWUM1YjJsZDBXdXl4blV3czduMXhFamtrLUltWHZGeTBGV04tMjNWbWpIbnBYN1U?oc=5",
+     "fecha": "2026-12-18T02:55:16Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "INDAP moderniza su Programa de Créditos con implementación de firma digital en todo Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWGxsVUoxYW42bGU4aHhaQTRqQzVaaHBfc1BMdjNldFNVZG5lV0RaaTY3UDk0ZWx4eThnbW04T09yZGZxNnlKZzNNTWs2SFJPR0xOTmJYNnAxcnNENVVIbmI4SEpnWk90Z1J3Tl9aRUZxVDVyc3QwR05MOTVtWG1EWEpkQ3NxbHNBYzRsY1RSdDFuNVozd18yWGVFcVdveU1wd0ozOTNVaFpXSkp5SnpaaWRaU2ctZXRUeDlzZ0xTeXhSVDlNUUxnXzNobUE?oc=5",
+     "fecha": "2026-12-18T02:51:12Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Ante los vaivenes climáticos, agricultores del centro sur conocieron innovaciones para afrontar la próxima temporada",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLUc1ZWZxblNUZ3R5Um4xTlZDR2NQd0NYOEQzanU0NXZ0U1l5UGNIdlNGY25HcFg0WTFzSE8wWG5wdDJVbEZpRmE4X2NRanpJUkNsRkN2dWVlbElWVFQxa2dYV1ltc1AxLWRvbkJwN1EyUHNpTFF5WVJLeWxDUGtDRTBZZnc4dWJLTUVRbU00cXFDdnlmS2xLRUNoY012RTZaTUdnd0tvek1ZNng0OXhzRTUxVDZzNXlmWVRsZmk3ZWVzNm5Lc2lIeXNQaXJkcUVBejY0dkpGSmFEbFZUS256UWJnZTQwZTBSNEozMmhqMA?oc=5",
+     "fecha": "2026-12-17T21:31:32Z",
+     "medio": "Portal Agro Chile"
+    },
     {
      "titulo": "Embajadora de Chile participa en foro de la OMC sobre agricultura",
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSHluN0NCYlJhbzk1ck9xa3JsdWE0WVBQcEJES00wMndNaE5sSjc5dWpiTWQyZ0w3enF3SXlIMnE3WGlvXy1FdFo3MjRKdkNOS3hVdkNzcDRMSUFjUXMyVE90LUNQZUxYNmhGYlFLY2NxOEpFVzNaaDRIRjRLSVJEYVQ3UVZaWXhaTFpjXzh0aFJaWXBEaE5YQ2hidEtITHliMVo0UlJ3?oc=5",
@@ -76,24 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNDZrakpkalZoY3VPcmRGX0N6Zk1Ia2U2cDlQbHJvMnljV2QtUEZneE50ZTFmVmx0NDd1VkpUa2F2bVlHMU5BeVFZYzJIQk9wcEd4cmIzQmowcHp3bWdiZ3I2aGktdmRRZjBZYnBJb0FVUmJGdi0tZ1ltWkRWZkdLT3BCTWJtZDRDc09uVExtT1B5M3dPUjQ0M3JidTZHckxxQnc1R3hYY0h0d09MUURpazlsNEN6N1BsQ0ljSDRzZ1NGaUNo?oc=5",
      "fecha": "2026-12-16T12:06:51Z",
      "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "SNA: manganeso en el Mapocho no afecta el riego por ahora",
-     "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83azNwZ2N3dG5YaUExenlyam1fRGZRWmxtdW9sRmgxamlfM2RoOW5CYzdENkU3dmN0eFVHc2xuNzAtYmEtZ1dxZVRFMHBQRnVaYk5EOE1kbU5sUlZ1WUNJSWpDSS1VRjNJRTRYOFpLUWd1SFFaSzZOV1RB?oc=5",
-     "fecha": "2026-12-16T02:20:10Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Trabajo de usuaria de INDAP de Salamanca conquista nuevamente una medalla de oro en destacado concurso internacional de vinos",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSko5RE9zRjV2c3pScmZkZW5nZmtEa2dKU2J0NC1oZDBwOXZiV2xiZTgwN0lLNXRyZmNWMWlyZDRnZmZaMTBPR3ZwOGJNai05a0xDZmJsZmNqdHo4a3hoRGNkUTk0UThXeGhqQXhibzZCblA3eWVFR3lMMnNGZ1lmbi1fZ1FkRWpRUzF6XzhqWFlmbTNMYnFZbUJLdHozV1gtZ2NzUFg4WUhYMks5dEdTUlh1U2hUT3RaLWdTUWgzNXFKUXl3eXd1S2lTaU9aM0RyOVdMYTlXRnBQSVVhRnE2R1BsZHJsTXpS?oc=5",
-     "fecha": "2026-12-16T01:18:39Z",
-     "medio": "Serena y Coquimbo"
-    },
-    {
-     "titulo": "Precio del huevo registra bajas en Santiago y regiones",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnFKdlRLdTlISUhBUmhORlpZeWNYN2tRVTRPVmt3SWtRMS1JdmoyLVMyLWFYUERJa3ZpTWNMamFVRHFmSHdGdndTZVJCRjVSSS1Xdmd5a19vSnIza1lZTXI1Mi1GNmhuRUU2bVp2cXNqcEVMdnVxMmk1bkZaVmNfUTNfYkVNTHJnWHZFb042SEIwUW9sSkgwTXZRZHo3dw?oc=5",
-     "fecha": "2026-12-15T23:25:47Z",
-     "medio": "Portal Agro Chile"
     }
    ]
   },
@@ -124,12 +124,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOXh3MTdONWlWWTFzVERCTENLd3FudU51a3RTNkR1TVptTW51VHNjWnZtYWFOQjFLQmptWUc0RmpfQS1qWlUxOXk2TkcwV0pXUTU4OHl0OXVKd1N1WHdIdFdrZ3J5Q3JQemN2bVJJdGJlc1Y1UElkQ1FsakxPdDNzdHlxYU5wZFFKeDBYSTFvRnRubm8xSEJESEZmR1pfT2Ffd2xjc0hRdGpSLVFVNnAwNXN2a3VwcjVfTWdmZ2ZkdG0?oc=5",
      "fecha": "2026-12-16T19:45:40Z",
      "medio": "PotatoPro"
-    },
-    {
-     "titulo": "DE LOS CEREALES A LAS FRAMBUESAS: AGRICULTOR PROYECTA GENERAR EMPLEO PARA 30 PERSONAS GRACIAS A LA RECONVERSIÓN FRUTÍCOLA",
-     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRWRDTjFveGVfQzlTQ18tM3Iyb3FXRHVyN1g4OXBsV2lOS0pkVktOTURfcEY0UFFLSmcxU00xNkxSeHhEa2xEWGVkWkN6RFdBME00ZFh5T2N1am1qX2lDNjdYN3ZLTmFBTkZReGZDaE1zQ0h4REZCSDkxQ0tsRDhvdXlBSEd4TEVSaEV0ekUyTE01a19oR280RVdUNmFad1JUZkxnSU9BR1VJd3V5WjU2VHJSMmU0QXdMMDM4VWdXcHBuSE8zSW5Hb2ctWFpVRXp0TUp3RmU0S2Uya2ZGdERMdVlKY2FEY2JMa1RxTmNEaGcwbjV1YzE2cg?oc=5",
-     "fecha": "2026-12-16T18:34:58Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "INDAP FORTALECE OPORTUNIDADES DE DESARROLLO PARA MÁS DE 6.200 JÓVENES RURALES DE LA ARAUCANÍA",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQlpjSG1CVnpFNjZ2MDVtcVVSWm9xY0hhWGV5Q3ZYeHFKSVhibWlsaTk4amEtV2RyRS02RENQV3pxa2g1MjdlQWlaZzQzSHV0T1JlRUQyd2h3emcxTmQtV20xbllIRkk3WE1HcmRBbjYzaEtOMlVERTFSa0pzQUJSM2poWDBGSy1iMlFPeXFZUk8tMXZkemhhcHdOWVlNeWp2dkpxdDBxb3dyaDZFS2syYUowVDR6RVhYMGpCZnFpbEI5Nkd5emdqYS01b3F3RWJ3SXVxTjFaMlBZTTcx?oc=5",
      "fecha": "2026-12-14T09:17:07Z",
      "medio": "radiotemuco.com"
+    },
+    {
+     "titulo": "Más de 100 emprendedoras campesinas se reúnen en Villarrica en la 7.ª Expo Mujer Rural",
+     "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OMzM5Z0RkQzk4UGt1ZVNCWU53cmVETEI0d1lMWXhIYnNKeHJ1NTVXSTVJYTRWN2V2Zzg5WDlKVTBqcGRxUVFxNVN5RUdxbE5kLWxjVFF6c1ZjcU5MbENmMktKRWdLVklmXzZKNjNZemJtbmpnZVBmTk9B?oc=5",
+     "fecha": "2026-12-13T12:12:45Z",
+     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   },
@@ -324,6 +324,12 @@
      "medio": "La Silla Rota"
     },
     {
+     "titulo": "Los sindicatos exigen un Pacto de Estado contra la especulación en el sector agrícola para garantizar el relevo generacional",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckttM3JMQmxDc0pIVW1GUEZTdmo4RHB6UGVBUGE2dFhCcURtdTk4NnRmSTYtYlpvaTRld3FzM3NJZ0N2UzlnNkJ6RHFXekFuTEZBUEhUbE56NkhUU255RlRGVk9DQXdqVTNEaDJaNF9BbjBOUHR4dFFlbDJISExSdF9lVjNoTUg2RXJtel8wVXB6YWFsQXFaS1ZmVFR1ZGNQWFo4Y3JoY0R2UTZEd2NVQi1KOVM5eVNzTWtrOdIBwgFBVV95cUxPRk9tWnFoWG0xWk9BLXJsYjhWZHVqc2hRTm1scFpyeWxpQnJrYlI1TF9pTGo0T01zQ2RCalNTdlNNa0F3RkNUVjZzSU9mQmZreVBZdWhuRkNIMExvRThuWl9vdEpNZ0g1Rjd1V0Z2bng0ajdpT01adGxuSlRnTnhvMUoyT1RVNU5hRDU4YllnVWNUQ2RrTmZZTHlzX2hZcDZuSjNfNGl6OEVQbnhKRHFpSmhYOHNBMFlPQm5wblNrakVIQQ?oc=5",
+     "fecha": "2026-11-04T08:00:00Z",
+     "medio": "La Comarca"
+    },
+    {
      "titulo": "Murió a los 96 años Dolores Huerta, histórica líder sindical y activista de izquierda",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdU4xXzloM1RQSGdvQmItX0RfZFZYUVZiWnoydjgySFhEWkpveXFnejJ6bXJoLVpUbFRfQUxrdXppQjdHdHNSQjFPUDhRcFNZTDhxS2JqZ2VIY0RsWUZhTG1LSjhHWHdRTnNvWVNObEpkb2Q5ZTlyMExiaGFtTHFUdXk3T0U4aEVnbV9EaWRkbV9oVUZVN29DM3h6OGtpRFE0UU1kX0wyeHdSckdBc0RFbHZ3TnczcjlDR2o3MlkySmVKOHBjbFFOd0RTbw?oc=5",
      "fecha": "2026-10-29T11:40:43Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUDRWSURDd1gxNGhwcG53cFkxNnhkS2xiUU15R3p0VzJid0h6RVhrRlQybkxFME56dUItU01pTFFtYzhiQmZEMUZoTkVoM2QzYWdpdFc0UjN0eU5JSFVDbV81QmNPSmpDaUkxZjlDcTNmZERkdGRNamZ3VnctcFhfblBxdGd6Sy1ILVFkRl9TWnNmcWlCZjcybE1zTE9lYWRXRDgyNTB6RlNSYnZ4YlEtTk1Xb2hMMC1FTDB6RlE4NVRnVlVoTE1QclE1Y9IB0AFBVV95cUxQaGdrVUlkdkNxNDFrRnhXQVg5YjV1YzZuQ19naVF5Z0lncFpXV1k3QjZwMDZaR3o1ZlkxdzluejNEdnR1cHNycDZvazRQelhJeFdUSVhsOW1lNHJ4ZDVjb2EyS21xdGpzRHdBczJqYTZkNkVYSFYzejBtRVpqUWg3X1U0THFXUk12bkRZbmd2U0tielRtTlRGTkZCTFZ1aHA2UV9BT1gzSG1HRGZLSE1mSGZpRGtPWXY4RGtzUmJxNTlhWk9ZaVNKSE5Kd2QtRGRl?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
      "medio": "Clarin.com"
-    },
-    {
-     "titulo": "Muere Dolores Huerta, pionera latina del movimiento sindical y campesino en EE.UU.",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObEJXdkctVXl3bnpRQkFPb2xxU0J5cTdZdm4zaWw1bGhlODByb19XNUJGU1NZN3ZhbmpNbHROQmljQWNVY2ZwNjZ3SWhCMlFBVnctcTRvTkZpT2NrUC1mNmhPM1drcmlCTkNsVDNjcE1URV9nUFNRdmtFTW5KQU15Wmc1WjNzTmU5T2dqaDB3ZjFxR1lIaDNQV0d0SHlERlFBdWtBcnlnTHVwdmUyLWR2ZQ?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
-     "medio": "Aristegui Noticias"
     }
    ]
   },
@@ -424,6 +424,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczdsVVNJNWpnaFUtQXAwaEEwb0NqblZ2bTBkUTREYTBlOXgwZUczczRhb1VHRkJ2VnBtSUpla1JsNnBFZE9HRzRTdE1zYUZRTmF3VlI4aHNZeFg0bTZWNkR6M2Y0bXFYVkR2ZjJjMlhuM2plbmhhdGJwajR0Nnl6YldtNXpmODVWWFpueEkzSm5YNXpsaHdPaDh2bEJxYjRoaldLRWdxanEzSU5NR1RjUDFHUTJpMkVz?oc=5",
      "fecha": "2026-12-14T17:44:57Z",
      "medio": "SoyChile.cl"
+    },
+    {
+     "titulo": "Ramírez (PDG) rechaza postergación de las 40 horas: \"Las grandes empresas tuvieron tiempo necesario para adaptarse\"",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdmJXMEpTQVJveUJTcHFIcndEUk1kcVVVWExOMjBsZnRCckxnUFNLNkV6QVc1QWNTZEp2OGo2WHJGd0ZMSkZxOTBfX0dMMU5jX0o3aHhIMjQ4WnVTVC1SRVUxazBsYWpxUXh0bk1wMXlHVWEtZlgxcDhac0hacnZpODFVNkF1Y1QzNE1vcHg5V0RELTdrRlM3ZXZHa1VvdXhkTWFDSUlvdk1DRnhrMmhfVXVneTlEb0NPTWVVbVg4N0ZPTXN5aHpOVGI2UlEyemo1RklreFVPTzNLVzltMHVV?oc=5",
+     "fecha": "2026-12-14T16:04:35Z",
+     "medio": "Universidad de Chile"
     },
     {
      "titulo": "Debate por postergar la reducción final a 40 horas laborales gana respaldo tras alza del desempleo al 10% en Chile",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWlBUUdFUUc1bEVDbFJDQVBXemF0SjVzRG9OTVdETFBwREVsUlAtNk9EanFuT3ZDenhvalJWVkRzU25QdGFXQnhGNXBySlB5VGlOUllRV3p2ZWZkWEVURnU1WFRDTlJhcUNFcUlQWHpGX2RvUEFia3NPUnlUNzZRZEN2MF82N0RvZndNRVZ1X0U5LVFReWpZOWZLN3Y1UnlMeHJlNmRtS2NtZVMxV3hpcEdLcFNaWUI3dXV1UG1HbTdTMFJvX0pzVnZvbHdPbW1X?oc=5",
      "fecha": "2026-11-23T08:00:00Z",
      "medio": "Enfoque Digital TV"
-    },
-    {
-     "titulo": "Ley de 40 horas: cuándo será la próxima reducción de la jornada laboral en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQzNnUFZqY2lmX21PVUVrVWtLOU5Vb1FreF9zUEJmcE1aM3BHM1Utamw1V2lPa0Y4Z3YtbEFrSndyTHFuMkZFMXBQMTV1S3JEMXlMaV9tYW5pSmZkMmJvRXNtZmRHZlRFWk9vTTJaVFphRW5iTXhaZGRpUVVuaTF2UjdoVDI3T25JeHp6Tkl6Y28yWU02dGxBei04UjUyTzlFdUgwQVFVbm1QcGhCUUFEei02Wko3LXpqLTBheGkyMUFuVEp4Z2hYeVpSaw?oc=5",
-     "fecha": "2026-11-21T08:00:00Z",
-     "medio": "El Mostrador"
     }
    ]
   }
