@@ -1,16 +1,10 @@
 {
- "actualizado": "2026-12-19T05:43:13Z",
+ "actualizado": "2026-12-19T12:44:53Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
-    {
-     "titulo": "Estudio en hospitales públicos detecta demoras de hasta 6 horas y 36 minutos en la recuperación de camas tras el alta médica",
-     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ2lYaDFHRG9QamtMWThYWTRvZTBxbUFJZDBsRUs0VjQ5SHJmT2xCVTdJR2ZrdV90Yl9LaW5FWG9ZdTJuQ1RIM1BUWnVYWkp2ZmlER2t2YnRneEliN0NCQ0d1YmZ6SWNNQVJnQlUxcnFGc2t4NTFCalFTbHV6MnM2T0pvTXI0VHg4aEVmc3h3UTUyNTNXTGRXb1ZpVmtKbHRpd2pBVW9GLV9sZXBYYi1zNllkMlJfV2xldnBsYmZyR3ZCSEpXZFZxWHV0NDFhaVlKOGRSN0R4Vm5mZnFmZk5hVmVzQ0tmeUhreFNqek9QdTI5OGJKZ3dvOTFuYw?oc=5",
-     "fecha": "2026-12-14T23:28:38Z",
-     "medio": "Epicentro Chile"
-    },
     {
      "titulo": "Hospital Militar de Santiago, líder en reputación a nivel Fuerzas Armadas y de Orden",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUR3Q1JXaTRjSFo2aWo5aVVNMllqSzRwWlp4QkdXVGZBWElHQVhjUUFZS1R2Z21jLUxaVWlTNW81Zk1pbVJ3VTNjOWJHeHNUbXBLNTFNNVdCQW9UWkNRamNVb1laSnVUSjhBQk1mMmx4bkN6RFlpTndCd19wZGQ0bm5TaENOT2xPdG1rdW9fMHo4eTBhTDdZS0lwUEVHd1hucHVGWGFOdnJVbml4NWdoUzU0M3RQY1NwMlFraw?oc=5",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UQzEzMVdXcnYtcXpXYXRodmlQTlJvQl9fX1o0Mk1RQ2tzMXVVNGZHbHZlTE9Cd1lENDJ3X3cxWWxzR09yWXZuY3B6U2RuZUU3WFZ0Ul9MS3ZHcnFleVR0RllWd29CekE?oc=5",
      "fecha": "2026-08-10T17:45:57Z",
      "medio": "Ministerio de Salud de Chile"
+    },
+    {
+     "titulo": "Estos son los hospitales mejor y peor evaluados en Chile en materia de gestión: revisa el ranking AQUÍ",
+     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb1c2SmdOY1l5QkVuR0p5X2IzMzh0alVFWTFTaWE5SmhmaHpZellxN0VTVmRDTER2ckh5ZEQ3bndPVnptZjN4Q0F6UnpZRVRXUDZGVFZGWnEtSjhJWFIwczFhbnlBdWlmbDVJdEZwN2NSR1B0RTgxRFp1eFRESjRhck8xWUlLdHd0SVJkTlBKNjd2S3UwNmxxcm9mR3lENUZNcklMQXVrMzRRWjZ2M0ZsX3JMejdrUWdaYkdFQXdWRDFBLTFTNVpHSURsQVdZRlhqak40V1RpQjJieTBYSGdwUUtlMUJaaThKLUVwV2pneFFMQm1jb3JjbXNmOWFhd2dBRVJlMg?oc=5",
+     "fecha": "2026-08-07T07:00:00Z",
+     "medio": "BioBioChile"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "gremios",
    "nombre": "Gremios de salud y públicos",
    "items": [
+    {
+     "titulo": "ANEF Coquimbo respalda a las y los trabajadores de la JUNJI en movilización",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEkyTG9QQ2NDdjNMaDJaV0ViRWJFdjNxS2EtVno4WTUzNEZGT1ZSeEowcTNiOF9KQk9xT1U0NUNTT1l6OTExdWs5QkFXTVZ5bjVqV1g2MXEwY2pUaXFVODFWRzgyMXBkRDRDNXNGMTl3RDVTZkVlQ2VQZndJMVFScDRLblhzM1hhdkFmamRyd1Myc2tDb1Q0?oc=5",
+     "fecha": "2026-12-19T11:26:25Z",
+     "medio": "anef chile"
+    },
     {
      "titulo": "ANEF y Mesa del Sector Público discuten con el gobierno estado de reconsideraciones: Servicio Civil entrega primeras cifras de despidos",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYUxabHdfb1BtY0NuNTFwbm13bk55TFdUNmhLZThZN3F0dTA0Q25ZQzBQdlhZUkdPUVZMZEtiaUV4NldoN1R4QjhJX1ZmNS1KcGwxdEFMN0ZPYzFQNlRPcE55RFMwREVtSHNwRmpZZHU3THJrSzI0a0ZiNmFlT0NpR1ItMnZvZ3U1dWJtYnJlZWZtcHhvVmo3VWdiTGhBV3FuenFHV3ZnN2REVDFwbFY0SGlrSWdTVmw3UmhFaTAwUE9VS2hZaUhOV1BiY0VfQVA5dE0xYnEyc0N5MjNXdmlUMEdYYU0?oc=5",
@@ -162,22 +168,16 @@
      "medio": "El Observatodo"
     },
     {
+     "titulo": "ANEF Arica y ANDIME se manifiestan frente a la Delegación contra las desvinculaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRXotN0RaUEFhUDRmTHo3NjV2ZG5BbXNBRk15VXhrMi1BX1k3emphQXJMZExSdWoyd0lCV1Q4cU1Zc2RlNjkwZHdUYk1hMmNvOGhVa19mV3dHaWpHWktmMnQ2a1lGWkdjaW01ZHdreDEyd0NaVFJuandQQmFQeFlOV2ZCVExsUHFVZnN2UkZmZ3gxU2E4dnZFVWEyMFdWSkJBRnJTVQ?oc=5",
+     "fecha": "2026-12-17T03:34:07Z",
+     "medio": "anef chile"
+    },
+    {
      "titulo": "PRESIDENTA REGIONAL DE LA ANEF ADVIERTE PREOCUPACIÓN POR DESPIDOS EN EL SECTOR PÚBLICO Y CUESTIONA CAMBIOS IMPULSADOS POR EL GOBIERNO",
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcXJEV1htb2VWclNjd2l2OGVKQUxCTUFlQi1xMWZ4b0ZNcmZFeEp5SVpFQUdING1uTUVBeFJwTG11OHFTRGVWZVZVVXo0djZpLUJKOTBzOWVHbmcwdTZLMlk3RWU1eGhPU2dTSWhxWWNvcTFLWWFReEVma21fQ1poRWN2bmRCNWVwcTJVQW5fTlV0eDRqbHBfNExjRzJFUkpDbkE2cjFZRUhvTjdEX3dneWctbTl6dTFNTVl1TG1lUENBaHpDbjNIS09QeEJkVnZS?oc=5",
      "fecha": "2026-12-17T00:30:00Z",
      "medio": "Radio Polar"
-    },
-    {
-     "titulo": "ANEF Coquimbo respalda a las y los trabajadores de la JUNJI en movilización",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEkyTG9QQ2NDdjNMaDJaV0ViRWJFdjNxS2EtVno4WTUzNEZGT1ZSeEowcTNiOF9KQk9xT1U0NUNTT1l6OTExdWs5QkFXTVZ5bjVqV1g2MXEwY2pUaXFVODFWRzgyMXBkRDRDNXNGMTl3RDVTZkVlQ2VQZndJMVFScDRLblhzM1hhdkFmamRyd1Myc2tDb1Q0?oc=5",
-     "fecha": "2026-12-16T18:56:10Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "ANEF Osorno y ANEF Arica se movilizan en apoyo a las asociaciones de la JUNJI",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0xVbVVENTFhcVJBN0dMd01DSUkxVEMzS29RaTE2Ull2azI4azB3bDhjRFptR1lEaTAwMG1hNnl3RERtNXlRTXVQNHV2SGRLc1RicXp3YXpQaGdQWEhZU0c4dFdTaFRVWVRyRVM1X2hQbG9VZjF2TDFILWtGc19hdnB0WmEyX0lvd2Q4SGU3Y2w0X19JbVFvd1NB?oc=5",
-     "fecha": "2026-12-16T15:10:16Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "Fenpruss se desplegó en Hospital Kallvu Llanka de Cañete para conversar con socias y socios sobre temáticas nacionales y locales",
@@ -198,6 +198,12 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Se prevé la creación de 316 puestos de funcionarios públicos a partir del 1 de enero de 2027.",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUThxRWtsNkdNeUVVOFJJZlQyempTNWZXbWczZVZyZ0FIQV9pODlueWstVERqNC1nbm83SWRnb0ZFY2hSX1JINjYySF85RVdfcDBIVmttekk4eVlTWUlRMGhncHFnbkdvbU1sa3BLUm5ITHlEOE5ETVB2cEpwM2R0MHNPYXNodWE0Skdz?oc=5",
+     "fecha": "2026-12-19T08:40:09Z",
+     "medio": "Vietnam.vn"
+    },
+    {
      "titulo": "Confirman la captura de tres funcionarios públicos por la desaparición de turistas en Mazatlán",
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFl4SGt2WTViS0VJcnpHNHh0eVI1TVFCNFBDV0pxU1ZyNWpkOGQ4SWE0MmE3bXR6NFpYcVh6ZWZNSFBydVVRTDBJNU1uX3NuY21OV3FxM296VFJDdjdGS0JZaFZlRXZjcVRRVldPa2Q0NmNOeXBSZUNENG9pY3N5QlhqOURwNHA4S1dMbkMweEpDcUwtMV9ZMTBlLU0zY2kxTWt1OG5PWm9GNEl3cnI5NWw5Q3FCZlRvQktSNWtZXzZNY1JtdW16Vm9hQlp6dE92?oc=5",
      "fecha": "2026-12-19T05:12:55Z",
@@ -208,12 +214,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
      "fecha": "2026-12-19T03:10:45Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "Perú aprueba Monto Único Consolidado 2027 para servidores y funcionarios públicos",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZDNSRFRJenN5NWRwd0lZRnNKN0Y5Y2hHaUg5bUpfRnlyX0lMWDRkcmF3QWozNUtUX0QzOFcxTC1VNDh1ZDlOLXBrdHpJUDBjRXMwMEZUZHJnX3RWb1AtcnE0Qk93OXB0cXFZV1BCbThCbzVGZVNyWmZPQW9MUkx1SEJBdU5GYXlPdWxnZ0dvT0RIemp6UC1lczMzMkVJNFhiT0FJeDlNWlhWWjVZQVNmbm9jUkpTSmlTZUExM013OFh5MWlMWmNV?oc=5",
-     "fecha": "2026-12-19T01:11:05Z",
-     "medio": "Agencia Andina"
     },
     {
      "titulo": "reajuste del sector público",
@@ -300,6 +300,12 @@
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
+     "titulo": "Aprueban más de $2.078 millones para el CESFAM provisorio de Pueblo Nuevo en Temuco",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd3NrN1g0dGRwOTJFaERJaGJYZEZ6TVFLdmd5clZxS0wxOWtaaE1PbUNoN2RKYXJaNVIwUDVsU2xqRW40cFRHZXhlclJmRVdEN09tc2hfRmFzUGM2OFhiOEJOSzZhdWhlNllVWWdyYUQyVkQyaVFOSG9TRjZkUVU1VjJiaWTSAYQBQVVfeXFMTXdzazdYNHRkcDkyRWhESWhiWGRGek1RS3ZneXJWcUtMMTlrWmhNT21DaDdkSmFyWjVSMFA1bFNsakVuNHBUR2V4ZXJSZkVXRDdPbXNoX0Zhc1BjNjhYYjhCTks2YXVoZTZZVVlncmFEMlZEMmlRTkhvU0Y2ZFFVNVYyYmlk?oc=5",
+     "fecha": "2026-12-18T14:06:00Z",
+     "medio": "Loncoche Informado"
+    },
+    {
      "titulo": "Temuco proyecta ampliar su red de atención primaria con nuevo Cesfam durante el primer trimestre de 2027",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaHo5RVRjRXFHTGg1dW5zWDhGZHVrNUx6TWpXSEtyWG1KSVRVX2ViZDJqZkxvaTA2YmFmYlgycXA2dDNRN2xWVl9PdDhtNWhUQ2VlTWkzMXdWZjNybkI3cnZBRXFwY2tuSWdkUzJnRjV1SmRVWU1BeGUzVlE1WjFVeTFwajZxWGpBbGFRcU5aeHNYUHl1c28zUmFtbEx2NmFnSjVGM0hrNWtKa3NnenRWczh5bU5VTXA1Y2RhbXE2am45SnFEM0E?oc=5",
      "fecha": "2026-12-18T10:22:51Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmlSQWt1S0F6bjl1czJHME02X0VmZVd1X2N1Yk15MzNYckVzMnhycHdlT1AzVkU2UEotZkJUOXdSY1l4RFpmeEtHVTN6ZXpIYmsyeVhsbi1fbWNjNlJVS2txTXZScjhzd2YxTXR5enc3SktmUDZRc3piV2poTzhCQm9KYUhtQkQ1WWowX0hGNTl0Z2N3Z3ZCakNVYXVVM2JtaTRIT0pfc0I3aFVwR0V0ckVQU0xvZDAyZkY5cXBWVnhJZG51Y25XMFZ30gHPAUFVX3lxTE5wS2dTSlNNRXQ0ZDVBNzRYbHZOa1IyM01sbTIwNHdyY1RHUWZJTENsOS10Wm1KZ3JyZWRfYU1lMmx0VzhZRXBvWDZ2T1BiUl9uUFV6TGtoQmE4em9HRHk1QVFkMkpSaHEzRUo0V3VJdU85LW91YU1EQzA1TUwtRTF1eTFTTEVCMThpZmluZ2F2WDFLY1A2N29FRGlhLXBLczdzcU1IdlFYc3YxeGJPRGFTeEl0UGhLcjdxVzBIMHZ0QVloLURNWndla05NdnhEUQ?oc=5",
      "fecha": "2026-12-04T08:00:00Z",
      "medio": "Página 7"
-    },
-    {
-     "titulo": "Tras más de 20 años de espera, inauguran moderno CESFAM de Huiscapi con inversión superior a $6.326 millones",
-     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WRW5zdVg5YnJvcHJmbHRBZ3gtNExmelJFY2RLWVlBQVJNS2RtOFZnaVJUU3JweTNKREdNNXNEVERtMWJDNElhOER3aDd4RGJXS3k2Mm5reHVPSkpWRFVEMmY5dVFzeEwydG9fWV9nU1p5TndMSHB1a01iVTdOdw?oc=5",
-     "fecha": "2026-12-02T08:00:00Z",
-     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   }
