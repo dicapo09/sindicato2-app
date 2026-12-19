@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T23:52:57Z",
+ "actualizado": "2026-12-19T05:43:13Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -42,6 +42,12 @@
      "medio": "Diario Sustentable"
     },
     {
+     "titulo": "HOSPITAL DE TEMUCO ENTRA AL TOP 10 DE LOS CENTROS PÚBLICOS CON MEJOR REPUTACIÓN DE CHILE TRAS GRAN SALTO EN EL RANKING MERCO SALUD 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXNMOTFKOXgzZm4xazE5YlFrZ0dLVlhjYmZiMWJZV0RrUF8tbE5KRk9MLTJyWEJHUjhuMkhLQWVzcFNpZTRSZGpLR05LZUl5SHRuMm5KN2lncWtBUXQxSngyOVdTSlNvMERBMGkwb3hrWEpIYlVfdDQwMjk5VGJsbHA3NDVMcV9WakxUYzJUc2piaTJVaEF2WmdrN3NsUHNyVkZoVXZkdjJaQ2wzam9HWE9DMWxQUldqYktRdlBjalQ2SHd2OTRxVWtvVWNLeUg5ZmpaczJDS09yeWdhS25WdU1xQnNZME1KTjE1NmhRX1kyQXZna3MyVnpVX21sRk5EWGFBOWFGaDUwOC1S?oc=5",
+     "fecha": "2026-11-12T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
      "titulo": "Con apoyo de ProChile, empresa chilena llevará soluciones inteligentes a hospitales de Costa Rica",
      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdkxLNVdMNXB0MEJnTFpsTEt3ZVFIM2o3X1VwOTdqdXJrNnZNalh6TUdzRV9GWmNOWEhRRUJWc3VqV2EtM0o1M0E0WU0wLTdBMDJ5R2JvU0JjSzVtd3VLa2tycGxOWTZuQXcxUkc3eUNIbDNQRW11UGlrakJuOUk4bC1KNTJZV3NscDNUSW41WHphOGs0dG5MTWhqSHNveDVpSzgwRFZmcE1YamJLWi0yd294ZlJwdVVCNExOQS0wQUp1Y2IybmNoOXM0TTN5V1Yxd0ZOUmpWbjdaYUlaY1ZJNmRreUpCRFVzRzdIbjR4VXV1VUlkbU5Dczh3?oc=5",
      "fecha": "2026-10-26T07:00:00Z",
@@ -58,12 +64,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1JpX0w4Wm1GYTl1ME9uMXBnT05CUnQwNFVXejFEdzg3UEdaaURGeUJmQkJZcEhiSTgwNzd3bm13V2dkVkRibkY5OGh0TW02MHZvMTBFaTNtbHJDM1dSWkZmX3g3ZDVSRVlqcHQxQjhVVm1ub3pKSm5OM2VUMkJyOGRzemczc0NQaVhHVEZVRXBJZVZQZnpsUVZXRzNsamNmbXFNVW4xUXVsSWFmdm5RbURQdTNfRFZPX3Z4VWRLOFRRY2M4aWNZ?oc=5",
      "fecha": "2026-10-03T07:00:00Z",
      "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "Ministerio de Salud y Cajas de Chile firman convenio de colaboración para reducir tiempos de espera de las listas No Ges para beneficiarios de Fonasa",
-     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQM0tsaXB1dDVOLVRRMTRqMzBEWlQ0QW9hd2l2eDA5R2hPMmRrWTBUUWpndHVGemk5U3E1OTR6WTN1dE1WdTYwVWJIQ3o5dklwQUhfOUhveDNvVG10ZUpaZFlVemNRZU9ZLURoVlJTOEs1RzNKV1IzME8xbHNWSDV6cnF3Mm4wRmxkY0JSYlFMbTVUNmItaW11V1pZVkZzZWhJUVJnc0FfNXY1bC1zMHMyTkNlOTNOMml4dXY0SDJneG9Va2wyMzFnaUlKZXk5V3N4dmhHT2dwMFd3T01lMFNZUmpEQTV3bENSajJYMVRHTDl0ZzBJU1k0b3d5OTVvRnFxcEE?oc=5",
-     "fecha": "2026-09-23T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
     },
     {
      "titulo": "Cerca de 200 mil personas viven con demencia en Chile: impulsan plataforma médica en siete hospitales públicos",
@@ -102,9 +102,15 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
+     "titulo": "ANEF y Mesa del Sector Público discuten con el gobierno estado de reconsideraciones: Servicio Civil entrega primeras cifras de despidos",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYUxabHdfb1BtY0NuNTFwbm13bk55TFdUNmhLZThZN3F0dTA0Q25ZQzBQdlhZUkdPUVZMZEtiaUV4NldoN1R4QjhJX1ZmNS1KcGwxdEFMN0ZPYzFQNlRPcE55RFMwREVtSHNwRmpZZHU3THJrSzI0a0ZiNmFlT0NpR1ItMnZvZ3U1dWJtYnJlZWZtcHhvVmo3VWdiTGhBV3FuenFHV3ZnN2REVDFwbFY0SGlrSWdTVmw3UmhFaTAwUE9VS2hZaUhOV1BiY0VfQVA5dE0xYnEyc0N5MjNXdmlUMEdYYU0?oc=5",
+     "fecha": "2026-12-19T04:13:44Z",
+     "medio": "anef chile"
+    },
+    {
      "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-18T22:13:57Z",
+     "fecha": "2026-12-19T03:10:45Z",
      "medio": "anef chile"
     },
     {
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTldrX29uR3NMWWFNdm1lTEM1eHh5TTVhSE5nVllINXoySVlKbXFpanpFSEU0T2dFbkJuRzRuWDZrVnhuUThuMk5BTkdHNFRXMGZtR2xocFNweUFUYk5kc3dqcExVUlFtRDR1VFFGUS16OUtNQjJyR1ZNOEdlZmItZWFmYnZIYVJxUVB5WXBhSHFyT1F4aTFXOEo1TlIwU1pReGt0TkV2UE1RMVBHQjAwNnZBdDRWeUhaLWxKLW1tYklhYzJtLWZ6bGlwT2t3RVVRMDMxZkFTWllGdjktRTNfQUNlalF5MXJMd013T3hBZUcwREd2YWtYVTVVU2t1Q0pI?oc=5",
      "fecha": "2026-12-16T15:05:06Z",
      "medio": "Fenpruss"
-    },
-    {
-     "titulo": "ANEF Valparaíso se reúne con el Delegado Presidencial Regional por despidos arbitrarios en servicios públicos",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZmlBbnMxYjJqMDI5Y2gzWlpEZFNaSktJQWswcVBnaWh2SWdGbktEcUtsaUw4SXd5NWlKNG5hb0YzQ2NxQzdTZUU4cVhBaDJQMFI4ZUNNUm5UNDIyVnNoRkNCZTVjMnN0UUJmT2oxWnRIY2JlM1JHMncwZ0FTZUZiT1N0NlFhcHVyS3RhT1BGak15aWk5X3U1YXhEOTBYLThhdnNoZXRLaW5Ubm5ja2ppd0lBcWdHby1KV2JrTFpONlcyZw?oc=5",
-     "fecha": "2026-12-16T13:54:49Z",
-     "medio": "anef chile"
     }
    ]
   },
@@ -198,22 +198,28 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Confirman la captura de tres funcionarios públicos por la desaparición de turistas en Mazatlán",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFl4SGt2WTViS0VJcnpHNHh0eVI1TVFCNFBDV0pxU1ZyNWpkOGQ4SWE0MmE3bXR6NFpYcVh6ZWZNSFBydVVRTDBJNU1uX3NuY21OV3FxM296VFJDdjdGS0JZaFZlRXZjcVRRVldPa2Q0NmNOeXBSZUNENG9pY3N5QlhqOURwNHA4S1dMbkMweEpDcUwtMV9ZMTBlLU0zY2kxTWt1OG5PWm9GNEl3cnI5NWw5Q3FCZlRvQktSNWtZXzZNY1JtdW16Vm9hQlp6dE92?oc=5",
+     "fecha": "2026-12-19T05:12:55Z",
+     "medio": "Azteca Sinaloa"
+    },
+    {
      "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-18T22:13:57Z",
+     "fecha": "2026-12-19T03:10:45Z",
      "medio": "anef chile"
     },
     {
      "titulo": "Perú aprueba Monto Único Consolidado 2027 para servidores y funcionarios públicos",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZDNSRFRJenN5NWRwd0lZRnNKN0Y5Y2hHaUg5bUpfRnlyX0lMWDRkcmF3QWozNUtUX0QzOFcxTC1VNDh1ZDlOLXBrdHpJUDBjRXMwMEZUZHJnX3RWb1AtcnE0Qk93OXB0cXFZV1BCbThCbzVGZVNyWmZPQW9MUkx1SEJBdU5GYXlPdWxnZ0dvT0RIemp6UC1lczMzMkVJNFhiT0FJeDlNWlhWWjVZQVNmbm9jUkpTSmlTZUExM013OFh5MWlMWmNV?oc=5",
-     "fecha": "2026-12-18T19:11:05Z",
+     "fecha": "2026-12-19T01:11:05Z",
      "medio": "Agencia Andina"
     },
     {
-     "titulo": "El Parlamento riojano debatirá el 22 de diciembre los proyectos de ley de Presupuestos y Medidas Fiscales",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ2RiRGpiTTVsdVJzeXJMRDRQM2ZScWJJbzRxSi1EY0NVWFZsTDQzeHhiZDBEaTAwa2lvSU9ZYVRPOEtVdlU5elRDUE1BTGprVmpLX25yNFNMU05ScXE3WUNfem9qSl81d01aWmdrR0RHWnlKTUFxQlFEMEhpRjRFZ2FtN0tYM2E5VkRuRVFUYldKOHdTdWl3TjgtXzBVd0NUNEZURnpUb2J4eFMzQjJUUkRjQjFDc0xNYmZacE13NFBsT3kxR3hPWm53XzI1SVYxeHBzNGJVXzR1QTkxelBfcW9B?oc=5",
-     "fecha": "2026-12-18T13:27:51Z",
-     "medio": "Europa Press"
+     "titulo": "reajuste del sector público",
+     "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5bngxOGEtS0gyVHhDU252MFNjU3dNOEQ0U2JQRDUySkY0aXZuS2ZTVDNVdHhQaVNyaEZFZjRJcHhMNEYyZFd4V09NQnBUcmNtRjU3UTNSWnhxMF9LM3V6TVJuNA?oc=5",
+     "fecha": "2026-12-18T16:48:09Z",
+     "medio": "FM Plus"
     },
     {
      "titulo": "Reajuste del sector público vuelve a la Cámara con aumento salarial del 4,6% y beneficios para funcionarios",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODhCb05fVk15MkxyQ3R1c0FfRTBMLXI4al9PSlRnT3dvMElPd3NucnZVdEd2T24xdmJhSnl0bHVHYTlQUE0wWWNwY3FNZUc0Wkp5NkhQMTU5V002LTdhYVQwcDFrLTFXUTNqMFhrYkd4VkJocHZTZ1ppQkpVRnJRU09LX01fTWtJWGV2NnNfd09PYVpVNHJYbG5CdFBFcmZYSVRhYlFhMDducGMwdGJKSWltSXdtSHNvbEJNTzJySks2TGo3R2tTeA?oc=5",
      "fecha": "2026-12-16T21:10:10Z",
      "medio": "El MorroCotudo"
-    },
-    {
-     "titulo": "Reajuste salarial de funcionarios públicos inicia nueva etapa legislativa con aumento general del 4,6%",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHdBQ0tET3pET2FmVTFTNENhUWNjWFN6NkpjYnBNQ0RwSzc0Q204RjFweEIwTk1jNzNIamdJSE9la292aUlMTENHUDZSV29ibXgtZFpPSkR2anQwZVF4TXNPX0FyZ19WNWRIS3F5emcwaF90emZydFZ4aTFoZEhWRnZhNVRLcWZqOEFXdkZIRWVaakhobXdneU8xZzFmeDhyUk1hZVJOM1FzNkYydjZ1YThlOEZvMGJxb3duaDRCcmo?oc=5",
-     "fecha": "2026-12-16T11:18:19Z",
-     "medio": "Publimicro"
     }
    ]
   },

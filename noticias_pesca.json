@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T23:52:45Z",
+ "actualizado": "2026-12-19T05:43:03Z",
  "fuentes": [
   {
    "clave": "subpesca",
@@ -26,13 +26,13 @@
     {
      "titulo": "En Ancud logran desvarar a ballena Sei",
      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWlJNRnpxVkNIb3F3YVBKeW0zNkZteW5hWUNqRkF0LXdaeV9VWmVwV0lhWG5DMXFBbTM3U2JzZTNtUWlsbWRQbEtqbXRhNm1BVFlEdEUwYTJNUHAyVGM4Y1hRNjdWZUl0SXU2VHhzZFBnUmZsR01MbWRoQ3dsQ2s?oc=5",
-     "fecha": "2026-12-18T19:08:23Z",
+     "fecha": "2026-12-18T19:15:30Z",
      "medio": "Sernapesca"
     },
     {
      "titulo": "El mar de Antofagasta se calienta y ya deja señales: Varazones, huiros perdidos y especies inusuales, ¿qué ocurre?",
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmRiaklkTW1IYnhSYUJFMzV1S1hsdTBXTHZ0bVg3aW45LTNyV0FIdUFHWllvTGNRV01vZjV3QmR0TGlEOGlKNHRlUm12ajdvMGxPclFpZTNDb0VJeXBYSjBlNjZ0aThyUmJfeXdydmhLQi1Tc1FZV3JVS2tJUTVfU2VCZGtDVDNuVWtUWkJ6Y1lBZ2pFWVAxbnpwcnZpT3I3N2J0Y19ZdE1tWVJ1a0NfTXMtWTJjRlRLM0w4VXdTMHpqOGs?oc=5",
-     "fecha": "2026-12-18T19:00:29Z",
+     "fecha": "2026-12-18T19:08:36Z",
      "medio": "El Nortero"
     },
     {
@@ -372,6 +372,12 @@
      "medio": "Meteored Chile"
     },
     {
+     "titulo": "Gobierno Regional e INDESPA entregan camión que potenciará la producción en caleta Barranquilla",
+     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVZWNWk0cll6cUxOS1N4YU5rcUpYQ0gyeV9sd1FUbFppYlUxcDZGSmdMWlFmVXRCTDBUeFlJZ0lOMGdEQ19ZNjJYNDY1XzJhaGVNcGVOUXhBN3lUaWlxVlFWaWhJdDBXOFNCZWtoN3FUTVRvaHBqR08wd2hrSWU5YWhLUDJmXzdTeUdWcVFFQk9wVUZxVk1XcFktYTVBSi1uZVRWMjhsODRaQVg4MlFsa2xqamZCWUw0MS1xUjhoMFN5c21QZ1MxYXhTSGpwSjA?oc=5",
+     "fecha": "2026-04-19T07:00:00Z",
+     "medio": "Tierramarillano"
+    },
+    {
      "titulo": "“Vaciante y creciente”: presentan libro que invita a sumergirse en la historia y vivencias del buceo artesanal en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVlRKNTd3QVZVSnNHUDA1QW9qbjRrdlJXeG9mX1dmTkVTV3ZrMkVaZkllMzJ0R3pVRWpIMUppRllFQXdmNnhIX0oxb1p1ZlNFOXVFTTBwQzVKbkRzT0hMQnZWLVFTZ0paRjlucmRKakxXV0tuMW1yVm9vTVhKaElWdGtrUHZ2X1hRbkZKMXFDd1dEOC10ZXBoZkhvY2lDX0h6WmtjS0Z4alVfTW1wVV9WSnBOOW43WkVILTdpY1U5Q1hmS1BqRkZz?oc=5",
      "fecha": "2025-12-29T08:00:00Z",
@@ -412,12 +418,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTdtcWFXdXBmV05zekVHWVZzVnNNZU04bFdvRzlwZnFlajkxanB2YzhyUDdnSEQzYnozZVBZdEN4N1BNMXFPakhDVWJWSVdwMm1nV3dpSTRwS1UxNFdRS04xeXRNb0NQSUdwd1hqWWNuVWNRNlpxdzlOT0JCMHl1YjI3NHNIcHMwYndOVUNFS19RWXVuYW16UW5RWm5lWEJDQ3RwYlpXVXFRUQ?oc=5",
      "fecha": "2023-12-19T08:00:00Z",
      "medio": "SoyChile.cl"
-    },
-    {
-     "titulo": "Ricardo Godoy: “Entre el mar y la dirigencia de los buzos y mariscadores en la Caleta de Coquimbo”",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSkl3VWdIbC1jYWpFOWdyZkFyQVpQQlBhTWtwQlcxdjUxOWZxdXhVN0lKT3lrWTlaUnE4SjVlMlNDOWNmSFBkeDBaRWJ4M2xCNVlJRlBHN3FpZUpBU1VSZjQyQUlTTFp0dTNFYS16QWlRa2x4b2VqQVhCSDhaZE1sb3FjRFRXaVRZemZKeElrS0I1aUpxX0hISWlnSllMMFhHR3I1aDZyWktZdER3dnRPZ1lieURJN2stWnVZaG1rcl8xOWpMVE94OEtHT3JHaERm?oc=5",
-     "fecha": "2023-10-25T07:00:00Z",
-     "medio": "El Coquimbano"
     }
    ]
   },
