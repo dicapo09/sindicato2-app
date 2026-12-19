@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:47:33Z",
+ "actualizado": "2026-12-19T23:29:44Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -34,6 +34,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMVJwdGNuMFowZHA1dlBNTDNJV1c3TVRFVzcxbFBVeGZTOFJyak54OVpwXzRGRHNaUmRMV2ZYS0lsWjQ2aUsyR1ZXQjJxTGN3WlZVV1I2dnctalRtV1dhUDYwdkQ4NmkweTB5MXc3Qnk1RDNsTllGUTdCTjZKS0JUdHFaVy1Xeng0X2lZRUEzUWxRU1NPSTdTNzVPbEFxN3p6cnBwWU9PNEE4bFJ6OGhQNzJRVU1nVGgyX3ZFWEhBMEM2dGRNV2o5dHdaTzJKTXNQczlYYUVMTU9WNUExNlpuZ0hYNkNTZVhMSjd1MlBTSnBpUnR2M0Iwc0ZlUlFPZXNhSF93?oc=5",
      "fecha": "2026-11-13T08:00:00Z",
      "medio": "Diario Sustentable"
+    },
+    {
+     "titulo": "HOSPITAL DE TEMUCO ENTRA AL TOP 10 DE LOS CENTROS PÚBLICOS CON MEJOR REPUTACIÓN DE CHILE TRAS GRAN SALTO EN EL RANKING MERCO SALUD 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXNMOTFKOXgzZm4xazE5YlFrZ0dLVlhjYmZiMWJZV0RrUF8tbE5KRk9MLTJyWEJHUjhuMkhLQWVzcFNpZTRSZGpLR05LZUl5SHRuMm5KN2lncWtBUXQxSngyOVdTSlNvMERBMGkwb3hrWEpIYlVfdDQwMjk5VGJsbHA3NDVMcV9WakxUYzJUc2piaTJVaEF2WmdrN3NsUHNyVkZoVXZkdjJaQ2wzam9HWE9DMWxQUldqYktRdlBjalQ2SHd2OTRxVWtvVWNLeUg5ZmpaczJDS09yeWdhS25WdU1xQnNZME1KTjE1NmhRX1kyQXZna3MyVnpVX21sRk5EWGFBOWFGaDUwOC1S?oc=5",
+     "fecha": "2026-11-12T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "Con apoyo de ProChile, empresa chilena llevará soluciones inteligentes a hospitales de Costa Rica",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb1c2SmdOY1l5QkVuR0p5X2IzMzh0alVFWTFTaWE5SmhmaHpZellxN0VTVmRDTER2ckh5ZEQ3bndPVnptZjN4Q0F6UnpZRVRXUDZGVFZGWnEtSjhJWFIwczFhbnlBdWlmbDVJdEZwN2NSR1B0RTgxRFp1eFRESjRhck8xWUlLdHd0SVJkTlBKNjd2S3UwNmxxcm9mR3lENUZNcklMQXVrMzRRWjZ2M0ZsX3JMejdrUWdaYkdFQXdWRDFBLTFTNVpHSURsQVdZRlhqak40V1RpQjJieTBYSGdwUUtlMUJaaThKLUVwV2pneFFMQm1jb3JjbXNmOWFhd2dBRVJlMg?oc=5",
      "fecha": "2026-08-07T07:00:00Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Hospital de Urgencia Asistencia Pública lidera ranking de gestión entre los 62 hospitales de mayor complejidad",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHBhZTJkTEt0RHlONmxJNDRPQjJYOXNfYlYxQTMwc2VYYXZjOFBWRHBndHgtcmVXSFRyZnlNOFVnX2twbm5UcjBNMThNSXNKOU1MdGI3bzh6WG9oWlFDbXJ3WGUwbG1iNUszSU9HcTFpbzRMZG83a0pNM2c5QV9YaEl5LVd5MVFaOVluUENoSHJBRTZXTHFaVzdBMkhuUzQ1R044SkdURXIxc1JxdGVTak1feVZMMk1zVG0wa1BVSjhrc1pjb2dpbDNiS3VFUQ?oc=5",
-     "fecha": "2026-08-04T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
     }
    ]
   },
@@ -102,21 +102,45 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
+     "titulo": "Profesores en alerta: Despidos y recortes de horas docentes marcan el inicio del año escolar 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX0VuRkJHcE5UZmVjc2JOdDVvZ0NzVWlDSzU0c01vZzNldkpkRmg5T2lTYTQtNzVsU2VtXzBIRHVoaFlkSGI1RTRWUk5hcGRXcXp0Z0FoOEpkUEdIbGdDMVA3NVN5NEdiQ2t6X19zQlRqTnh5LTNPNmtpU2gyLWhiRS1HWGdBaGhQUjFfQWxEQ0l6SVVNZWhiOV9ENmR2R1ZnX2ZvMi1US01nREJwRDJ2dzJUZ1VGMjB2VjBVT282OU5wSmFMbHB3?oc=5",
+     "fecha": "2026-12-19T22:30:28Z",
+     "medio": "www.elrancahuaso.cl"
+    },
+    {
+     "titulo": "ANEF Biobío cierra el año con una jornada de encuentro, formación sindical y fortalecimiento de la unidad gremial",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbFVpQ3RwdUN6YVVXaW0yTE9sSV9NN3g5RjllbVJCM1ItSUVvY1phMmg2ZUxaTlYwdzE2MFN6MExweDJndXR4VnplV1E5RTdOb002dkpwZzNfcU1hT0g4OG9QalFiS2hLMkZjbWRHbzZFT0JxTmEwT0FnOHRlSTM5VTMtOHlybjJyMjF2SHpqY0Voa2FRNUhLMGM2UVRSYlJDQVg2RUNoa1Y0Q202aTdobG1BZmtNcUY5STBUTFRfOURWb1RQdmFpUw?oc=5",
+     "fecha": "2026-12-19T20:20:09Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "Presidente de ANEF Los Ríos participa en la constitución del Consejo Ciudadano Los Ríos 2037",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTN5QTRDNkFGM0JZMkswUGx6UHBYdTZGdU1BVXc0aVVzSTJmVFFZWGpjWnF6bGtGV1NMYVRjcVQwb3kyakpxcXZQMXBZVVFQcEpHX3lqWVp2UmNvWlh5cGFoYndMR3Z3aXpxQUFHXzl3dHJsM29LRlpLbGRBWUVRN2VvOVMydkp6Vng4WVlqdXpheVNXcUlpeXdFM0Z1eDBiQWJXbDVEUEY4cko1b3c?oc=5",
+     "fecha": "2026-12-19T20:15:00Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "Confusam Región de Valparaíso eligió a su nueva directiva para el período 2026-2028",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLW1wWWRwdVBWTE9zeUZUd3R6RExJMlFmSTAtWTBzMkdkekowSHZOSXpmSm9haGNlUExhdDVjN1RSdUVmdnMyOTVUU1d0OWhrS21zeGlVNnRFVk1yTTJPY0JTVDNxUUk3QXFfSEZNRk1PQ1BGSmh5OTFxR1BDeGlVYzdYeXp0aElGaVpDbjNTNG1OTk1RbU5kU0dQeWF5SjdxWjhJWlBqV0NfY01raHJGSU9wWWRLVmdV?oc=5",
+     "fecha": "2026-12-19T20:11:25Z",
+     "medio": "G5noticias"
+    },
+    {
      "titulo": "ANEF Coquimbo respalda a las y los trabajadores de la JUNJI en movilización",
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEkyTG9QQ2NDdjNMaDJaV0ViRWJFdjNxS2EtVno4WTUzNEZGT1ZSeEowcTNiOF9KQk9xT1U0NUNTT1l6OTExdWs5QkFXTVZ5bjVqV1g2MXEwY2pUaXFVODFWRzgyMXBkRDRDNXNGMTl3RDVTZkVlQ2VQZndJMVFScDRLblhzM1hhdkFmamRyd1Myc2tDb1Q0?oc=5",
-     "fecha": "2026-12-19T11:26:25Z",
+     "fecha": "2026-12-19T19:22:56Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
+     "fecha": "2026-12-19T16:52:55Z",
      "medio": "anef chile"
     },
     {
      "titulo": "ANEF y Mesa del Sector Público discuten con el gobierno estado de reconsideraciones: Servicio Civil entrega primeras cifras de despidos",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYUxabHdfb1BtY0NuNTFwbm13bk55TFdUNmhLZThZN3F0dTA0Q25ZQzBQdlhZUkdPUVZMZEtiaUV4NldoN1R4QjhJX1ZmNS1KcGwxdEFMN0ZPYzFQNlRPcE55RFMwREVtSHNwRmpZZHU3THJrSzI0a0ZiNmFlT0NpR1ItMnZvZ3U1dWJtYnJlZWZtcHhvVmo3VWdiTGhBV3FuenFHV3ZnN2REVDFwbFY0SGlrSWdTVmw3UmhFaTAwUE9VS2hZaUhOV1BiY0VfQVA5dE0xYnEyc0N5MjNXdmlUMEdYYU0?oc=5",
      "fecha": "2026-12-19T04:13:44Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-19T03:10:45Z",
      "medio": "anef chile"
     },
     {
@@ -135,24 +159,6 @@
      "titulo": "Acompañamiento de Fenpruss: Hospital de Rancagua recibió certificación por buenas prácticas de Ley IVE",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM1E2bDFPVjBjSHBBWlJGQWJnRXpscGFUWDJxRUtjVG5YelVhS2JMUnQ3SGNiSGxvd3YwWFJvbHJIYllxS1hXS1IyR3liNmpWUW5iZ0RLcHBuMVJLbFNFS3hiLUI5YXl0am1hMktMQlUyRXFkLVhzYTBWNnVITE1Va0w3OGc1TjBHbUJ0SHd2UGNybnlkY0JfVlBJWWY0c2hwblpsa2ZhNHg4ckluY2tLLUM2QXlwd2ZkdVV3OGF0cFNwUWVQb3c?oc=5",
      "fecha": "2026-12-18T14:51:59Z",
-     "medio": "Fenpruss"
-    },
-    {
-     "titulo": "Declaración pública: Fenpruss rechaza retroceso en el registro sanitario de los pueblos originarios y afrodescendientes",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONmxWa3E0WW1ZX3ZhS2VuZXcwZHdtQXJXcW91Wk9SR21WTURxUW9Cb2hvY1BsZTJHVk1nUnNScXlvNVN2c1ZITmhocjV1TjcxaExQU1lzaWpyM2JFMy05WFZmTVB4bWppYWlHX3o1emhERk9qZlI3RklpN21EWG1JM1VsbFNZMU5scmt1R1VlcHlGbzZYNHItakx4OTFtMzRBYU5fd1E4ZmhNcHJmX3ZFNWZjNFRYNGpDUE04aFJzMnBlbzNabGg1MUFlb2VSOVZYTGExTV83V29IbS1G?oc=5",
-     "fecha": "2026-12-18T13:56:52Z",
-     "medio": "Fenpruss"
-    },
-    {
-     "titulo": "Fenpruss Centro de Sangre Concepción fortalece vínculos sindicales internacionales con Force Ouvrière de Francia",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWE9vME9YWWQzVkRtc1YyNHB2MGk4NS1Dem9ERDZDRHRpdF9rOVJCNjh6MC10QlJlWkxrNGxRUFlCa1F0X1R5SURHNDBFZFM5VEJYOWpiTTRBUGF5SHpRNkowS25aWEl4Z25KbFRfNVRHN0YwSXRGcTRHTE9RTXNlNkxaYW5kcXVIUzhwVEVjWDhTU3NISGZBcnNXZktNbXN4aXdvZTVNSFN4aWNuMUh6ZzQ3VVNnZEZJQXB6UkUxSjVlc3kzSmRjcjFwdWc1Y1VCUFBVNA?oc=5",
-     "fecha": "2026-12-18T13:51:50Z",
-     "medio": "Fenpruss"
-    },
-    {
-     "titulo": "Fenpruss sostuvo diálogo sobre condiciones laborales y empleo público con representantes de Embajada de Francia",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGlYclNUSDZ0V2dCZGlyZVZlWHhQMmg0ZjN5NFFCV1lhMDY4RmlnR2R1VC10RlFTOThXZG9zRWJLVGY0SnlVZkRQeEV5VnpBVTg2Y0p0V1FyMVlUeU9EQVM5MS1xTFV2aFAzd01tR1FPeC1DVU45TDdtLXI3ZE5LTTRnMUZYelBRX3lLVXFzX0Fkb0xCLWpYZ05oU0d5S0IwVnFQcjRnaGRXOVpPLXUzX1lEMm81WFd4bkZUa2lJQTZQTVlSSmJfRDN0SkNSLTdMaG1R?oc=5",
-     "fecha": "2026-12-18T13:41:47Z",
      "medio": "Fenpruss"
     },
     {
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQzQyd0VhV3JhRUFweVRkc2JKNVJsSlZzUWdlQktpZHotMkxuMkZETWwtUjJleFBISTZWNEt2eFVLRTRnWWsyM0hCcTN5bXFuOXVsdHJmSW9qNE05X0UxMkVKVkpQU2NtcU0tSDYtX0Exd29NTE52bUE0NWlsY3RrUGh3NF9BcTdfbTFvcmpuQXZNYzdEbWY3LWNpZWtBR3lZTVJsMk5UTi1DUTZkTC1GeEl0UlI2QjBLd1B1OUs5NnRxbTBLUjdvVlRid2kzLVdSb3dLZjZidlFWS2k3aEJvNzhjLXBvQ3NwNUE?oc=5",
      "fecha": "2026-12-16T15:10:09Z",
      "medio": "Fenpruss"
-    },
-    {
-     "titulo": "Fenpruss del Hospital Dr. Lucio Córdova se presentó oficialmente ante la dirección de establecimiento y planteó temas de interés para su socios/as",
-     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTldrX29uR3NMWWFNdm1lTEM1eHh5TTVhSE5nVllINXoySVlKbXFpanpFSEU0T2dFbkJuRzRuWDZrVnhuUThuMk5BTkdHNFRXMGZtR2xocFNweUFUYk5kc3dqcExVUlFtRDR1VFFGUS16OUtNQjJyR1ZNOEdlZmItZWFmYnZIYVJxUVB5WXBhSHFyT1F4aTFXOEo1TlIwU1pReGt0TkV2UE1RMVBHQjAwNnZBdDRWeUhaLWxKLW1tYklhYzJtLWZ6bGlwT2t3RVVRMDMxZkFTWllGdjktRTNfQUNlalF5MXJMd013T3hBZUcwREd2YWtYVTVVU2t1Q0pI?oc=5",
-     "fecha": "2026-12-16T15:05:06Z",
-     "medio": "Fenpruss"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
+     "fecha": "2026-12-19T16:52:55Z",
+     "medio": "anef chile"
+    },
     {
      "titulo": "Se prevé la creación de 316 puestos de funcionarios públicos a partir del 1 de enero de 2027.",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUThxRWtsNkdNeUVVOFJJZlQyempTNWZXbWczZVZyZ0FIQV9pODlueWstVERqNC1nbm83SWRnb0ZFY2hSX1JINjYySF85RVdfcDBIVmttekk4eVlTWUlRMGhncHFnbkdvbU1sa3BLUm5ITHlEOE5ETVB2cEpwM2R0MHNPYXNodWE0Skdz?oc=5",
@@ -214,12 +220,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFl4SGt2WTViS0VJcnpHNHh0eVI1TVFCNFBDV0pxU1ZyNWpkOGQ4SWE0MmE3bXR6NFpYcVh6ZWZNSFBydVVRTDBJNU1uX3NuY21OV3FxM296VFJDdjdGS0JZaFZlRXZjcVRRVldPa2Q0NmNOeXBSZUNENG9pY3N5QlhqOURwNHA4S1dMbkMweEpDcUwtMV9ZMTBlLU0zY2kxTWt1OG5PWm9GNEl3cnI5NWw5Q3FCZlRvQktSNWtZXzZNY1JtdW16Vm9hQlp6dE92?oc=5",
      "fecha": "2026-12-19T05:12:55Z",
      "medio": "Azteca Sinaloa"
-    },
-    {
-     "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-19T03:10:45Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "Reajuste del sector público vuelve a la Cámara con aumento salarial del 4,6% y beneficios para funcionarios",
@@ -282,10 +282,10 @@
      "medio": "musicaynoticias.cl"
     },
     {
-     "titulo": "Vacaciones del sector público 2027: Días acumulados, requisitos, plazos y excepciones legales",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOODhCb05fVk15MkxyQ3R1c0FfRTBMLXI4al9PSlRnT3dvMElPd3NucnZVdEd2T24xdmJhSnl0bHVHYTlQUE0wWWNwY3FNZUc0Wkp5NkhQMTU5V002LTdhYVQwcDFrLTFXUTNqMFhrYkd4VkJocHZTZ1ppQkpVRnJRU09LX01fTWtJWGV2NnNfd09PYVpVNHJYbG5CdFBFcmZYSVRhYlFhMDducGMwdGJKSWltSXdtSHNvbEJNTzJySks2TGo3R2tTeA?oc=5",
-     "fecha": "2026-12-16T21:10:10Z",
-     "medio": "El MorroCotudo"
+     "titulo": "Reajuste salarial de funcionarios públicos inicia nueva etapa legislativa con aumento general del 4,6%",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHdBQ0tET3pET2FmVTFTNENhUWNjWFN6NkpjYnBNQ0RwSzc0Q204RjFweEIwTk1jNzNIamdJSE9la292aUlMTENHUDZSV29ibXgtZFpPSkR2anQwZVF4TXNPX0FyZ19WNWRIS3F5emcwaF90emZydFZ4aTFoZEhWRnZhNVRLcWZqOEFXdkZIRWVaakhobXdneU8xZzFmeDhyUk1hZVJOM1FzNkYydjZ1YThlOEZvMGJxb3duaDRCcmo?oc=5",
+     "fecha": "2026-12-16T11:18:19Z",
+     "medio": "Publimicro"
     }
    ]
   },
