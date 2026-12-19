@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:44:43Z",
+ "actualizado": "2026-12-19T18:47:23Z",
  "fuentes": [
   {
    "clave": "subpesca",
@@ -102,6 +102,12 @@
    "nombre": "Aqua",
    "items": [
     {
+     "titulo": "Ostra japonesa impulsa la diversificación de la acuicultura en Chile",
+     "enlace": "https://www.aqua.cl/ostra-japonesa-impulsa-la-diversificacion-de-la-acuicultura-en-chile/",
+     "fecha": "2026-12-19T13:00:00Z",
+     "medio": "Aqua"
+    },
+    {
      "titulo": "Concurso literario de Fiordo Austral reunió 1.300 microcuentos de estudiantes de Los Lagos",
      "enlace": "https://www.aqua.cl/concurso-literario-de-fiordo-austral-reunio-1-300-microcuentos-de-estudiantes-de-los-lagos/",
      "fecha": "2026-12-18T15:00:00Z",
@@ -154,12 +160,6 @@
      "enlace": "https://www.aqua.cl/caleta-estaquilla-celebro-la-vii-fiesta-del-loco-con-apoyo-de-salmonchile-y-empresas-acuicolas/",
      "fecha": "2026-12-18T09:45:00Z",
      "medio": "Aqua"
-    },
-    {
-     "titulo": "Implementarán medidas para mitigar efectos de El Niño en la pesca artesanal del norte",
-     "enlace": "https://www.aqua.cl/implementaran-medidas-para-mitigar-efectos-de-el-nino-en-la-pesca-artesanal-del-norte/",
-     "fecha": "2026-12-18T09:44:00Z",
-     "medio": "Aqua"
     }
    ]
   },
@@ -180,12 +180,6 @@
      "medio": "Salmonexpert"
     },
     {
-     "titulo": "La ciencia impulsa una nueva generación de dietas para salmones",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQlRoSllIbmlEMEtNczRWZFFDVndGa2l6dzdOd1ZBQ1c4WWhBd0RBYi1oU0tSY05QSmh6WnZqcURuZDdPaHp3MnVUQUpBSUQtazk0TV9GVlo1N293N3dNWFllTjNFS3VuWmpqWUpRRVFvdkJSX1I0cl9zY1hmZU5XcGVUSjRRYzFuSnMxRkRrem5Pd2VvQk01M0JqTnZsNENsN1FqNmw5cVpMdnN3WUo5QlBVeUF0RTR0SkdLNVVJdk9FN2NYRzB0RTVPWWFvWHJ5SW1JeHNnbw?oc=5",
-     "fecha": "2026-12-18T09:00:00Z",
-     "medio": "Salmonexpert"
-    },
-    {
      "titulo": "Las enfermedades que suben y bajan en la mortalidad de salmón en agua de mar y dulce",
      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMUlMUVpMb1hXcmRkaTZJdGhJd3lleDV6LXhxZlJleXpjLW9jaE1BZ3BhNzZDbDlCY1BlejVGVGpkdFZuc0JzenlNTGZlUWZUT2IzZ3BWS3JUVk1tSmNGY3hXRXN5MEtxTzNHV2NIT0FqWGFNeURrTEt2S29wN3d3Nl9DZ1otWU9rYTB4NXVnWEJUNVhGcGVOZy15NEdUZTFiNDFmVkdCbUJ3YzZwZWxOVXdHT3JBLUpwWFN4YkdwcjhQN1pWOVF2S05hNms2TXo2eTkySUtVdU5rb09aUjlHNC02RnRoYml2Yjh5Wg?oc=5",
      "fecha": "2026-12-18T08:50:00Z",
@@ -195,18 +189,6 @@
      "titulo": "Daniel Mas y las expectativas que abrió en la salmonicultura chilena",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMHMwSXpUTUVORXZ6cEJmNElscTBmRVRPZjFzZTVHSWZvZHdqY3dfZG5jNWIwOGlmenk3UEpsWTRKdHQ5MFZ3N0lteW9QdkFmLUJ6QnFfOEVyWkhUQVpRNDJFYTV1UTZHSE9VZWxMOU1oWGExLUdtaktwM3dta3c1dXM4cndrUUh6cmIxM3hSZ3FZMU5TaGVkRV9SNGl4YWVmeGNDQV9KS204aVdOeF9YODRLQlpYaW5Yb3RIYlZTQVhXV2E1QV96dUlZWndyVkE?oc=5",
      "fecha": "2026-12-18T08:40:00Z",
-     "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "El próximo cuello de botella de la acuicultura no es tecnológico, es de personas",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcER6V0JNWjBaQU5BeG5ORUJMcUtON2RUZVJ6cUF4RU5rdzltNi1zNmlTbTU4X2ZNX0ZUNFRUZFJyRENMTVlNSGN2Tk4yM3VlUVdxZFJ6ajBaejhOb3JZWmxnTkpaSHhBU21KWElOZ05DRm1vZC1SaGpOdFNmYXlwakIwSmREY2xQNGtGNmo1T2JvVE5DbGllMkUtNmdQbUhLRWdFME1tUjgwTGVIZlhZSUlpLXNHaU5DU3NsMkFqVWx4RDQ5N2o2U3pLV2ZUanNTRi1hV1NFbnpQZGQ0TjhIb2JqbEZQWmFFekRVQWhHUDVTUQ?oc=5",
-     "fecha": "2026-12-18T08:30:00Z",
-     "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "Productor de salmón lanza un plan de incentivos de 20 millones de dólares para personal clave",
-     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWnRScmVRaExVdXFoSDNPcWdPeXA2OHhXaXJJQ0phT3BZTkc1V2prX3pzbWVLUmw1RFpvT0FTT3ZNLXUtY2RqcmJmNWhaV3FsQWl3OXcteFlHNEpmWjFaTDVicEd3UkVrdkg2elhuX0ExaDNzRFNKQW9TYXdfVF9LTzdNSmtnNllhSWcwM2docjRxYW8zNFNVV0VXbTktNlhKZnFGQ3pnd0o0Q1ZkUDhLTjlldi1oQzI5UlRiVjFYVHdhM19DLW9raUdwY0dFNDc3M0g3WVVueG1WSUk2cUpheTJzYzFOajFmLXBqRm10b1J1ZXM?oc=5",
-     "fecha": "2026-12-18T08:20:00Z",
      "medio": "Salmonexpert"
     },
     {
@@ -240,6 +222,18 @@
      "medio": "Salmonexpert"
     },
     {
+     "titulo": "Los ROV made in Chile que buscan ganar terreno en la salmonicultura",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlFPT0o3bUZsbktYUnlvRWp5MGEyX3QyYU1kbnV3ZHhqcThIY1pjcmhCblFmbE5aOVFFNUNNSTdCcS1udGxhVWdWaFBnSXhMVnA4bEtfZzUyQktWYUVwNjlTVHlYZTA1LUFkM2lla3h3WkF5NUlTT05aZ3VQQVc4cEhvTUs0bkNvNEVCWVRiNmcxYWFYM19sWDNhaF94bHNLMnNreW0yaVNWdGdVRllDZjJPYzRyYzdvdFVfQWpoVQ?oc=5",
+     "fecha": "2026-12-16T08:40:00Z",
+     "medio": "Salmonexpert"
+    },
+    {
+     "titulo": "Multi X, Skretting y Veramaris generan alianza para fortalecer suministro de omega-3 EPA+DHA",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVZ5cG9ySVRKd2lXcjNfdm9kYUxhMWxGQjFhN1NzVlU1amVOQUtPNFFNREl3NXFESEFydUxESVA3ZzZWSlFZcHdXWUY1eFItaTRJVG0ydzVFTDMyU0wyc2tlSnZKUFhwakE4Yl83S3ZILWZXNGkzeWd5RUpsRjhuQUxocTFjMzRWeVUtcThPeUkyNW83MzY1alNiQklWRkhId0Ezckw0U19fUk9GYWRoQml2ejljbEZ6OWxyMkVkS1U2YjlyUmNZVkluVWl2MXl1YXlxa080UHhWaEsyckFqSmI4Zno3UVM2SmhKOE9UbHEtdUFkd3c?oc=5",
+     "fecha": "2026-12-16T08:30:00Z",
+     "medio": "Salmonexpert"
+    },
+    {
      "titulo": "Los detalles del informe sanitario y de uso de fármacos en la salmonicultura chilena",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdXU0MVFtLTVQN0JBWTNnM2JqUV9YaWdyaWpBbWV2N05acXo2MlNTemZvMTRrd1k4dmItYnFNNkJDaTZZWGN0UkNUSmZncmY5bzJLbzRiV2NESzRHY0RJUWNNZXQyWEJZWnFNaVoxdHZ1ck4yVVFqS3RxZEpzbUJrVFRTX0FXY2k1c2FaYjkzbXA2cXpPVTdqb1RsWld0NWllalhzMTFMSWdhdFJsbFc0cG9kZFNoVjl6YTFvdUJWdWg3R05aOExnZU1XQzdCVU1kbWJuTTZBZlZWeUtCOWFSLUN5QXVjTEUyRjlpMjdSeEd5SFNu?oc=5",
      "fecha": "2026-12-16T08:20:00Z",
@@ -255,6 +249,12 @@
      "titulo": "Seminars 2025",
      "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3c1pLZ05BMlk3VFRYVkhORjdYWENDeTBvRWFmQ0pFSXJOWDY2Zl8wZmpoeE1kLTJDVHgxOWNVQm1RNFdweUhYUGhtYkxFYzZEc2NJemRiNDV6MTYxcjkzdUc4bWJuMkttRFE?oc=5",
      "fecha": "2026-12-15T21:41:48Z",
+     "medio": "Salmonexpert"
+    },
+    {
+     "titulo": "Startup Lab Patagonia abre convocatoria para su programa de aceleración de startups biotech",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU2hHQ0ZrLUR1RktHSFFGVDNFZzgxUU9jT214MEo1T0dYeFI5MkUxMmZGTE9ra0xzNjlCYnlZTTFQaEdLMTJQSHhXRjJCT0c3YkZJekd1bndmSzZGZUpkN0JwSkNXUm1mRnlPdktXZkxnYVJ6eEZydjZYMXF6RjRWOEp3Vnp6WVdlZ29qcHl2LVdpd2tBRXp3UnFadDJWcmJYVDNNNnhsVW0yeGhfS09ZSnVNRjBtTDRsaHV2bzZTNEJGd29iRmF5UUdwb0o5SXNUWmtJNE5qZDJjZnl1Zk5wSE9OcWFmbGkwYkJFdE9nUzZjSU9MWXZRY20tMkFKZw?oc=5",
+     "fecha": "2026-12-15T15:20:00Z",
      "medio": "Salmonexpert"
     }
    ]
@@ -427,9 +427,9 @@
    "items": [
     {
      "titulo": "Salmonicultura de Los Lagos coordina acciones ante fenómeno de El Niño y eventuales floraciones algales",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUWJQTU96dlVVYjZMdnBrdXJxV01IZTgyY3JkNG9YZndTcFZuWFJxcUlWM1oydUp6Y3RMRzlxNk05QVZGQnhTenFYSUdTaGFXVnNmSGY2VkhRcWVhNy1vUXpldXBUazhRd3htaDZRbzBNX3o0VFNldm9KOGRWSlE5WWtUUVBudzNNclJSc09kaFNZc2ZaM2Q5X3JzRHUxR3lzNVdzMjV4c3o2M083Z0p4S21qU1JPUWFfeXdzQnk0U1J2b1gyUEhXRg?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnhkeVdVLXliSzc4YklUMjMxTU80Q201Vm1jSklVRDJpX2RqYldma3RBTDNsN1dSQ2JEWGp5R2RJZkRrV01PSWZyUFpyRzM2VXBpVTlkc2ljZUViMWl1eGRrWmtERHdtdTRWYUlFSnQ4VXUwWTJjM19aY3dJd1AtRzltckNpeWFlQTlkVEFicEc3U2g1RGFKajRSX05ZZEE2eFhaa2MtdUhfYi1hTm1ERmFTZ3cybkpmWnNRVXdKcw?oc=5",
      "fecha": "2026-12-19T11:00:01Z",
-     "medio": "Diario De Puerto Montt"
+     "medio": "Diario Chiloé"
     },
     {
      "titulo": "Multan con más de $5 millones a armador sorprendido extrayendo erizos ilegalmente en Aysén",

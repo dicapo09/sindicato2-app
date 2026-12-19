@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:44:51Z",
+ "actualizado": "2026-12-19T18:47:32Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -120,12 +120,6 @@
      "medio": "EFE - Agencia de noticias"
     },
     {
-     "titulo": "El banco central colombiano eleva la tasa de interés hasta el 12,50 %",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNejRiMnhSb0xxUnhVZW45N2pUUVQzaXdDLUdmaE5kWHdNTmVvTHU5RFhGV0JsVmd4MVZZMC1UMHFWMUZzN05Hemw4djZrdnVuR3g4UEM3YURKbnVPVDNaRkdzd0d5ajBCajRQMUxfVXJhZ25YN210bFdSS1F1R1BGdFJTQTFmRTNfNjVoUG51ZmlvWEVMZ2Y0MWJCT0E0VzdLbHNSeGZKZUZGSFNXU19iUnhrU2VoRGFmMWFz0gHWAUFVX3lxTFBuR0ZPcktuZ3hhQlhDVkVqM3hseTgxLU1HSm9KeFFFRFQwWFR5dFhCUkxFa3Z6ekQ0dHlPQTlRRE9WbE1uNUU2VWxFOEhCcDRRcUlXU01MVzBDN3ZHY1hqNjdycnotajk5SW1RSlppQVpmb2lTTmVON1ZtY3lPaHJzaWlaYmNjaGs1S0dQQk9VLTlicDd4RGlNRkwya21TQ01KU1FqcFBobjBIb3c0bW9GcTVQUHpBclFxMWJWaUltR2o0YmpVTFZWeWdTR25iY044WEZHdFE?oc=5",
-     "fecha": "2026-12-18T18:48:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "Axel Christensen por el alza de la tasa de interés y las expectativas del Banco Central para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbm9BRnVMeE1mQjFnTGI2czcxNUtvWUNwazdpa2ZWUkF0WEJxUVN0ZGpENFdFWWNRdnlqclpydmJZTUdYX2ptUW1pRUswWU4wcXdYLXdTVTRzUmVNWjNzOUIxbUttUEpYdWR4UWlETFFudXhVWFJLYU9OX2RaUVA3THN1RXVvZWcta0VzOEtydThXTFhSblhNbWVETFJ3RFFYbkxsdERKN3kxcE9CSXAyUkVNODBOWi1zTkVrS0M2b211ZVBWcXNZ?oc=5",
      "fecha": "2026-12-18T18:18:51Z",
@@ -186,6 +180,12 @@
      "medio": "El Mostrador"
     },
     {
+     "titulo": "Banco Central publicó el Informe de Política Monetaria (IPoM) de diciembre de 2026: inflación en aumento y recesión presente",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa3B5SkFhYmlvMzVjbWdvT0hwY1RhWWUyVWoza044dHB0c202ZTltTzRiTXhDeVNheEZ1aFBCYTY5WDJLSVFub3hDQmVKemJwb2pteWtfdlB0clBPc0N3UkRvVHdnWU9rTjM5dHh6cnJkNDZLd3ZYMi11S19MVTZpTHZodjdpbWhfWHoza0RCaHY0ajkwR1FNcjVfMFFUdHowcHdFVjdNeGlsY1FsX0R1eDd1NW9DbThNd1lOY1EyOVdyQTFJUFFnRXdycDJTeG9uMXlxbndDRV8yY29PV3VLeWMzOHFBNm1mUDVoZHhDbnc5UQ?oc=5",
+     "fecha": "2026-12-17T03:01:33Z",
+     "medio": "Diario El Heraldo · Linares Chile"
+    },
+    {
      "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2FaZ2w2QjVjNm9GSEYzZlVqOHg5ZE1ueHJGc0JEYVU4dV96XzNoMVVCTEU5Y3lLUl8td241cGU5MXBQXzg5X3RRN0FFb3UtNFFobFFjLXJ4YS1uZUNvRVhRZHRYUU02YS1VMXFzekw4MXR6clNOdF9HdFV2azlfTjJ3MjJ2QWdkNVF6Ty05aXVVbUFORWNISVp1R0ZXU2hQTF9FbkRua3VONmNrTzV2VlZnTTdDLVE?oc=5",
      "fecha": "2026-12-16T23:50:00Z",
@@ -202,6 +202,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTDFNZnV4TkwxTEQtY1N4M3IzN003aUVKUlVUcFZqcjZqSGNIUmN3N2RsWEsyWHQ5NE9JNkdKY2JrR1pZbWtsQ241UkdsQS13QWFWdjdGMFVqS2dONUc5N1QwU2l4OFlxS2tteGdfZXEtLTdYOVpMSDBFRFA3clZJaExmOHoxOTR3VzJzUlI5SzVoSGJuUnV2ZEU0MlIzT3VsZFRtWTVxUDhJaGRtX2Y0WEFqVWtiU2lOUENFUkQxY2t2ampHdUJlUTBQdw?oc=5",
      "fecha": "2026-12-18T15:36:16Z",
      "medio": "MarketScreener España"
+    },
+    {
+     "titulo": "Los bancos se suman al paro de la CGT del lunes 21: qué servicios afecta",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXR0Y19UbEhoa1NEQkpjUUlXYXBiS3ZINFdER3RpT2RYWWVPZ2JmZ2MzZHVmYXpLREdZRDlWaFFTdTczRXM3bVRtREdzSmo5emViUTl5dVFyOGRDeDdRV0E5U0FLMGZRYlRYTmlXZnFLT2xHaVBxVGVpMDRmektBSXJpWkR1SGZMTkZUblhqMHJ1MFFGMlRYUTFsQ2tnT0pXUkRmNlNVcXJYdVpUYXJDNG9KOHpGX19IMVHSAb8BQVVfeXFMTzhUbkE3dklXUEpBT21NVzAtU3hVX2daVExlLVl4WmRocHpuVTlwblpRd3VtUWJBdDdWeThhTy1wcHN6RGJpd0JUdUZpM2RoSzE0ZUY2Q1E2MzJJaGxrM09sX0hiMGs0WTJPVjNMZkU4THhWdVJSRmliQ09CYVVjc3MtenZxLXo1T1AyYzZjeHFMaU41dUhIMTFWYXQtdklqbWQzcWgyR1BOYVllR19XOFZZSTVkVWtub0lfNW1RVFE?oc=5",
+     "fecha": "2026-12-17T20:42:00Z",
+     "medio": "iProfesional"
     },
     {
      "titulo": "Bancarios ratificaron el paro para este jueves",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazUyWWlWQWtkQ0pLM1IxbEVTRXpnS1JUMkl5ZEpsa3Y2Sl9HdTVnbE92N2ZKYTZLNnRSV3U3RG8tbmxWbXUwZk1fdEY4QzVNRGlxQnRrenVwclk1SmpiTTU3SERFQkxBUHYwU3lZMm5CMjFFSTA3TkNabkxGWllXUnlvYjFBSm52WThndDNBYzN2WFVrRVN6N1h5UVRQNU96LWtOcm1OeHQ?oc=5",
      "fecha": "2026-11-26T08:00:00Z",
      "medio": "HolaSalta Noticias"
-    },
-    {
-     "titulo": "Paros por despidos en el Banco Santander: qué días se verá afectada la atención",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1BraDBGMHRoWUd4MVEwTDN6MExqOHUwWG1BalpVOTNJd1FuOTVwNkpYMzFCRlVyYlZKb2Y0cVJXTWtibzdKVkwwSXE3MV9kMmpnLXl4ZmhLRHFnb1ZUOHlvTDRDOEhya1EzajhNb2YwUXBIT3p4cHRZT3RFMldxZXV0T1hQWGpXS1I1SWNEM0I1bGU1SnlPT21R?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
-     "medio": "Gestión Sindical"
     }
    ]
   },

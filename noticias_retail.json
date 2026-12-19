@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-19T12:44:47Z",
+ "actualizado": "2026-12-19T18:47:28Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Qué marcas del retail lideran en las respuestas de la IA en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDZxbjNLREFXeGhPVGhwYWJKZDZZQ0QzdmdHMnFobXluQTFWMWZWZ0t0UzdxZk9ha29SMHZKWmlyWV9VWnBveWxTZ2JGOGk2bE9JcEpPRnlENnY2bzBfRWoweXBlUzV4ZU42QkVQU0N2OEZTQXB0QkpGLXRUUTY3bm91WWhwbndFaU8wdDU0QnRTMnp4Uk1aVFRwWUcyODE0SlJCWnE2Ukp4SWVuNUJxTlBhRDlQbGRvUVhBMFU4QlhMZFdaa1F4WkdUaFdGWWhHdVBHckhVSzE?oc=5",
+     "fecha": "2026-12-19T13:49:44Z",
+     "medio": "Supermercado Al Día"
+    },
     {
      "titulo": "SMU repasa su 2026 y fija objetivos para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenBxRTNlUGlsczhZMW1ZQS0wQW55NmZSVjVUc0Z1ZUZSOXZDR1cyNDdOZ3VhclExZTZIcjBOVzN3eEdacnhwM0ZPRm9acl9sOE01bHVYN3NHMERZUFFGN0VuUjlqaElVWEdITndyR0xMejg3eGRJU2pCTDJfMjRzS2M2bVFSNXlhcE9r?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "Walmart Chile abrirá en 2027 convocatoria para proveedores de Valparaíso",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Supermercado Al Día"
     }
    ]
   },
@@ -101,6 +101,18 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Caso Fadechi: presidente del sindicato y presunto líder de brazo armado quedan en prisión preventiva en el Biobío",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOazhCWGlWaUxYc05PTURXcV8yeTR1QW9LSElWalRsWmY2THRyRktRT24zUTI3bjlSOGNDU1pIOHY1OGFDNmNLcWRLYWFlR3BZZ2htc0taTHhzYzA3bnR6c0Fjc293WUstdHYycWdnSW1RckhUWENTUWdHVTlaWlJlM1JpVGxabnl2cFppTDVXaHJPQXNYZVp2aXRrVTlidkl6VkFOcVM2T0t5VWhJQzBTRUt2Q1I5U0VhT1FRaHBVRmpLS1RuQ3B3czBYaUdZOXk3Rk9oWFlRVzA?oc=5",
+     "fecha": "2026-12-19T15:00:00Z",
+     "medio": "Sabes.cl"
+    },
+    {
+     "titulo": "Prisión preventiva para el líder del sindicato del crimen y otros ocho imputados en el Biobío",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc0ZZMkZTb05kX2RjbUR1NUNPcmFEMU9pN1pyeV9YT1Z2X0VEb3dDQ1djNTJWdjJQSklkazJiaEZWYmxZOUs3UFk3WXdwLWNncVFVa0ExVC1jQzY4YW1sbjBsb29IbzZhNURzVHRjb1NzUnlCR2pQTk9fVkVESHZDNlY5YVc3emlsbE5TVTB0al9hSXhZVkIxcFMxUklxMHJLVmwteHllbUpic1FVUDZGY215OG1tWEx0eC1acjAwVHV5TVJHNE1zLVQ0Ums0Qm9CV1dQRGZ1VGE?oc=5",
+     "fecha": "2026-12-19T14:27:16Z",
+     "medio": "El Mostrador"
+    },
     {
      "titulo": "Sigue la tercera jornada de formalización contra cúpula de sindicato minero vinculado a red criminal",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOS1VuQXNPNE9idTBhVTVsYkIzQUQ4YlJMWGRDRnBDX08yZWVVUlowSGF5UktQYWs4Sl8tdFE2dEpETFJQYnV5QUthWDV1bk5LR3locTYzaVdEelFpZG5VWkV5NnlicG9hdkxpM3UzR0hyMGpwekZEMkRfWWg5eVJqMTFFLVdmZkUtYUp3aEdBWGV0bTRvblNoVWdmRFdleWlSaWhWdGpyN09IbDFBRm50UGM3S1R4eU5MV1lkbGFqalRLWWhzV2Qxd2xYLUVXeThuQ1pJU3FKTGpvOFk?oc=5",
@@ -123,12 +135,6 @@
      "titulo": "Sindicato 3 de Marzo continúa en protesta, afirma su líder; pagos no han sido liberados, dice",
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeG9zanowMV9rS25tUTV1VGZkMmdEbTJJLTc4elhSZzE2cENHOVlSalIxeEVMS1YwaXp6V1FudUxZeTlRdkY5YjRpX2VMNW5UbmxpY2FQZ0NpSGVhM2pJTlF3ZEVId1hOcUFHVm1taWNLdkxQaGZIcGp1LUlTZjIzd1Yza21WYWh2ZjhkeFk2Tm16RFJmUFI3bVVBdWFZT0pvRmRpTFdvWF9Zd3hDMmdiY2tvdjlVcVJ2ZFNocEc1WV9WQktQSmFCWk5R?oc=5",
      "fecha": "2026-12-18T03:26:43Z",
-     "medio": "Primera Línea"
-    },
-    {
-     "titulo": "Detienen a Arturo “N”, primo de líder de Nuevo Imperio, y a objetivos prioritarios en Edomex",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTNLTE84aWJSeFNwbWdNNDRpVTg0b1pUV2p3ZzJPalp5dE81VHZ3em1YXzhrc3BMN21JUVNySjlveDRFbG1lOE1RRGQ5dXJWUVFNZWNmUm1TWjdtSzNVNWVuZVh1NEpzRjM1d1daR2hJel9vZ0VCWE5Qd0JhRFdYU3A0bXZIdzVJdXB4cWRRWldSUFVIb0tRQXdGR0Rxc3NmQlY1NkZ0UV81VUo5eGVkVUloWlZmdUp5YU0wT2U2a01jXzg3NmR3?oc=5",
-     "fecha": "2026-12-18T00:23:43Z",
      "medio": "Primera Línea"
     },
     {
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUJ5NjBKZVl5NDZYX1gyamJWN1R1X1RHUGZxd0p0d2pBd0prclpYcjF5RUxTNVRuZDl1ak80Ym5kMFRuZnVQM1NCdFJEb1h4UVpwZGplVmd3SkNJempQUnBYTkNMU0ppbmdpUlVWNTIxVnlScEg3U2tnVEhWYnBwYUtJWkRFMHFKMkRLdGdRXzFvLWtlUFp3ZjZORWluLTZ6T2FRMk9JbXl5c0YzZlNTNkU2RzN3TlE?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
      "medio": "El Canal Marítimo y Logístico"
-    },
-    {
-     "titulo": "Se reúne Mariano Ortega con Napoleón Gómez Urrutia, líder del Sindicato Minero",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVVZRUVIMW5FOWJnZ2cwdWZvTnBHcFIwWlVFYm51RXh1alhlVElEaGRLZ1R2OEI3bENOLTRfUlF4ODdkMTQ3d3lnYXFuZ09ja1BlcXhlczBnOGRSeVhUdHpySjZ0dU84V09rblpzQ0hkLU9YdE9qOFI5ZnhTVUJRZUwzQlAzNU5FdWNCSThSdEYwaFM1ck9kZFlDR1lSbTJmWlNld3hyOG1OTnBWQ1JYMnlvM2w5UQ?oc=5",
-     "fecha": "2026-12-10T00:03:34Z",
-     "medio": "Gente del Balsas"
     }
    ]
   },
@@ -276,16 +276,16 @@
      "medio": "AS Chile"
     },
     {
-     "titulo": "Avanza proyecto que pone fin al feriado irrenunciable en elecciones: Cámara lo despacho al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3lwakN0MEJwR2VsYXl3QVduS2hNZk5td3BqMzlhX0JVbE9GTTRMQXZSMzJTeEFta0VoQ0FwNHI4aHByaHJYOHlIUXAwajJCVDZoN29Ldm1xRzkzM0N5ck1rNUVLWU0yQThabGdWRVdKOXV5UUJHa3g0YXJLSGtBM2V6bXZFTTRWNDNuVjREanl6Ynd1M0U2YVZyTVQxbml5NkEwVGRETzJZOG11TlpxeTVQZkxjVm9qcFVqWG1aTW4zazNfVkE?oc=5",
-     "fecha": "2026-06-10T07:00:00Z",
-     "medio": "CNN Chile"
-    },
-    {
      "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
      "fecha": "2026-06-10T07:00:00Z",
      "medio": "ADN Radio"
+    },
+    {
+     "titulo": "Diputados aprueban proyecto que pone fin a un feriado irrenunciable: Cómo afecta la medida a los trabajadores",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3BWWjI3ak5jZzVjMFZ4Y2V4Nk1XcmY5Z1AxZjFPVkh3QmRwZXBITkZfSDRvb1REZmJHOER4YXFQdzhPMVVOTUZYZW5QS2diZ2NWMXJROGR4RTJ0WGVxN1F5MDlwcS1DYUlHZzhQRkVERUR5WC1BNEZUVnlESGtlS3ByRlpiMHhPb2oyUDlOQnhHMURRUEwzRFdRU3Z3N1ZTSWJ4TmVhMHJwTjRkYmN2WG8ySURjdVJTaHBfM2RYdEwyLXVnNzV2aGQ0a1lPMXZJRnpfYTRCZmJlcUlqTTNWdy0ya27SAeoBQVVfeXFMTkNoNXNTa0ZRU3JjYTBlMTVyVTZzd1VlRTI2eFFwalVhdFcyOEdFd29QckViekl4Um8xZU4yLW03WVBuTVdkaDVzSWxVaS1QUGcxcXFWNFZLNnUtTE9OWWJEZ3Nic1JMZXJ2dm5hdzd4dlRHaHZWbEYzS0FhMUJSdjFXQ2VxbjJ3Q3FXNFBWSlZ2ektIRWtJMTRCeklWY25tckgyb1B4bHFqS0J2X3NuOVZCdTVQV2JDWURnbXRFcjZRNV9oVzhkSElGb0tZYmJMUi1WeURfSU9ncXoxSVJneVZrazZsang4NnRB?oc=5",
+     "fecha": "2026-06-10T07:00:00Z",
+     "medio": "Radio Pudahuel"
     }
    ]
   },
@@ -293,6 +293,12 @@
    "clave": "araucania",
    "nombre": "Comercio en La Araucanía",
    "items": [
+    {
+     "titulo": "Seremi de Salud retiene más de 200 juguetes por no dar cumplimiento a la normativa sanitaria vigente",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMjFiUHJBM2R2NGFtMDFBRlk0UVpTdkpjQXByaElyZlBYWmNjN0t6Q3NLOXVBcFo3N0hpTVVUczRZMFc5emZvNE40VFpkcU5fWHhINzFYYjVxU3BvVnRCRF9wQndmc0ZJUE5nM2JpdWsyd1dBdVphYnpoTnFKWlp3RGMxUXJHZVI0OFRtRFpqdw?oc=5",
+     "fecha": "2026-12-19T13:31:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
     {
      "titulo": "CÁMARA DE COMERCIO DE LA ARAUCANÍA ADVIERTE SOBRE EL COMPLEJO ESCENARIO QUE VIVEN LAS VENTAS DEL SECTOR",
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQkdKcDFyTDZCSnVSbkpKZlN2WjlKREd5WjdRLUJJZVprT3dkbDJENGI2bUw3TEJ5SHUwbXBjVTgxVVRWc3Z1Q056MElYXy1uRXBXMmxSeWdZM00yZ2tKTXo3dGFvQU9yOGpDSy1xaWs0ZG9QOExBb0hPQ0hPc1VueTVKQnp5M1JyeG5KRVFhc0pUMUxzaWtkTHRTZjZkbFJBSjNNa19tQzlSalhXNjZLSUNkRXRMdjBHVHhDdzJsZ0t5MGhobjU0VnVUa0dLTmRyOGVINTFyNmgxMXhQM0syOENR?oc=5",
@@ -310,12 +316,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaXRTZTA1QWs4U2VPZE9TYWpIZEZ5TFowRG1xV1RiSm9zNFNBeWRsR0M4MWU5X0o4bWNiYXk2REo3RzEwWnEwSkMybGlLVFQwRy1hQ1RFbjFJSjBjWWljYWtpdFVOUjY2VUNCRnVOYTFtak9XcmU1YV9CWXFWVjRRbVVldFlwaTZZeHZXWlc1a3FkZW42SmpGbUxGcHNRdWtPeGpLYW1mWnkxXzE1aGYxWmpOSGpOU2tfbzhWSE9yaHNTQ2lQakhwbXRycVEtSnlyU0xSRHFRQ1Y0RkZvWlJMWjk0UHdCZXp4YnF0NFFzeVo?oc=5",
      "fecha": "2026-12-18T09:54:03Z",
      "medio": "Temuco Diario"
-    },
-    {
-     "titulo": "SEREMI DE SALUD RETIENE MÁS DE 200 JUGUETES POR INCUMPLIR LA NORMATIVA SANITARIA EN LA ARAUCANÍA",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQek1EWHhIWlFianE5aG1WTU1ObFpYYWhMYmpnT3lmNkdfY3lRZDU3eXRzZHBRS2tYMTR2dmRHbmF1VWU0MUFXWjM2YkVTb2F5YnRieXREZVYxa2plRl9uOXJMME00YUQ4cHdNd0VIdWZhRGVQRWhINlJ4NTNHaW9Hai1SZHphQW43cmZnOE0xSVY3akItcHByaDNyU2lDNEZhbVNUSzJXcDE1WmZPUllmUktRNWNfZHhMazlmV3NPQVdkdHFST0NLc0tHUzBTM2M1RXZ2czRPdDk?oc=5",
-     "fecha": "2026-12-17T20:50:37Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "INSTITUCIONES DEL GOBIERNO, POLICIAS Y MUNICIPIO DE TEMUCO REALIZARON OPERATIVO DE FISCALIZACION PARA CONTROLAR EL COMERCIO CLANDESTINO",
@@ -366,12 +366,6 @@
      "medio": "Agenda Logística"
     },
     {
-     "titulo": "Una tienda de artículos deportivos llega a Temuco: revisa dónde está ubicada y qué disciplinas prioriza",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkxPQ3MzUE1wdWp5ZTMwZjVvLS1USk5KR1hRYXJ3ZFNtanItZzlOU1lpdVRiYmJFdGFfSEpkYk0tRFRiTmgya2o4Y1NrSndlQ0hnckk5QThPalVZU1NXa21uMGlUTGxyYVhJX01kckVpMjBVLVVvZWk1REpJRVZ2dmRkci1mYTJ1MENmc0RfRXU3T3c4VHZQTlM1WExQdDVackZmTkxIRHlvZUFraExfdHBucFkwczBFRms0cTRJWW5vZw?oc=5",
-     "fecha": "2026-12-07T19:07:00Z",
-     "medio": "La Opiñon.cl, Noticias de Temuco y Araucanía"
-    },
-    {
      "titulo": "Cenco Temuco suma 69 locales con ampliación de 16.600 m² y llega a 223 tiendas",
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEtZQUdzblFlaUNwVTBaX2hwRUNhVTlKbnhIS1RJNmhlb2tvdlozMVE2M2lrX3pxazNiUTRTVl83VmgwTW1vajBtUHlHSnBkOHpYSHZLNFhTWk1oWkhjV0NaRTB3ZHRRcHRRUUNGT2tfZkZObTB1MXVBZEtoUFc1eXVXVnJER29vTGRQUVNYcE04Q1hzb01ZVkxOWUFpYXhuQWxibWxBQVMtZzMtNEZxdldMeFNZZw?oc=5",
      "fecha": "2026-12-07T18:26:50Z",
@@ -381,6 +375,12 @@
      "titulo": "Municipio retira puestos de comida rápida ilegales tras denuncias por amenazas en el centro de Temuco",
      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV28wQ1lLdEdsOXc4UTZqdXRJNHRoRC16X2Z5VUUyMjR2dUVlMFdZcnFLcEY4M1pyVmk3MzVBbnh4QzhGb3dqdkNFQUNwc2xDbU5RdW9XREoxZFF3TW1vMC1aVk10dFlaTE9GajRZcWRiMzVoVUlUWV9EYm9PRzFPYXhYMHBTUQ?oc=5",
      "fecha": "2026-12-05T07:06:40Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Sercotec entrega generadores eléctricos a 19 negocios del barrio comercial Kuralaba de Lumaco",
+     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGtkOXJZODFTOEJJdFd2VWxVaEREVDBzMU5CUzhCT3dyVTFZOW1KZWE0NUJYNDRpRFMzeC1naDZJV0hyWGNFdVhoaW44Y3lKemNiNHFkdmZ4ZjNxOEJqZXRzUWJNTmFOVFBvb3lUS2lROUZfcTJwS3dQT2YyVkQ3dnZISXZaTEU?oc=5",
+     "fecha": "2026-12-05T04:14:49Z",
      "medio": "Alerta Noticias Temuco.cl"
     }
    ]
