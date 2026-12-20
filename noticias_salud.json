@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T12:51:05Z",
+ "actualizado": "2026-12-20T18:48:50Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -102,6 +102,12 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
+     "titulo": "ANEF Y AFFINDH asisten a la presentación del informe anual del INDH sobre el panorama de los DD.HH. en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUdBcEtwUkU4SVhlajI3UEtTa182dFNfUl84bmxYTHRLd29YUU5SNWYtaHloaXdZaWYxUklpSkRkQ3Zua0hCVlMyTjJOLVIyTExNYXVWNy12SXZ5bWM4aWhyR1BzZkVvZnRTbmxTMncyWDhoU3ZJZi1xUDhtTkFvZExkRS1wa3F4LXJ3TUZlWjZybjlKUGVtMlBOYUlzNU9OWU4tMlZQZ1YxaVRxZHNUQm1LUVE3b1V2OHdKcmVyazZJdw?oc=5",
+     "fecha": "2026-12-20T13:55:07Z",
+     "medio": "anef chile"
+    },
+    {
      "titulo": "ANEF participa en tercera reunión de comisión que revisará las no renovaciones de contratas en el sector público.",
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNXZiYjViUkxMaU1jZE5wYnUxX2V6YThFYkpTS1ZyQTVmSTlYTWFRcU11T0QxVmlCNjAxbjZtbFM0bVNFdWV2d0tzaVVFQUhxRVlTb0FoOXN5cEJNbFd5UGJtVC01bnVWMkFnT2VBVEhNdDFNaGpZLVVMTFdlMEpiVTg3XzBRLTNET0R6dlFycjRSMHNOVGxPdkZWYzJZaml0bkgxUEVPOWNjeGprZUJBQUVISm1OeFVkMTdrd0ZEWHR1X0xSdjVWT2NvN3RFUTdaS0duZGpzVF9EY3FpSzBOUm01amNDX2M?oc=5",
      "fecha": "2026-12-20T03:51:30Z",
@@ -135,12 +141,6 @@
      "titulo": "ANEF Coquimbo respalda a las y los trabajadores de la JUNJI en movilización",
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEkyTG9QQ2NDdjNMaDJaV0ViRWJFdjNxS2EtVno4WTUzNEZGT1ZSeEowcTNiOF9KQk9xT1U0NUNTT1l6OTExdWs5QkFXTVZ5bjVqV1g2MXEwY2pUaXFVODFWRzgyMXBkRDRDNXNGMTl3RDVTZkVlQ2VQZndJMVFScDRLblhzM1hhdkFmamRyd1Myc2tDb1Q0?oc=5",
      "fecha": "2026-12-19T19:22:56Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-19T16:52:55Z",
      "medio": "anef chile"
     },
     {
@@ -198,10 +198,10 @@
    "nombre": "Sector público",
    "items": [
     {
-     "titulo": "Reajuste del Sector Público: Comisión de Hacienda declara inadmisible el artículo 102 tras gestiones de la Mesa del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGdQc3QxNE03bElyYWRYa2xoREJuQnNBYVluRGtJMWlESnJud1JqeWZzSE9TNWxLM0hqQm92cTR6X1E3TkczdmMwaEhwQnZJbHgwMGpWQnJJV1pxQVJQdlpGSXJVQ2tFeFNyMjFVVXEzSnBqbXR6V1ZNYnJTT1pVNGxIcXlQNXBXQnRWV09sVGJSQmRseTcwNTBpRjNHbkVrdW84S25POEhNQzFBRFNHbVhGOTBCZFlXNU5GMldNUC1mXzlnLTU3d0JLRHRpdTRlZk95WkR4VnBhcHN3SjVN?oc=5",
-     "fecha": "2026-12-19T16:52:55Z",
-     "medio": "anef chile"
+     "titulo": "Reajuste del sector público, sanciones penales e infertilidad: los proyectos que avanzaron en la Cámara",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRmZuT2ZkZ1hfdWtiR1ZtY19kZ2xwU2lWbGJqNjZ6eThRQnhIcG9McmhJQlQwWUlkXzBoMzlNU2lVOEhGTGMzUDZNR2lRMUJlUUZVUGFmUXJVUXR1cWZpRGtFRFI0V19vdlhMdVRuZGEyaHlEWDdzMVFFd3AySEk0ODZWYVhjM1BWM2JwdWJtTzIwdnNlUFBDZUxmSlNBVjJKZk9PYWFBbDNYSVdaNEpMb1gyU09pTXUtS0IyUzZGQTVaNmJ3SDladWlkdDVVRkVtR0NQN0lEWnFvc1ptQ0xpZFltcw?oc=5",
+     "fecha": "2026-12-20T17:40:41Z",
+     "medio": "Radio Pauta 100.5"
     },
     {
      "titulo": "reajuste del sector público",
@@ -246,12 +246,6 @@
      "medio": "24horas"
     },
     {
-     "titulo": "El Senado despacha el reajuste del sector público: cómo se aplicaría el 4,6% y qué falta para el pago",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM3NSdHpEUUZOeUJNSTZ6VWlfWGQxaDZpVHRqNllrY1dNaHVMdHB1blh2d1B5ZktpUHU4djlpZ0d3NDhhd2RCcHA4eXdtY3hxajh6c1FZbDgxdnJuMjA0QTlXOVhHNlFKT3FUX3ltQkktQjI0OEljUklKMXhlVUh5OG9XZUhrZGJ0ZFJrVXZWaHJkR1VoUEFGR2o5TmJyVGxYczhlWTNxdHZtSE9PaHpHNDBSLW00ZE1OVEZQUUpR?oc=5",
-     "fecha": "2026-12-17T03:13:45Z",
-     "medio": "DUPLOS.CL"
-    },
-    {
      "titulo": "Senado despacha a tercer trámite Proyecto de Reajuste del Sector Público",
      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTczQkM3NzJmZVBHMl9lS0ZUc1JWalBvQVZrRzltVjhuM3NkTVZEWU5vbnlKV2lhbHZLTzJidlhHNHBpRGJJUDFheG9pRHZHSlRyclNQWjdoX3pPLWpJU0xUZjFPUXRLS04wZDc4T3k3dXBDZkFUVXJGRXNDcTlKQ09Ua0QyR1QxTWVZQk5pUFZneWxGbjVzcjdBdldTdw?oc=5",
      "fecha": "2026-12-17T02:55:00Z",
@@ -285,7 +279,13 @@
      "titulo": "Cámara aprueba reajuste del sector público del 4,6%: ¿Qué falta para que comience a pagarse?",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQblhydF81OHpJSklVazh6OEtKaVJLRmRMMkNWWlZyNWMwRjJDc2VHbGI3Vll6WUhsM0xSMm9hb0c2MjhTeHJrTEZWRU5PTjN2VjR5SzBsUEROZ0JaQmU2Y2cwYjlRN1lKMFVvTWZJR184NVJQN19NUUxaSnNOZ0VHeW9MVFZKaE1KSkJ5ZVNiOUtKNExLaHkxak90aW5NOTlzRV9CSDFJLTZUc0pVcWdTRGVaZnVyWndCOThGQVc5VXN6RE1EU19iNA?oc=5",
      "fecha": "2026-12-15T11:56:22Z",
-     "medio": "El Observatodo"
+     "medio": "elobservatodo.cl"
+    },
+    {
+     "titulo": "Reajuste del sector público avanza en el Congreso, pero comisión rechaza nuevos recursos para TVN",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk1kdk50N2F2Ulhub2NzcXN0ODQ0TE1ocERwTW5mdkt5alR3NE9oV0dHVnV1aXFLOGRXaENraHA5eW1RLUJtRVdPVWE3VUZTYmNia29KVUl4enNaSWY2VFlIX1dtbTgxajJqTlFTM2phcldybzVYT1pVaUpNd1JjVGtlWHZTRlhSUEs1WHhYV1M5WFhVLWRHQ1lSUC14dGlxMTBLZVRvbWdURmp0U1NaejhSOWFOUWtMVHV3?oc=5",
+     "fecha": "2026-12-15T11:02:37Z",
+     "medio": "Publimicro"
     }
    ]
   },
@@ -306,18 +306,6 @@
      "medio": "Loncoche Informado"
     },
     {
-     "titulo": "Temuco proyecta ampliar su red de atención primaria con nuevo Cesfam durante el primer trimestre de 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaHo5RVRjRXFHTGg1dW5zWDhGZHVrNUx6TWpXSEtyWG1KSVRVX2ViZDJqZkxvaTA2YmFmYlgycXA2dDNRN2xWVl9PdDhtNWhUQ2VlTWkzMXdWZjNybkI3cnZBRXFwY2tuSWdkUzJnRjV1SmRVWU1BeGUzVlE1WjFVeTFwajZxWGpBbGFRcU5aeHNYUHl1c28zUmFtbEx2NmFnSjVGM0hrNWtKa3NnenRWczh5bU5VTXA1Y2RhbXE2am45SnFEM0E?oc=5",
-     "fecha": "2026-12-18T10:22:51Z",
-     "medio": "Publimicro"
-    },
-    {
-     "titulo": "Accidente laboral cobra la vida a trabajador en el sector amanecer de Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVRqZG4wdjB4MnFhMUI4dmhia0h0NXB4LThiUWZVZHR6YXpGYllMT3AtZHNpR0xDeVd4RzE0R2FyN0w4RE9DYVJocV9FYnF6ZWxFelhDN1BhMVhVcmRTUXRwelRsTl82RmY0YURHNklmbV9USXZlMWRYaE4wLThneGhXOUtEQ2VwMTdQbHV3enFKWlQwNWNTMHhMd1IwUQ?oc=5",
-     "fecha": "2026-12-18T05:03:45Z",
-     "medio": "SoyChile.cl"
-    },
-    {
      "titulo": "CESFAM Pueblo Nuevo recibirá inversión de $2.078 millones",
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVlJPekdibjBmVS1lZXpWd1RRV21rOHNZVkROVkZVSVdVcE1XbEVTd0lpaDU4R0hCc3JBb1UzZE5lWDh0dUZUTFZGclVOYmVMVUJOdG9IQzRzZGZKZHNVUGw2MFdSblFPYUo3bUhlWTdZaWF1ZmhZYi1XaHBNQ3A5MllvWEdrM1gtZzVLVVVBLUxrWHRWVElV?oc=5",
      "fecha": "2026-12-17T22:52:22Z",
@@ -330,6 +318,12 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
+     "titulo": "Accidente laboral cobra la vida a trabajador en el sector amanecer de Temuco",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLVRqZG4wdjB4MnFhMUI4dmhia0h0NXB4LThiUWZVZHR6YXpGYllMT3AtZHNpR0xDeVd4RzE0R2FyN0w4RE9DYVJocV9FYnF6ZWxFelhDN1BhMVhVcmRTUXRwelRsTl82RmY0YURHNklmbV9USXZlMWRYaE4wLThneGhXOUtEQ2VwMTdQbHV3enFKWlQwNWNTMHhMd1IwUQ?oc=5",
+     "fecha": "2026-12-17T18:16:00Z",
+     "medio": "SoyChile.cl"
+    },
+    {
      "titulo": "Fatal accidente laboral en Temuco: caída de materiales desde un camión dejó una persona fallecida",
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMmJmN2JkUHJXSjJBMDV1alVGNk9FNkJBcmFNLThyd2dscktxSS13ZHdlcDRGY215dkFqOXYyUUo4NHhVclNpTFBXUG5Vd29CbkRaOVNaTUdmdV9wN1k0U1hBbG4tazlJMUx0OTUyZ09XZjlkNmRqZ3E2UFhfNHRUbjN1Q1FyVTFHMC1YT2xxUE5RNG9NS1VqNXlEdkhXcko1ei00M0lOUFVkVVpfdHlHeDhCXzlYTUZyODdVazZWRFhHLWxuTU9pWnJiVnjSAeABQVVfeXFMTWF4VGNhRjY0dnFSc1VlSU1PLUktLTlFSzZtNlp0MWExT2M3MVMwOTBjdlhGcUFxSUtXeFJCQy1VVHpIR0tWU29tM3ljZ2JOOUQ1V1ZzdnZFSkFOeS0wSHBoUVlQdFJWOEROR0pvTEo3RVJwbU1aNXlfVUlTMzZyR19WVjMtckQtRWt5Qm10TlEwWUt0SUp5Z3FGMjNZOElSMnI2T2tiX29yVVgwc3R4MjUtQkRrRENKRjFpYVJQV2ZzOGRBTmszOExBTVA5dk9kdjFFUzhlZTVWVWxEN2hBTlg?oc=5",
      "fecha": "2026-12-17T18:11:38Z",
@@ -340,12 +334,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnZsSW8zd2ZZV1hERzdBdzVzMTd5NWNtTVkzdFdORWVEbERuNmI1SlZvQkhvbTNTNWlhYlNLaGtpelJWTG5UWGtsVGwyQWo3YWZSckZKaWFITklFbzdpLXlydTdRcWplSXJkZnEtUnpRcUpOY3V5LTRtX2F6QUhiVk9ENkhrd1FX?oc=5",
      "fecha": "2026-12-17T14:39:38Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Temuco amplía atención de salud y prepara apertura de nuevo Cesfam para 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXVpVDBNd2NiSHJqWlpMd1l0NWtESWJyUS1TS1o3eU9ZUWRtVlJyTGVJeXpBMzVNck1zUXo5bHJLSXRNMWpGa0FQTzVsVVdaTjNFbGw2MjRydXkyTTkxVTFqYXYtMzdDM0Q4THlVTVVMMkVaY0Z6WjBlY0txOHVUNUlVUHNQbkNTQ1dBdERRX1VsVC1HeTJPcmFHMzB6YVVaQnRj?oc=5",
-     "fecha": "2026-12-17T12:56:16Z",
-     "medio": "Diario Tiempo21"
     },
     {
      "titulo": "Más y mejor salud para todas y todos: Este año Temuco llegó a más de 62 mil usuarios con “Aló Red” y “+ Cesfam”",
@@ -382,6 +370,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmlSQWt1S0F6bjl1czJHME02X0VmZVd1X2N1Yk15MzNYckVzMnhycHdlT1AzVkU2UEotZkJUOXdSY1l4RFpmeEtHVTN6ZXpIYmsyeVhsbi1fbWNjNlJVS2txTXZScjhzd2YxTXR5enc3SktmUDZRc3piV2poTzhCQm9KYUhtQkQ1WWowX0hGNTl0Z2N3Z3ZCakNVYXVVM2JtaTRIT0pfc0I3aFVwR0V0ckVQU0xvZDAyZkY5cXBWVnhJZG51Y25XMFZ30gHPAUFVX3lxTE5wS2dTSlNNRXQ0ZDVBNzRYbHZOa1IyM01sbTIwNHdyY1RHUWZJTENsOS10Wm1KZ3JyZWRfYU1lMmx0VzhZRXBvWDZ2T1BiUl9uUFV6TGtoQmE4em9HRHk1QVFkMkpSaHEzRUo0V3VJdU85LW91YU1EQzA1TUwtRTF1eTFTTEVCMThpZmluZ2F2WDFLY1A2N29FRGlhLXBLczdzcU1IdlFYc3YxeGJPRGFTeEl0UGhLcjdxVzBIMHZ0QVloLURNWndla05NdnhEUQ?oc=5",
      "fecha": "2026-12-04T08:00:00Z",
      "medio": "Página 7"
+    },
+    {
+     "titulo": "Tras más de 20 años de espera, inauguran moderno CESFAM de Huiscapi con inversión superior a $6.326 millones",
+     "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WRW5zdVg5YnJvcHJmbHRBZ3gtNExmelJFY2RLWVlBQVJNS2RtOFZnaVJUU3JweTNKREdNNXNEVERtMWJDNElhOER3aDd4RGJXS3k2Mm5reHVPSkpWRFVEMmY5dVFzeEwydG9fWV9nU1p5TndMSHB1a01iVTdOdw?oc=5",
+     "fecha": "2026-12-02T08:00:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Cámara de seguridad capta momento en que paciente del Cesfam Amanecer de Temuco sufre brutal agresión",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc01hWm56M2IxOUcteG9uQ3RldWpLUGxSbU1BOFlMV3FRWk1yNDYyR2xkal82cmVYV0JQV25ndFdvWXFSbUNVVEQ0VWtOVG9pVFV1N1dJekZoVTBTMTVSaUVJRHJjTmkzbkQ1aHNIcjB3YzFMOXlNdElmdzdjX0VqazFLMGpTc1FSTmJLU0JLQl9iOS1uVllJcVVsZEdGSWRZOVJoSmpYQUVHQlp3M09EdmdsbmpucGw5MU5zRFNkWWkzM1k?oc=5",
+     "fecha": "2026-11-28T08:00:00Z",
+     "medio": "elperiodico.cl"
     }
    ]
   }

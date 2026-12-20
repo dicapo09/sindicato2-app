@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-20T12:51:08Z",
+ "actualizado": "2026-12-20T18:48:53Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Estudiantes de Aysén proponen ruta turística sobre la Guerra de Chile Chico",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0k4V1REQ2QtSHpNRUVqeFdNTXl5Mzk1S0JEQVNwMFV5TWdRYzFDNjVSVXd3SzJBM0VzZUU0dUVpcVdvYVh0Z0t4bXZhNzJWMTF5MlkxeUdwNFA3MlZNTTRWRHRGOVo3elJka2RlLTdMSHFMNk9zMXE3U0FKV3hvdXNMWTVEX3FpOS15ZUN0MTBVQ3hadkp2c0hGZExaOXNpUDJfTWhmUmE0QVRjYlhEaDhNdk5aU0dSRzFSZFlnT0F2b25OSUVGTm5fb1BGUURpUDc4?oc=5",
+     "fecha": "2026-12-20T14:30:01Z",
+     "medio": "Diario Regional Aysén"
+    },
     {
      "titulo": "Sernatur proyecta casi dos millones de viajes a Coquimbo este verano",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0hPbzR2UDV6dnoyamU0TDFxLV93NXJGbHpxR29VMzAtN3JwUDdTcmhDTmYyR0JPdzRvcjRFMjlPeFZHdnpiZkRnZkp1VnViUThqX0lpZlpQc0hISThjRXBWdjZKSFBkMWlFdV9IVV9oa3loejNVc19FSHpaajZVeGVQVER0dWFQYmhnZDlFOWtsUjQtbHgxV1dCbnhBM1hJM1BNaHJuZlNia0ctVFl0bGxEZlJFeEpnVzJmZlU1VXF2QQ?oc=5",
@@ -24,10 +30,10 @@
      "medio": "Infobae"
     },
     {
-     "titulo": "Villa Pehuenia firmó un acuerdo de cooperación turística con Cunco, Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjhDX1dtdVJxbXFkWDlubE5nWW1kUktxNmZUeUhpN3JUZjZ2V3JpRl96UFpidFRwZEZOQnlwOXNoWUJ4REE4V1NmbDU4WTB3VEhfTjVKa1F6WFp5LTE4RUM4YS1UVW9qdzNvR3pqWDV4ZUlrN2V5aElXZENMTmZUWmxGWFZmejhOZUNRZ1B4OFo3MktIUy1Wb0hBaEdzVTlWZFVZMDBqbW5LSU5fVVN0T2NRU2xZcUd4dlJlS1NYcjBsTTBTUGF2d0pR0gHPAUFVX3lxTE03bGNhbmMtT0FRLUVCZ1RnQ0hvQkg1TnpQVmtlQzd3UmZsdE5jM29LWUJxRHduZGdlS3pUVFQwdXVpZW1fSkwzQm00cUx6RzN6RmhISUhVUk9wa24zT0VaNWZYenpsZDZsZWNDVEVkRTd4YWgyemMzZ2ZoWlR3TW56RGNNSTZUcHRURVhCTXBONUp2aGZWM3VwNjRDRGxQb3V6bGZ3RmotWE5wX0VrSWhENzFHdEVZb0NlN3dDdEUyTmNpMlFlcGI0dmJZSHVxQQ?oc=5",
-     "fecha": "2026-12-19T11:54:50Z",
-     "medio": "NoticiasNQN"
+     "titulo": "Turismo y Naranja X avanzan en propuestas para potenciar la temporada de verano 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeXVJUlZjZzkxYlpBMDNrTzVITkRGSXFtQkJGNk9sRWNRamE4dUZwUkJrSTdkLVFCQllIYktjc09uV3lwbXJKeWJjS3ZWUnYxcDhnVXBTVVE1aFZGcnNycHlOSUNhMndaZUtwLUgwNENxbGxpV2N0ZEZDRkF5TUhHV01jVlo0RVU3dVcwX2JQcGVyLVB1eEVqUHluN2N3VkZVRGoybld0V3VwSGN0ZG5oU0p2RHZVS0JNNnNhNXNUN0NuLXBHTG02R1QzQThRVEd2am9uQ24wNWc?oc=5",
+     "fecha": "2026-12-19T13:00:12Z",
+     "medio": "De la Tribuna TV"
     },
     {
      "titulo": "Fuerte caída del turismo argentino en Chile: Brasil pasó a liderar la llegada de visitantes",
@@ -36,16 +42,46 @@
      "medio": "Tiempo de San Juan"
     },
     {
+     "titulo": "(AMP2) El turismo de reuniones genera 5.520 millones en Madrid y desborda sus recintos en temporada alta",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNHdaVHdnWmpiVFp5d0kwempKcTZ5TjNMNFd2aHhSaGZsSmM5MmlRRGtpSmFCTm5adXBsQlFYV01jMlBXdmxZV0pfWGN5Y0VCNnQ2RG1HMTFRcVZnWndTaER2VTlKYThFSWxPQXV4QVc2M2pVbk1WdFJSRjA4U2FNemU3ZmwtSnppRUxyek1vUXMxZDNzWnNYQXc0aU1rdnVITHp4NEhvRlJKUG96UzRDUGpFMTUwc2VLWG5aUUZHa283SENablprZnh4d0NOemNjNU1iR0FMNmhiOXhFNE9LSXhn?oc=5",
+     "fecha": "2026-12-18T13:37:00Z",
+     "medio": "PressDigital"
+    },
+    {
+     "titulo": "Neuquén busca potenciar el turismo con Chile y proyecta pavimentar tres pasos internacionales",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRnRkSjU5TzVCOUZSUXlIbl9FNTMxNkVBdmRMZU1ZYWx6X21zRUQ1a3lhMmgyeEt1Y19ZQnZxbDgzcl9mUXNZc1ZvYk9yRDc0M2NlbzIybUxrbVp4WkhLTlZCdENYZXlvR2dNRndORjNsVEtXZ25YRWtvT1UtaVJQa1ZmTzc1Zmh6dU85d3Y1VUJqU0RMQ29lVTdCODhvbnEyb1dYTXFhUl84eF9ReEVfSi1DMWpqZWJORzIzWUdEUS1JZWFIb2YzdUxVMkFFYnViclF2Y3NUb3pVajdZelRNYy1UMnJVQdIB6wFBVV95cUxPSzJWZ0VCWlFaTWt0dkVmNDlqT0M0bVU0emxrMzgtSXBSZEV3d3RWVGZCZjZQOVlWOVlVU2NWYWF4Z09pWVBaMkl1UGM0OWpHeFhNSHJ1S3RpdWhYVmpMTlBoemt0azlPN3RsUUdGMXRGRjYzLU84MzM3QWFyV1Z3TGp4U3kxdEQtZFhHeXhtUEZBd29BVV9EMTQzTXFScHJJTkgyenJRZ2x1eV90QTlpTWpsRW45TkY5SHQ0MVR5QzBQRzltbEU3b2hxV1Y0TlhPdTJHLXJCd0xxQUNVOERRWGNpb3lFRWxSMXE0?oc=5",
+     "fecha": "2026-12-18T12:44:59Z",
+     "medio": "NoticiasNQN"
+    },
+    {
+     "titulo": "Economía.- El turismo de reuniones genera 5.520 millones en Madrid en 2025 y desborda sus recintos en temporada alta",
+     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUlpCSjdOaUlhSmVXSk51Ny1jbjBBRmFBOS1VVmIxSHJwVDRfZUgzN2VvTjdabXV0aVdzbFVGeHlTbmpZbmZsQnFtN0lHOGM5R0pDaUxaYi1sVGp5RGhUNExISVY4ZUNCVDFsR2ktYVVINkhjMVBHc2hrWHVOSEFxUTAxZ0s1dGw1VVNZeGRKX1FWdFdHUnZZek1pSWpQZncya3hsREFkeDNYem52eFk4NGM4Zl9SLUVTOTI1TV9IVkdBNzhpUGVwRU90NHF4b1hVQmYtd25pUXdSYmNCRnhMcUt6TkphQUtMcFV5NGlrY1ZRdkZUQTA1bGhSX3lVUWZkWlptX9IBigJBVV95cUxNajZpWE43REg1WEpfc3IxZ25xTDVKOWlydDZZOVJYZ01zaUtUU3g1Nmg5ckpsdFpacXZLaTBKMksySFlIOUU4cDJUZlppSFdTamZGWTV4QXJ1d0EtNTNpUUR0OGs5U1F4ZUgxMGtDaTdJcjFveWZxSnE5d3ZGaFVSYTk3end0VDM0Z3N4T3VDQzNBd1I3R2tpaFBKU3NfMW0zamhzNU1mc1BUMHhqMVZaR1dfcmN5UVRmajJoZ0tyLTROX3N4NkgxeG1ZUk9IQzJPR192M2hQdmV3WHE1S1NVNDRTWlVyX29wRE01YUwxMkJBYTRBeVVVUV9QVWZleVhTTDhGdk43T2lLUQ?oc=5",
+     "fecha": "2026-12-18T12:38:04Z",
+     "medio": "Bolsamania"
+    },
+    {
+     "titulo": "Autoridades y sector marítimo articulan acciones para una temporada turística segura en Cartagena, incumplimiento derivará en sanciones",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaFRSTlVYLVY1R005c1dtODY1Z1FLczhxYTk4Um54WEh1WVpTQ0dxVGZkNTc2alRqeXQzXzd0QVJFZHpsWDZwNVREY2J3M1pDTDZFSEZyczdFSXJfUWozekNYRXg4dVNrVk52UHRlbUxoazY5cVdZc0pmYUw5UXpBTlRGRDRxSUc3bnY1bHB2clpZU0xqQTl1UmJjTllyUzNRaUJzUHM5TVVrRENDWklKSDlaRFk2bU1UTzJQZ0prSQ?oc=5",
+     "fecha": "2026-12-18T11:55:02Z",
+     "medio": "Portal Marítimo Colombiano - Dimar"
+    },
+    {
      "titulo": "Temporada turística en Cartagena: implementan plan de peatonalización en el centro histórico",
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUM2eUsxaFZ5dWYzeDJCUFMwR0stczdMV2FwZ1R1NGxYOWpYOExYRzlFV0JNRHpkTnlPVy1YRU1pSWFfLXJYU3JEcWVPcVZpMC1GUzhmRkJCT0RFTlh5R1AwWVhjSnJZRVpqSFpEUEVLQmUzdi10MlJNXzJyQ0FKLUhPY21xdG5VQy15QlR2dDBSY2RDbHYxWkp5S3c4VFJJLWdtM2stQzdzZ0x4dkhVaEhMZjZCWUM5ZVNORXNRaDZHcS04NTRQUXFVSjBQOW1VWkdwdW9R?oc=5",
      "fecha": "2026-12-17T20:55:43Z",
      "medio": "Revista Semana"
     },
     {
-     "titulo": "La Región del Biobío de Chile presentará este jueves su oferta turística en Neuquén",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR18zSVNrY05yOTAwWG96alVRbktDTm9aWks4SVR6OXRKVUxfc3Q4QUtRVXBnLVRwRWpnYk1IQ1pZR1Y1VGhjZ2hIRlpKSnpHaFlqM3AyMWtONTVVc00wWlRfMW13X25LUmRFcDVlQlBZYnc3dmNvdEwzdEU0bE1UcGpHVjY5dU00NTNXQUhPNU16cjB3OFh6LVhBUWpLQk5sOHFtY3otSlUxVXRKcERUVnpkNHVQcElHaS1pR1gtTEFjZ0t4TkpGby1iZHNYZW00NS0ydy00OG_SAd4BQVVfeXFMUEhqQ0Ruc0VGdGs4V0VWeWEtajNwOXdUamdZbDJBTXYxZlhCYUdQWjBfZzZ3dnhqbU5mUTY3c1NhZzUzV1VzZG1IREdBRGI2cDQ1SXpBbnl0N2t1Rl8yMElBanp4Ty0yc1ZfR0s0cVZFbGlIMS1yWm5lUGFVTEYzRXoxWGk1X2FvbWhkbUEwakRjeHNQbzY4YlhFSFZLWDZXd3NtQjJLNVJYNkE5WXBJUWRDMkk2U2pCRVFUUUxJQW9ReEl0Z0Q2TUVlZ1lnMGJCTTg4ZG56RUJUb3h4TkVn?oc=5",
-     "fecha": "2026-12-17T12:09:14Z",
-     "medio": "NoticiasNQN"
+     "titulo": "TURISMO: MISIONES PRESENTÓ EN BUENOS AIRES SU PROPUESTA TURÍSTICA PARA LA TEMPORADA DE VERANO 2026/2027",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYTJLQWdKajctVHdSeGtVclJKSnl0eEU2TDRQeGdvU0NDTjdOZjYyb0lvbzdkbWF0TXNuWkNKbDRJYnlra0ptaU1wY29zazZROGxBeDdGeWRsZmJnSTVPeWpJZ1ZKN1F4VDJWdnBhekxiNlgxdnJBZ0VfZDE0eEV3NGp5RjlVTzh4ZmVuMENXN0tQbWdLcU5QenhlOXg4ZWFEalJVb1FqR3h3UUF3VEJ2V1ZKWjZrUWkwbU5SSFdfX2lUX0N6eHc?oc=5",
+     "fecha": "2026-12-17T18:42:24Z",
+     "medio": "misiones.gob.ar"
+    },
+    {
+     "titulo": "Brasil más barato y reservas condicionadas por El Niño: los nudos de la temporada turística que proyecta Ceres",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTENpZGN1YjlaMjRfR05aOHpHNE5lVVQzc0ZUNnBBUE9HY2NERFpmUnJRam4yNm5lSmh6NC0yMWV6VHd2SzE5RG1LcHRKTXFzR1ZNU1dmNlhLS2p3UjNSdjZ4TVlpbHZONnBVZ1lyN2FRVEFScG82eHBReGlmRGg5cGI5akxoMHA1TDJNMmRpMUY1a3RhZjY4QmdDZzZ0Q2JtWXBuamhqSzA2cUQwampNQzJDbm9DZ3MxeEY2dHByLVcwZ0trb0NTTEZTendibnZWcDJid3lwX3A4djIyV21zRVBXRFY0WjMw?oc=5",
+     "fecha": "2026-12-17T13:39:10Z",
+     "medio": "EL PAÍS Uruguay"
     },
     {
      "titulo": "Fedetur: Chile debe convertir su liderazgo turístico en crecimiento",
@@ -54,46 +90,10 @@
      "medio": "Portal Metropolitano"
     },
     {
-     "titulo": "TEODORO SCHMIDT LANZA SU TEMPORADA TURÍSTICA 2026-2027 CON GRAN OFERTA GASTRONÓMICA Y DE AVENTURA",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVGdOc29nV0RRWk1kbTV5ZUlKc3VaRHF1WGF2aXltVzRqVUdrTllMM2VnN3dzYmJKUEtEaHF4RHVYTWxQcXo3VTZmTlBhN3ZKblFyclRHX2FIZXBpYWZBMUxiWTVmbWdzVVNYV0RjZFdwUy1QLTZWMWY0cTBhenI1aWJJc2I4Z3JMeEczXzRYekw4bFhUWjhOWGttbjNLcjVMM2ZlOUtHbGJ5aGdQdE1kVFpSOGxWQmkyYldBd3dPSkVVT2liU2UwcmxUVTVUdTVmN2NFR1pHalM0QQ?oc=5",
-     "fecha": "2026-12-16T18:34:58Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
      "titulo": "\"Chile Conectado\" recibe un nuevo premio por su contribución al turismo, el patrimonio, la cultura y las tradiciones",
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjFVWnc2ak42X3VZM2NaY0pDVXBkY3AxajMybGdtYWlnOVRON29udVViSll4aVdwV3pPNFlLQ0NxM1Ryam1JSDBodFM4ek1GdXVPRTBDSXV0aFZ0YmNsY2NrS0RKWlpFNkFOemRRTllSU01YcmlqLUhpR3ZSbEo3ZklHWW1YTmpMeE94R1RvVGdNQXRiWnIyVVEzLWs4YXhW0gGmAUFVX3lxTFBUaWJDU3VlSlF2ZkJlU3ZjbDUxcE9nWjJBcTE3QVliRnpDNU5qdHIwYklQNlFrVzFtdFM1eWxHbUs1Y0t5RHY3UzVpWTJVQTczRDdNXy1sYlA4S1JTT0xWMFpYQXJQV011UU1IQmhKd016QUxOMi1kN1FkTjFJek5vdlpqNW1fX0E3NlRZeVBHZXJvT3I3TUZNV3ZnSHlSLTdoWU1BeVE?oc=5",
      "fecha": "2026-12-16T17:03:00Z",
      "medio": "Señal En VIVO TVN"
-    },
-    {
-     "titulo": "Chile se corona por octava vez como el Mejor Destino de Turismo Aventura del Mundo",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQW5mZk1sV1ZrMGF2emduOFdHZi1iTTFwMTczbXZUUENxZkVCWFR1VVoxRUg1aVc1UkVudkFZQWw3cFlUYldfeVNzUFdKYl9TN1hORnpJWXJzN1NFYVVfTmtIdlVPdWpnM3hMVUZPaUh0Rm94ODlYQndoS01vQWhxRExPUE5IVmxBLWNTTzNOaGJHRXBQUWVCUHUtazlqZVMtYUhJYXgtclE?oc=5",
-     "fecha": "2026-12-15T19:23:17Z",
-     "medio": "laconexion.cl"
-    },
-    {
-     "titulo": "Sernatur Atacama y Gobierno Regional fortalecen la seguridad de los servicios turísticos y avanzan en la consolidación del destino Pingüino de Humboldt",
-     "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObWpObVQyd09IU18wRW1pRmhld2J5Njk2ay16dXl2NzhPUnRReVlweXJuUnpJZEFPTnVjQ1UxbngySjJLWjVpQ0J3aGNCYnZJaGxQenVRZXFhRDNya3hMZXJhZjJRanRaN0JfRU1BNWRaNDgtTHcycWJnQlNYX3dfTmdKSThtUGZmN2FCZVgtRXotT1JWWUxOVWw3bjMyNDRmcDNKM2QtXzNWRi1YelYyeTgtdllzUGZQVXFyb0VZYkU0U1czSk1HeDkxTjJraUw4ZUYxbFRiSVpxY2Rmd0o1SHBDQ040cXBuNDJpV0NoVnB4clhOWTZuUV9yMDFvc0lySmk5YVZaOTA0UQ?oc=5",
-     "fecha": "2026-12-15T15:33:36Z",
-     "medio": "NOSTÁLGICA cl"
-    },
-    {
-     "titulo": "¡Por octava vez! Chile conquista el premio mundial de turismo aventura",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVC1id0ppMy1VSmJsbHg2dHdGQVFSeGp6RktQOWw0ZHB4TnFIRm5wMjlZdmRSMTgwcG0zZ3p1bzhCbnlYcEc2LWRvbERLWVA5elZlZzNLWURyOF85b1h1MUJSQmx6NUF5NzVZOWwwQkwzdS14a1Njb2RZZXA5Z0RGeTZhdkw5aFVnNkc4aVVhaDVUREJYcldtZjZxYlVVSzNMMmMxMU8zei14aFVKMUZF?oc=5",
-     "fecha": "2026-12-13T19:00:00Z",
-     "medio": "Diario El Centro"
-    },
-    {
-     "titulo": "Los «Óscar del Turismo» vuelven a coronar a Chile en aventura, por segunda vez consecutiva",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGVTbkxYLTBUNWQ4aGhqTGZKU3BSV3RqV2pUWXhMNk1WSVp0bFZVNTlMUjk3Wnk4RTNyWkh6YUhZM1l0TjdTajM3eWZSVmtHNDIxd3BpYnR4Y2ZCY3VTRXh0dzQ3cC1IZTctSVU0d1U3NnZlQTFINTNMb2I5WHk0bDJwaGpWS1VmZGFVU1AzajZkbldaRmVpU0szd19ldWJKOGNvQ3llYmZQY3h6Y0xtS1lfUkVqQjRmMlE0bHQ0X2s1VjQ4cUo1NUd3?oc=5",
-     "fecha": "2026-12-13T15:12:46Z",
-     "medio": "Canal 9 Bío Bío Televisión"
-    },
-    {
-     "titulo": "Subsecretaría de Turismo, Sernatur e INN ponen a disposición de la ciudadanía normas actualizadas de Turismo Aventura",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNGVmOGdRWF9Oa3JXWTkwVmFXd2dJdUt2ZHd2T29BaENLOFRRazJFSXd3RzN3QzhvaFc3MjFYbWlSMDFfckx1QkE3X0s1UjVBOTc0NjA3LW9vSldua1RJbUUwRHYwM0JJS1ZjUDNLNkVsQVlOSkdJMzVtVHJzekZzTlRoLUNteENzUWNhcFVlX0huVVlFRkZROS1qS2M3QUlXZ1FHVXdOcmVzTWtTYW92S3MtOWZvd194cy1XWDBqbzBmNVYzRERKOEVNZmlnN2d0Z25MVy1lVW8xS0hCYkYtdUFubGE?oc=5",
-     "fecha": "2026-12-10T16:05:11Z",
-     "medio": "G5noticias"
     }
    ]
   },
@@ -180,16 +180,16 @@
      "medio": "araucanianoticias.cl"
     },
     {
-     "titulo": "Las grandes obras culturales que se vienen para Villarrica y Lican Ray: revisan proyectos clave para 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWi1YU3hxVTJqLUdBTllfOTJHZEpaTm9zOGlOck5EanJtT3BUVTkxTVd2aEJkVGJKYW1kZFZ6bENDa1VqQzFaSmxGeG45bFF1VGl5bkdodll3MUJsOFdDajV3S2pGeHBSb0VyWGluUGpjeVlIbTZ0YzBDZm5QQTFwSDFyYVZjbHNpYkhiZWU1ekUyazJ6dG5QOWFBUnRwZmRvS0tvcDBrUU9EaFg5V3FBc1phSGtQOC01UGt1YXJuVll5UQ?oc=5",
-     "fecha": "2026-05-27T07:00:00Z",
-     "medio": "laopinon.cl"
-    },
-    {
      "titulo": "Travesía Interregional Lago Calafquén reunió a más de 520 deportistas y marcó récord sudamericano en Lican Ray y Pucura",
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdTFqX1cyZmZvRjlGaFczRGxiMTFhQU1kbExESnJnU0NXVGtTd0o0X0M5T1Q3b0dMN0trZ3A1Wm1La1lZd29vTE00WXU0ZWxYaEQyMU1XRWFsdGtvbEYzVXlSVkRFWlpOamlTb2ZPaHVjc3IwMS1iV1VPQjBlc082d3VqVW9Zc1Q3N3JNWE5jLVZDSTItRFBiTlc3Y3Y5RWl2cFc1Y2IySjBwQ3pKclBXZW9RMjlVN3FuX2F5SzE5eW5HQTVMcGxUNENFdmd1Mm5WTUFKRWpPRTNOQUhkZ0pibVRPYnhnUnNGQkxFQkczSkdFTTU2VUcw?oc=5",
      "fecha": "2026-05-06T07:00:00Z",
      "medio": "araucanianoticias.cl"
+    },
+    {
+     "titulo": "Más de 400 kayakistas podrían marcar récord en la Segunda Travesía Interregional Lago Calafquén",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTUtNWW1sXzM4REdKZGJUM0kwN25TUnZXWmV2VUpmUHBCTnVqRE1NRVNrQ1h2ZFRrRC1BSkhSS3ZTZ3lvZDhzak8wcVo5OEZFOWNsMGxsVGE4TGk0SjRLZFQtbUZiZEdSY2hpMjM0WHpBN2VDbEp3Q3BaMnlXLXdWcUZ3T195aFJhVGdNdnVFaWx1d3ZmUlhhOFJYRmRIenBUenBfWE9GUEVCMW9fYU5YTEVzUkJObXVLbjN0bTJkYVhnbXBNeDZoWHY5NnpsQjR3V0F3aVhR?oc=5",
+     "fecha": "2026-04-29T07:00:00Z",
+     "medio": "Temuco Televisión"
     }
    ]
   },
@@ -330,6 +330,12 @@
      "medio": "Diario Financiero"
     },
     {
+     "titulo": "Sindicatos de Centinela concretan protesta frente a Antofagasta Minerals y suman respaldo de la CUT y la Federación Minera",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnZXanVPQU16RnA2WGEtTmt1aGtfNFEyaUxEMzUwM1hRR3NaSERXSVZ0NTJJTFRqQS1OTm1Xb1ZBSDcweThDWTI1OWxXNWxuSG83YV9TNTFzak5QeG1NUno1R2Y2MEpOZkRHcXh3Y2FlZFMwTl9WWTlHblpqTzJTeEZZbkJjOFAxb0ZqeV9kS29kNVQzaGtIVEtVX1pXS3BpRnNpakk1UThNRy0wVVpOVw?oc=5",
+     "fecha": "2026-09-29T07:00:00Z",
+     "medio": "Diario Financiero"
+    },
+    {
      "titulo": "Este 5 de agosto, en dependencias del Hotel Radisson de Puerto Varas se dio inicio a la celebración del Día Mundial de la Ostra, actividad que reunió a productores, autoridades y representantes de dis",
      "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QZmcwd0tLSExoQS1aZ21GU2xOYXloTzNlYmtGZVZldU00NlhBR3pOUUduREFSWDBKWkh4dGJmMUJHOXUySTVBQUQ4QWdTb2JRMWc?oc=5",
      "fecha": "2026-08-08T07:00:00Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOREZvYXNrYWRsbldrM0MzUVhqQV9ISk1pY2dfSkh1ZGl4Um1vZDhGandWVVJfRVMyd1lzTE5yMUJYS3FxN0FEOTI1YTZxMjZjOTBwbzdkZy13SDhZdVhjTzZQZW5vWFp2bDhxQk1RUnBYUDNSajIyYWhKS0hDVGoxTkp2LV9XMWV4UTJtRkFzM1BsQURtLXdCMGhIVTRFWldLRlRmdlNQMWwzak9maDIxWUViN3dkVWZzVGFFNjI0Y0ZMUnlUSFBGRmFKUE9NNXFNSGw2SExNNk91enJZaFJEVdIB5gFBVV95cUxOTmFpTlczQ215MjZXYlRjcVI0dkVWNjFIR1JmSXlZallNM1ZnTkM4RXNhQmxja3poYVhHalhJNmRvLVRRbEstTmZrcUtFZWpRa0tLejRFdmlkbk9YWFJwdmVPY2I2c05ySVBuNHhrX2JkeC1OWFdWMGFDRVUtdFQxa0N5RmpfMzBKZTh2S3ozR0pieXdkRzlFc2J1MXFQeTJicXNPdjZYVTJQb2NyNkV4ejN5eGRydWpmWGstZnNhOGVWNW9XUWx3b19BaHQ4RGx3V3FCZkl4VUdiZVlxMXBHTUZqNmRKZw?oc=5",
      "fecha": "2025-12-23T08:00:00Z",
      "medio": "El Heraldo Austral"
-    },
-    {
-     "titulo": "Como informáramos en nuestra edición del pasado 20 de noviembre, el Hotel Enjoy Puerto Varas enfrentó un cierre forzoso tras la liquidación pedida por la empresa inmobiliaria dueña del edificio por el",
-     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84Y2ttVHJMSkJzcW9odHFqNEs5bWQ2ODdqbXpHeXlrc2swaVhPMWtvZlBMZTR3US1jNlpvYnl3RVpKUTM5bzVTM3JvVlFXQUNqV1E?oc=5",
-     "fecha": "2025-12-23T08:00:00Z",
-     "medio": "Instagram"
     }
    ]
   },
@@ -389,6 +389,24 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "El Gobierno de Kast propone revisar la jornada laboral de 40 horas semanales",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblZVRXgxYTZucTFCMnFhd0p3THJUd0cydnY0eEVDVUVDS2VMWkFBLVVyUjVLTm9YbUhOUV8zZ3E5Y05KTlZvbHlOUXJYSkMwOEdITV9ZSGNqYlBNMUtabTFEdkFxN3ZHRnl4dmZSQjJIOUdQWFNpMTE2RWNvX0pWX25HMFR4ZEl0MkpLTUJNNzg4WTlOQWI1YjFUODh5RExvOFBtYTBuNGJNMkFwSF84NlhhUnJ5d0Y40gHMAUFVX3lxTE54ZTRpMWlmaDdzc0Q2S003TG02bUJibmlVZW9DMzZzRDVVRDVvYXYzWXpyRFE2UTI4UkhYNjQ1d3NvOHkxTXVrU0p2aDlQUUVFaDI4OGN5anZKTFpTZlUyVFdrMHhtSkV6dXpkWGVpOG01SlBQdi1HZUtxWnNSMjN6Um4zNFBwWDRkVjZla0VnMkJOSUdLWVpqbWRGOVNrcGRJYVM4WnhZMDdLc000S2c3eHpwM0xqSjlNTllIODFnS0YxZ3ZUZ0x2Q2ZPMA?oc=5",
+     "fecha": "2026-12-20T18:00:06Z",
+     "medio": "EL PAÍS"
+    },
+    {
+     "titulo": "Iván Valenzuela le pregunta al ministro Schalper qué pasará con las 40 horas: ojo a lo que hace el periodista",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWUtpenFOVXlaUkFVdmx5ekJGUktrdVZBVXBhdkJuaVRpblA1U0Jsa1VIUXN1dzVpV3hQWFg1NjNhT2ZDbEM4NEJiTHlGdUU0Qk5sNE1PaC1ucGFfc2RlWmVIWUprTmFzcU5yV1JTTHV1WjZIbXh6U2tZU1owdHBOZmlYSnJXV1ZQY1R6aVNwcElsUGIwX005NXppQ2xwVVNucG0xTTZzaVpfN0JZRjBJZ3FJUWFBRnpaZ1NydmhBRFcyUFZDS0F4amoyV1lBNVRQaG9LSnhEZDFLSlJ5V3Q1X9IB9AFBVV95cUxPM2RJSldKRl95SzN0LU1QYTI5TXBfbmlqa0xwcGRoUHgzLVFiLWxUWUZUU0ZXVXhLTTBzcHpLSWtNcXE2WnpDTFY1XzBfVkJLY0ItUnZsa0JLR25GOXdpQjJSUnNvTUxmUFZOZnc0YndZQTFlV1JudldTMG5FaHN6akxoLTV2djEzU1Z6SkYtWENVdW1qeTB2cE9HaXRITnVNSG5JYmhxWHpodlduUzZER1hSNFA3UzJRNDJsTkR2cWpBb3piYm1yTTlpVUpQdUpja2FLLUxKbHIybXN5UE1RdW16SURZUlBmQzRWRk1PS2x5SmtM?oc=5",
+     "fecha": "2026-12-20T17:44:08Z",
+     "medio": "AS Chile"
+    },
+    {
+     "titulo": "Ministro del Trabajo Diego Schalper plantea revisar la Ley de 40 Horas en medio de la crisis de desempleo en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNmVpeHFDWE55bktGa2k2dWV4TmlsaWdqOTFNcnpZSzJfbUo4emhMRTVZYUxvMGlJTGtpMVVFekFYNmJ2VER3Q1hCc1BvZjd0SmZ2Ni16STBHWU1ZY3FHVmc3MEkwQjJvTkFiTnlrbk5Wek1jLVN4VU5IT2FZRERvOHpwUVVQSmJTVUVfSUFjMDEyQzlMNng1LTJ0dGZwekJzbnpSNGxlRFRyM3ZTbHZ4aWhFS3NRQm5zMlVmTXktZ3NCWWY4MzRFb1FqY1Z0dWhrNnQ5dXU1cUlKcnMtcmVMOXVSeV82dw?oc=5",
+     "fecha": "2026-12-20T13:49:17Z",
+     "medio": "Radio Contacto 90.7 FM"
+    },
     {
      "titulo": "STG proyecta mayor automatización logística en Chile por la Ley de 40 Horas y el e-commerce",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUlOQzBPeUhUMDZaQ203b09saXp1dUFHa01scDJUU3lyWnpTTW9IRE1uM1RwTzBBT2FLOXJhNzFPUTJDYXFVVmhlQzNpX2djN1d2MnE1VDJnRE5BbWM0RXFoSTJUdzlOSy16cGNCdnp5UzBsLTFBcmZnZ1dJMHhxV3V2Q3R2VklsaUJ3QXRlYTFDc2xhTjc5TFF2bnh2cm5hVEtYXzNPSkpzTG16WWRqUERxcnJiV3dJTGxTWDE4cmJXWkEzUzJ0MA?oc=5",
@@ -460,24 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-11-30T21:17:13Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "Banco Santander Chile : Santander Chile cierra negociación colectiva con foco en conciliación de la vida famili...",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdGdKNGFjRnU2UWR4N0k0dk9OTFRhajVUeF95TzdkTWU2a3BUc1dsR3JZa0U0Z0sxX0hrX2k0cmxMNW1KZDdXMFN0alVsWkJXT0QwTERuX1Q2ekx3T1BkakJpVzVwTDRKbmw4dDNsQlpzVTR6UGhtN1E2dGhveF9zVjNtcTF5OXdhM0xGamwtT0FRN3RtQS1hOFhmbkgtanBLREQ2UkxzVkxQb1ViNF83blpuWUdMODNTbmNGaDJKWkZLT1B5Wmc1X2VxdktWQmlhRFRaVW1zaUlpNTFZYTFUQ0xZX1dhV2dN?oc=5",
-     "fecha": "2026-11-26T14:41:06Z",
-     "medio": "MarketScreener España"
-    },
-    {
-     "titulo": "Dirección del Trabajo recuerda normas de protección de trabajadores ante exposición a altas temperaturas: Todas estas medidas deben ser adoptadas oportunamente porque la salud de los trabajadores es l",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ka05ULUQtQzhNZ08yWVRmVzc5NXp1ZmZNN2VBOTBCZWo2MUpsWjlRQWEtQ25xREk5elZ2T1dmbEZFRHpyWDVCRlJGY2lGZTVFUkNMdEJkT0VsQzRpQVBfalhMcGNjOUE?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Dirección del Trabajo"
-    },
-    {
-     "titulo": "Banco Santander Chile sella histórica negociación colectiva con millonarios beneficios para sus trabajadores",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWlBUUdFUUc1bEVDbFJDQVBXemF0SjVzRG9OTVdETFBwREVsUlAtNk9EanFuT3ZDenhvalJWVkRzU25QdGFXQnhGNXBySlB5VGlOUllRV3p2ZWZkWEVURnU1WFRDTlJhcUNFcUlQWHpGX2RvUEFia3NPUnlUNzZRZEN2MF82N0RvZndNRVZ1X0U5LVFReWpZOWZLN3Y1UnlMeHJlNmRtS2NtZVMxV3hpcEdLcFNaWUI3dXV1UG1HbTdTMFJvX0pzVnZvbHdPbW1X?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Enfoque Digital TV"
     }
    ]
   }
