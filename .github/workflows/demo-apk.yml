@@ -1,0 +1,54 @@
+name: Compilar APK demo (Base Sindical)
+# Compila una APK DEMO con marca genérica y datos ficticios. No usa los secretos ni la llave de la app real.
+# Se ejecuta sola al subir cambios a la rama demo-apk, o a mano desde Actions.
+on:
+  push:
+    branches: [demo-apk]
+  workflow_dispatch:
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.13' }
+      - name: Generar la demo (marca genérica, ícono, datos ficticios)
+        run: |
+          pip install pillow
+          python3 tools/make_demo.py .
+      - name: Llave de firma desechable (solo para la demo)
+        run: |
+          keytool -genkeypair -keystore "$RUNNER_TEMP/demo.p12" -storetype PKCS12 -alias demo \
+            -keyalg RSA -keysize 2048 -validity 3650 -storepass demo-base-sindical \
+            -dname "CN=Base Sindical Demo, O=Demo, C=CL"
+          echo "SIGN_KEYSTORE=$RUNNER_TEMP/demo.p12" >> "$GITHUB_ENV"
+      - name: Compilar APK demo
+        working-directory: android
+        env:
+          SIGN_STORE_PASS: demo-base-sindical
+          SIGN_KEY_PASS: demo-base-sindical
+          SIGN_KEY_ALIAS: demo
+        run: gradle --no-daemon assembleDirectoRelease -Pvc=1 -Pvn=1.0-demo
+      - name: Reunir el APK
+        run: |
+          mkdir salida
+          cp android/app/build/outputs/apk/directo/release/*.apk salida/BaseSindicalDemo.apk
+          ls -la salida
+      - uses: actions/upload-artifact@v4
+        with:
+          name: base-sindical-demo
+          path: salida/
+      - name: Dejar el APK en la rama demo-apk-out
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout --orphan demo-apk-out
+          git rm -rq --cached .
+          cp salida/BaseSindicalDemo.apk BaseSindicalDemo.apk
+          git add BaseSindicalDemo.apk
+          git commit -qm "APK demo Base Sindical"
+          git push -f origin demo-apk-out
