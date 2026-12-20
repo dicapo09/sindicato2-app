@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:48:40Z",
+ "actualizado": "2026-12-20T23:50:05Z",
  "fuentes": [
   {
    "clave": "subpesca",
@@ -16,12 +16,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmRiaklkTW1IYnhSYUJFMzV1S1hsdTBXTHZ0bVg3aW45LTNyV0FIdUFHWllvTGNRV01vZjV3QmR0TGlEOGlKNHRlUm12ajdvMGxPclFpZTNDb0VJeXBYSjBlNjZ0aThyUmJfeXdydmhLQi1Tc1FZV3JVS2tJUTVfU2VCZGtDVDNuVWtUWkJ6Y1lBZ2pFWVAxbnpwcnZpT3I3N2J0Y19ZdE1tWVJ1a0NfTXMtWTJjRlRLM0w4VXdTMHpqOGs?oc=5",
      "fecha": "2026-12-18T19:08:36Z",
      "medio": "El Nortero"
-    },
-    {
-     "titulo": "Sernapesca refuerza su presencia en la provincia de Palena con fiscalizaciones y alianzas con instituciones presentes en el territorio",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGd3VkFRcGZPOFl3MV9nelNFNWpySVZsWElValRWMVB3WU95X2FPZTZYbVV1elcwd1F2QzRDMTJqcVl2TTlpN1VnNklVZHJmRWJmU2JjNTl2R3F1Y29XU3Y4Zk4xcVZsVnNqYjNqTkhIYXlfQ055TjUzd25oYkFIT0xXdUxkdTExel9VVGhhTTlkcU9TNDhMQ1JqVW9pcXJIdTYyQjlMaFZFbWtZN1RsUEcwcUhzMGNUOWZBZmVNbHFSMnRUR21wWWYtSEQ5QnFNMUEwY3F3QVZPd3ZGTWJtZHpydmNtaW5GMkNaNm15cG1FX3pGUXAteGlyQTlPV2s?oc=5",
-     "fecha": "2026-12-18T16:42:18Z",
-     "medio": "Sernapesca"
     },
     {
      "titulo": "El Súper Niño aún no alcanza su peak: temperatura del mar llega a 22 grados en el norte y genera alerta por ecosistema marino",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMko4cWd6X1E3bVhoSVc4Zml6elpIemUxa0o2dVlXU3ZyenVwbjk1cXhQUFJrdFBTNTQ4bUtlM0gyZHZiT0I0SXRjcm9XeU1GQ2ZzMlVKUXRqeEp4bTdQVG9LWmFzb3ZDYkFIUHJzWVg1MUN1bXZRMU9pZVplSW0xMElocTNPZFVsMFNabTFwOTdRS2pJVlRUN3VZaW54QVNlSXk5U05XckRVY2xMbHdFci1rYjA1SEI0MXgwaWVjUGxQZ3duZ2VpR2lwaw?oc=5",
      "fecha": "2026-12-17T12:33:00Z",
      "medio": "Diario Acuícola"
+    },
+    {
+     "titulo": "Seremi de Economía gestiona recursos para responder con mayor rapidez a la pesca artesanal afectada por El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVDBJV256aWZMdWt4ZjJvcklHNTg0RzQ1UTlSbVBKaTFnY2F3d1BvN20wUW84M3hsYk5YeWZkeU9IajAtVmhDLUpVblNuWG9iSU1abmJzNVVRbm1YUGhVOWVvUHF1alVybXdhbFNKQUpMbmExWldXTHVPWjBpcmJhRjlrNHFhYUhNQnFCejFUaVBwU2M4bWtUdGJtQnlYN3FBWW1yQjhnM2tLbFl1Zk41LUxST0VrcGwzTFhXRHlLc3lZNzVWMzBLZXg5cnA2dl8zZ3BNVkctbExPMVpwN0E?oc=5",
+     "fecha": "2026-12-17T03:23:18Z",
+     "medio": "El Reportero de Iquique"
     }
    ]
   },
@@ -103,63 +103,93 @@
    "items": [
     {
      "titulo": "Ostra japonesa impulsa la diversificación de la acuicultura en Chile",
-     "enlace": "https://www.aqua.cl/ostra-japonesa-impulsa-la-diversificacion-de-la-acuicultura-en-chile/",
-     "fecha": "2026-12-19T13:00:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Concurso literario de Fiordo Austral reunió 1.300 microcuentos de estudiantes de Los Lagos",
-     "enlace": "https://www.aqua.cl/concurso-literario-de-fiordo-austral-reunio-1-300-microcuentos-de-estudiantes-de-los-lagos/",
-     "fecha": "2026-12-18T15:00:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNak1OMUFXNjdhZVdITUJzY1Rmb0paMWp0ZnhHVFZwckFsZl9mNmNSdEZmR1hMcFZSUXlwUklraWZIUThOaGhLdzdOVzhzcllTQnlrNl83ZXV4STJJQXhzU0RYYkF0SFNxcEdTNEtfdjNHcTdDUTFObDlHaWpmb1V2Y3QyYXdwbjlGVmp1X0lfX0x1V28?oc=5",
+     "fecha": "2026-12-19T13:03:24Z",
+     "medio": "Revista AQUA"
     },
     {
      "titulo": "Navimag apoya la formación marítima de 34 estudiantes del Liceo Industrial de Puerto Montt",
-     "enlace": "https://www.aqua.cl/navimag-apoya-la-formacion-maritima-de-34-estudiantes-del-liceo-industrial-de-puerto-montt/",
-     "fecha": "2026-12-18T14:00:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdE9mbXpBVGRFQnZuM1BOREFJbGFieUZndmxKaGh2aGJORzlmMUFlM0RMR3VDcXhmU3BTb0RwVF8yX2RiT2tDNGRva1ljdTZ3bEpDWmRRdVYxREp2cmc3bGU4S044NVcyRmo1dHNCNVhDeFZZQndjYVA0WG40aUdUMmFXc0pHdmlpSlVNWExuOG1pdHdVdmdmemZFYTJCQ2RtQWs4Slp3ZktjUHhfNTJ0LQ?oc=5",
+     "fecha": "2026-12-18T14:03:03Z",
+     "medio": "Revista AQUA"
     },
     {
      "titulo": "Ximena Rincón asume como ministra de Economía en reemplazo de Daniel Mas",
-     "enlace": "https://www.aqua.cl/ximena-rincon-asume-como-ministra-de-economia-en-reemplazo-de-daniel-mas/",
-     "fecha": "2026-12-18T12:18:42Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTDBMSzZXRG5YaGR3cmd1NERiZ0hKTlZmRkh3QUwwVTJjUHpsZi1DTTc3d1d2LWV4a09hdTcwX1dPRTg3bWFkVHhLQklsaTBwSm41Ny1hc0pIVFFUZ2xDOGduY2U1cjlLZ3ppaUJPcW96Y3pVdVM0aHdjVEV5TEdtcVZ5YVdnY3g0WnFQbzNPYm5ZN0UyNnpqeA?oc=5",
+     "fecha": "2026-12-18T12:22:59Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "Patricio Melero: “Esta industria ha estado prácticamente estancada en los últimos diez años”",
-     "enlace": "https://www.aqua.cl/patricio-melero-esta-industria-ha-estado-practicamente-estancada-en-los-ultimos-diez-anos/",
-     "fecha": "2026-12-18T09:50:00Z",
-     "medio": "Aqua"
+     "titulo": "Patagonic RAS 2026 abordó los desafíos de la salmonicultura",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkpZQW4tSHNhN1ppYzljWk1jcHB6LXdtaklWVmEyS1BEZWo5Rk15VHlhLWptdjFXLUNQM01Oai1kanpJeEhJQmplbS1tNWpDYkZKa2pTLXdsVDZ2MERlTEdPRHVFRHNaOERYTElyT3NVVlI4X19ESnI5QnRFSTV3Z2E0YXA1blJFTHNTRjdRbk1UR3gtTDBfTkZYSVlRNUZOVTVfVzl3?oc=5",
+     "fecha": "2026-12-18T09:51:17Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "Gandara Chile: Haciendo del mar un lugar seguro",
-     "enlace": "https://www.aqua.cl/gandara-chile-haciendo-del-mar-un-lugar-seguro/",
-     "fecha": "2026-12-18T09:49:00Z",
-     "medio": "Aqua"
+     "titulo": "Marcela Delgado de Sudvet entre las 30 más poderosas de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUVPUXlDaU1tWWNqWDJuQnpzMEpYbW5mX1RwVDR2bzNxN2FwRVZpOXlIUldGWE82SDBlbm93Ukt6REhPUHRoc25TY3ExVFhydzFoTmswZm1OZ1l5czRuWXNfUkRhRXJVZ21wY3dzSkZDeXRXbFlSZE5kS3Nhd0ZaY0FZNV9tWXlmRVRBYnk4VkhWWmpHcnY0MURrQjNIeG0wOGt1TTRsZW02SFVwTU1EcjRLRDg5Z3l6eFVYag?oc=5",
+     "fecha": "2026-12-18T09:50:20Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "La industria acuícola busca trabajadores en distintas áreas: Revisa las ofertas laborales disponibles",
-     "enlace": "https://www.aqua.cl/la-industria-acuicola-busca-trabajadores-en-distintas-areas-revisa-las-ofertas-laborales-disponibles-2/",
-     "fecha": "2026-12-18T09:48:00Z",
-     "medio": "Aqua"
+     "titulo": "Implementarán medidas para mitigar efectos de El Niño en la pesca artesanal del norte",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWExYzcxd3k5REtvb0FMeTE2LWtKSi1UdGNseHU1V1RiUUlHMXZjV2E5RFRscEYwd0t6V2JWWnJocEdmU3U0ZlRVOEVfMTg2RkVocUNYa1lucDVrb2ZyQUJTNVVLQ1YzcjktVFY2X2hLWlR1TGYtaEk3a0hRSzNvN3ZXMlp6S3JlcEJ1d0hXeG5xMzlFWmtkZFhLVzA1VFhEVXdkYlNySmVaUQ?oc=5",
+     "fecha": "2026-12-18T09:46:10Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "Bienestar animal y biotecnología: las claves de Sudvet para el desempeño sanitario en salmonicultura",
-     "enlace": "https://www.aqua.cl/bienestar-animal-y-biotecnologia-las-claves-de-sudvet-para-el-desempeno-sanitario-en-salmonicultura/",
-     "fecha": "2026-12-18T09:47:00Z",
-     "medio": "Aqua"
+     "titulo": "Multi X incorpora omega-3 de algas en dietas para salmones junto a Skretting y Veramaris",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVZQVVhGaXBucEFwMDRqbTZiN0hxYWJxTGxWTHU2U3RDaXpmbFRfX1luWDl6cm1yRzlvR0VIUnYzeXU5V041U2lvRi1GU1NIN3dSV1psaFI4Q2VJWnc1X09Sa2pGX245YzQteGZjN1kyMUw4S25XXzdUeWJBVVBiaHR6QVk1anlwV1oyY1FsQzlMdjZqZDJsaHVVbEZXVlRyUkFUeU1oTXJ6cHBFWmc?oc=5",
+     "fecha": "2026-12-17T09:54:24Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "Patagonic RAS 2026: conectando el conocimiento global con la salmonicultura chilena",
-     "enlace": "https://www.aqua.cl/patagonic-ras-2026-conectando-el-conocimiento-global-con-la-salmonicultura-chilena/",
-     "fecha": "2026-12-18T09:46:00Z",
-     "medio": "Aqua"
+     "titulo": "Ivar Pacheco: Más de cinco décadas construyendo futuro en el sur de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUR6VmJLY1RIMHAyTXhIMEVoZTNmd2h5RkFJOFVxck9jdjlVLU1SbXJyUEZRZVFZWE1ySWtDQ2hWaGhjbi1lTVlZeFVPVVA5U0J1WVZKdmtqNWZTQ3ZVNzhhaXpiNERqSnBYVVRwVzJTOWVwWVVKVmdvU2hQd3RjU29SeWpzWGVxeTNIY0hNSmpYRWpScnBMMQ?oc=5",
+     "fecha": "2026-12-17T09:54:24Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "Caleta Estaquilla celebró la VII Fiesta del Loco con apoyo de SalmonChile y empresas acuícolas",
-     "enlace": "https://www.aqua.cl/caleta-estaquilla-celebro-la-vii-fiesta-del-loco-con-apoyo-de-salmonchile-y-empresas-acuicolas/",
-     "fecha": "2026-12-18T09:45:00Z",
-     "medio": "Aqua"
+     "titulo": "Chile y Bélgica proponen que la Secretaría del Tratado de Alta Mar se instale en Valparaíso",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS25Kb0JoWTJhbC01SkRhMDhTdGg0UFdUc3ExWVFWdUVTbnU1LS1ZY1BxeFpmMk5CSkZqM1lzMUVOTjhvdkhBOWl1SFEwRWNaeUl0TWNOWVdKVEpDVTBoTXJTaC1tVTIyVVdrbkZDbVRWRkFoV29QVDg2bm5wNkFxbVd6a1ZrV3BnZHM4WnVwSThjRWMwMlE2Y0Ric1NBamMzbkZnblRPcmprbHRmaE9UOUh3?oc=5",
+     "fecha": "2026-12-17T09:49:17Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Agencia Nacional de Investigación y Desarrollo Archives - Página 2 de 2",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRTllWGdUbzJ3aEJNVk9JeEpCRXVzQnhoR1lvMEtFeWMtdTNyNjI2LU5wM3lVNVFrZnJuY3JIRVFCU190MG5TX09YOWZLY1J6a2RjYmxvQjFlZ1RWM3pUZ2lyS3Y5U0lmb092ZzlLMVhsZnZPa3RWN0hPTExlOTllX3NZQnQ?oc=5",
+     "fecha": "2026-12-17T06:27:10Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Subpesca facilita la realización de sus trámites más solicitados",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTB6WkZjbzhDVXA0em1wX0Fma1p2REJ3Z0hOcXNiajFBSEtnMU9EdkxxbTl0OG1kZUFqSk1SdmF2cFZzOXBvNllNeFd1Z3E2eE1DU0wwdEVDY0UyYlpKUjlScEFfSE01aGRud1dDbXZpeVlrQVBuS1FPT2U5U2NDWW5HVm9MbGRPb2VlbnN3?oc=5",
+     "fecha": "2026-12-16T15:31:02Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Incar² cumple 14 años y consolida su innovación acuícola",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzR1eUtWaGFVNWRCVTkwUzFhNzU4MVA0V2NlSTYwc1VqaEx2SUhhVTI4QThjN3E5emY0RFotT2FjQnZnZmxOTE55RXFyRWpSM3pPVEhPTldmU3pOY1lpVldhcWNGc28zSVdRWDVtbjA2NjU2N2NFS001YmVRdm1lTzVxZ2dGRUt6b1E?oc=5",
+     "fecha": "2026-12-15T16:02:39Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Empresas Agrosuper S.A. Archives",
+     "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLazRWV3BXaHctTnIzVEhIVXRmMHF2NmRHU1ZWSHNraW9rME1SZU9XSjlNdS1OMk05U3c4Q3RrS3d3WFpmX3E2NWUtMXVrMlZ1RmtQY0NVd1V3aUk?oc=5",
+     "fecha": "2026-12-15T03:12:07Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "AQUA.cl Archives - Página 3 de 3",
+     "enlace": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51OWg4TWhrMEZQX1Nfa0ZQTDFGUS0ybjNNU1UxcnN5UU5TS2JLRDZTcW4yVUJzRnNZNUZ5dWVoZjhSMU5NLXJKbHRhSE9tWEtk?oc=5",
+     "fecha": "2026-12-12T13:51:45Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Piscirickettsiosis sigue marcando el uso de antimicrobianos en la salmonicultura",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRlU5a0pheHRiWXF4bnZmQlkxZHpBTnFlZS1GNDZfRjVGMURPbzVaaExQSlo1RFVWS1NMOTZWcUpQbnlrcVBreUNRdWNfM25Cd0s5Y0VPc1dLWThGaVFqLTc1NzlzVmF3RWtHMXNjQk5aMnVTLVd2UThDQ2tGTktWU3c5NWVDUjZXTlM5cENJRmFDUlV3bTJPMVAyVlM1c0FGak1V?oc=5",
+     "fecha": "2026-12-11T09:52:24Z",
+     "medio": "Revista AQUA"
     }
    ]
   },
@@ -167,12 +197,6 @@
    "clave": "salmonexpert",
    "nombre": "Salmonexpert",
    "items": [
-    {
-     "titulo": "Pueden apelar: Fiscalía Nacional Económica revela multas contra productores de alimento para salmón",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSmlhdDl3alNUbFF6RURqTm9WaTNRYnp5UUQzb0pfVnNwRzF6NEI0Q1JzTE1fUFNndmViSFlHbUxLQ0pYd0hlTTBPeEMzc3V4RXZUekhHdlFuSi11VVNvbnZaMTl0UnRSekpsV2JWN2puYk5scjZNWUFmSk5MeUJZLVpHWklNN3ZON0Z6Nm4wTUVKYmVzUExGRjJXRlRDTFFXdjl1M2ZhdnhYN1FpeUM3WU5PSVU2VWVtYURpR0RabEdpSTVKdWNxLWc0M3NXVHJuX0VMb212Rl9sWnRqZEFvNjhPQ1JicEI5VUFPYmFQWVJzZ2ZBTkppZUNhMG5RcVk?oc=5",
-     "fecha": "2026-12-18T20:15:00Z",
-     "medio": "Salmonexpert"
-    },
     {
      "titulo": "Daniel Mas y las expectativas que abrió en la salmonicultura chilena",
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMHMwSXpUTUVORXZ6cEJmNElscTBmRVRPZjFzZTVHSWZvZHdqY3dfZG5jNWIwOGlmenk3UEpsWTRKdHQ5MFZ3N0lteW9QdkFmLUJ6QnFfOEVyWkhUQVpRNDJFYTV1UTZHSE9VZWxMOU1oWGExLUdtaktwM3dta3c1dXM4cndrUUh6cmIxM3hSZ3FZMU5TaGVkRV9SNGl4YWVmeGNDQV9KS204aVdOeF9YODRLQlpYaW5Yb3RIYlZTQVhXV2E1QV96dUlZWndyVkE?oc=5",
@@ -195,6 +219,12 @@
      "titulo": "Los cinco mayores productores mundiales tras la compra de Salmones Blumar por AquaChile",
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVXczUFBmd1pKbTJmV3RicVl6cUVkdFBiLTVKek9xdm9zVXo0VThSX1RTVjN6S1BCSzJoYXhFTy1lcmFFa2NYMks5NkpYYmQyZThkZUNjbEVYb1Fzbk1zLXZybXlTM3RJbE5GVmJDdDM0Qm42QmFRTkx6VjlZRjRkSTdTRVl2Si1xdFZ5X1o4OUhwXy10V0tRZzVjblZKUW1ESDFUUzZIb1drSWE0RGYwclVwQ05rdHp3QW91TXdQVkdLeEZBam1taDlYOWRhNGg1eFZyU0ViRTNsS1I2cmFZeWNHaTBoMTA?oc=5",
      "fecha": "2026-12-16T09:00:00Z",
+     "medio": "Salmonexpert"
+    },
+    {
+     "titulo": "Multi X, Skretting y Veramaris generan alianza para fortalecer suministro de omega-3 EPA+DHA",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVZ5cG9ySVRKd2lXcjNfdm9kYUxhMWxGQjFhN1NzVlU1amVOQUtPNFFNREl3NXFESEFydUxESVA3ZzZWSlFZcHdXWUY1eFItaTRJVG0ydzVFTDMyU0wyc2tlSnZKUFhwakE4Yl83S3ZILWZXNGkzeWd5RUpsRjhuQUxocTFjMzRWeVUtcThPeUkyNW83MzY1alNiQklWRkhId0Ezckw0U19fUk9GYWRoQml2ejljbEZ6OWxyMkVkS1U2YjlyUmNZVkluVWl2MXl1YXlxa080UHhWaEsyckFqSmI4Zno3UVM2SmhKOE9UbHEtdUFkd3c?oc=5",
+     "fecha": "2026-12-16T08:30:00Z",
      "medio": "Salmonexpert"
     },
     {
@@ -414,10 +444,10 @@
      "medio": "| Armada de Chile"
     },
     {
-     "titulo": "Autoridades y trabajadores de Caldera ratifican rechazo a modificación del gobierno que permite matrícula de buzo a extranjeros",
-     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbE5vWmw3Ry1xYXUya1FCOUNiOXZqVkMtMVZCQXZxYW5vS0ZqbjR5aGZrR0VWY0VTYjRZOXhneThrU2hNc2JGS3hjNkJRS2V2aWUzLVZndk5teW80OGhqRlVsNVJxdzdMaG1fQmxaeXdUd0ROc21YSkJjZk81bGlic2ZtR2F6ZFJic05YaUlPRWRub292OWlDYmMtQjdvcGZ6QldYNVpBQkhwZlg0RHdtTnBCQlR6aURpLTBfbGZidFhKRzNUY0Q0aXpOTUp0TFZSUERRV2d2WGowODBDNUNFSkJEZ0hBeDdqV0taMlJGSHo0R2M?oc=5",
-     "fecha": "2024-08-22T07:00:00Z",
-     "medio": "G5noticias"
+     "titulo": "Para la tercera semana de enero anunciaron una nueva edición del Curanto Gigante de Calbuco",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTdtcWFXdXBmV05zekVHWVZzVnNNZU04bFdvRzlwZnFlajkxanB2YzhyUDdnSEQzYnozZVBZdEN4N1BNMXFPakhDVWJWSVdwMm1nV3dpSTRwS1UxNFdRS04xeXRNb0NQSUdwd1hqWWNuVWNRNlpxdzlOT0JCMHl1YjI3NHNIcHMwYndOVUNFS19RWXVuYW16UW5RWm5lWEJDQ3RwYlpXVXFRUQ?oc=5",
+     "fecha": "2023-12-19T08:00:00Z",
+     "medio": "SoyChile.cl"
     }
    ]
   },
@@ -564,16 +594,16 @@
      "medio": "EL PAÍS Uruguay"
     },
     {
-     "titulo": "\"Provocaron este desastre\": cámaras pesqueras rechazaron reunión tripartita con el sindicato y el Ministerio de Trabajo para saldar el conflicto",
-     "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOHQ3RHJlUGlpeUFXd2FhMnU5RUdCVDlSeHBhVWp2b1RZY0ZSeklZLTN1cXZDSDJsY2NYNHJJQjFwUVgwUGZ3SjE0OUFGR2h4dDRWREVhNzNjSndQd0pFVFJvbHRUdUgydnZGTzdVSVRSeWZ5amZJVlltbVA2emIxYjAzYTlwWGtlOVJvS3V1di1IRTZzU2c0NHRldGpxVXhNUFVqak40UW1sLU85TUthLXlUQlJ4S0oyUUhyeUFtZmpMWVNmQzA3WWNTSWRGSGFDbVQtTHo0S19yOVFJc2RSbzRjNzJEZ3FDX3hoSGY0RTVyZWpHR2M5ZERsbWNNWlJCQndzZm5saURjNknSAZACQVVfeXFMTW5VWHdGR1FHTUI0c20ycWEzc0d4LTBJaEhYNjd1Zlg2N2locWotclp6RElWTGt2d0ZaT1c3Rm00MHdLX0prT1NRcWNYZ0pZZmQ0ZlNITm1LenpyV2t2c3l3WEI3U2ZPLWxuQlk4cVFoOUkwNGFpM0tDQ2l6WmRUZUd0VkJrZzByRDNhMldYWUdwQ3BoWHRKTU80MWxfdGVNZTFVOFM4UnBVb0JON1dvQ3hMYlZ4VFBVVXdQQzFKZ3Q3dHNtMGJsT19fNE9aMHJSTUg0b21lSWRjc2RuU1RrZzNJZllsenBUb2NMbTV6bHlGOFhTZFpuYS1McWpUaHJ1R1BrTG5NdFBaWm8zbTFDRUc?oc=5",
-     "fecha": "2025-08-19T07:00:00Z",
-     "medio": "El Observador"
-    },
-    {
      "titulo": "Empresas pesqueras citan a conciliación al gremio: exigen US$ 27 millones por pérdidas sufridas por conflicto",
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR09OVlphdExfWEdJMEtDZXc1Y3hjTjRDcGVoSXlMakVZZE9kRE42dHRhcEJ0RWJsNkRQOVhpOVdIZFB2M2pOZUFydkt4eFR2ZkVuT2g3bEtnNE4tS1I1OEFTTl8tRTVnWjFxWnZ2dGRVSWtuUENPTkIzNU91UVR3Y183aWU0cmthR25Dc21aSGMyempDQWZ3RnROSWVGaktnYzRHOGYzYU51NnQxQ2NiMVdzZDNmd1hSVWFydWl2N1doaVhXTWNLeEQ0amhGNy00OHpTNUYzd2xISU5WdHhZS0YxSnRPTVJMTUE?oc=5",
      "fecha": "2025-08-19T07:00:00Z",
      "medio": "EL PAÍS Uruguay"
+    },
+    {
+     "titulo": "\"Provocaron este desastre\": cámaras pesqueras rechazaron reunión tripartita con el sindicato y el Ministerio de Trabajo para saldar el conflicto",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOHQ3RHJlUGlpeUFXd2FhMnU5RUdCVDlSeHBhVWp2b1RZY0ZSeklZLTN1cXZDSDJsY2NYNHJJQjFwUVgwUGZ3SjE0OUFGR2h4dDRWREVhNzNjSndQd0pFVFJvbHRUdUgydnZGTzdVSVRSeWZ5amZJVlltbVA2emIxYjAzYTlwWGtlOVJvS3V1di1IRTZzU2c0NHRldGpxVXhNUFVqak40UW1sLU85TUthLXlUQlJ4S0oyUUhyeUFtZmpMWVNmQzA3WWNTSWRGSGFDbVQtTHo0S19yOVFJc2RSbzRjNzJEZ3FDX3hoSGY0RTVyZWpHR2M5ZERsbWNNWlJCQndzZm5saURjNknSAZACQVVfeXFMTW5VWHdGR1FHTUI0c20ycWEzc0d4LTBJaEhYNjd1Zlg2N2locWotclp6RElWTGt2d0ZaT1c3Rm00MHdLX0prT1NRcWNYZ0pZZmQ0ZlNITm1LenpyV2t2c3l3WEI3U2ZPLWxuQlk4cVFoOUkwNGFpM0tDQ2l6WmRUZUd0VkJrZzByRDNhMldYWUdwQ3BoWHRKTU80MWxfdGVNZTFVOFM4UnBVb0JON1dvQ3hMYlZ4VFBVVXdQQzFKZ3Q3dHNtMGJsT19fNE9aMHJSTUg0b21lSWRjc2RuU1RrZzNJZllsenBUb2NMbTV6bHlGOFhTZFpuYS1McWpUaHJ1R1BrTG5NdFBaWm8zbTFDRUc?oc=5",
+     "fecha": "2025-08-19T07:00:00Z",
+     "medio": "El Observador"
     },
     {
      "titulo": "Postulantes para trabajar en la pesca serán entrevistados y seleccionados mediante inteligencia artificial a través de innovador proceso",

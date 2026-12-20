@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:48:49Z",
+ "actualizado": "2026-12-20T23:50:13Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -10,12 +10,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVh0NnBCbTRsQkNVdGtYaGt0eU1xQ3d2Y21mRGRiU1BDWFkxVjQ3TVVSTndHVlNRLTdCZjA1RVNsT2ZLTUNkYl9DVFZoNVM3TDRhdUIxb1FPaTlFT0dVQVB0ME41dXhyMFo2SW1WOWVDNjhwUTJoano5OTFreFlWU1BNZWpiUUMyY2pVRGpiUF8zQmpKVEQtbzVQcVNueXJIa3NwLXpoamZtWThWWWF6Q1d4dlVnUzRReG9XWm9GTXp5UGhXZTAxQ0VyX2Z5UdIB4gFBVV95cUxNcE96SWVOcFhKcUVRMy1fT2Iyc3lHNkxNMXdscEdOWWNYTTY5elNSX2F4cnhwcFdVdXhRb3puZUpGdkJwN1R2bEZjamFTMlNZRDVOT2NPdmtoaUJoaTUxXzBaS3BlS3A3RG52amxZUG5fckdVUk5JUXBORnlFOHJCbGZoWWFqLUJGYThNRmhjVDlDTG93ekVMejFIN1MxQ1hnUGU1NDVLMEY0MDFHZlNYTUw3SFotUnZfZ2IzMlh2ajFHT3hhMFFIM2JmZmpnbzloeDN1VFlxcTQ5ZDZ2ZTRxcEVB?oc=5",
      "fecha": "2026-12-16T16:36:21Z",
      "medio": "EL PAÍS"
-    },
-    {
-     "titulo": "La Bancaria advierte sobre una ola de despidos y reducción de sucursales: preocupación por la situación de los bancos Macro y Santander",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcFpUMnY2VHF0WGZCRWsxNjVZbmFaSGl0V0xlX2Jad28yMWxkVEVLWEVQSDR3NWJDX19jZ0xXMDFGd3lRaUNBT2c0RVI0ckZRQnYwRTNhMVdyQnVsZi05NXB1Z2NzWXp0X3A5a1c4MVZLdTYwOW4wVWpNUUNTS2hHRGVBWERCTm00SnlVX2l3Qng3OW9xRDVEQ1g0VnJHcXN1ZkVraG9qcDVyVjhKWXNvYnN2X0JZc3Q0MXZlal9aYVB0dzlXTnVnZFpOMFVMTFRlQl9SeFFpR3RYZlgxNHg3Q1NVVXN0VlJRUWRYT0YybkZvbl9HSEdz?oc=5",
-     "fecha": "2026-12-16T14:22:39Z",
-     "medio": "https://diariolapluma.com.ar/"
     },
     {
      "titulo": "La banca confía en que el nuevo Gobierno ponga fin al impuesto al sector en los próximos meses",
@@ -78,12 +72,6 @@
      "medio": "The Clinic"
     },
     {
-     "titulo": "Fintech ganan terreno en otorgamiento de créditos y desafían a bancos como BBVA, Santander y Banorte",
-     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdy1VZGpqTkdZdXBUSE9YVzJOYl9ER0NJUFMtM0lYR1VRQXQ0a2hBQVFDX1hNNnItX3MxZ0trazB6LXgySDQzbTZTb1V3QzZRZjBhV0djZVRuSGduNWxVUnVEbk5WWjBrbjFlM1c0b1hncklqUnJIRmZ2NGJWd1lnYmE4eWdFXzVsYzhmdE5oSWk?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "EL CEO"
-    },
-    {
      "titulo": "Banco de Chile deberá detener cobros a cliente por operaciones fraudulentas cuya responsabilidad no fue acreditada",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQmljLTRHak9kM2plN09jWjB6cDBySXp1eWw4M29PTnB6RkJTb0JHZDI3cmV5YjdLYVYzUHJxeE16U2JPWkVjWXdudnYxa0c3V3lia01fNWFBOG9HQ3pMQWxid0ZDSUZOZk1JYnVhLU80SHhwdVNrZnVpQnVpRUM0MmdJY19pZzNTdml5N1l0bW5yR25yS0d1T0UxZ3V5WE5JdWszaFNIbG1qMl91WnhrYnBTZHNmWFRvdVZWVnRya0lfZHhMWUlGYUlBMFZhd0dMU2ZPN2w0c29OWUNDSWREVk9GbjEteHk2SGtlc3Jn?oc=5",
      "fecha": "2026-11-05T08:00:00Z",
@@ -94,6 +82,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUJXTUJlWnZ0R1Rub3BtLU90bEFQTnpkMURCTVE5RW9pQjJpUm1hajZHb0l3S0QyT19YRkYyWHFPZU1LbWxOd3NlUXEwZEZnLW13cG92dDVST1pYX2xxT29QQUl6dHY1bGstT0s4NG8wWXlvT3JpekxzcmVYUDRGTmlsbTVTc3JzY1plS3pQWGUxMW4zdzA5TG9obHRZaDJZd21lVC1Sck5EaVpKLVhSbk1EQdIBswFBVV95cUxNcnBrR1k5c1NJbjFubTZPanBfUnZXajVScmZsczE5cEFESVFBeGdlR0tETl8yM1lQYllDblFkdzBDdXFYcTdVZDBXSW1LWXhqaFdsc00zWUpGclhTSl9XczVSbTU1ZEtwSnhIRk1vQ3dxSlJld2o1Xzc4Q1JsZjAyTWNZU1RSS05hWEN1cldRbjhJeTU0ay13bms0NHBlTTlBOV9BNWllSGxXNC1RNXdoeUpzRQ?oc=5",
      "fecha": "2026-11-05T08:00:00Z",
      "medio": "Expansión"
+    },
+    {
+     "titulo": "¿Es momento de invertir en bancos? Bankinter y Santander",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUC05cFktYjhkSHNWNlU1cjhDSHhCeEtRX1FhbWd5RlFpVjlxREs5el9lT3hmVklaRWNwWUxtREk5RVZjTVBpOVdLVXBrRXNlb1FWcEk5SVR0OUZKNV80TDFRZXlwcWwzVEhET2otNHJ6NDg0T2xwQ3RRUzNyX2paSUF4U0h4SkRndVYwc1Jn?oc=5",
+     "fecha": "2026-11-05T08:00:00Z",
+     "medio": "Renta 4 Banco"
+    },
+    {
+     "titulo": "Ana Botín de Santander: \"Chile está sentando las bases para acelerar el crecimiento y la inversión\"",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3JmNXROTE1xS0N2bm42U0c5REdtUUgwbjhic0lENVB2cTFVNnVYQ1FZRkhpQmd6cldpODVxamV1N3BnbnlZNFhGLU96ZWJGOWVCM0tDYnZDakZHVU9yZVJUaWNOa1c0UjB3QVR6eG1GbEg1b3d0RkFGRFJQTXlialNyRnFfV2JrcTFRVE1ucGxNZzRlNGItLXhVb1hOUWV5Z1M3OWxnQ0UyV1lEOEZR?oc=5",
+     "fecha": "2026-11-04T08:00:00Z",
+     "medio": "Diario Financiero"
     }
    ]
   },
@@ -102,7 +102,7 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
-     "titulo": "José De Gregorio critica a Jorge Quiroz: qué dice el IPoM de diciembre",
+     "titulo": "José De Gregorio apunta a Quiroz por el deterioro económico: qué dicen las cifras del Banco Central",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0gtNks4b1Q1YTVwZHgzazhTRkJtUzByLTdpcmF5TGtPWno0UTk3blVJMElPVTlGYU02cmpTTnozWGp4X0dKRDEtdHFhWU8zNUF0b01pbk1PRUkwTjZLUmo3eWRFdnlUcE1OWXZsMi1iQW1yMWM5STh2eVEzMjZ5ZTZadUpKSG5Sc0xqSVVubHlNQjVHR3B6NS1uR3p6STdpOHlicU1NdGU4TFNJbl8wbGpYR1ZpT3py?oc=5",
      "fecha": "2026-12-20T15:14:00Z",
      "medio": "DUPLOS.CL"
@@ -180,16 +180,16 @@
      "medio": "El Mostrador"
     },
     {
-     "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2FaZ2w2QjVjNm9GSEYzZlVqOHg5ZE1ueHJGc0JEYVU4dV96XzNoMVVCTEU5Y3lLUl8td241cGU5MXBQXzg5X3RRN0FFb3UtNFFobFFjLXJ4YS1uZUNvRVhRZHRYUU02YS1VMXFzekw4MXR6clNOdF9HdFV2azlfTjJ3MjJ2QWdkNVF6Ty05aXVVbUFORWNISVp1R0ZXU2hQTF9FbkRua3VONmNrTzV2VlZnTTdDLVE?oc=5",
-     "fecha": "2026-12-16T23:50:00Z",
-     "medio": "Diario Financiero"
+     "titulo": "El Pulso de la Economía Nacional: Claves del IPoM - Diciembre",
+     "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ENGhadEhXZ3h4bjZfMVQxbm16Y3RfblVpZlQ3aG5TcHhBSE1WbkN6dXE2aXRUUFU5LVNPMmxkcWpXRFdmTFlxcnpDZGxjdHIyRmtIbzRrbDVTbERKU0NyRFFnMlpHc29RNklScVdJMXREUQ?oc=5",
+     "fecha": "2026-12-17T07:00:00Z",
+     "medio": "ICARE"
     },
     {
-     "titulo": "Banco Central confirma recesión para 2026, ajusta a la baja PIB 2027 y dice que mayores costos laborales y tecnología impactaron al empleo",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdC1Uc1ZWaURSS2R4MDYtNG1VWnlyNFRHdS1YTHBkX2tqb3ZUUDdwLVRFR0h2cWlSLW1ZbG9yb1BZSUtIRkVxcFp1aFBPTy12Smx2QWl3WU5OTUlvTWp6Nlg0MWpVaERfNkZIZ2V2YXJaZlhjOGNndlNyZTNNeTd4czhJZ3NyTUtFZ1U2Mk9RazNUMl9pQ190RFY2TlhnX2RqNG5kb2dGOUdQV210eEpOaHp4ZDhTMDVLTWduU1ZYUGNESkVrcGlId20xdWRUSGJncl82REd4R3loNFhyeXVLZXcyOERWdjBPUU5JMmFldmJnMGxHbFVz?oc=5",
-     "fecha": "2026-12-16T23:40:00Z",
-     "medio": "La Tercera"
+     "titulo": "Banco Central publicó el Informe de Política Monetaria (IPoM) de diciembre de 2026: inflación en aumento y recesión presente",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa3B5SkFhYmlvMzVjbWdvT0hwY1RhWWUyVWoza044dHB0c202ZTltTzRiTXhDeVNheEZ1aFBCYTY5WDJLSVFub3hDQmVKemJwb2pteWtfdlB0clBPc0N3UkRvVHdnWU9rTjM5dHh6cnJkNDZLd3ZYMi11S19MVTZpTHZodjdpbWhfWHoza0RCaHY0ajkwR1FNcjVfMFFUdHowcHdFVjdNeGlsY1FsX0R1eDd1NW9DbThNd1lOY1EyOVdyQTFJUFFnRXdycDJTeG9uMXlxbndDRV8yY29PV3VLeWMzOHFBNm1mUDVoZHhDbnc5UQ?oc=5",
+     "fecha": "2026-12-17T03:01:33Z",
+     "medio": "Diario El Heraldo · Linares Chile"
     }
    ]
   },
@@ -306,16 +306,16 @@
      "medio": "AS Chile"
     },
     {
+     "titulo": "Ministro Schalper abre debate sobre eventuales cambios a la Ley de 40 Horas: “Yo no estoy cerrado a priori a nada”",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWpMcEdsZ3AtNmdORzMwR3NiYWVRRDhITTd4bmVPM3NoWWctS0pYSVZQOGgzVXJqOEZ4d2lHUDhzaDdXbm91S1pVUFNrejZ3a1ZHSHEyLWlsMGxsQUlmQkd6STh4ZFYydmFGSEtOaUJPOG85czc0Wm05SmtGMGVJRmJ1WnB3QjFDMDVrOFNsS2REa0gxRjFtbzlORDRsVEdSOVVWX2NQUUV1NVA2VUtaTGg0enFRbkhCYldoSHczRzVSbWNlMUg5SnhEd2lyTVZOa1FJN1ZQOXVpZw?oc=5",
+     "fecha": "2026-12-20T15:42:16Z",
+     "medio": "CNN Chile"
+    },
+    {
      "titulo": "Ministro del Trabajo Diego Schalper plantea revisar la Ley de 40 Horas en medio de la crisis de desempleo en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNmVpeHFDWE55bktGa2k2dWV4TmlsaWdqOTFNcnpZSzJfbUo4emhMRTVZYUxvMGlJTGtpMVVFekFYNmJ2VER3Q1hCc1BvZjd0SmZ2Ni16STBHWU1ZY3FHVmc3MEkwQjJvTkFiTnlrbk5Wek1jLVN4VU5IT2FZRERvOHpwUVVQSmJTVUVfSUFjMDEyQzlMNng1LTJ0dGZwekJzbnpSNGxlRFRyM3ZTbHZ4aWhFS3NRQm5zMlVmTXktZ3NCWWY4MzRFb1FqY1Z0dWhrNnQ5dXU1cUlKcnMtcmVMOXVSeV82dw?oc=5",
      "fecha": "2026-12-20T13:49:17Z",
      "medio": "Radio Contacto 90.7 FM"
-    },
-    {
-     "titulo": "STG proyecta mayor automatización logística en Chile por la Ley de 40 Horas y el e-commerce",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUlOQzBPeUhUMDZaQ203b09saXp1dUFHa01scDJUU3lyWnpTTW9IRE1uM1RwTzBBT2FLOXJhNzFPUTJDYXFVVmhlQzNpX2djN1d2MnE1VDJnRE5BbWM0RXFoSTJUdzlOSy16cGNCdnp5UzBsLTFBcmZnZ1dJMHhxV3V2Q3R2VklsaUJ3QXRlYTFDc2xhTjc5TFF2bnh2cm5hVEtYXzNPSkpzTG16WWRqUERxcnJiV3dJTGxTWDE4cmJXWkEzUzJ0MA?oc=5",
-     "fecha": "2026-12-16T16:01:41Z",
-     "medio": "Supermercado Al Día"
     },
     {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
@@ -334,12 +334,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWDQtS29MMEhwSDZkaE9wYTM1X2x4TnRadGVJazVPa05uR29LXzZoR2ZMSmN6UkEyV3U4WUdiVnNSQ0Z4bHJsczdONmVNOXVjRlJTZjFSajZwM3dVdWFoZF81YkVHRklyVnp1M1AtNllxYmJTRFh4ZFd0Sk5TT002V0xUNWFJN0pqei1uZnBOYVZJeDY2dXV5Z2ozUDM2UmRSRnlNeGc5emQ4WVNUaFQ5VGxya0x3WG9nSmpUWHFnTnl2YmE3MldlLU15REd1UTRmYnh6c2psQWxtUGU1U0VpYnFycUo2ZG1CM0g2RHNYRXNkdkJtakVpeXB1ZXhuZEt5UnBHblFYZlZhMmpwWUE?oc=5",
      "fecha": "2026-12-15T17:22:05Z",
      "medio": "Resumen Latinoamericano -"
-    },
-    {
-     "titulo": "Rau se abre a discutir la postergación de las 40 horas y causa el rechazo de la oposición",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczdsVVNJNWpnaFUtQXAwaEEwb0NqblZ2bTBkUTREYTBlOXgwZUczczRhb1VHRkJ2VnBtSUpla1JsNnBFZE9HRzRTdE1zYUZRTmF3VlI4aHNZeFg0bTZWNkR6M2Y0bXFYVkR2ZjJjMlhuM2plbmhhdGJwajR0Nnl6YldtNXpmODVWWFpueEkzSm5YNXpsaHdPaDh2bEJxYjRoaldLRWdxanEzSU5NR1RjUDFHUTJpMkVz?oc=5",
-     "fecha": "2026-12-14T17:44:57Z",
-     "medio": "SoyChile.cl"
     },
     {
      "titulo": "Ramírez (PDG) rechaza postergación de las 40 horas: \"Las grandes empresas tuvieron tiempo necesario para adaptarse\"",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-11-30T21:17:13Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "Banco Santander Chile : Santander Chile cierra negociación colectiva con foco en conciliación de la vida famili...",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdGdKNGFjRnU2UWR4N0k0dk9OTFRhajVUeF95TzdkTWU2a3BUc1dsR3JZa0U0Z0sxX0hrX2k0cmxMNW1KZDdXMFN0alVsWkJXT0QwTERuX1Q2ekx3T1BkakJpVzVwTDRKbmw4dDNsQlpzVTR6UGhtN1E2dGhveF9zVjNtcTF5OXdhM0xGamwtT0FRN3RtQS1hOFhmbkgtanBLREQ2UkxzVkxQb1ViNF83blpuWUdMODNTbmNGaDJKWkZLT1B5Wmc1X2VxdktWQmlhRFRaVW1zaUlpNTFZYTFUQ0xZX1dhV2dN?oc=5",
+     "fecha": "2026-11-26T14:41:06Z",
+     "medio": "MarketScreener España"
     }
    ]
   }

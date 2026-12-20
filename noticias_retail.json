@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-20T18:48:44Z",
+ "actualizado": "2026-12-20T23:50:09Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Capacitaciones Caja Walmart Renca - Supermercado Renca Ingreso Inmediato en Adecco Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTGJnWjRJSVlLTDlGQUhNcUlGclMzbXM3WXphUk5BWmxRb3RpemZaSldFWWl4eko3NVVtS1doOXRUcGlxUHBRY0tQeGdHRmxqUG4wSlpkNERidmxGdk50MVY2RFpGd3FoRHl5aGE5WTg2REs1a1ZjT3NzUDVJR3JMYk04VmJmRzg2R3ZJZUV5aHYxZm40T1VIbV9hLW5aeUFhdUJSTnlZS1ZvUkdPSzZNeHExTEZ0d1VUaENkaFV4SzJnUXJlZ3N5Nw?oc=5",
+     "fecha": "2026-12-20T03:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
     {
      "titulo": "Qué marcas del retail lideran en las respuestas de la IA en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDZxbjNLREFXeGhPVGhwYWJKZDZZQ0QzdmdHMnFobXluQTFWMWZWZ0t0UzdxZk9ha29SMHZKWmlyWV9VWnBveWxTZ2JGOGk2bE9JcEpPRnlENnY2bzBfRWoweXBlUzV4ZU42QkVQU0N2OEZTQXB0QkpGLXRUUTY3bm91WWhwbndFaU8wdDU0QnRTMnp4Uk1aVFRwWUcyODE0SlJCWnE2Ukp4SWVuNUJxTlBhRDlQbGRvUVhBMFU4QlhMZFdaa1F4WkdUaFdGWWhHdVBHckhVSzE?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "Walmart Chile abrirá en 2027 convocatoria para proveedores de Valparaíso",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Supermercado Al Día"
     }
    ]
   },
@@ -330,12 +330,6 @@
      "medio": "El Periódico"
     },
     {
-     "titulo": "TEMUCO REVIVE SU CENTRO HISTÓRICO CON LA RESTAURACIÓN DE FACHADAS Y EL REINICIO DE OBRAS DEL MERCADO",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGxnbmI1Vm5fQjdFdW1FT0JNX293YUx6ZTJnQ1k4REdxNjVGZWt4S3p4X0VDV2diRmFyaEk2eVFzczVsYThPZ21wQ3NwenlDM1AwaDFfZFNnRkJVcFdXc0xOR0JDRVE3Q2ZlZEhQUlduX2p3bDFTS2ZGUFBFSHJiSHd3Z3VDVDhRdlZGcHQ4cEhIMnpHZ2RvZzJZR3lvTm5hN01vSHhFcXJVbVJlVUFrVTNualc3S2t5RVo0S0dpY3RkcldXZGtFWWNxYzZUOWZ1SmRjSG5zb25hU1RubkE?oc=5",
-     "fecha": "2026-12-17T18:49:47Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
      "titulo": "INSTITUCIONES DEL GOBIERNO, POLICIAS Y MUNICIPIO DE TEMUCO REALIZARON OPERATIVO DE FISCALIZACION PARA CONTROLAR EL COMERCIO CLANDESTINO",
      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSGFzUXhvdEg0RGwweC1DakRXWHNyaTFab3NJb29hR0JhRHplTEh6YVI3aXpIWVJVUEpDTGRUMUNfeFlRWGtjTmM5akNxdUVqa3cxNHc1TmRnZVZxMTJZOFgtMzduSUZBejFOdG5HRHNINThWNWtPU2xXQmp1SVc5UW0yNy1SRElMX3FXclVGQ1Nzblp6cU9lUzdnT09EQlpNSVZQaDdWYmhVbGY1RTFPT2Y0X21pWDRwem8tUTJxa0FpV1o5QndwSk9vTUZuVlZhdnFPMWtxNm42LVFBRXVSWk5la0pVNnMySFdOSHhkbWhONENUbWQ2cHNXcw?oc=5",
      "fecha": "2026-12-17T12:31:14Z",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOW5OcVBZdUxMcW03cGYwV2RnQ2syMDNmNkRid21QYTE4bm5sT29QQ21CbkQ1WHkzaTl3dFZoWDlSY2pxYVBlclM5aGgyWXBiQklpbUFubjJBNTh3YXZwN21sN0YxaFRnZ1QtNlkzN01qUnpVWmRxcnVZYTRIZzNpYjg2TWFoVHpTZWQydEhwYlVuSjYwODZ2Y1A4UGtERDFBbldUdElZUUgxWGVxVzBnaW00VEZ5aE9RVkdJd0U5REw5WUFOZ29nRkcyT0tMOFRaV29meVRMbVdBS1ZicU9jM1Nn?oc=5",
      "fecha": "2026-12-09T08:00:00Z",
      "medio": "Agenda Logística"
+    },
+    {
+     "titulo": "Una tienda de artículos deportivos llega a Temuco: revisa dónde está ubicada y qué disciplinas prioriza",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkxPQ3MzUE1wdWp5ZTMwZjVvLS1USk5KR1hRYXJ3ZFNtanItZzlOU1lpdVRiYmJFdGFfSEpkYk0tRFRiTmgya2o4Y1NrSndlQ0hnckk5QThPalVZU1NXa21uMGlUTGxyYVhJX01kckVpMjBVLVVvZWk1REpJRVZ2dmRkci1mYTJ1MENmc0RfRXU3T3c4VHZQTlM1WExQdDVackZmTkxIRHlvZUFraExfdHBucFkwczBFRms0cTRJWW5vZw?oc=5",
+     "fecha": "2026-12-07T19:07:00Z",
+     "medio": "La Opiñon.cl, Noticias de Temuco y Araucanía"
     }
    ]
   },
@@ -402,16 +402,16 @@
      "medio": "AS Chile"
     },
     {
+     "titulo": "Ministro Schalper abre debate sobre eventuales cambios a la Ley de 40 Horas: “Yo no estoy cerrado a priori a nada”",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWpMcEdsZ3AtNmdORzMwR3NiYWVRRDhITTd4bmVPM3NoWWctS0pYSVZQOGgzVXJqOEZ4d2lHUDhzaDdXbm91S1pVUFNrejZ3a1ZHSHEyLWlsMGxsQUlmQkd6STh4ZFYydmFGSEtOaUJPOG85czc0Wm05SmtGMGVJRmJ1WnB3QjFDMDVrOFNsS2REa0gxRjFtbzlORDRsVEdSOVVWX2NQUUV1NVA2VUtaTGg0enFRbkhCYldoSHczRzVSbWNlMUg5SnhEd2lyTVZOa1FJN1ZQOXVpZw?oc=5",
+     "fecha": "2026-12-20T15:42:16Z",
+     "medio": "CNN Chile"
+    },
+    {
      "titulo": "Ministro del Trabajo Diego Schalper plantea revisar la Ley de 40 Horas en medio de la crisis de desempleo en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNmVpeHFDWE55bktGa2k2dWV4TmlsaWdqOTFNcnpZSzJfbUo4emhMRTVZYUxvMGlJTGtpMVVFekFYNmJ2VER3Q1hCc1BvZjd0SmZ2Ni16STBHWU1ZY3FHVmc3MEkwQjJvTkFiTnlrbk5Wek1jLVN4VU5IT2FZRERvOHpwUVVQSmJTVUVfSUFjMDEyQzlMNng1LTJ0dGZwekJzbnpSNGxlRFRyM3ZTbHZ4aWhFS3NRQm5zMlVmTXktZ3NCWWY4MzRFb1FqY1Z0dWhrNnQ5dXU1cUlKcnMtcmVMOXVSeV82dw?oc=5",
      "fecha": "2026-12-20T13:49:17Z",
      "medio": "Radio Contacto 90.7 FM"
-    },
-    {
-     "titulo": "STG proyecta mayor automatización logística en Chile por la Ley de 40 Horas y el e-commerce",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcUlOQzBPeUhUMDZaQ203b09saXp1dUFHa01scDJUU3lyWnpTTW9IRE1uM1RwTzBBT2FLOXJhNzFPUTJDYXFVVmhlQzNpX2djN1d2MnE1VDJnRE5BbWM0RXFoSTJUdzlOSy16cGNCdnp5UzBsLTFBcmZnZ1dJMHhxV3V2Q3R2VklsaUJ3QXRlYTFDc2xhTjc5TFF2bnh2cm5hVEtYXzNPSkpzTG16WWRqUERxcnJiV3dJTGxTWDE4cmJXWkEzUzJ0MA?oc=5",
-     "fecha": "2026-12-16T16:01:41Z",
-     "medio": "Supermercado Al Día"
     },
     {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
@@ -430,12 +430,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWDQtS29MMEhwSDZkaE9wYTM1X2x4TnRadGVJazVPa05uR29LXzZoR2ZMSmN6UkEyV3U4WUdiVnNSQ0Z4bHJsczdONmVNOXVjRlJTZjFSajZwM3dVdWFoZF81YkVHRklyVnp1M1AtNllxYmJTRFh4ZFd0Sk5TT002V0xUNWFJN0pqei1uZnBOYVZJeDY2dXV5Z2ozUDM2UmRSRnlNeGc5emQ4WVNUaFQ5VGxya0x3WG9nSmpUWHFnTnl2YmE3MldlLU15REd1UTRmYnh6c2psQWxtUGU1U0VpYnFycUo2ZG1CM0g2RHNYRXNkdkJtakVpeXB1ZXhuZEt5UnBHblFYZlZhMmpwWUE?oc=5",
      "fecha": "2026-12-15T17:22:05Z",
      "medio": "Resumen Latinoamericano -"
-    },
-    {
-     "titulo": "Rau se abre a discutir la postergación de las 40 horas y causa el rechazo de la oposición",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczdsVVNJNWpnaFUtQXAwaEEwb0NqblZ2bTBkUTREYTBlOXgwZUczczRhb1VHRkJ2VnBtSUpla1JsNnBFZE9HRzRTdE1zYUZRTmF3VlI4aHNZeFg0bTZWNkR6M2Y0bXFYVkR2ZjJjMlhuM2plbmhhdGJwajR0Nnl6YldtNXpmODVWWFpueEkzSm5YNXpsaHdPaDh2bEJxYjRoaldLRWdxanEzSU5NR1RjUDFHUTJpMkVz?oc=5",
-     "fecha": "2026-12-14T17:44:57Z",
-     "medio": "SoyChile.cl"
     },
     {
      "titulo": "Ramírez (PDG) rechaza postergación de las 40 horas: \"Las grandes empresas tuvieron tiempo necesario para adaptarse\"",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
      "fecha": "2026-11-30T21:17:13Z",
      "medio": "anef chile"
+    },
+    {
+     "titulo": "Banco Santander Chile : Santander Chile cierra negociación colectiva con foco en conciliación de la vida famili...",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdGdKNGFjRnU2UWR4N0k0dk9OTFRhajVUeF95TzdkTWU2a3BUc1dsR3JZa0U0Z0sxX0hrX2k0cmxMNW1KZDdXMFN0alVsWkJXT0QwTERuX1Q2ekx3T1BkakJpVzVwTDRKbmw4dDNsQlpzVTR6UGhtN1E2dGhveF9zVjNtcTF5OXdhM0xGamwtT0FRN3RtQS1hOFhmbkgtanBLREQ2UkxzVkxQb1ViNF83blpuWUdMODNTbmNGaDJKWkZLT1B5Wmc1X2VxdktWQmlhRFRaVW1zaUlpNTFZYTFUQ0xZX1dhV2dN?oc=5",
+     "fecha": "2026-11-26T14:41:06Z",
+     "medio": "MarketScreener España"
     }
    ]
   }

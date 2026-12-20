@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:48:50Z",
+ "actualizado": "2026-12-20T23:50:15Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -16,6 +16,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmRkQnRjUnNJU2dqdDI4UFZOa3lFWk9kMHR6WG1TWjdCUk9QRnR6Qkd5NVlHcVZJV2c3UVN2ZktHTlFBalNDZHM0Sy04RUYzYlJqV0RWTnAwRDNWaFFiSng3bFhHZTVVamo0YzJ4dzVtZWNhMFhqLXU0NjRmNGJfYjRJa0dJLTdWcFlOUWxFY05obTdCeFRoZzU3NDlOaWRzemtQcWNPdW1qMHRJUE1aU3ljNHNteC1EcEViS3JmZGdCNFhNQUN4b2lpeHdPd21yMENCRngtUTk4eGZ0?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
      "medio": "Diario Constitucional"
+    },
+    {
+     "titulo": "Las Higueras de Talcahuano lidera en reputación entre los hospitales públicos de la Región del Biobío",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVl9QZjJMRTB4WnkzdExJYWROTi1yWU5WaWloWmwyQ09KUWt0LWIzMnhDZ1NhS001SDQ1MElaWmo5Qkd1NTdZUV9QNW55UF8yS2xwYlZvU2NKOWxBd3ZHYXRKWXU3a3czUTV2WEJIRzh1RGlFSkFDcG9MbnBocFFhMGpjal9nVWh1amhrTjVMdDc2REFrU0tZV2RYMVF2Y28zbGtEQUNhc1ZyQndiZjNnaFdZVmd1VE1md2FyNjhpemxUTEJ6dVE?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
+     "medio": "Radio UdeC"
     },
     {
      "titulo": "Minsal publica detrás de cámaras de polémica campaña contra el tabaco y deja nuevas dudas",
@@ -54,6 +60,18 @@
      "medio": "Universidad de Chile"
     },
     {
+     "titulo": "Minsal y Caja Los Héroes firman convenio para reducir listas de espera No GES en red pública de salud",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVkZuaENfQUdGNElvRnBFOE5HLWszS0N0cm1LTmVUMkdmSUZVZ0h1c2d5WTI2cUdNbmJPRV9COWpzelFKMVpwTHl1bmZqWFk1SHh6OVF5SW5PcDBjNnNjdXJrX1JFU3RtaHpmOGhaRWFnOTlqcmg5T0JkaDluazMxU0pOOHhjWHI5V0g4bTgwM25rMkMtbXp2VGV6cDEyOTdpRlFvTmpsX3FrSVRUTmRQRHVDOGN2Sk5vNGRlTDZZakgyZW5JZHZydlNJT3RoTTFOZFd5dEZXT0owVmpzbnZuV25RWDF4eXFjQUptb1pwLVVfTnIySlI3RHpjRTkxUQ?oc=5",
+     "fecha": "2026-09-28T07:00:00Z",
+     "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Ministerio de Salud y Cajas de Chile firman convenio de colaboración para reducir tiempos de espera de las listas No Ges para beneficiarios de Fonasa",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQM0tsaXB1dDVOLVRRMTRqMzBEWlQ0QW9hd2l2eDA5R2hPMmRrWTBUUWpndHVGemk5U3E1OTR6WTN1dE1WdTYwVWJIQ3o5dklwQUhfOUhveDNvVG10ZUpaZFlVemNRZU9ZLURoVlJTOEs1RzNKV1IzME8xbHNWSDV6cnF3Mm4wRmxkY0JSYlFMbTVUNmItaW11V1pZVkZzZWhJUVJnc0FfNXY1bC1zMHMyTkNlOTNOMml4dXY0SDJneG9Va2wyMzFnaUlKZXk5V3N4dmhHT2dwMFd3T01lMFNZUmpEQTV3bENSajJYMVRHTDl0ZzBJU1k0b3d5OTVvRnFxcEE?oc=5",
+     "fecha": "2026-09-23T07:00:00Z",
+     "medio": "Ministerio de Salud de Chile"
+    },
+    {
      "titulo": "Cerca de 200 mil personas viven con demencia en Chile: impulsan plataforma médica en siete hospitales públicos",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYlIyTTRVdFRFVDY1UXhGYVVHNFd2MUQ0anN3U3NMZ0dLUUQ5RlB3emU2SzNhQXBvOWcwb3lFSFd0b01xc19fMldxNXZJM25sZUNPdlNqUG5TQ3VJQ1h5aGx0el9sdnIwWVIwaGY2d3ZqbUZpOUliakQ5Z0dqQ3FVazkxX1E4dFpaWEpTVWRHY1JnTHdpYmVCWmtsQ0RobTVLdkZRV0ZTaFVYSmZpUlRfODBVT2FOYmpWVUtiYlRUMDNvT204RXl1SFd0ejQtYVlYaVdiQUV4UUptWTBjZmlj0gHkAUFVX3lxTE1lb2tIdTliRnF1RVpJM005Z1MzLVpucFZfYjFsSkJldk5IX042WG44R3dWdGNvVWY0NG55T1FDRlBuTnFsS25TOUZRUWdwOHVMeGtBcGVzZm1zOVBlbW41c0xUOTAwX3JYa1FZZXZLM01NSmpncXRfbzFlaXJmaTF0TW1UNEw3eTRYeEdwY0hreTlKdUxZbk0wcnY0VmJvLVR1Y09EaU9URFBzNUh6T0huNFJmNkZpUk55ZHYwNzBmcXpFeWhSVDk0cFhwaUF5QUJtN2RfdEhRQmVUMWY1UENLNzE3Rg?oc=5",
      "fecha": "2026-09-17T07:00:00Z",
@@ -76,24 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNDliTG04cUlqTzVNeEZ2NEktYUdMUUl4WGF4VWVVRUpCcmJDNF9hbDZ4MWE5bXNZRVVqUEoxMnZPcGRzQWhUVmNKX3A1TUpscnNJUFlCNVBnX3pDbjZqYlFJS3dBSUVRNWFBbHJKTmpoaEhDQTRzRGxJck9wYVhMSmxRS05vcnVJQkx0ZzZsNklZSFlVaUdYSlhheVdVYXNfOW14M01USTBldHVHNEhKR05fTS1NbW5VMHpTajBZYlV3dTlLRklpdVV5aUZRMnpscWtkM0xaZFZQcUdTQ3JsLWlhekZmd2RBYm5QOGQyYWdjdHNqLXBFRw?oc=5",
      "fecha": "2026-08-19T07:00:00Z",
      "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Cuenta Pública Participativa 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UQzEzMVdXcnYtcXpXYXRodmlQTlJvQl9fX1o0Mk1RQ2tzMXVVNGZHbHZlTE9Cd1lENDJ3X3cxWWxzR09yWXZuY3B6U2RuZUU3WFZ0Ul9MS3ZHcnFleVR0RllWd29CekE?oc=5",
-     "fecha": "2026-08-10T17:45:57Z",
-     "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Estos son los hospitales mejor y peor evaluados en Chile en materia de gestión: revisa el ranking AQUÍ",
-     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb1c2SmdOY1l5QkVuR0p5X2IzMzh0alVFWTFTaWE5SmhmaHpZellxN0VTVmRDTER2ckh5ZEQ3bndPVnptZjN4Q0F6UnpZRVRXUDZGVFZGWnEtSjhJWFIwczFhbnlBdWlmbDVJdEZwN2NSR1B0RTgxRFp1eFRESjRhck8xWUlLdHd0SVJkTlBKNjd2S3UwNmxxcm9mR3lENUZNcklMQXVrMzRRWjZ2M0ZsX3JMejdrUWdaYkdFQXdWRDFBLTFTNVpHSURsQVdZRlhqak40V1RpQjJieTBYSGdwUUtlMUJaaThKLUVwV2pneFFMQm1jb3JjbXNmOWFhd2dBRVJlMg?oc=5",
-     "fecha": "2026-08-07T07:00:00Z",
-     "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Hospital de Urgencia Asistencia Pública lidera ranking de gestión entre los 62 hospitales de mayor complejidad",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSHBhZTJkTEt0RHlONmxJNDRPQjJYOXNfYlYxQTMwc2VYYXZjOFBWRHBndHgtcmVXSFRyZnlNOFVnX2twbm5UcjBNMThNSXNKOU1MdGI3bzh6WG9oWlFDbXJ3WGUwbG1iNUszSU9HcTFpbzRMZG83a0pNM2c5QV9YaEl5LVd5MVFaOVluUENoSHJBRTZXTHFaVzdBMkhuUzQ1R044SkdURXIxc1JxdGVTak1feVZMMk1zVG0wa1BVSjhrc1pjb2dpbDNiS3VFUQ?oc=5",
-     "fecha": "2026-08-04T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
     }
    ]
   },
@@ -101,6 +101,18 @@
    "clave": "gremios",
    "nombre": "Gremios de salud y públicos",
    "items": [
+    {
+     "titulo": "ANEF Coquimbo respalda a las y los trabajadores de la JUNJI en movilización",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEkyTG9QQ2NDdjNMaDJaV0ViRWJFdjNxS2EtVno4WTUzNEZGT1ZSeEowcTNiOF9KQk9xT1U0NUNTT1l6OTExdWs5QkFXTVZ5bjVqV1g2MXEwY2pUaXFVODFWRzgyMXBkRDRDNXNGMTl3RDVTZkVlQ2VQZndJMVFScDRLblhzM1hhdkFmamRyd1Myc2tDb1Q0?oc=5",
+     "fecha": "2026-12-20T21:47:24Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "ANEF Valparaíso agradece la invitación de la CUT Provincial y AFUMUVI y llama a fortalecer la unidad sindical",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0E3Y3dJaTVuQU9VRzFPR2NGMzh2aEstVnduaEtTMThoNDN6b05aU3psTmlib19nU0YwcV9EMUhUZXZ0Y3BoUDItOVRhQ3ZWazhVTUZMNVV3bFRTR2Rwd3lWTVFWeXY3Q1doQWJpU29vLXRneTk0dy1IWFNMVWNlVTd5VEhsZ0I1SEFqbHFtbmk2b2VQZFlHcnlSR2xSWkVoNFgxRjAyZ210bmh0TDVjU3JGMTRBbl81Ulh1aTdQQzVQV2JY?oc=5",
+     "fecha": "2026-12-20T21:16:31Z",
+     "medio": "anef chile"
+    },
     {
      "titulo": "ANEF Y AFFINDH asisten a la presentación del informe anual del INDH sobre el panorama de los DD.HH. en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUdBcEtwUkU4SVhlajI3UEtTa182dFNfUl84bmxYTHRLd29YUU5SNWYtaHloaXdZaWYxUklpSkRkQ3Zua0hCVlMyTjJOLVIyTExNYXVWNy12SXZ5bWM4aWhyR1BzZkVvZnRTbmxTMncyWDhoU3ZJZi1xUDhtTkFvZExkRS1wa3F4LXJ3TUZlWjZybjlKUGVtMlBOYUlzNU9OWU4tMlZQZ1YxaVRxZHNUQm1LUVE3b1V2OHdKcmVyazZJdw?oc=5",
@@ -138,12 +150,6 @@
      "medio": "G5noticias"
     },
     {
-     "titulo": "ANEF Coquimbo respalda a las y los trabajadores de la JUNJI en movilización",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEkyTG9QQ2NDdjNMaDJaV0ViRWJFdjNxS2EtVno4WTUzNEZGT1ZSeEowcTNiOF9KQk9xT1U0NUNTT1l6OTExdWs5QkFXTVZ5bjVqV1g2MXEwY2pUaXFVODFWRzgyMXBkRDRDNXNGMTl3RDVTZkVlQ2VQZndJMVFScDRLblhzM1hhdkFmamRyd1Myc2tDb1Q0?oc=5",
-     "fecha": "2026-12-19T19:22:56Z",
-     "medio": "anef chile"
-    },
-    {
      "titulo": "ANEF y Mesa del Sector Público discuten con el gobierno estado de reconsideraciones: Servicio Civil entrega primeras cifras de despidos",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYUxabHdfb1BtY0NuNTFwbm13bk55TFdUNmhLZThZN3F0dTA0Q25ZQzBQdlhZUkdPUVZMZEtiaUV4NldoN1R4QjhJX1ZmNS1KcGwxdEFMN0ZPYzFQNlRPcE55RFMwREVtSHNwRmpZZHU3THJrSzI0a0ZiNmFlT0NpR1ItMnZvZ3U1dWJtYnJlZWZtcHhvVmo3VWdiTGhBV3FuenFHV3ZnN2REVDFwbFY0SGlrSWdTVmw3UmhFaTAwUE9VS2hZaUhOV1BiY0VfQVA5dE0xYnEyc0N5MjNXdmlUMEdYYU0?oc=5",
      "fecha": "2026-12-19T04:13:44Z",
@@ -158,12 +164,6 @@
     {
      "titulo": "Acompañamiento de Fenpruss: Hospital de Rancagua recibió certificación por buenas prácticas de Ley IVE",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM1E2bDFPVjBjSHBBWlJGQWJnRXpscGFUWDJxRUtjVG5YelVhS2JMUnQ3SGNiSGxvd3YwWFJvbHJIYllxS1hXS1IyR3liNmpWUW5iZ0RLcHBuMVJLbFNFS3hiLUI5YXl0am1hMktMQlUyRXFkLVhzYTBWNnVITE1Va0w3OGc1TjBHbUJ0SHd2UGNybnlkY0JfVlBJWWY0c2hwblpsa2ZhNHg4ckluY2tLLUM2QXlwd2ZkdVV3OGF0cFNwUWVQb3c?oc=5",
-     "fecha": "2026-12-18T14:51:59Z",
-     "medio": "Fenpruss"
-    },
-    {
-     "titulo": "Fenpruss se hizo presente en el Congreso durante debate y votación de ley de Reajuste del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcVdkRDg5d0RkWHlTenlpVjNXZUtxa2d4VHlmMzFwSkM2WnItUXJHOTdwdzFuVUlxcG03b2dzVGVtV25sejhvRHpjLWpYNm9OOVhzcUxQV3lBNFRQam1kNjZ1TU1zQVlTWm15akJINGFaOHhaQnNTUG1zQTVuSGRTV3VvdTVNWWY4Q3ktbW02ZUpTc1l5TFZaYjI2LXozQUZIYVFzMFBMVHdGT2hwN09Vc1QxYW81eE1VNEJPamlQYTdGNTk0RjNzZlpB?oc=5",
      "fecha": "2026-12-18T14:51:59Z",
      "medio": "Fenpruss"
     },
@@ -186,10 +186,10 @@
      "medio": "El Observatodo"
     },
     {
-     "titulo": "PRESIDENTA REGIONAL DE LA ANEF ADVIERTE PREOCUPACIÓN POR DESPIDOS EN EL SECTOR PÚBLICO Y CUESTIONA CAMBIOS IMPULSADOS POR EL GOBIERNO",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcXJEV1htb2VWclNjd2l2OGVKQUxCTUFlQi1xMWZ4b0ZNcmZFeEp5SVpFQUdING1uTUVBeFJwTG11OHFTRGVWZVZVVXo0djZpLUJKOTBzOWVHbmcwdTZLMlk3RWU1eGhPU2dTSWhxWWNvcTFLWWFReEVma21fQ1poRWN2bmRCNWVwcTJVQW5fTlV0eDRqbHBfNExjRzJFUkpDbkE2cjFZRUhvTjdEX3dneWctbTl6dTFNTVl1TG1lUENBaHpDbjNIS09QeEJkVnZS?oc=5",
-     "fecha": "2026-12-17T00:30:00Z",
-     "medio": "Radio Polar"
+     "titulo": "Fenpruss se desplegó en Hospital Kallvu Llanka de Cañete para conversar con socias y socios sobre temáticas nacionales y locales",
+     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOQzQyd0VhV3JhRUFweVRkc2JKNVJsSlZzUWdlQktpZHotMkxuMkZETWwtUjJleFBISTZWNEt2eFVLRTRnWWsyM0hCcTN5bXFuOXVsdHJmSW9qNE05X0UxMkVKVkpQU2NtcU0tSDYtX0Exd29NTE52bUE0NWlsY3RrUGh3NF9BcTdfbTFvcmpuQXZNYzdEbWY3LWNpZWtBR3lZTVJsMk5UTi1DUTZkTC1GeEl0UlI2QjBLd1B1OUs5NnRxbTBLUjdvVlRid2kzLVdSb3dLZjZidlFWS2k3aEJvNzhjLXBvQ3NwNUE?oc=5",
+     "fecha": "2026-12-16T15:10:09Z",
+     "medio": "Fenpruss"
     }
    ]
   },
@@ -198,16 +198,22 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Gestionar a los funcionarios públicos en función de sus puestos de trabajo, abandonar la mentalidad igualitaria y pagar los salarios en función de los resultados.",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWhrWkZmdjNxTXhXNWFneWM5eDFSX3hVaHNHbkNaMDZzQ1J6Ykp0ZGhjN2FKR1dRQkV1SV9JbjNJUDZyT1FBNDNWUGlqTFpRU19lUC16R05XSXRZSHlMbEpReC1ob2hqMzZiWkRCTEFYMDZScHlqb2tvSU1iMUJoS2RjbE5hRkhsa2EzWEV0bjluajdGMTJTWHdRVFgwUkNUYTByQ1I5bjdYRmc?oc=5",
+     "fecha": "2026-12-20T23:47:12Z",
+     "medio": "Vietnam.vn"
+    },
+    {
+     "titulo": "Navidad y Año Nuevo: ¿Hasta qué hora trabajarán los funcionarios públicos el 24 y 31 de diciembre?",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZHF6ZWpBS2tzbGxvVGI5eExvR2luaDBzYm1XR01DZFJNRU9jSk5GYUZpR2gyTFhfenJFejdYZEFObGFnVVo4M181dmZKN1NMbVE5MVBudkg3a0Rqam1kbnBCOUhmVGNzNWpLUk4yRzJQTUZ3bFdQZklWU2pfMk9xelVfWGpTWUd1eHdFcll5RGZheWdodFRBSFNISFhzREZqcFZjbWR5Z0NzajVNTHZ2Q20wM3dfUzNUTHYyUExnUjNMSWRkYzJFVzlIZVAwdTNya3VrLdIB2gFBVV95cUxNUmowRjFHcklNQzV1TVBXdmlWOUVXaHVyNVJpSHBUbC1TWkVHeFV0ck0zMW5lcldDUldRN0dfUXFwaWh2dk4xbnJ3d01XYU1Xb2dGZGE0MXB4dVJ1el9abV9uQVRCUC1RbTcyMnlTN25KMXZJMnRBLV9LUXNQQ3V0THBuZ0VJTkhoMXIyRXdMbXZEdTF1Yi1SeDFJbHpmMG1lX2FUNkZTZGtmeWlxd0Y2SHVJbXFnOVczQUZUd3JiTEZsdXdoN0IwaW1kNDNHMXQ0X05lVDhPTE9jQQ?oc=5",
+     "fecha": "2026-12-20T22:34:00Z",
+     "medio": "Telemetro"
+    },
+    {
      "titulo": "Reajuste del sector público, sanciones penales e infertilidad: los proyectos que avanzaron en la Cámara",
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRmZuT2ZkZ1hfdWtiR1ZtY19kZ2xwU2lWbGJqNjZ6eThRQnhIcG9McmhJQlQwWUlkXzBoMzlNU2lVOEhGTGMzUDZNR2lRMUJlUUZVUGFmUXJVUXR1cWZpRGtFRFI0V19vdlhMdVRuZGEyaHlEWDdzMVFFd3AySEk0ODZWYVhjM1BWM2JwdWJtTzIwdnNlUFBDZUxmSlNBVjJKZk9PYWFBbDNYSVdaNEpMb1gyU09pTXUtS0IyUzZGQTVaNmJ3SDladWlkdDVVRkVtR0NQN0lEWnFvc1ptQ0xpZFltcw?oc=5",
      "fecha": "2026-12-20T17:40:41Z",
      "medio": "Radio Pauta 100.5"
-    },
-    {
-     "titulo": "reajuste del sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDSG1BbmFJdl9SdkVCZ0VCREtpMDU1VUJ2SkZIU3k1OXNkLW1jNlVLQmVQQmxPNkZabldGRXJHR2tiMG5PY2ZaS3cwcDNLc3F0WEdjZENrY1pBS2FTR01tX3VZWVpacVE?oc=5",
-     "fecha": "2026-12-19T06:39:57Z",
-     "medio": "diariosol.cl"
     },
     {
      "titulo": "Reajuste del sector público vuelve a la Cámara con aumento salarial del 4,6% y beneficios para funcionarios",
@@ -277,15 +283,9 @@
     },
     {
      "titulo": "Cámara aprueba reajuste del sector público del 4,6%: ¿Qué falta para que comience a pagarse?",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQblhydF81OHpJSklVazh6OEtKaVJLRmRMMkNWWlZyNWMwRjJDc2VHbGI3Vll6WUhsM0xSMm9hb0c2MjhTeHJrTEZWRU5PTjN2VjR5SzBsUEROZ0JaQmU2Y2cwYjlRN1lKMFVvTWZJR184NVJQN19NUUxaSnNOZ0VHeW9MVFZKaE1KSkJ5ZVNiOUtKNExLaHkxak90aW5NOTlzRV9CSDFJLTZUc0pVcWdTRGVaZnVyWndCOThGQVc5VXN6RE1EU19iNA?oc=5",
-     "fecha": "2026-12-15T11:56:22Z",
-     "medio": "elobservatodo.cl"
-    },
-    {
-     "titulo": "Reajuste del sector público avanza en el Congreso, pero comisión rechaza nuevos recursos para TVN",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSk1kdk50N2F2Ulhub2NzcXN0ODQ0TE1ocERwTW5mdkt5alR3NE9oV0dHVnV1aXFLOGRXaENraHA5eW1RLUJtRVdPVWE3VUZTYmNia29KVUl4enNaSWY2VFlIX1dtbTgxajJqTlFTM2phcldybzVYT1pVaUpNd1JjVGtlWHZTRlhSUEs1WHhYV1M5WFhVLWRHQ1lSUC14dGlxMTBLZVRvbWdURmp0U1NaejhSOWFOUWtMVHV3?oc=5",
-     "fecha": "2026-12-15T11:02:37Z",
-     "medio": "Publimicro"
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWXFXbmo0dUh4TFhFbXdiSzF0ekg0a1ZVcS0zdWd0UURRQy1oVmxONURvc0Y0aVAtZmJtUjdZRVVlRVJqdzgtSnhZZEcwRVlrOFFVTmNRSW9sMEt0WjBuU1RVWDlrZ21PblVNR1ZuSkpQY1ktRDhzblNPZEtTaDBMUHAydHpvRHE4Zm5EXzhIcy16am9sN3ZncXdKbTB1M0pJa24tOUNRd0FJaEZjbl9EaWNtYjB2NE43TEtsNzBfRHRWWGxRUUE?oc=5",
+     "fecha": "2026-12-15T11:25:51Z",
+     "medio": "El Martutino"
     }
    ]
   },
