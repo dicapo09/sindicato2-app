@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T05:37:37Z",
+ "actualizado": "2026-12-20T12:50:48Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -22,12 +22,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFBGN0dGUVRNd1ZNS20zYTdBWF9zd1dsNXYzOFVnVlkyYUdEcmtrZEM3N05qa1RhUURWaEt2X3ZhUGxTRWhpdERNVzZFdHYwUUVjNGI0aFF1TWJma0h6TXlaNVM3VUIwLUpiQlhQQ0hKUi1iX0JaVUlvTG4wUng5VmNsNjVDeHpseUdQWkNBTWc3d2ZPTUxCb3p0ejZRa1NMV0Fxc1RIUjhNM0FpWWtjeXQ2YkJGSVpFUjUwWnBSVzNkSWRqbFY5NXJLalU?oc=5",
      "fecha": "2026-04-12T07:00:00Z",
      "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "José Quiroga; Gerente General Minera Pacífico del Sur, respecto a eventual contaminación de las aguas \"Todos los índices están bajo norma\"",
-     "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNYjY0cThFVnZEQWNvVFo0MU5hUWVFeVdTdEs4ajVsTFE1ZzNwajlNS2hWWmxXbV9rR3ZxbFNqUXNmc1NFaG40V1RzRVZMa1pKUmpKZTFpelNkcjNKT25lakJOUS1nV2F2NDhFZmRRSEZDYkxNRVloT1BncTNqdlNMMENLRjV0cW9uMTByeVhCa2xyN0c4T1p1UE9VYVphUUpoU2pCTWhiaEJscUx1M3ZlOWd6VDZxWUtlSzE1SURTMTk1LS1VUXZDaVlwSkhqYV9YSmVnMWVGVXNDelNVSmRPU3NqZDNpYVJtbThCNlg3Tk1fZEI0MjJjQkJONEFJM1NVTjlVUy1hek5CY2pocEpaWWxDZy0xUHo5cHQyZmwxV0NQY2lsbktJUjRRRXRnZw?oc=5",
-     "fecha": "2026-04-10T07:00:00Z",
-     "medio": "El Divisadero"
     },
     {
      "titulo": "¿Buscas empleo en Minería? Así puedes postular a las vacantes de El Toqui, gigante de Oro y Zinc",
@@ -64,6 +58,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONkdGeXU4X0NiaEV0Vm1TbGRrRG1fOWx3TmtQeWkxcVlUQzB4RWtybnlUc1RKbVhHUmR3STc5V0E5Q3FGN0QtT2tOdUZjQkZxSGZyLVBNZ19jN3prU2IzOUR6c3N3NDY3N1EwX1JCbnE2bXQ4SkFjbXpBbE9xUUJWbTlKYnlLN3gySVp0aWRoY2xGTWwzVVQ3NDZ3TWlVRTJCa21HMjNMek9ZdXFaZ2Nyc3FFSkw3ZnNua3NTanVDRW14eENTdXNaVjYyT2hjcWhUd2ZrX3VxNUN5cWJkVlhTSnFtVzViZDBIbDJv?oc=5",
      "fecha": "2023-12-15T08:00:00Z",
      "medio": "Superintendencia Del Medio Ambiente"
+    },
+    {
+     "titulo": "Sociedad Minera Pacífico del Sur busca posicionarse en nuevos mercados",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYjBNSTFEcXN4ak1RSmptUk1ZSVJoRWtIYm1oek90eFdueXR4bGVldEhReVNlRlZ2TzVRSF9BaVNFQXloWXpNb1ZtV19hWEgtQzR3VElzXzRuWTg0SEU5TlJ0NEc0VG00WDlUNktqaEtsT2pQZzVPLUMtRHdXV1dLZFl0dy1MYS1pdGVWNVdfSVpBb2xQNHlNOEd2bUdWZXJMN1JYNlNJM2JzQkdHdVpGcXJRbGFZTk9DeEhqUzVfeDhVSUFvb3d1MUdXVWhNSGoxVFNZ?oc=5",
+     "fecha": "2021-07-28T07:00:00Z",
+     "medio": "Diario Regional Aysén"
     }
    ]
   },
@@ -264,15 +264,33 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Anglo American anuncia nueva gestión en Los Bronces",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnJtdjBhU0phMmE3U0hCRmdzMVlIcko2TEZFS3VsRklaWU02THFzXzcxMjM3QWdacFNWLWVvc3RYc1FXRkh3M1dVN2VYZFljNlc3VUtUei0wd0g1RldNbzY2MWE2SmRkOTNpMnpNMi1oMVFnS3FqMmJRdnRSa2JjZ1RjUTFNZ2xpOGpORVlTWHYzMlJWRVFIbWZseklPYTkySUlocGtCRG5RYzRKMmZ6QlhkVDRoZmRVZ0Jv?oc=5",
-     "fecha": "2026-12-12T23:35:00Z",
+     "titulo": "Glencore adelanta producción de cobre en Coroccohuayco a 2028",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSG1QRHllR1I3R3R2ZzFlZzNPU0VCM1dvYWhhWmdXNGVnSml0UkVDRWNxRUI5LTNjUWxVdjRfZExWVmRVbW9iVi1xbElSQVZad2dXT3lTQjJMSngyR2hMWmZCbzFjdk1LLVJsN2x0d2lKTFFGZ05EVjZ2T2ktUVhjQ3I5TzdHNXNxUjdtLUpqc1hLckN5emFMX1VJa2ZqcDl0WHZwRk84WGc2MDQ?oc=5",
+     "fecha": "2026-12-16T13:32:00Z",
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Minería concentra 64% de exportaciones chilenas con US$ 74.150 millones",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUWVrWWJiaGVUTlRrS25veTZaYmdTRnhmNFBhRkRrX3dkT0ZzcldDaUxlUTJfTmdqSDAxRVVLX3U4RElBUnQ3WUJKMnNhdk5OS3BCREZwS0lJS1FjejRJdXVILVh3czRCN3E3TWIwVGs3d2l0MG1mVmNDQzVlMGpHMGRsVm1xczlhQUd0em9OSnBBMzVRNFlJSkVMODllY2xY?oc=5",
-     "fecha": "2026-12-10T16:33:00Z",
+     "titulo": "NeoRe proyecta 10 a 15 plantas de tierras raras en el Biobío entre 2027 y 2030",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQWVKREhCUGtkOHZOY2UwWlh2NGV5bUhFRnNJSWFQR2lWcV9LOXZoRUxmZHVzNkFvc0xPSzFZdGpLSUhWbUdSZkduXzRNSXVwcWIzV3ptUEV4U1V0Smc1RjVYdXFCeDJiNUp4UlFGTHpIQjF2R2JmaEgtc1h6SHlJblM1SzJ6eVRHMmZSUVJ3TmdiQndQY2Z4UVVKSHU3TlFBSlVZ?oc=5",
+     "fecha": "2026-12-15T16:06:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Sernageomin marca presencia en XVII Congreso Geológico Chileno",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaHcxa2dSeEVLSUxUOHJVaUctMXNoNnBLUmdab0sweUxIUmYxUXNxemdZYkZMT2tMM0dOUEVVc1BpVVB6QnpHVjRsa0pVbWlkY293QTMtbmpVSnlmWndlQTM2eXFuZVF0M2Z6TXlvNEdEcjJLdmFHdDhsaEdUVFlBVjNJLUVSWDVXZHJXdFVVRmJCcndoRlUwVTFJVTY2cEVOTzdlZWdiTDROSWdKLUVid2lFR2FPczRHOHlYNA?oc=5",
+     "fecha": "2026-12-15T14:07:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Sernageomin moderniza fiscalización minera con drones, IA y sensores satelitales",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU2VVQUVpc2NYMTFMOFZzUHk0WHM5UVdFWXk4T2JPTVhQQ0NzQTczVEwtbXpFRzY4bVNQWTlmcS1HYVdXenltNjVhYzZoa0FPTTNDdjBKRFVkcnQ2TU9nVnhRNUZRVWdjbVlEaExnUDFYaVRxek1kLUtOcDkybXgxNFEwc08tcXk2bFZWenFJN1NPWFk5aFRBZ1FQRmdqZlhOMDl5YU85TQ?oc=5",
+     "fecha": "2026-12-14T11:56:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Anglo American anuncia nueva gestión en Los Bronces",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnJtdjBhU0phMmE3U0hCRmdzMVlIcko2TEZFS3VsRklaWU02THFzXzcxMjM3QWdacFNWLWVvc3RYc1FXRkh3M1dVN2VYZFljNlc3VUtUei0wd0g1RldNbzY2MWE2SmRkOTNpMnpNMi1oMVFnS3FqMmJRdnRSa2JjZ1RjUTFNZ2xpOGpORVlTWHYzMlJWRVFIbWZseklPYTkySUlocGtCRG5RYzRKMmZ6QlhkVDRoZmRVZ0Jv?oc=5",
+     "fecha": "2026-12-12T23:35:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -288,39 +306,21 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "SEA presenta plan para reducir 30% tiempos de evaluación ambiental",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzNLRGg5bEtDM3gzUWh2a2RoNjNvQS00Rm5TajNBb0tnV1p1U0pOaTBHcFpvcHRsZ2pKWVc2QkZjUHJKNThUQjdsbGNlZkVCdHNhNEtlQXJrUGdQTlRVOFNMUUlYWEtCMEwxcTRraHcxTVFJSGg5Yy1OOTdGakVDS21JZVVWeS1vQVZkbVNjRlJiTnhuejVVNFVxSFZJQWgzNjVta1NabjlzdHFRZjd1UTFJTGZPa0phZE16aFNFY3o?oc=5",
-     "fecha": "2026-11-24T08:00:00Z",
+     "titulo": "Schwager multiplica ingresos y consolida posición en minería con cartera hasta 2032",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2dFZlI4WktQX1I0REM5NGthZ3lZb21naWItbGhxTkZFeFdDSXNMckl1dDNLZDNpa3R5bVN5Q0JlRkc1Uk1UdldkQWZkSmRWZWtkNnNzSEJRTlVKUU96dXREMXRZSTRhel82TUhiSm43clFEYjd6Z3RveW05elJZYmtaYzBwRmFlSFBzRlRaNG0zRmdqSHZzRGU5bWMxNkthNF8tcg?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Caída del cobre amenaza recuperación fiscal de Chile bajo gobierno de Presidente Kast",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUgxbHRvZXd5RmZVcDRuTUhQV3hYQVRLM1dKZ0dRb1E1b3RnN29ST2QyOHJSbVlvbmdmZnJtdVRfeGxob3Q3V3E0bW11elE4a1dhRnhZV19sWnBqaHZTNENLYjhFNU44WkNXSElEZ0FzaUIxTmx2X2l1cWVZMjF4VDVYRy1mTlhOZ2VoZ25NRXlvZllxYWZXeEFCZjJUZUhnemhjQWtpaw?oc=5",
-     "fecha": "2026-11-23T19:09:00Z",
+     "titulo": "AMTC y Codelco fortalecen colaboración en geociencias para minería profunda",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWNTQ3VZOUpuaUFRWXhMRUN6dlhSVEFBSzluQ3pRc1hzNzdhdU1YdXZvX0tfNkxUdE40UkJWVkFLNGQwb2FsR1dmd3NTdm9YY0NrSjQ0LVJESy0wR1o3QWdLcVR1WWpKcjhnUnNYNDhPUmpvZEZidnNzUjhxOHI0SEYyTk9na3ctRlc5T1B0dnBSbEhkZ1dsMmdLYXE0bkhWd1ZOQjgyamxSWGMx?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Especialistas chilenos presentan experiencias en seguridad de relaves en congresos internacionales",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmsySlJ5QjRlSFU1dS1LSlRob3pyZ0hDYTBXNUNYY0tCWGZjbnVkUlVEbllCdWVOb0JVZWZQdmRBZHQ1WmhLd1czMFJkM25QQWViU3o0MUlhMjhjaEZrOGpnRkRUOVVSU3dLcHNsb3RIQS1YanNXUTU5Y002MkNORWtEaGtZUDhYR2RhYXVfVFJ5Wm5aYWJuWXl0Ti1qbWZta0xoMmdaMGlCNF92a1dnakktN1Vvd3NYYWt3dw?oc=5",
-     "fecha": "2026-11-19T08:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Producción de cobre nacional cae 15% en septiembre ante debilidad sectorial",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXBnVS15dUxvYU9HcEQ1b2hDTURrUlFqSEVWUGVjcmY4dTRZSElYTUVVSHEteERrYzlsaEhkMXZyaE5ZQ0xNS1BmbTgySTRZSTRjdVVyQ19NRkptVzgtWkZqQmRXcklfajVoaGU0c1o0SC1uVkY1WWdoS1NHNzctYTNuUXQyZ2tRTnJyZ1JIcVZ4VnV3WkFtMi1UcFBVd2Qw?oc=5",
-     "fecha": "2026-11-11T08:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "ENAMI abre postulaciones para su programa de prácticas profesionales 2027 con 80 cupos a nivel nacional",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSmZOM0dlSTBiU1MtWXhMcUlhSXhKZHgyODRfa3BqTGRycGlyY0c0RUhHZVhyQldsUmtrSjZKN0hPelAxMk5lc0czbk9wYzNQWVlXM0Z6NVBEZHZqX3JPalpLcS1hc2dsaXFJQlZNQnhDWHI3bHN0MDNCaXIxQnFJSEY2RTliSkRVWjdnU2lpUHBnSWUyVk16R3NNVTFqSTB6NUxwZkJTTWEyazAzclIzNmMwSUtOb0dUWm1YQWJVc29CakZfSG16cE0xMnNVNk4wT2RHM09sLUdzT20wbHYwV0VYMzFmdkpudkdkWkF3?oc=5",
-     "fecha": "2026-11-09T08:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Central Hidroeléctrica San Carlos ingresa al SEIA con inversión de US$ 420 millones en Biobío",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTGlQUlVKdXl4RS1TM3VodmQzQ1ZfdEtKMGNSTlVJdHhUeWd0V2JURzVEd2Q3Z0tCMWhKa05MQW1pNHAzMlB0MmhtV1N0VGNFbGxkYkNGYWI2M1FQaVl0WHZfdlpuREVrSU95Rk83VFBSZFRRa19FNzZLMjZGTk04MWQ2MFE0UVNXdndlejNpaUJiSFFLVk9fcDFwMTlKaV9iLWo0V0dwcGUyNUxzc1VvdGJpdmFrckE3NTg5X29JY1g?oc=5",
-     "fecha": "2026-11-04T08:00:00Z",
+     "titulo": "Tarapacá impulsa inteligencia artificial en minería, energía y logística portuaria",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN21kNTI1UHU0VjM0NnVoRFhURkx6MEg2OEM2MnRXb0NkS2JZR3NDMGlENDdTalJJc1RQQUFTVUh2UUx1WjVxMnVwOTF6OXEyV0NtS1QyOWpiZTYzMU9zUnptWjNHb2JxNVRsYml1ZTBaX1pKWWxTSWh4QWp5NldvaXU1WVFfRXZSRWItVmdLUnBJZjVGeFoza2hLTlhiWk0wVUxPUDlKTHdnalBPNUpLM1Nn?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
      "medio": "Reporte Minero"
     }
    ]
@@ -438,12 +438,6 @@
      "medio": "BioBioChile"
     },
     {
-     "titulo": "Fiscalía y PDI ejecutan megaoperativo contra sindicato minero FADECHI con 20 detenidos",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHpuSTZUM1BPSUVPWkd1MVl0T29aTjd3ckxrVDY3bElHNE1WS1hoMDNBdWZsLTBQVGl4cnIzWXR3czNVLVByemJ0LXpWV0dib1ZMZndzTjJpeU1VQjY4N0FiY0xmSk90OVQ2bE5Wb0phZXV0UkpCY1lEbXVSalpWcy12ZUdaMlFQS3I5eEdmaHFGa1k4RVozNGF0Z3htZ0Y0N1lJcy1JQWs3dDY2ZnkwZTAxaw?oc=5",
-     "fecha": "2026-12-14T13:19:00Z",
-     "medio": "Enfoque Digital TV"
-    },
-    {
      "titulo": "Minera Centinela y Sindicato de Trabajadores N°1 culminan exitosamente su negociación colectiva anticipada",
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeVZNTjRkWnhnU2xCYVZVYjdnY2ZYS25LTnpTbDl1T1JCMG1RTlV2V0RTakdKcmtqbW5SNzVQdUlfQXBFYmxHWk84UVhaMUM0emJObEpxZGhmMkNUQnc4aVBUSFp4bm1qaDIxRjlsTE5ZUlRCQ3h1U1Byd3k3YS1vaUVDTGRoT1YzQTFKcWVFM3VublNFNEJ2WHB3eDlfMndLQUM3aEJmS2xBZkU1cTZxOHA5WGJUbjJlWktMc3NPQWtIZmhsQXlWR3RnNl9keVRiUVFUSXY4MGVoeFBh?oc=5",
      "fecha": "2026-11-30T08:00:00Z",
@@ -469,7 +463,7 @@
     },
     {
      "titulo": "Siguen conflictos en la minería: Spence demandó a Sindicato de Trabajadores de la compañía por \"paros ilegales\"",
-     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTZESm9MM3NuUjcwQ19lVU1RSTQ3ZDhOV2VWR3dJMy1iOEpZTldzODd4V1RQN2RQcWx5MWw0R2hRZC1oRkNfb2Y4WG1qWEFuU24yWUpaOUpJYjBCT0ZqdzJLM0JIOW5NQzlGUFpfMlB5WmJuUmlCMlVhM0kwcWt3SVlMODRWRzkwNDk4QVZaZFYtUnVJOGUyMg?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUJyeGJrVEo3UlFHWkYxZTh4OGh1Q0dtOHNQUU9acDJBN3p6X2trOWdsOWIxOF82UWxnUVlIdkRCdjVRRDZqVFlFTG1IYkFhVkJ6WGNPd2VTMXVjR3JMMEFUOFJDeGlTaE14RW1lS1daRWI4eFJGSjM0QUVodlFQd1p1SWhxTUozdkx2LUg1OWVMNHllejRLSQ?oc=5",
      "fecha": "2026-10-15T07:00:00Z",
      "medio": "SoyChile.cl"
     },
@@ -514,6 +508,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2k1SU1MTXVtcHUtdEJxdERBVml6c18yZTZxR0ZmWVlLdXV2dGt2X2Y5VWxnRlpsbENpeGVsOWV2WHRQLS0wTW04bVN0d1U4d1FsdjhBZm5ab2xFQjlVOVlfWmJIemZkbWhqdlhfeVVjR3d1UVRobDFVZkQ2SEZxSWR2QkloMUM3UFNXYUlldXZCbTRkbDBOQkI5V2Ryb055YUFSZ1RHQVBHanJYaFQxWXp4dnhNcXVaTTRkQWR0dUdXMlZpMC0zZkstbURoOWRi0gHWAUFVX3lxTE1JeFF6Wi1MUWJHU1VJRi1BWXNNV2l6MDBNZFgyc1pxSjAxOVluWUZWVWIzWHdWN0ZyUGY4MWQ3bm5US3BvRndpTGQyeHMzeEF4OFFkQWYxZ09ZRTJjczB4Wl9RRUxnNDBEbkFRMWFWM1JzQWNJS2tHQ28wWFBLSWc1OGJkLVg2Q2ZCRzZiajhTWFBETldETV9NRlI1YzF3S3RwNE8xb3M5azd1aTY2UzVKQ050NElQYUJIaU5hVW9tUUwyNnV1RS13ZlRtOTZQR0NKRnVUd3c?oc=5",
      "fecha": "2026-09-24T07:00:00Z",
      "medio": "24horas"
+    },
+    {
+     "titulo": "Sindicato de Trabajadores de Aramark aprueba la huelga con amplio respaldo",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFRyV1pweDJPUkJ0X3dQSmlHb1lZbVlOcGlXMlB3Tk1ldWgxRWU3YWJJcldOdTNWM1M5TzhaTzVaYXByekNLZDV6TXQ3ZzRfRk5NQWZNc05mSlNwdlhwYzlFM0VGaUxjczFtVWRDTy00bjlnX1BmVEE5b1BydnRjdmljNkZfa1E2QUJoZEdKMTZuMGl3SkViUUpfZzNnWlg4YWlDM2M1LWxYZVFJWFAxYnhiY2kwbjZyeTlVUGdTQkVyaTd1WWQ5WWp2U09XUQ?oc=5",
+     "fecha": "2026-09-02T07:00:00Z",
+     "medio": "Confederación de Trabajadores del Cobre"
     }
    ]
   }

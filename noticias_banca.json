@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T05:37:50Z",
+ "actualizado": "2026-12-20T12:51:04Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -102,12 +102,6 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
-     "titulo": "Petro calificó de “estúpida” la decisión del Banco de la República de incrementar la tasa de interés al 12,5%: “Verán decrecer su propio país”",
-     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTEhpTDdVYUZjVjN2YnA3b21SaEM4WHB6SkZaNGRTeFBlMEhDZVB5bnY0WWR6Uk03LVZLaUhmV3NueTgyaS1fQzZEZlY0aGlqQkhleG5WeXZGbWtNUE8tel9ISDU3czRlSHNHX2pDRmpMRVRKME5aT1M1VkUyMWstVUR6YzVmVEstRXV5NFRNMlFJdld3eDVBekhyMmFvNFBvM3p3ZDMzOFV2TXhBZndVSWdjN2dkbmV2REJ6ZHZCMEg1bi1GMFFnYUhReG9zWmdqMzhmRmt5YlZzV1NjZU1hUEZFaFk2bXF3VjRTR1NmRmFQRF9kUFh2dGxiNk92WHN5MjllcDNxS2tFUnd60gGnAkFVX3lxTE9od0Z1bU44eWROMV8xRXp3Wjdvd3dIa1FWMUhDLWJCMmIteTRwT2p2ZERPb2tTQTBwRmtGeXVXamxZQnU5YldQZHNpTHpVYmdqcTVEbEFvZ3NqN0FMSDVfZ1JnTmhqdVVLeWE1OElWNkZpRWlkcW1lVGJKYzd4Nmh2RF8xSlNZYVdQRERlTHI2NWFDSUJQSXROVjJqaDBMVGVYTzlENGtPX3BnSVRNV09NeVZnNnBIVmJoZXpqSWxZNXJET3VGc3BxMFE2Vy1hZWNxWmdOdVVRR0tUUGIxZzNiRTZYOFVqeU04enlmamRSZTFnSUFZemlHYTNERW1zaFByNF94UU9XTlp0bDFFV0dwdHV5OWJtTHZjVGtXWXVfNVZhWVFWQms?oc=5",
-     "fecha": "2026-12-19T20:48:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "El Banco Central acertó al subir la tasa",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXRPWVRYaEplWTlsNFpCRVp0Y1Yxdmw1b3ZvN1RMV1Y1SkwxT012c3lsLXNELW41WE9scUxwXzJPcFFxdjhqdmhZVjZzcnRZSTFfeGVzWWVTT01vb0w2SkoxUWtpUkpwdExoSzRMa3R3alpERnAwYUV1cEp0Sk1rOWx1b013TTRvcUtJ0gGsAUFVX3lxTFB6amlZNC1iTk54aUZKYUtrV25VS1gzNWVucnlOTTJDenAzWU41Q1lDVzZfMDQ3ejExTWV3eGNOSkFMbklHcHBtcVF3YllfN0p1SXpKTHNRRjZlTUU4Zk8tdV9lS3h4QXNNZXprMUNEeEhQTVl6WmpDMmU5TEREWWFHRkJyeXJIQVB6cDhna1A5ZDhVd2tMOUVKN19sd1k3dElRRHhlLXp1Vm5GWlc?oc=5",
      "fecha": "2026-12-18T21:56:00Z",
@@ -188,6 +182,12 @@
     {
      "titulo": "Banco Central confirma recesión para 2026, ajusta a la baja PIB 2027 y dice que mayores costos laborales y tecnología impactaron al empleo",
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdC1Uc1ZWaURSS2R4MDYtNG1VWnlyNFRHdS1YTHBkX2tqb3ZUUDdwLVRFR0h2cWlSLW1ZbG9yb1BZSUtIRkVxcFp1aFBPTy12Smx2QWl3WU5OTUlvTWp6Nlg0MWpVaERfNkZIZ2V2YXJaZlhjOGNndlNyZTNNeTd4czhJZ3NyTUtFZ1U2Mk9RazNUMl9pQ190RFY2TlhnX2RqNG5kb2dGOUdQV210eEpOaHp4ZDhTMDVLTWduU1ZYUGNESkVrcGlId20xdWRUSGJncl82REd4R3loNFhyeXVLZXcyOERWdjBPUU5JMmFldmJnMGxHbFVz?oc=5",
+     "fecha": "2026-12-16T23:40:00Z",
+     "medio": "La Tercera"
+    },
+    {
+     "titulo": "Dólar rebota ante alza global de la divisa mientras el Ipsa cae tras alza de tasas y proyecciones del Banco Central",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR0xjU1VtdHRIeWNoY0Rmd280VlNiZThrVU1xWmpmSGs3dFRCZU9oUk9qc3YzZjhLVEJId1FtZXA1VmlQdk83U3FWVjZHaHZLNTkzR3VmM2N3amRVNldDRjAxUkFObTg1eWJUZVRtbWY3QmFyNmxZdWNpbk5sMVdBTzFZUGFtR0JNeE5iWnM1S0J4SEVVTDA4VWw3MHg2V3VaOUtrdkxWMWNXSWZCLVNmeVp4eGhDdlNKWi1BZ2VmdXk0ajExVS1tLWVtSTVFOVBuaURLZWs2RFZ0b2MycjZhVVI2ckNpN3JlS2dLTw?oc=5",
      "fecha": "2026-12-16T23:40:00Z",
      "medio": "La Tercera"
     }
@@ -276,16 +276,16 @@
      "medio": "HolaSalta Noticias"
     },
     {
+     "titulo": "Se viene un paro de bancarios: ola de despidos y alerta por el cierre de sucursales",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYVphNzRyQ3A5NW8xeGEzaHR5MFdVcE16WmllbXhJd2RaMHNZTDBZd1VGSml3TGNqdVJvSnpUUEpqbk9yejIzanFtdEdrd2JzS2c3U0JoMS1hMXJPUGVHUG5hbHpPZnZXZWNkZHhyMU9qd3dLQllqTzJoZi1pOXFoaVZRbWg1STh5N2wxb2V4bXRqUnZQVFJNQ1hVTFhoaGl3Slk5dUVpWFNEdw?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
+     "medio": "Qué Pasa Salta"
+    },
+    {
      "titulo": "Paros por despidos en el Banco Santander: qué días se verá afectada la atención",
      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1BraDBGMHRoWUd4MVEwTDN6MExqOHUwWG1BalpVOTNJd1FuOTVwNkpYMzFCRlVyYlZKb2Y0cVJXTWtibzdKVkwwSXE3MV9kMmpnLXl4ZmhLRHFnb1ZUOHlvTDRDOEhya1EzajhNb2YwUXBIT3p4cHRZT3RFMldxZXV0T1hQWGpXS1I1SWNEM0I1bGU1SnlPT21R?oc=5",
      "fecha": "2026-11-25T08:00:00Z",
      "medio": "Gestión Sindical"
-    },
-    {
-     "titulo": "La Bancaria de Neuquén elige autoridades: dos listas se disputan la conducción del sindicato",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFliR0p6MllqVGlmdjdpYmFmX0dWalFuVElPT3hZWG1wbUZKMXFHcGUzNk1YNTNrV3dZV2EwRGRfTFVDR1dUMlR6dnRXU2VBZVo4WW9qXzg0YVFyVTNKUDlQd3czSVNTem1TVk9mN0pVVE5sY3dMN3NqbDdrTTNxLUxGVk8zWThOU3N0NGM2VlNURVEyWENEdzdoZ2xVZEYyVUFKbnd1UnVTcGQzdU9qTFpEeWJkdWZzdnV3TmFzd0JWOF9MMHBLTWxvONIB0AFBVV95cUxQR0szV3Y1dDBXNXRnSDBDVHFFLU15akhiR0dEWk1Tc1dhOS13ZFpKZ1h0SENkRGFOUktRaVdNTV9OX3IyZVRiTmNvRjhMQ0NRbDdhZTgyYmdjYkJqSmZReWVsRkhDbjdrbFpZQ051TW9RYm9NcV91WHNJWFpEbVhfQ3lSNnJLS2RlVjhQTzlHVW9BZE5vMXFGMk5lcWlhSjRGbnRiMjdwUzJCR1U3dWo4UUk0TWEtaDBodThVRERBV0ptYm14M3hneUhDLVVNNzRI?oc=5",
-     "fecha": "2026-11-23T08:00:00Z",
-     "medio": "Lmneuquen.com"
     }
    ]
   },
