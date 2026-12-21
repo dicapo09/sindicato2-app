@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:10:00Z",
+ "actualizado": "2026-12-21T23:14:47Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -22,6 +22,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFBGN0dGUVRNd1ZNS20zYTdBWF9zd1dsNXYzOFVnVlkyYUdEcmtrZEM3N05qa1RhUURWaEt2X3ZhUGxTRWhpdERNVzZFdHYwUUVjNGI0aFF1TWJma0h6TXlaNVM3VUIwLUpiQlhQQ0hKUi1iX0JaVUlvTG4wUng5VmNsNjVDeHpseUdQWkNBTWc3d2ZPTUxCb3p0ejZRa1NMV0Fxc1RIUjhNM0FpWWtjeXQ2YkJGSVpFUjUwWnBSVzNkSWRqbFY5NXJLalU?oc=5",
      "fecha": "2026-04-12T07:00:00Z",
      "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "José Quiroga; Gerente General Minera Pacífico del Sur, respecto a eventual contaminación de las aguas \"Todos los índices están bajo norma\"",
+     "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNYjY0cThFVnZEQWNvVFo0MU5hUWVFeVdTdEs4ajVsTFE1ZzNwajlNS2hWWmxXbV9rR3ZxbFNqUXNmc1NFaG40V1RzRVZMa1pKUmpKZTFpelNkcjNKT25lakJOUS1nV2F2NDhFZmRRSEZDYkxNRVloT1BncTNqdlNMMENLRjV0cW9uMTByeVhCa2xyN0c4T1p1UE9VYVphUUpoU2pCTWhiaEJscUx1M3ZlOWd6VDZxWUtlSzE1SURTMTk1LS1VUXZDaVlwSkhqYV9YSmVnMWVGVXNDelNVSmRPU3NqZDNpYVJtbThCNlg3Tk1fZEI0MjJjQkJONEFJM1NVTjlVUy1hek5CY2pocEpaWWxDZy0xUHo5cHQyZmwxV0NQY2lsbktJUjRRRXRnZw?oc=5",
+     "fecha": "2026-04-10T07:00:00Z",
+     "medio": "El Divisadero"
     },
     {
      "titulo": "¿Buscas empleo en Minería? Así puedes postular a las vacantes de El Toqui, gigante de Oro y Zinc",
@@ -144,15 +150,15 @@
      "medio": "Portal Minero"
     },
     {
-     "titulo": "SCM Carola anuncia proyecto de expansión con una inversión de US$340 millones en la Región de Atacama",
-     "enlace": "https://www.portalminero.com/scm-carola-anuncia-proyecto-de-expansion-con-una-inversion-de-us340-millones-en-la-region-de-atacama",
-     "fecha": "2026-12-18T00:00:00Z",
+     "titulo": "Los Bronces informa que detuvo las descargas al estero San Francisco",
+     "enlace": "https://www.portalminero.com/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco",
+     "fecha": "2026-12-21T00:00:00Z",
      "medio": "Portal Minero"
     },
     {
-     "titulo": "Engie Chile cierra 2026 con más de US$ 1.700 millones en inversiones energéticas",
-     "enlace": "https://www.portalminero.com/engie-chile-cierra-2026-con-mas-de-us-1700-millones-en-inversiones-energeticas",
-     "fecha": "2026-12-18T00:00:00Z",
+     "titulo": "Voces Mineras expresa preocupación por derrames en Los Bronces",
+     "enlace": "https://www.portalminero.com/voces-mineras-expresa-preocupacion-por-derrames-en-los-bronces",
+     "fecha": "2026-12-21T00:00:00Z",
      "medio": "Portal Minero"
     }
    ]
@@ -162,63 +168,93 @@
    "nombre": "Minería Chilena",
    "items": [
     {
-     "titulo": "Los Bronces: Gobierno anuncia nueve medidas para enfrentar la contingencia ambiental",
-     "enlace": "https://www.mch.cl/los-bronces-gobierno-anuncia-nueve-medidas-para-enfrentar-la-contingencia-ambiental/",
-     "fecha": "2026-12-21T14:53:00Z",
+     "titulo": "Los Bronces: Las medidas cautelares que solicita el CDE contra Anglo American",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQalRySFZ1Q1hmWV8tajRTVkgyMXFFd3dQQjdKSjhpUG1WbmNsOXNyYUdZcy1zQ0RydW1DRWtKZ3laaWtxalRjNGI5ZmotR25wOHJKb214bXhrMlRVLXFhWlRrdFlxUWNicTNWR1ptQlZrWmM1dmFmR21uSm5mOEppMi1DWmsxQ0hxY0pwd21QQ01Ta1pFeUJDN0k3UDA?oc=5",
+     "fecha": "2026-12-21T18:16:50Z",
      "medio": "Minería Chilena"
     },
     {
-     "titulo": "Los Bronces informa que detuvo las descargas al estero San Francisco",
-     "enlace": "https://www.mch.cl/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco/",
-     "fecha": "2026-12-21T14:10:00Z",
+     "titulo": "Enami revela estudio que identifica altas concentraciones de cerio y cobalto en Atacama",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcElqUkxqaFl5bkFqb0c5bVFlVUVxYTVxVF9HM2JxNm1rR0dyaEVEcHRpNTRSV3ltaVR5dDBVTEZzN2VWRkxHd0xJSWZGOUhRZkNMbF9HNHJ5bWlaclNTQ1ZKRHFBOHlCXzlQaFhiaEFNNWEzNzB0b2Z4Y0h2RHd4WXgxdkh6aE9EQWxMZHU4Yzd5OXBDMUJXdmhEczZQejlyYkF2SS1iLWhjXzg?oc=5",
+     "fecha": "2026-12-21T16:42:04Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Los Bronces: Senado abordará la contaminación ambiental en el río Mapocho",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGNaYk1PVGJuZWRXQ2RVRlJFUnl3TlNVMFV4NWNtM19IU2ttS1hDR0hwc25mQ3hZZmhkTm5zMGJUSFlxbF9UWDJzTy1uNTZRUFRJaGxKNk5yVi0wdkE0TjNETVJZTTlMXzEyZGtMYlRhaTRHZHRFT2JhSzV5R3hhVDhOMjFQNFhadDljR2xBajJqRTlfSlhj?oc=5",
+     "fecha": "2026-12-21T16:37:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Los Bronces: Gobierno anuncia nueve medidas para enfrentar la contingencia ambiental",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVG4xTjNKX2wteUtndDQ3bEU0N1l5SGxGQTZJZ3BtM2ZXNXdtclVPOGh0TjVCbUJzZTE5WWVUaWt5WWVRMHJmSU1Qci1xUDZvR05KUHRKUlM3WW1rd0NpZUxuTEZyUHNPWlhOR0w1TnM0WFFiQ2RkREZtMjZ3dDE0elBsUjQ2VlF0anlqVkxrQVYzUjJLOUNsZnctaDBULUQ0NzJLd0pn?oc=5",
+     "fecha": "2026-12-21T14:59:04Z",
      "medio": "Minería Chilena"
     },
     {
      "titulo": "Ministerio de Minería lanza cuarta versión del concurso de buenas prácticas de inclusión",
-     "enlace": "https://www.mch.cl/ministerio-de-mineria-lanza-cuarta-version-del-concurso-de-buenas-practicas-de-inclusion/",
-     "fecha": "2026-12-21T12:44:22Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Lomas Bayas cierra su primera Academia Minera con 120 estudiantes de Antofagasta",
-     "enlace": "https://www.mch.cl/lomas-bayas-cierra-su-primera-academia-minera-con-120-estudiantes-de-antofagasta/",
-     "fecha": "2026-12-21T12:40:00Z",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenV2bi1GMXR4dEpnZXI0V050ekhOSnRMdVJrOU1zNEppWDRpaHVDSlZhUGdqc2R5ZS1RMHNEWVFLZy1McFNaOWE0QVdlM2tzZDQtMjYxS0dHRDRabTJZSnBDdkJSWnJDWHhpeEJhZXQ1YWpDdDNVeGtEc3V3aXhzaHhMUHh5LWJ3VUstYmNsd2JFVmlxQ3A1ZF9wREFKNV9sX2V4ZjBLbFVlbU55?oc=5",
+     "fecha": "2026-12-21T14:19:00Z",
      "medio": "Minería Chilena"
     },
     {
      "titulo": "Programa Impulsa Atacama apoyará transformación digital de 20 pymes proveedoras de la minería",
-     "enlace": "https://www.mch.cl/programa-impulsa-atacama-apoyara-transformacion-digital-de-20-pymes-proveedoras-de-la-mineria/",
-     "fecha": "2026-12-21T12:30:00Z",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDZlS3pCazJ4WEpaQ3NuTWNEYWdybzhENW5oUkxXNERPRlJ3NUVGX3dOdTNWbE9mbEhfTVgzVFVOYmh6a0VxVFctSFhHa3BOdUVNWVpFOEh3SDktc2FaUWJXRlU4QkJOOFN5US10N21fQU1nRmdwODlLci1JSm0zWGpiQzhTX296LUZLQjJTU2VIUHhXRDNZOE5VUDMyME5oYVVzUzlRS2dQUkdpT0twbmg2QQ?oc=5",
+     "fecha": "2026-12-21T14:19:00Z",
      "medio": "Minería Chilena"
     },
     {
      "titulo": "CEIM gradúa a 177 estudiantes de su Escuela de Oficios Industriales en Antofagasta",
-     "enlace": "https://www.mch.cl/ceim-gradua-a-177-estudiantes-de-su-escuela-de-oficios-industriales-en-antofagasta/",
-     "fecha": "2026-12-21T12:22:00Z",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXpqNncxQzhMVWp0elZEYjdtVm1INnNNaG9sLXJYUm9OS1FTcnktT1g0M3E4VGtKV2FmWmFLbzVXbUJfdGRiaWY4d05wbXdXVjRKWXZjR2hESW5pbl9pZHRKZFR2Y1VpTm1SRmMwRGZKM0h3dEJGM2ZFczBoY2pXV3ZKMnJYa0VQSlNJOEJldGZvMVVwbTNoeFVsY1NfSS00ZXAwcQ?oc=5",
+     "fecha": "2026-12-21T14:18:30Z",
      "medio": "Minería Chilena"
     },
     {
      "titulo": "Agrumin: “Esperamos que el ministro Daniel Mas le otorgue más tiempo a la pequeña y mediana minería”",
-     "enlace": "https://www.mch.cl/agrumin-esperamos-que-el-ministro-daniel-mas-le-otorgue-mas-tiempo-a-la-pequena-y-mediana-mineria/",
-     "fecha": "2026-12-21T12:03:00Z",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVlFOdjJGdGxJSTI3U3FJYTFXRzczaTFickRiTlhmN1RkeGZhMWNiNWhFUERjS2dfU3BEUEhMUXlIQTliMUFid25qRnZNTk5nVkMtbmt0Z1pONWUtX0dJLXJXSmZCS25HTmljcW9HV3ZvY05NZDcwX0VQQVNrdFRZZVM5a01MQ3dBaHdGd1NfWGZhZU1BeVlZdDdvOTJnaE5xVzM0OWZKcUh3UnMtM3VPVTZzYm9ETGw2?oc=5",
+     "fecha": "2026-12-21T12:28:53Z",
      "medio": "Minería Chilena"
     },
     {
      "titulo": "Anglo American presenta a autoridades el plan de trabajo para resolver la contingencia en Los Bronces",
-     "enlace": "https://www.mch.cl/anglo-american-presenta-a-autoridades-el-plan-de-trabajo-para-resolver-la-contingencia-en-los-bronces/",
-     "fecha": "2026-12-20T23:54:57Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Los Bronces: Ministro de Minería encabeza fiscalización en terreno y anuncia creación de comité de expertos",
-     "enlace": "https://www.mch.cl/los-bronces-ministro-de-mineria-encabeza-fiscalizacion-en-terreno-y-anuncia-creacion-de-comite-de-expertos/",
-     "fecha": "2026-12-20T23:48:43Z",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbDRSYURjT0t1d0NpeTBFd2FVcHZaT2JXYnpObV85TmZxS2RSU2pvNGp4Z0VRVkRub1A5aUFMeVg2dWZzcmJNZ3Q2VzFfWkVIaUVZa3JLbHpTVE02TVdOV2tndUpMWWFpdjVyRnJCek5TT2pSR2ZFWXdKbUhTdmE1QzB6R0FDXzI0V0RycWhwbGlpUjk1Mzhqb3ltdjJqaVdIMUg1RXhCQW5PQmNVc3ZWQlBpa2lmd3lSWDFrV3J3?oc=5",
+     "fecha": "2026-12-20T23:58:20Z",
      "medio": "Minería Chilena"
     },
     {
      "titulo": "Tribunal Ambiental autoriza paralización de faena de Anglo American",
-     "enlace": "https://www.mch.cl/tribunal-ambiental-autoriza-paralizacion-de-faenas-de-anglo-american/",
-     "fecha": "2026-12-19T15:24:08Z",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWk3RnBsX25fNjVha1hGZFZzZENOQU9CYnJxYnh1dUdTME42a2FpMDdCUXRKS3h0QjVSMUFBdXVBb3hacmtNMXBmMHVoWGtxaDlUOGxmUUR0STl4WDBaV0hsUmRDUlE5RU5YMUlvbUdEWnNHS0VtRm1PX0FORXVzNHh0VlloTU9uQk5GMW9EWVYyUQ?oc=5",
+     "fecha": "2026-12-19T17:12:08Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Enami alcanza resultados históricos de producción en Planta El Salado",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXFWcGU5cTJ2QzJPSlJuVGxTekVyRVFzZ3RsZWhJb3RJTnJiekZGV09LWXg2elQtZWE0b0JDcEY0MzV4XzVjRjV5bTFWWVdqQzF6RXZ1WTdYaVZFVjVrRUoyQW5SNTR3ZHc0ZDY5RWMwd3J2RWJGN3RqMTAxRDFsM1NoVXlJMllRN1M5My1KSFNSS2M?oc=5",
+     "fecha": "2026-12-18T15:29:31Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Tribunal Ambiental rechaza tres reclamaciones contra procedimiento de evaluación de proyecto minero",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdVhub2FEZ05qbGt0bVlGdjQ5ZkNXTGE2bWtnbXgtMGUzSC01SEtBbjFSQjBRSHVrQ1NaZGN2YW1NSUZlOU5GcVNIZnpQczBDU2lnVHVvRFAzSnU5dVRLckVzY2hVY29lT05BdzljMkZsckduTDRzMFlNQU1MLTIzTGMydVI4cUJ0Z0FsTGE3R1BhTkhTR2hLTVJYZjcyT01tQXNjWWtPMTRkVFdJUklPX1BPZkhJY0lmT3ln?oc=5",
+     "fecha": "2026-12-18T15:29:31Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Álvaro Merino: “Paulatinamente se va a ir recuperando la producción de cobre”",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbW8xZEZJU3c4UEJkWFdSNnNQZmxSS1V4TDZ4ekdWWEZuUFc0VlhObHB4cDUzbmlQX3A5QjNsbXNrYW4zb0JjQnBramZiaERrTVhCdVpCT0hEYWtaZWI4YXpSLUpLc044SlcxSkd3UXpzeHpJbzdKUnFZTEk5bGVDUk9VTzBQNzl2ZnE1VEh6ZHpwNWt1OEhZU0tB?oc=5",
+     "fecha": "2026-12-17T18:36:29Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "SMA formula cargos contra Anglo American",
+     "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNlg5Z01Nc0tnUk1HMmpEVUZvQVJhUW05ME9nS0NqNGMydWhMakZSNkxaV2l4RHBpZ0ZXWThFSnFaOE80RGlxejdSV0lrUjc4aWF4TU85VEEwd1B2ekhWdWVSeVMwaklyM092ZQ?oc=5",
+     "fecha": "2026-12-17T16:35:26Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Fiscalía Regional del Biobío archivos",
+     "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZUHlHQ3VCdVUxa3ROeDJ5Y0VxaElQOWFHRnhKbWtUNHgtRWhCSWdCV3JNb0FIcjZfX25BM3VLakM3TFdoUFdBcl91QmpaOG9rYWRVbzRUZllHU2ZKSHQwVlpR?oc=5",
+     "fecha": "2026-12-17T15:34:05Z",
      "medio": "Minería Chilena"
     }
    ]
@@ -270,15 +306,15 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Arcadis destaca ingeniería chilena en Observatorio Vera C. Rubin",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHJfYUJjNUgtcFV3U2FVQ3ljOERDckFGZGdsamNIeWFQbERxZEx1MlRzc2VMOVZRV28zUE90LTlFcm5hQ25rdThybkdIb1BnUmFsdzA2RXlod25ieDQwcV83RHpYOVhXQ3BhRmVTWjdheDhTV0NGVkE2bTVYSFh1bHJtSUx2MldLSUJBR2VlNGRpRWZ5WFFvMVJXSkE5MDlTalBFMzVWVWROSktZSXp6RUtlNA?oc=5",
-     "fecha": "2026-12-14T20:59:00Z",
+     "titulo": "Sernageomin formula 11 cargos contra Teck por fallas de seguridad en Quebrada Blanca",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1Y5UGV6akl2aUl3a3lyVnBFYW9WYWpXdlAtN0E4ams4RUNCbWJ1NjZOMHBGN2wwYldSOFM2WS0tejZoX2ZoQW5lVjVkZE1Pd3lQT3VZeHE0MzlzaWhuWVV5QVd0TW9aeGtacnA4U25oQTJpYkhaTWlPdkE0aXFPSmhmVFJjWmRZdFZCWk1BN3BvajE0SktPOFJteWtZdmN1THlkQWNDaFE3OWVLeFZSeFF4LU4xdWxRRnpOYVFn?oc=5",
+     "fecha": "2026-12-15T19:38:00Z",
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Anglo American anuncia nueva gestión en Los Bronces",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnJtdjBhU0phMmE3U0hCRmdzMVlIcko2TEZFS3VsRklaWU02THFzXzcxMjM3QWdacFNWLWVvc3RYc1FXRkh3M1dVN2VYZFljNlc3VUtUei0wd0g1RldNbzY2MWE2SmRkOTNpMnpNMi1oMVFnS3FqMmJRdnRSa2JjZ1RjUTFNZ2xpOGpORVlTWHYzMlJWRVFIbWZseklPYTkySUlocGtCRG5RYzRKMmZ6QlhkVDRoZmRVZ0Jv?oc=5",
-     "fecha": "2026-12-12T23:35:00Z",
+     "titulo": "Arcadis destaca ingeniería chilena en Observatorio Vera C. Rubin",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHJfYUJjNUgtcFV3U2FVQ3ljOERDckFGZGdsamNIeWFQbERxZEx1MlRzc2VMOVZRV28zUE90LTlFcm5hQ25rdThybkdIb1BnUmFsdzA2RXlod25ieDQwcV83RHpYOVhXQ3BhRmVTWjdheDhTV0NGVkE2bTVYSFh1bHJtSUx2MldLSUJBR2VlNGRpRWZ5WFFvMVJXSkE5MDlTalBFMzVWVWROSktZSXp6RUtlNA?oc=5",
+     "fecha": "2026-12-14T20:59:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -420,22 +456,22 @@
    "nombre": "Mundo sindical",
    "items": [
     {
-     "titulo": "Megaoperativo contra sindicato minero FADECHI deja más de 20 detenidos en siete comunas de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkY2UTc5OFJlcWVYQloxUFl4NGNRX051ZjlyRFZnb0ZWMnhydFhvQjFGTnlXOTVHNldsNUQ4Z2ZIT0liNXliaE1xTGNxMzB4cVhYbXg1WWNDR3Q3NFRHT0xrNjNEcGxhekdfcHJ2a2YySXpjOXZRblVralRESG8zVTFoZFc0Zkh1UEV0RXNmUzBlbFpNWDlSRHNLLXh5b1FUb0d4YXdabl9xc2VyVWpHam54Vks0dmxDWHNz?oc=5",
-     "fecha": "2026-12-14T16:36:55Z",
-     "medio": "Revista Digital Minera REDIMIN"
+     "titulo": "Fiscalía formaliza a 21 imputados que usaban sindicato minero para encubrir violenta asociación criminal",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR25IRWFkbTN3bVFkWmVHTm9Oa3pYMGE5UUFKQmxTVl9pc0xNX1lmXzJLY25vS0dVMGVHZE9fNmo3YWhjc2FQUzBubDF1SVVnaFczWVotUzN5N1hBMjVpTENzSnlnbUE4MWNIaGtSWU5iak8zY3hGelFHdUV0ZGJOU04xU2JobTdDZHcyZmlaazhDSFZYVjhCcVNIUVpiN1hxby1hSTl2bFl2Ull5WXgwSU5aamRRNk95Mnl5TVpkcGRVeHItb1YzNktGY1UzbEdNdlJRanJpcUo2Vnd5elhsNEt30gGDAkFVX3lxTE1wWmdsUUxHTU5iZXg2VExYTmY0TXNPRnNmSHRlRUdGRWFwWllwYUJCVV9pNzFYeDN5NlBfbG9YYVVyRHB3dWk3OFd1alJfRF8tYV9lakQ2WHItVl9nOVprY2s3RmUxYjFSOUw4aVdqTk1JcWhHVEJoN1ZVdmpGX3Y5RFF0SFliclhiR0Vld3JPVWt2eEEzTWI1UkZ6R0ZleUhyOG1maHJ5Slg1Uy11NHo2TVpsRWtrcFZ0MkkxM3IwT3BBWEpqRnA5cEpLUUgycFFkLUlpYzNzWnkwZFBmQ0dTRExRMnpQdFppVENkbTduSTdRVXhzS29Ba2pqYzNxWGZiT0E?oc=5",
+     "fecha": "2026-12-15T23:42:47Z",
+     "medio": "La Tercera"
+    },
+    {
+     "titulo": "Robinson Romero, el soldador de Lota que controlaba el sindicato minero investigado como organización criminal",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNXNQMTBlQUFBb3FGVkg0T3dqVXhrX2ZsSW5nRDhQWV9zdW5GT2E2UDdXcl96M3dtcy1JVGJpY25TSUF0M0RKZXpxVUd1MWUwV3NyQVhBd1h2bnNpYXpDY2o4Szg2am9DNnV1Mnlna2V4WGlhVFNZX2l5N1BNSXRhdjBIME5na3dia25QX0lXZG9iVUZLMUlMWENLSkJ4X0J2RXB0MFlsTU9pZlVCbnp2TUhHWFRvYVQxdEVGU1FYejhMZ21Dd1RuY01tNGZuTmxoZFRyc3FoUkF2M01YaWhUUS0wZmdXZmdt0gGKAkFVX3lxTE1fc184TUFjcnhjSGlSV2MtdXN2TzdCbWdCa0FNUXpVNFZjUkRKN1hVaUF2dEZ2dlRVLTE0S0RNT1h5ZExLY2wyZTBhN1ZkZ1NZVGtiakw5emo4bU1ZeFBFcU1PTUY3T0MxZ05Vay1TQTFjakNobkp5TFp0Y045VFpjc3NaNVZydlg1WVZPUUQ1cXBmdnE0d1ItRTVzZlFxTTdCMFJhY0tod3BxckV0VDJDWHdpZ2VVY1FUX2VfVFNySTA5d250WjdVVmx2ZHdwMG5GcHdTcFlCT3pvT3JlVWNlQmszMkNHUUw5OGRGdjFYWVhyQmhJeU1lMUozdnk2bGY2ako5V2RIWkln?oc=5",
+     "fecha": "2026-12-15T12:55:53Z",
+     "medio": "La Tercera"
     },
     {
      "titulo": "Votos falsos y millonarios traspasos: las pistas tras presunta red criminal en sindicato minero",
      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVXZWc25PY2tZeTh6WTRPOXhtRXNBRnk4NzhqejctMFFPMEl4NjFEbjNXeWIxOUxQR1h2YTlkSXRibzd3S0xiZnVaamU2Z1pEM2lzNkV0WFdKemZwcVdtazhPcHRIVVlUajBya1EtTDJfVzBfVDZPVlF2Z3RMaVlOcmV3eEhnamg3aVNZUk9kdjhIVFVyb0loZVZSWlBldDhnY2JrZHctaGgxbzVVVWZJdVpsUDBzb3ZsRUk0UTdRR1NmRWR4R3VEUGpZZWlzc2xiZFBNenRGYmhxWldHNlpKWEFIelUxczNhM3lUdHJKRmJkcm0zLUVKd0liWHh3YW9zZ1JDQTBR?oc=5",
      "fecha": "2026-12-14T15:48:14Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Fiscalía y PDI ejecutan megaoperativo contra sindicato minero FADECHI con 20 detenidos",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHpuSTZUM1BPSUVPWkd1MVl0T29aTjd3ckxrVDY3bElHNE1WS1hoMDNBdWZsLTBQVGl4cnIzWXR3czNVLVByemJ0LXpWV0dib1ZMZndzTjJpeU1VQjY4N0FiY0xmSk90OVQ2bE5Wb0phZXV0UkpCY1lEbXVSalpWcy12ZUdaMlFQS3I5eEdmaHFGa1k4RVozNGF0Z3htZ0Y0N1lJcy1JQWs3dDY2ZnkwZTAxaw?oc=5",
-     "fecha": "2026-12-14T13:19:00Z",
-     "medio": "Enfoque Digital TV"
     },
     {
      "titulo": "Minera Centinela y Sindicato de Trabajadores N°1 culminan exitosamente su negociación colectiva anticipada",

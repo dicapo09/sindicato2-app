@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:10:15Z",
+ "actualizado": "2026-12-21T23:18:08Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -72,12 +72,6 @@
      "medio": "BioBioChile"
     },
     {
-     "titulo": "Ministerio de Salud y Cajas de Chile firman convenio de colaboración para reducir tiempos de espera de las listas No Ges para beneficiarios de Fonasa",
-     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQM0tsaXB1dDVOLVRRMTRqMzBEWlQ0QW9hd2l2eDA5R2hPMmRrWTBUUWpndHVGemk5U3E1OTR6WTN1dE1WdTYwVWJIQ3o5dklwQUhfOUhveDNvVG10ZUpaZFlVemNRZU9ZLURoVlJTOEs1RzNKV1IzME8xbHNWSDV6cnF3Mm4wRmxkY0JSYlFMbTVUNmItaW11V1pZVkZzZWhJUVJnc0FfNXY1bC1zMHMyTkNlOTNOMml4dXY0SDJneG9Va2wyMzFnaUlKZXk5V3N4dmhHT2dwMFd3T01lMFNZUmpEQTV3bENSajJYMVRHTDl0ZzBJU1k0b3d5OTVvRnFxcEE?oc=5",
-     "fecha": "2026-09-23T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
-    },
-    {
      "titulo": "Cerca de 200 mil personas viven con demencia en Chile: impulsan plataforma médica en siete hospitales públicos",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYlIyTTRVdFRFVDY1UXhGYVVHNFd2MUQ0anN3U3NMZ0dLUUQ5RlB3emU2SzNhQXBvOWcwb3lFSFd0b01xc19fMldxNXZJM25sZUNPdlNqUG5TQ3VJQ1h5aGx0el9sdnIwWVIwaGY2d3ZqbUZpOUliakQ5Z0dqQ3FVazkxX1E4dFpaWEpTVWRHY1JnTHdpYmVCWmtsQ0RobTVLdkZRV0ZTaFVYSmZpUlRfODBVT2FOYmpWVUtiYlRUMDNvT204RXl1SFd0ejQtYVlYaVdiQUV4UUptWTBjZmlj0gHkAUFVX3lxTE1lb2tIdTliRnF1RVpJM005Z1MzLVpucFZfYjFsSkJldk5IX042WG44R3dWdGNvVWY0NG55T1FDRlBuTnFsS25TOUZRUWdwOHVMeGtBcGVzZm1zOVBlbW41c0xUOTAwX3JYa1FZZXZLM01NSmpncXRfbzFlaXJmaTF0TW1UNEw3eTRYeEdwY0hreTlKdUxZbk0wcnY0VmJvLVR1Y09EaU9URFBzNUh6T0huNFJmNkZpUk55ZHYwNzBmcXpFeWhSVDk0cFhwaUF5QUJtN2RfdEhRQmVUMWY1UENLNzE3Rg?oc=5",
      "fecha": "2026-09-17T07:00:00Z",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0FNTkluY3VCVnFRa0dkSFByZjRUdjdDYmtDeUZic0xpY2lRaThiZjBQQmtVaDRfVTRpcEFUS0tqbmZCNFQzd2ZlVElXZVFhTFdEZElsMFpPbkgtYkpQeDZMTzU2bnVlV2g3SWtubjhMc3VkRV96WFBiQmRDTnFLaDh5U2o3VTVUT2swUThENXEyajI3aHRjUkJadE1DZklPeWJMbW13Q2FzdUpoN19oTk5uZWcxdw?oc=5",
      "fecha": "2026-08-24T07:00:00Z",
      "medio": "Diario Financiero"
+    },
+    {
+     "titulo": "Subsecretaria de Salud Pública representó a Minsal en diálogo de Chile con el Comité de la ONU sobre Derechos de las Personas con Discapacidad",
+     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNDliTG04cUlqTzVNeEZ2NEktYUdMUUl4WGF4VWVVRUpCcmJDNF9hbDZ4MWE5bXNZRVVqUEoxMnZPcGRzQWhUVmNKX3A1TUpscnNJUFlCNVBnX3pDbjZqYlFJS3dBSUVRNWFBbHJKTmpoaEhDQTRzRGxJck9wYVhMSmxRS05vcnVJQkx0ZzZsNklZSFlVaUdYSlhheVdVYXNfOW14M01USTBldHVHNEhKR05fTS1NbW5VMHpTajBZYlV3dTlLRklpdVV5aUZRMnpscWtkM0xaZFZQcUdTQ3JsLWlhekZmd2RBYm5QOGQyYWdjdHNqLXBFRw?oc=5",
+     "fecha": "2026-08-19T07:00:00Z",
+     "medio": "Ministerio de Salud de Chile"
     }
    ]
   },
@@ -102,9 +102,27 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
-     "titulo": "ANEF Valparaíso acompaña a dirigentes de la Delegación Provincial Marga Margapor despidos injustificados.",
+     "titulo": "ANEF cuestiona recorte de recursos para fiscalización ambiental en medio de la crisis en río Mapocho",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZDdTSzNZb3hucHRvZ3FQOTlWTFEyWS1PSGRhWlVYT0VJUWNpdXRLTlBkQmZKUGcyd3A1OU93Yk5TeVkyaVB5dUY0eVhOS3BuS1NWcDYzbDFhT2JTRm5WUElJMEhnMkdEc0FLUzFPemRJWVNHWkw0dDdMSkZOSGl0N1pVdlFmMWcyNTNlRnJHOVFvSUZyc2NrZTZSQ1A2cXVDLUpyWXdObXBPS2U5OC1MSmkzS3MtdmtSMzEtWWdXenRMampOSk0taE9scDU3dERtNmpkSnFRWC04RXByYnFkVl9sb1VHYndkaUMwN20xbGM5OFdXeVJF?oc=5",
+     "fecha": "2026-12-21T20:57:20Z",
+     "medio": "BioBioChile"
+    },
+    {
+     "titulo": "ANEF Valparaíso solidariza y exige reposición de Descanso de Verano de los Jardines Infantiles",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenE0ZktPX0o3Q3p1RWV5eXA5UVRyakZUXzBvVnlzUEozcTREQ19oQXM4T1lmeFl5bDgxcmtCeFlJd3FqaWxIVTF6T3pRZmFSNWVDemRVdUJoek9RckNIb3JuVmFlM0VEY1VjWWhhV3dOcmIzZ1dkNjVkLVgwazE2MERtX2EwRzQ2d3JTY2d2alowQV92MGNnSWMyRGhhMFFJcmVnYno2Rk5fcS11bkVZUg?oc=5",
+     "fecha": "2026-12-21T20:09:33Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "ANEF advierte sobre el impacto del recorte presupuestario a la fiscalización ambiental tras crisis de contaminación en el río Mapocho",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUkF1TEdEOFhSYXVnRG1ObFAwbW85a3luc0hPUXlRWFhYTTVOZWhKdjhOZHpBU3hmNTF0aVkwdlhYcDBjU2dCV19xRHl0V1JabFBVNHJZUGJOZEc4a1htLXZiS2Q5emFLR0FJa1ZqdWdBS3UtNFZ4VDk0czFheG9qVkQyNk12cVNDYnEwNnJOV1JRSGtHUW9ZNTB5aWVLRlZMRFlpdzF2cFRqTmF5WkE5NEVyVWVPTnFseURZNTItU2txSVZCT1hRVWxKZ2s1Um0xbDdmOUl2SGdqYmNhVTZoSkRvamd0cEp6cXNjMkhUNVV6dw?oc=5",
+     "fecha": "2026-12-21T19:08:41Z",
+     "medio": "Crónica Digital"
+    },
+    {
+     "titulo": "ANEF Valparaíso acompaña a dirigentes de la Delegación Provincial Marga Marga por despidos injustificados",
      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVExUX2pTSl9WbEZQeW5nWUc1UWlVNXBielJBMnI0VHpMQzZPRDlSb1NoLWRDTXRydzlGZzZfYkJYQ2tROVdxYUJFa1pnZWZDb1NhNVA0elpoZ09qeHNsdzlxYTZCQ3N1TnI0dkotUnY0RGV0ZEFhNE1KR0EyWFhTcTV5eGt2OTNwTW5Qc1E3QUptU3plOU43ZGlTVy10ODVaZHNDQThKUE85UFlPczF6MzhpVWhIbDB4YkQ3YjVR?oc=5",
-     "fecha": "2026-12-21T14:19:39Z",
+     "fecha": "2026-12-21T14:19:29Z",
      "medio": "anef chile"
     },
     {
@@ -116,7 +134,7 @@
     {
      "titulo": "ANEF se reúne con gobierno para trazar cronograma y métodos de trabajo para revisión de casos de reconsideración de despidos arbitrarios",
      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSjdia2IyazNnWmU4eXU5WE5oem81WXpZYW44WVF0Y3FiVV9UdDBtMHF5NW9BMEpLRWtZY3lwTDRsdVRWcC02ZTN1bjhxZ1pSV1Z3QmhIWEEyTGFvU3FMQUlIYVI3cWdrel9QeFViWnhUaWdBOVRWVGx0aG9uRUNqX0QxT0hZd1hETmtMRlVMQzlTTm5pYWNsWFNwdzEwV0NfLXpVS25OdExYX1VKc0kxZzc2bjV2SVZKVEZraVV1SkN6UHBhRXdiQnc5eERqZWhvU3V4Zmk4b2lUMXhjYXptTnRIWEN3M3pJ?oc=5",
-     "fecha": "2026-12-21T13:23:34Z",
+     "fecha": "2026-12-21T13:24:15Z",
      "medio": "anef chile"
     },
     {
@@ -132,21 +150,15 @@
      "medio": "anef chile"
     },
     {
-     "titulo": "ANEF Y AFFINDH asisten a la presentación del informe anual del INDH sobre el panorama de los DD.HH. en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUdBcEtwUkU4SVhlajI3UEtTa182dFNfUl84bmxYTHRLd29YUU5SNWYtaHloaXdZaWYxUklpSkRkQ3Zua0hCVlMyTjJOLVIyTExNYXVWNy12SXZ5bWM4aWhyR1BzZkVvZnRTbmxTMncyWDhoU3ZJZi1xUDhtTkFvZExkRS1wa3F4LXJ3TUZlWjZybjlKUGVtMlBOYUlzNU9OWU4tMlZQZ1YxaVRxZHNUQm1LUVE3b1V2OHdKcmVyazZJdw?oc=5",
-     "fecha": "2026-12-20T21:47:32Z",
-     "medio": "anef chile"
-    },
-    {
      "titulo": "ANEF Coquimbo respalda a las y los trabajadores de la JUNJI en movilización",
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEkyTG9QQ2NDdjNMaDJaV0ViRWJFdjNxS2EtVno4WTUzNEZGT1ZSeEowcTNiOF9KQk9xT1U0NUNTT1l6OTExdWs5QkFXTVZ5bjVqV1g2MXEwY2pUaXFVODFWRzgyMXBkRDRDNXNGMTl3RDVTZkVlQ2VQZndJMVFScDRLblhzM1hhdkFmamRyd1Myc2tDb1Q0?oc=5",
      "fecha": "2026-12-20T21:47:24Z",
      "medio": "anef chile"
     },
     {
-     "titulo": "ANEF Valparaíso agradece la invitación de la CUT Provincial y AFUMUVI y llama a fortalecer la unidad sindical",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0E3Y3dJaTVuQU9VRzFPR2NGMzh2aEstVnduaEtTMThoNDN6b05aU3psTmlib19nU0YwcV9EMUhUZXZ0Y3BoUDItOVRhQ3ZWazhVTUZMNVV3bFRTR2Rwd3lWTVFWeXY3Q1doQWJpU29vLXRneTk0dy1IWFNMVWNlVTd5VEhsZ0I1SEFqbHFtbmk2b2VQZFlHcnlSR2xSWkVoNFgxRjAyZ210bmh0TDVjU3JGMTRBbl81Ulh1aTdQQzVQV2JY?oc=5",
-     "fecha": "2026-12-20T21:16:31Z",
+     "titulo": "ANEF Y AFFINDH asisten a la presentación del informe anual del INDH sobre el panorama de los DD.HH. en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUdBcEtwUkU4SVhlajI3UEtTa182dFNfUl84bmxYTHRLd29YUU5SNWYtaHloaXdZaWYxUklpSkRkQ3Zua0hCVlMyTjJOLVIyTExNYXVWNy12SXZ5bWM4aWhyR1BzZkVvZnRTbmxTMncyWDhoU3ZJZi1xUDhtTkFvZExkRS1wa3F4LXJ3TUZlWjZybjlKUGVtMlBOYUlzNU9OWU4tMlZQZ1YxaVRxZHNUQm1LUVE3b1V2OHdKcmVyazZJdw?oc=5",
+     "fecha": "2026-12-20T13:55:07Z",
      "medio": "anef chile"
     },
     {
@@ -178,18 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmNwSFBTWUhua1c4THF4R1ZtXzA0OWdBaDBRekRvUUNRbUJwa29XMGkxVTZaRy12UFBLY0g3Yjc5WDFMLXNhS01qMi1QS3hreEV3eHJiTTBsMVZBMEV0NFEyd3lmWXBlQXZ2YWlCQVpGN3IzX0xWZ25hMFVsNnBZV3RpeHVOYW1lZjdMR3pRMVNfeVBIbHFUWXRwMG5adlhTbUVJN1RqM3QyaklyLW1fX0ZRbENDcW50UHBNSThUM0FaSENtUGlFV2NUMVZRRnJQMHJTVktpaUplWXZVaWpmcDdvcGZ5c2V3U3pmQ3M3MGp6akJCbU1xakZHYjFOTXZYNzl0bTBR?oc=5",
      "fecha": "2026-12-18T18:34:52Z",
      "medio": "Public Services International"
-    },
-    {
-     "titulo": "Acompañamiento de Fenpruss: Hospital de Rancagua recibió certificación por buenas prácticas de Ley IVE",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOM1E2bDFPVjBjSHBBWlJGQWJnRXpscGFUWDJxRUtjVG5YelVhS2JMUnQ3SGNiSGxvd3YwWFJvbHJIYllxS1hXS1IyR3liNmpWUW5iZ0RLcHBuMVJLbFNFS3hiLUI5YXl0am1hMktMQlUyRXFkLVhzYTBWNnVITE1Va0w3OGc1TjBHbUJ0SHd2UGNybnlkY0JfVlBJWWY0c2hwblpsa2ZhNHg4ckluY2tLLUM2QXlwd2ZkdVV3OGF0cFNwUWVQb3c?oc=5",
-     "fecha": "2026-12-18T14:51:59Z",
-     "medio": "Fenpruss"
-    },
-    {
-     "titulo": "Fenpruss Centro de Sangre Concepción fortalece vínculos sindicales internacionales con Force Ouvrière de Francia",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWE9vME9YWWQzVkRtc1YyNHB2MGk4NS1Dem9ERDZDRHRpdF9rOVJCNjh6MC10QlJlWkxrNGxRUFlCa1F0X1R5SURHNDBFZFM5VEJYOWpiTTRBUGF5SHpRNkowS25aWEl4Z25KbFRfNVRHN0YwSXRGcTRHTE9RTXNlNkxaYW5kcXVIUzhwVEVjWDhTU3NISGZBcnNXZktNbXN4aXdvZTVNSFN4aWNuMUh6ZzQ3VVNnZEZJQXB6UkUxSjVlc3kzSmRjcjFwdWc1Y1VCUFBVNA?oc=5",
-     "fecha": "2026-12-18T13:51:50Z",
-     "medio": "Fenpruss"
     }
    ]
   },
@@ -198,16 +198,28 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Reajuste del sector público y reforma al Mercado de capitales en la tabla semanal de la Cámara",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzZZVDY2UWpaSW9kVFgzaVQwTW9td0VoTHBteGFhelNNelpqZHBIMHVGTnpIRWcxeXRmbDU0VlZ3YjdjdUl3c010b2E4bWZQYTdIN1gtbEtreFNzeUlSS1RwdnF3NUstM1FUb2JSbGdEQVJ3VnBVcWVvNzdaMUROek5UUXdNUFcyN3VVNkpwcjZBeXZSeEdpOENrOWpTeWtWSWRzbFdxbTJENXlrYU92MnhiSWtnalk5QnlyTWxDQjRLS09ieVRMaWoxUQ?oc=5",
+     "fecha": "2026-12-21T22:24:47Z",
+     "medio": "Diario Estrategia"
+    },
+    {
+     "titulo": "Margarit y Cozzi juran como diputados previo a votación de reajuste del sector público",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQWJfWlE4ZTZ1S3FaX2FXcWFIMWFOd1ZsUmtlYjFlSHVNMmdqbF9ySW94SW9jQWhvdVoxNzB3Tm14RmdBckxrbVhuS0tGZjhOYTZxdmlVQWxhdkJBQU02WVZuOHEzcWx6SU1TMDFVb1FoTDRsV0w4OVYweG9nX2NFYmtLaGdISHlla2gzWndvRG1UV29oeFBTOUtkMG1jTlBxSmtvTVVBRmFXWFVqcGt2QkZfS2s5SGJoZU1SbmpLaDE2d3NLWkstV2x30gHrAUFVX3lxTE5aZTdsZ0htZ01vak5NbmxvRVd6Rm1zR1didFgtS3Z3MUlNbTNoRW1Zbmo5bTNKczQtS2ltWFRwNW5sUEw5LURKcU9qTEZsYWZ4dERHRXpUU0N5SWFhbGE3MGJzZzB2bGZQdzFEanV3Q1RRc2lEeENMa2s5cmxjNVZZYzJ6UVdJZENkLUZxRXhvdVBJdW8zUkJvWFFtei03el80bzhkWDRYMV9LQXU4WTl5ZEZiTXo3M0hpRnRCZzVPMlZiSmdRUk1JZTB6RmhzMU5DLUZyVk9KWUlmTi1tZG9nMVZLRTVnVzZVbk0?oc=5",
+     "fecha": "2026-12-21T20:45:36Z",
+     "medio": "La Tercera"
+    },
+    {
+     "titulo": "La jugada de la Segpres para que Margarit y Cozzi juren como diputados y su votos ayuden al reajuste del sector público",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdkxtQTBHV3RsVnh2a3BZYnlJaENBM2E5QXV2NUYzcGE1bUthekxtVTJIYXN0TGdGTEpMWnppcHFDQk1SWnpaNnFzcmRnVG9CZG4xZW5QR2c4OWE4SThRdDhTTW5YVjAxXzNEMW90bFdwMnNKSmxUVm5BTldGR1FJeHZOT0tZM0xVWHUzdnFwV1RGQU5rM0QwaVczb0JLVHZwd2gxNWZSQTJUdmc4cXY4cUNPY08tQ2RYZDVYM2I2ckxjZmxWNUdSQzBKS09TV2t1UTFIMHRYUXRCaWxjV1lJMW44bGlnX2tjQXdnUml1ZXRKOG1Yc2fSAZcCQVVfeXFMTVh1VzVJUGVlLUhFaEtvVmVodnloNFNueHBHTGxVaHhqb3ZRTXVyZFM4aGRyYVYydms2a3BWVGRaN3lDbkpEZ1RJT21SZ01ObjcxRnMxNG41bkVONnZkLUNERTg5THppcHYwaVB0R3h3MjdNeXdESUl0NXBnbXdOMnZnbEVXSHdoaUtOcnU5aTNlbjIxTndia3FZOFNFSmcydzJETktwb2lXZjJFZDA1WVhUbndJSWJZZGQxc1FwaVFTOS1NNVdDUm5GTEM3c1JlWS1iektoSVRvMFRxUHFETTB3Q2pEVE9jaW1DYVZmaXlxV3JydWNjT2wzZWNsUTlqZFB2cEtnZ0VXelBZLTNMWVZEUW5pNHZB?oc=5",
+     "fecha": "2026-12-21T19:00:00Z",
+     "medio": "La Tercera"
+    },
+    {
      "titulo": "Funcionarios públicos de 75 años deberán dejar sus cargos desde enero: más de 2.200 en el país",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa2xWeENQOG95eUFUbGRNMUNxbFVRWTh0MVVjUEI1bzdiczBnQThOLWs0eWYydlN5S2h2UkkzcGZoUjVBWTU0d1RHbTI0alNXTFUta2hUUS0zem9sakhwTGZYeFdsX0UtbmhjQmhIb2JjVjFlVEpxSlFtc0tROGpOX0s5ZGxaR3Z5WjVCM3JhMElUSGRWNjVMWUh1NFE4YkVuaHNfVzJJN2JqbWxfdHRQdTZDNXpvbzUyRlpGS05TcHJ1NGtjS3Ryaw?oc=5",
      "fecha": "2026-12-21T15:41:32Z",
      "medio": "Radio Paulina"
-    },
-    {
-     "titulo": "Gobierno anuncia asueto para los funcionarios públicos el 24 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTS0xQkxRSFRUMG84bkxZeXAyV0x1VUpKUXZYNm5OV1dPSW5QdkFEY3BqSlhiSWJmaG5heng3TjV3TDFsVU9rbWdZVzJyb1FMTHJsTDRhR1FzcF9vRjJST09mU0dwcHRBVGZPdHRWUVNWUFEwVWZHenN1RENycDNoVkR4c0xDLXQzNzFQZjh1bFB0dEc0OGozWmI2LUtLZ2s4aUZQX3VybUJGME9Q?oc=5",
-     "fecha": "2026-12-21T14:48:00Z",
-     "medio": "Resumen de Noticias"
     },
     {
      "titulo": "Ley de presupuestos, motocross: el proyecto prevé 6 millones de euros en 2027 para la seguridad de los circuitos",
@@ -222,28 +234,22 @@
      "medio": "Armenpress"
     },
     {
-     "titulo": "Chats revelarían presuntos vínculos entre 'Los Juanitos' y funcionarios públicos en el Meta",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb3J1V2lmdTMya1k0RkNHMk9nMUZjeEZvR3lucm1XM2F1Zms4RDc4Z2p2OVdBTnNSeHE3UnM0aE83ZUNodmZ1R0ltV1dwMmdZVWxvOHpBSWlCbEFhNlZQWWRYSzliV3A0Sy1QZ3pNRFg0MWZwUlc1cDYzekxHSjBPak9XYTBwWnAtX3FXVk41NkxiVm14QnBTQUpFM0NSNFVaYnV2UW9odmU3Qnd6c0NuOUZaNlhHRzhRTGFBVHBSMlBhalBFbnZSeXc0bEF1S2fSAc8BQVVfeXFMTzByaHpZQUdZanl3dEV6RVhnR3JlYWZ6SUNGWnpOZkVJN3hfaTZSa2UtaTZVYTZFUGUxWTkyT29JNzIwTmtiMkl4OF9vSUJ5X0s5Z196U25WOUNWSUJyX3JSSlhyQU5SR21nNnZENUgzdnFxLXljNGNEZGRvT0UtMHRjVEtCMkRvS2xFZ29vOUtZamtncHQwaEcxY20xWEpTXzRtdGZuM1hUSmpCZng3Nzk5VGhPZVNWZ3dOQnhMZkVYSHFFRTI2LUVOdVpMZFk4?oc=5",
-     "fecha": "2026-12-21T01:02:39Z",
-     "medio": "Noticias RCN"
-    },
-    {
      "titulo": "Gestionar a los funcionarios públicos en función de sus puestos de trabajo, abandonar la mentalidad igualitaria y pagar los salarios en función de los resultados.",
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWhrWkZmdjNxTXhXNWFneWM5eDFSX3hVaHNHbkNaMDZzQ1J6Ykp0ZGhjN2FKR1dRQkV1SV9JbjNJUDZyT1FBNDNWUGlqTFpRU19lUC16R05XSXRZSHlMbEpReC1ob2hqMzZiWkRCTEFYMDZScHlqb2tvSU1iMUJoS2RjbE5hRkhsa2EzWEV0bjluajdGMTJTWHdRVFgwUkNUYTByQ1I5bjdYRmc?oc=5",
      "fecha": "2026-12-20T23:47:12Z",
      "medio": "Vietnam.vn"
     },
     {
-     "titulo": "Navidad y Año Nuevo: ¿Hasta qué hora trabajarán los funcionarios públicos el 24 y 31 de diciembre?",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZHF6ZWpBS2tzbGxvVGI5eExvR2luaDBzYm1XR01DZFJNRU9jSk5GYUZpR2gyTFhfenJFejdYZEFObGFnVVo4M181dmZKN1NMbVE5MVBudkg3a0Rqam1kbnBCOUhmVGNzNWpLUk4yRzJQTUZ3bFdQZklWU2pfMk9xelVfWGpTWUd1eHdFcll5RGZheWdodFRBSFNISFhzREZqcFZjbWR5Z0NzajVNTHZ2Q20wM3dfUzNUTHYyUExnUjNMSWRkYzJFVzlIZVAwdTNya3VrLdIB2gFBVV95cUxNUmowRjFHcklNQzV1TVBXdmlWOUVXaHVyNVJpSHBUbC1TWkVHeFV0ck0zMW5lcldDUldRN0dfUXFwaWh2dk4xbnJ3d01XYU1Xb2dGZGE0MXB4dVJ1el9abV9uQVRCUC1RbTcyMnlTN25KMXZJMnRBLV9LUXNQQ3V0THBuZ0VJTkhoMXIyRXdMbXZEdTF1Yi1SeDFJbHpmMG1lX2FUNkZTZGtmeWlxd0Y2SHVJbXFnOVczQUZUd3JiTEZsdXdoN0IwaW1kNDNHMXQ0X05lVDhPTE9jQQ?oc=5",
-     "fecha": "2026-12-20T22:34:00Z",
-     "medio": "Telemetro"
-    },
-    {
      "titulo": "Reajuste del sector público, sanciones penales e infertilidad: los proyectos que avanzaron en la Cámara",
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRmZuT2ZkZ1hfdWtiR1ZtY19kZ2xwU2lWbGJqNjZ6eThRQnhIcG9McmhJQlQwWUlkXzBoMzlNU2lVOEhGTGMzUDZNR2lRMUJlUUZVUGFmUXJVUXR1cWZpRGtFRFI0V19vdlhMdVRuZGEyaHlEWDdzMVFFd3AySEk0ODZWYVhjM1BWM2JwdWJtTzIwdnNlUFBDZUxmSlNBVjJKZk9PYWFBbDNYSVdaNEpMb1gyU09pTXUtS0IyUzZGQTVaNmJ3SDladWlkdDVVRkVtR0NQN0lEWnFvc1ptQ0xpZFltcw?oc=5",
      "fecha": "2026-12-20T17:40:41Z",
      "medio": "Radio Pauta 100.5"
+    },
+    {
+     "titulo": "reajuste del sector público",
+     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDSG1BbmFJdl9SdkVCZ0VCREtpMDU1VUJ2SkZIU3k1OXNkLW1jNlVLQmVQQmxPNkZabldGRXJHR2tiMG5PY2ZaS3cwcDNLc3F0WEdjZENrY1pBS2FTR01tX3VZWVpacVE?oc=5",
+     "fecha": "2026-12-19T06:39:57Z",
+     "medio": "diariosol.cl"
     },
     {
      "titulo": "Reajuste del sector público vuelve a la Cámara con aumento salarial del 4,6% y beneficios para funcionarios",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObGF3YVNWVS15a0E2TmxqdDJVQzFRMTdURFJpUTdqU21HRjN1aUl5bm15eF8xSFJKenFkQlFXelhjY2hBak41NlhnWXJTamVzR0hBVFdwa2dRUjlvbFlrdUtXUFhmdWRhc1hCZjViSlhaSFhxM2xWLXZ2QkVoOEFkLUNYNy12VThZNnZRSDJ4cU5UX3UtNUpSaGVEOHBTaDdUeDBmYTJ3Z1jSAa4BQVVfeXFMT2RlaWYtUjNVc0pFU3phMUJwcklTMkY2djYtUFp2QmNkWUZoNElZTUtyOFJXdVlMSnlhSVJja3R4WkwtV0drVDQ5QlRKODA1bzJQNVdwTnJod0tPcG82MVpJbEhLQWtMZjlyUWV0SkMxeG0xOXJYNjU5eUl4WHN6c2pxci1fdmZuSHNwbTZnRFQ1b2RRYU9rajd6bG9XZzU5WjJjbzZxUkVoYmtfUmVR?oc=5",
      "fecha": "2026-12-17T03:33:00Z",
      "medio": "24horas"
-    },
-    {
-     "titulo": "Senado despacha a tercer trámite Proyecto de Reajuste del Sector Público",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTczQkM3NzJmZVBHMl9lS0ZUc1JWalBvQVZrRzltVjhuM3NkTVZEWU5vbnlKV2lhbHZLTzJidlhHNHBpRGJJUDFheG9pRHZHSlRyclNQWjdoX3pPLWpJU0xUZjFPUXRLS04wZDc4T3k3dXBDZkFUVXJGRXNDcTlKQ09Ua0QyR1QxTWVZQk5pUFZneWxGbjVzcjdBdldTdw?oc=5",
-     "fecha": "2026-12-17T02:55:00Z",
-     "medio": "24horas"
     }
    ]
   },
@@ -296,7 +296,7 @@
     {
      "titulo": "Aprueban más de $2 mil millones para construir dependencias provisorias de CESFAM Pueblo Nuevo en Temuco",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWldRRmFWYWZuVk1RZzA1NFFXZXJ3QkhUMHBudVZZbmxTTFo2bTNVU1cwRG41NDJIcExIRmt3VGxkZjlzbEFybER3MHgwTmhtc0ZRd3ZNMmRVTlMtUkZ0QTJ2SS1YNnBDdkNEd0pfLTZDQUJrOTU5Wi1jUTFCRnByeTFSTUY3U0NocWsxeE9pVXNlQ0RuSW9qR2ZPN2ZUemRDWTI2ejNQc0MyM3JLNmc?oc=5",
-     "fecha": "2026-12-21T14:08:24Z",
+     "fecha": "2026-12-21T14:12:15Z",
      "medio": "SoyChile.cl"
     },
     {
