@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-20T23:50:17Z",
+ "actualizado": "2026-12-21T06:16:47Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Expertos analizan los desafíos del turismo en Chile y su potencial para impulsar la economía",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSWRoTTNHdFoxbFlIaDVsLW8zZ2pSZDlzVWhBRy1kRmowQmZtdTc1cENadkFnRUNfMlpQU29jaFFmaVZoajJRWHBONGV2Si1sWENNVGYyVElGV05DeEZINXo0ZGJNMWppSTJwY2diSmRKZ0M0QXpkVEt3UVR5aGlEOTIyQ05WdXFGWDBRTkZucW92aDZoUENVQzVTeFZLX2lEYm5vZFNHMGxrbFphVHNPbmpySEgzeVVMbWRhOV8yS2g?oc=5",
+     "fecha": "2026-12-21T01:55:47Z",
+     "medio": "Radio Agricultura"
+    },
     {
      "titulo": "Estudiantes de Aysén proponen ruta turística sobre la Guerra de Chile Chico",
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0k4V1REQ2QtSHpNRUVqeFdNTXl5Mzk1S0JEQVNwMFV5TWdRYzFDNjVSVXd3SzJBM0VzZUU0dUVpcVdvYVh0Z0t4bXZhNzJWMTF5MlkxeUdwNFA3MlZNTTRWRHRGOVo3elJka2RlLTdMSHFMNk9zMXE3U0FKV3hvdXNMWTVEX3FpOS15ZUN0MTBVQ3hadkp2c0hGZExaOXNpUDJfTWhmUmE0QVRjYlhEaDhNdk5aU0dSRzFSZFlnT0F2b25OSUVGTm5fb1BGUURpUDc4?oc=5",
@@ -28,18 +34,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZUNodTJXMUt0OGJhSzJId1dZUjRwUXBsVHltUUlicFNOckg5YWFHY0s4RnRkaVBEOWhYcHJKRTVKaXZKcmw4Q1BoN3oyYW13U3VGMDdmR1NJUEFpNEVLSXg5dWxEdmw0TThsWmJvVlNxNExoMG1GQy03cUJoZ29ZQldZX0wtNjVUR1MxMEZsWVptU2JraHJPLXJJcGFpWGxRUzBLdFpvNTBFeUVsMWZzNThTVm4tMXF0c3VCRHFVRExhZWJUTjlTTDhScXFvakxDY01YRWhB?oc=5",
      "fecha": "2026-12-18T16:24:00Z",
      "medio": "Tiempo de San Juan"
-    },
-    {
-     "titulo": "Neuquén busca potenciar el turismo con Chile y proyecta pavimentar tres pasos internacionales",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRnRkSjU5TzVCOUZSUXlIbl9FNTMxNkVBdmRMZU1ZYWx6X21zRUQ1a3lhMmgyeEt1Y19ZQnZxbDgzcl9mUXNZc1ZvYk9yRDc0M2NlbzIybUxrbVp4WkhLTlZCdENYZXlvR2dNRndORjNsVEtXZ25YRWtvT1UtaVJQa1ZmTzc1Zmh6dU85d3Y1VUJqU0RMQ29lVTdCODhvbnEyb1dYTXFhUl84eF9ReEVfSi1DMWpqZWJORzIzWUdEUS1JZWFIb2YzdUxVMkFFYnViclF2Y3NUb3pVajdZelRNYy1UMnJVQdIB6wFBVV95cUxPSzJWZ0VCWlFaTWt0dkVmNDlqT0M0bVU0emxrMzgtSXBSZEV3d3RWVGZCZjZQOVlWOVlVU2NWYWF4Z09pWVBaMkl1UGM0OWpHeFhNSHJ1S3RpdWhYVmpMTlBoemt0azlPN3RsUUdGMXRGRjYzLU84MzM3QWFyV1Z3TGp4U3kxdEQtZFhHeXhtUEZBd29BVV9EMTQzTXFScHJJTkgyenJRZ2x1eV90QTlpTWpsRW45TkY5SHQ0MVR5QzBQRzltbEU3b2hxV1Y0TlhPdTJHLXJCd0xxQUNVOERRWGNpb3lFRWxSMXE0?oc=5",
-     "fecha": "2026-12-18T12:44:59Z",
-     "medio": "NoticiasNQN"
-    },
-    {
-     "titulo": "Temporada turística en Cartagena: implementan plan de peatonalización en el centro histórico",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUM2eUsxaFZ5dWYzeDJCUFMwR0stczdMV2FwZ1R1NGxYOWpYOExYRzlFV0JNRHpkTnlPVy1YRU1pSWFfLXJYU3JEcWVPcVZpMC1GUzhmRkJCT0RFTlh5R1AwWVhjSnJZRVpqSFpEUEVLQmUzdi10MlJNXzJyQ0FKLUhPY21xdG5VQy15QlR2dDBSY2RDbHYxWkp5S3c4VFJJLWdtM2stQzdzZ0x4dkhVaEhMZjZCWUM5ZVNORXNRaDZHcS04NTRQUXFVSjBQOW1VWkdwdW9R?oc=5",
-     "fecha": "2026-12-17T20:55:43Z",
-     "medio": "Revista Semana"
     },
     {
      "titulo": "Brasil prevé ingresos récord por turismo en la próxima temporada alta: estiman más de USD 41.000 millones",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGVTbkxYLTBUNWQ4aGhqTGZKU3BSV3RqV2pUWXhMNk1WSVp0bFZVNTlMUjk3Wnk4RTNyWkh6YUhZM1l0TjdTajM3eWZSVmtHNDIxd3BpYnR4Y2ZCY3VTRXh0dzQ3cC1IZTctSVU0d1U3NnZlQTFINTNMb2I5WHk0bDJwaGpWS1VmZGFVU1AzajZkbldaRmVpU0szd19ldWJKOGNvQ3llYmZQY3h6Y0xtS1lfUkVqQjRmMlE0bHQ0X2s1VjQ4cUo1NUd3?oc=5",
      "fecha": "2026-12-13T15:12:46Z",
      "medio": "Canal 9 Bío Bío Televisión"
+    },
+    {
+     "titulo": "Chile logra cinco premios en los World Travel Awards 2026: destacan deporte aventura y enoturismo",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTU1LYV9uNExCMGlHZVYtU19RLUN6anVSQnZmRHE4NFg3WEUwVHVmbDlqd0NlLVV5QkpaOWRkejBBNnVQLW9ZMklWb3BhUEhNZ2tnTHlvb1VoeUtrdzNWLWFveFVQV3lGYU04M3NjUFQzbzc4UE50VmJ0NUVWLVgzSmdvNEJ6eXJsY2ZVUE5wLVR4c2VkOEJQN2FTeG5nM0VBTXJDb05Rb3VWTkZtWGFXUS13dmphZks5NW90WDN6Y0xFYkhQZDBQU2h0NzYtQjRRQ0l4dV85V2FvNTZ5RS1Zc2RmSXNqTWE3a0ItZUNtYVI?oc=5",
+     "fecha": "2026-12-13T03:02:33Z",
+     "medio": "El Mostrador"
     }
    ]
   },
@@ -258,6 +258,12 @@
      "medio": "ADN Radio"
     },
     {
+     "titulo": "Sodexo busca trabajadores para minería: hay vacantes en Coquimbo y otras regiones",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEttSExtZDRDV1UydWlvZ0h6d284TWNKYjh5TUNfbU9aNFpxZ0NnYmhfOWItZ04wZG9QY0cxV1VnaGxhem4yeVhSUHlQN29KV1F1c3pCOFp5RW92czJfajJXZXhUaFowdnY1ZVBIRTdhYXYwSFRFNGFXSXg4RWNyM0VMUFF2UmN1azl5WndOM2lZNlZNS2F4UjRsNjdpa0c5VHo1TVA3RWxRU29iUGFtV3UzbFV5R1QwV0pWbVdsZktwZkFT?oc=5",
+     "fecha": "2026-07-07T07:00:00Z",
+     "medio": "elobservatodo.cl"
+    },
+    {
      "titulo": "Reducción de jornada laboral, estatuto laboral especial y productividad",
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVIyaEtOYVFUa1N1UnlZeU03UHctRlc1NjFzMnhkQVdsRXp1UXRPMm5pNHdVcnZPRHJvT2YwNnNxTFZId2ViUE4xS3dKX21uR1QwZlVaT3VaaGxuaERqWm91clJfNGZUSXpfRzNXWFN5MzlOSExaTXN6N2dIbEFlVHBVRWk4ZjdEY3pZVklmUEpfaV9oOGt2MmRoTWRCak5jd0VXcE53?oc=5",
      "fecha": "2026-05-05T19:14:53Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1g5dUc0UUJ2Y2F5UEFldFhzSVVqTUN3R0s0cUlpM1R6MkpLb2VVeHZQWkVVYkpaS296Um1NLTA3ekNtVUNrbHoxRXZOVTNFSVF2WU0zalYyQ09hbU5HR1BPWVJmU1FQa2V0c0NLRzhJM0VtcW1RQkwwdU1ZVHJMYlU5TmktMVZxZnNsUVVaRFdhU0UwLVZablpSaE9jZ1pWS3BwUFlnNk14RTJjVkN5aGYzeklPWFhZdUFtU0NaM1lmaW9IRHVZ?oc=5",
      "fecha": "2026-02-15T08:00:00Z",
      "medio": "elrancahuaso.cl"
-    },
-    {
-     "titulo": "Marina del Sol Chillán firma un convenio colectivo con sus empleados por tres años",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2pwcWU5VEFNdW5UVG1wN3JmYlFSWURfcDNiaEItWlVERnhieXZieXpybEZIU2F5VmpSS3BhOVl3Wl9TNktoNDVoU0RKR2NrRWFyaXlkblM3NXZEMmtPSWZ1a0FYRDNBNWppQzhfNXNuOGp3UlRyWFNFSExGVlVwemFuaFFBdDgyQzBmRFpUeWViZw?oc=5",
-     "fecha": "2025-04-14T07:00:00Z",
-     "medio": "GI Español"
     }
    ]
   },
@@ -322,12 +322,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZFozSENBVHhOUVlNNW8wdWNmNGdGaTMwTkFMbGhJcHhPb0FxXzg5dGJ3b0ltUzAyTV9LV0dyVlVKNWNKYXZHZGlMVkhFNGxCX0s3ZVVZbVBhV3B1cExPZjJodWp5Qjl3SVdDdjVzSURNNHlSWi1yNUxRNU5aUFMzODFheV94Yk5lSzB6QXRCWU9pSmVrZTlCck5ldGFRNWcxQ1hYYm90YkpDSUJLZWszbFROdEcxSnBsRFhmdjhtR1ljeGl5cVdzajk2WGg0QQ?oc=5",
      "fecha": "2026-11-16T08:00:00Z",
      "medio": "G5noticias"
-    },
-    {
-     "titulo": "Minera de BHP demanda a sindicato y exige pago de $ 8.450 millones por detención ilegal de la mina",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaDdYek05VFdDN2k1OFdnTlZzQ0dRaEs2YlJCZlhibXJMbGhSZDY4U2hxYk94Q0lQWDAwajNyb1BjUUdZeUdQU0tXUS1TX3dOV3dweHRSWG15ODZtVWxOZGJhLS1LZGdJeC1FWUlnbVRnV1paZVdiVFZQTHZ6WnRXRG1ac2NLU1BOSURoTXVCTkJrdDZ6LWJlUDhzWUkxeEpIU0V2WEJ3?oc=5",
-     "fecha": "2026-10-15T07:00:00Z",
-     "medio": "Diario Financiero"
     },
     {
      "titulo": "Sindicatos de Centinela concretan protesta frente a Antofagasta Minerals y suman respaldo de la CUT y la Federación Minera",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOREZvYXNrYWRsbldrM0MzUVhqQV9ISk1pY2dfSkh1ZGl4Um1vZDhGandWVVJfRVMyd1lzTE5yMUJYS3FxN0FEOTI1YTZxMjZjOTBwbzdkZy13SDhZdVhjTzZQZW5vWFp2bDhxQk1RUnBYUDNSajIyYWhKS0hDVGoxTkp2LV9XMWV4UTJtRkFzM1BsQURtLXdCMGhIVTRFWldLRlRmdlNQMWwzak9maDIxWUViN3dkVWZzVGFFNjI0Y0ZMUnlUSFBGRmFKUE9NNXFNSGw2SExNNk91enJZaFJEVdIB5gFBVV95cUxOTmFpTlczQ215MjZXYlRjcVI0dkVWNjFIR1JmSXlZallNM1ZnTkM4RXNhQmxja3poYVhHalhJNmRvLVRRbEstTmZrcUtFZWpRa0tLejRFdmlkbk9YWFJwdmVPY2I2c05ySVBuNHhrX2JkeC1OWFdWMGFDRVUtdFQxa0N5RmpfMzBKZTh2S3ozR0pieXdkRzlFc2J1MXFQeTJicXNPdjZYVTJQb2NyNkV4ejN5eGRydWpmWGstZnNhOGVWNW9XUWx3b19BaHQ4RGx3V3FCZkl4VUdiZVlxMXBHTUZqNmRKZw?oc=5",
      "fecha": "2025-12-23T08:00:00Z",
      "medio": "El Heraldo Austral"
+    },
+    {
+     "titulo": "Como informáramos en nuestra edición del pasado 20 de noviembre, el Hotel Enjoy Puerto Varas enfrentó un cierre forzoso tras la liquidación pedida por la empresa inmobiliaria dueña del edificio por el",
+     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84Y2ttVHJMSkJzcW9odHFqNEs5bWQ2ODdqbXpHeXlrc2swaVhPMWtvZlBMZTR3US1jNlpvYnl3RVpKUTM5bzVTM3JvVlFXQUNqV1E?oc=5",
+     "fecha": "2025-12-23T08:00:00Z",
+     "medio": "Instagram"
     }
    ]
   },
