@@ -1,16 +1,10 @@
 {
- "actualizado": "2026-12-21T06:16:42Z",
+ "actualizado": "2026-12-21T16:10:13Z",
  "fuentes": [
   {
    "clave": "banca",
    "nombre": "Banca y finanzas",
    "items": [
-    {
-     "titulo": "La banca recomienda a los clientes afectados por el ciberataque que renueven sus tarjetas",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVh0NnBCbTRsQkNVdGtYaGt0eU1xQ3d2Y21mRGRiU1BDWFkxVjQ3TVVSTndHVlNRLTdCZjA1RVNsT2ZLTUNkYl9DVFZoNVM3TDRhdUIxb1FPaTlFT0dVQVB0ME41dXhyMFo2SW1WOWVDNjhwUTJoano5OTFreFlWU1BNZWpiUUMyY2pVRGpiUF8zQmpKVEQtbzVQcVNueXJIa3NwLXpoamZtWThWWWF6Q1d4dlVnUzRReG9XWm9GTXp5UGhXZTAxQ0VyX2Z5UdIB4gFBVV95cUxNcE96SWVOcFhKcUVRMy1fT2Iyc3lHNkxNMXdscEdOWWNYTTY5elNSX2F4cnhwcFdVdXhRb3puZUpGdkJwN1R2bEZjamFTMlNZRDVOT2NPdmtoaUJoaTUxXzBaS3BlS3A3RG52amxZUG5fckdVUk5JUXBORnlFOHJCbGZoWWFqLUJGYThNRmhjVDlDTG93ekVMejFIN1MxQ1hnUGU1NDVLMEY0MDFHZlNYTUw3SFotUnZfZ2IzMlh2ajFHT3hhMFFIM2JmZmpnbzloeDN1VFlxcTQ5ZDZ2ZTRxcEVB?oc=5",
-     "fecha": "2026-12-16T16:36:21Z",
-     "medio": "EL PAÍS"
-    },
     {
      "titulo": "La Bancaria advierte sobre una ola de despidos y reducción de sucursales: preocupación por la situación de los bancos Macro y Santander",
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcFpUMnY2VHF0WGZCRWsxNjVZbmFaSGl0V0xlX2Jad28yMWxkVEVLWEVQSDR3NWJDX19jZ0xXMDFGd3lRaUNBT2c0RVI0ckZRQnYwRTNhMVdyQnVsZi05NXB1Z2NzWXp0X3A5a1c4MVZLdTYwOW4wVWpNUUNTS2hHRGVBWERCTm00SnlVX2l3Qng3OW9xRDVEQ1g0VnJHcXN1ZkVraG9qcDVyVjhKWXNvYnN2X0JZc3Q0MXZlal9aYVB0dzlXTnVnZFpOMFVMTFRlQl9SeFFpR3RYZlgxNHg3Q1NVVXN0VlJRUWRYT0YybkZvbl9HSEdz?oc=5",
@@ -90,6 +84,12 @@
      "medio": "Expansión"
     },
     {
+     "titulo": "Santander y BBVA ganan la batalla en Latinoamérica a JPMorgan y Citi",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTDRhUjNPalV0RHFFYWRkRGhlRURVTUtvYVpaSElMZzNhbEM0Qnp2OWRxMWE4VUFTNEszVEZWTWpZOFdpMEFLbFNQX294dFlkbjFOc1pSRTNUTXpteERQcV9qTUQzcG9QY3hRMkYtS09oVWFUMUdYRnZFRmFFRkdEMlR2bjdSYkpVMWhGVFFNUWN4bjRnWkRkWFhtYzB5bTZRRmhTdjZGM1l4NHRYVUxLdzJTONIBswFBVV95cUxNUFZUQlVUTHMwZFdvUG1uY1BYTFBWS1B2QnBCZW5kV3pGdl9tMVY3TE11SGNIVjZHNlBEeHcyTkF5VUE4Vi02U3dleFlYdi1SR2ZHbWdneGI1TUxuS0UtNE1NTW9YV0dmQzRrNkdkZ3E2N3Zza19wNWE0RGgzM1hOSVpTU0Myd0c5VnpyMThHVkZlTWFSY2dNM2VyajJDR05CUHRZNU9jVnNvV1RVb0gtdG1hbw?oc=5",
+     "fecha": "2026-11-23T08:00:00Z",
+     "medio": "Expansión"
+    },
+    {
      "titulo": "Bci se suma al recambio generacional de la banca: Eugenio von Chrismar dejará gerencia general y lo reemplaza Gerardo Spoerer",
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN25FdmNETFdnX2hQbGtXS1E0ZldFUW1TVXRIUE0xZllHOTJhT2ZjZVJCTnVLQVBZU1dXR2Q3aTVfWU5Mbk5WSmEyLUdiYUxpVTBzYjM1SmFFZ3FiZzdBZTR0SjIzdDR5WVRHQWVPQVFwYkFEVkJ3Umg0eUliTUpsMUdCR0ZMYkZzbWQ2WWxuQnFsNy01RnZkVHRrUjNWVEU4SW1lZk9RUU1FUThUZWUwc0Y2WkZsNU5xVkJIeXNrYzVjbmRDRHlEd05n?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
@@ -102,10 +102,16 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
-     "titulo": "José De Gregorio critica a Jorge Quiroz: qué dice el IPoM de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0gtNks4b1Q1YTVwZHgzazhTRkJtUzByLTdpcmF5TGtPWno0UTk3blVJMElPVTlGYU02cmpTTnozWGp4X0dKRDEtdHFhWU8zNUF0b01pbk1PRUkwTjZLUmo3eWRFdnlUcE1OWXZsMi1iQW1yMWM5STh2eVEzMjZ5ZTZadUpKSG5Sc0xqSVVubHlNQjVHR3B6NS1uR3p6STdpOHlicU1NdGU4TFNJbl8wbGpYR1ZpT3py?oc=5",
-     "fecha": "2026-12-20T15:14:00Z",
-     "medio": "DUPLOS.CL"
+     "titulo": "Costa defiende alza de la tasa ante comentarios de sus antecesores y plantea que la medida no fue para bajar el dólar",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUkg5d2tZQ1VPaklPYjhKdmZaeXIzTDk1Q3I2aXRGMm1McFhjRjZxeWhMOGVkd3VPdXMwU0xwS1RkNlBiZzJsWVByR0h4TDlmOG95WGUteHNPa2g4eVlJb0t6djhMMlBwM0xyMEk1LTVCdU5wWTg1dGJPT3F0c3ZwRXpWSkdNS2F1b0pWMks3Sms0TWVQb29WLVJCejdDUFRPaE01dWtuNjB0U19pb1pDWjVFWHZvbTVMMF90NUJHU3NjTWlxZXhyTjdTRnBKN0JzQUl5UUw4azQ3akMycFVTX09vNkQ2a2VMMEN3QmtJWQ?oc=5",
+     "fecha": "2026-12-21T15:53:56Z",
+     "medio": "La Tercera"
+    },
+    {
+     "titulo": "¿Qué sabe el Banco Central que no sabe Chile?*",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVjkzZjBXZWhxNTZxQnVPb1NSMm1jd3FWbGVRRUk1VU4zeHE4OEFkeWx5Y3lMYUgya2dxVWZ0SXhmeTNiUERYUXVNQlpNX3RYNF9HRmlPeWc2M0oxb2QyUEN6MFZpVXBfZE1lNVFjN0lhU3lDTmx5YTVTM2padVNrb014Yw?oc=5",
+     "fecha": "2026-12-21T11:15:53Z",
+     "medio": "El Reportero de Iquique"
     },
     {
      "titulo": "Asimismo, precisó que la tasa de compra del mercado spot será utilizada para la revaluación diaria de los activos y pasivos denominados en moneda extranjera, conforme a la Undécima Resolución de la Ju",
@@ -126,10 +132,22 @@
      "medio": "EFE - Agencia de noticias"
     },
     {
+     "titulo": "El banco central colombiano eleva la tasa de interés hasta el 12,50 %",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNejRiMnhSb0xxUnhVZW45N2pUUVQzaXdDLUdmaE5kWHdNTmVvTHU5RFhGV0JsVmd4MVZZMC1UMHFWMUZzN05Hemw4djZrdnVuR3g4UEM3YURKbnVPVDNaRkdzd0d5ajBCajRQMUxfVXJhZ25YN210bFdSS1F1R1BGdFJTQTFmRTNfNjVoUG51ZmlvWEVMZ2Y0MWJCT0E0VzdLbHNSeGZKZUZGSFNXU19iUnhrU2VoRGFmMWFz0gHWAUFVX3lxTFBuR0ZPcktuZ3hhQlhDVkVqM3hseTgxLU1HSm9KeFFFRFQwWFR5dFhCUkxFa3Z6ekQ0dHlPQTlRRE9WbE1uNUU2VWxFOEhCcDRRcUlXU01MVzBDN3ZHY1hqNjdycnotajk5SW1RSlppQVpmb2lTTmVON1ZtY3lPaHJzaWlaYmNjaGs1S0dQQk9VLTlicDd4RGlNRkwya21TQ01KU1FqcFBobjBIb3c0bW9GcTVQUHpBclFxMWJWaUltR2o0YmpVTFZWeWdTR25iY044WEZHdFE?oc=5",
+     "fecha": "2026-12-18T18:48:00Z",
+     "medio": "Infobae"
+    },
+    {
      "titulo": "Axel Christensen por el alza de la tasa de interés y las expectativas del Banco Central para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbm9BRnVMeE1mQjFnTGI2czcxNUtvWUNwazdpa2ZWUkF0WEJxUVN0ZGpENFdFWWNRdnlqclpydmJZTUdYX2ptUW1pRUswWU4wcXdYLXdTVTRzUmVNWjNzOUIxbUttUEpYdWR4UWlETFFudXhVWFJLYU9OX2RaUVA3THN1RXVvZWcta0VzOEtydThXTFhSblhNbWVETFJ3RFFYbkxsdERKN3kxcE9CSXAyUkVNODBOWi1zTkVrS0M2b211ZVBWcXNZ?oc=5",
      "fecha": "2026-12-18T18:18:51Z",
      "medio": "Tele13 Radio"
+    },
+    {
+     "titulo": "Fontaine en ruta al Banco Central: sus posiciones sobre política monetaria y autonomía",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDhLcHNyTi1IRFdCLV9oUmh6S01Xcmx2SzV5NW1JYnA2VzJkdTlUUDZGYjFxU0trUFhsNWM1dFVDMGJCNE1OZ3BjTURDektYQ1pLdDZMR2Q4bmhVNTIxTWNDUl9zX05INnRtRzRKVGs2UkRFVEc0NWdRb0lSVUowTHI1bjhGQWZXTjB6NXVfVUU5NlBGQXJrc1pKQnl6TldGNTJSeTFfb1V2S0VfNm43bEZKWldrbzgt?oc=5",
+     "fecha": "2026-12-18T17:35:00Z",
+     "medio": "Diario Financiero"
     },
     {
      "titulo": "Banco Central proyecta inflación cercana al 5% y caída de la economía en 2026",
@@ -150,6 +168,18 @@
      "medio": "La Tercera"
     },
     {
+     "titulo": "Banco de México mantiene su tasa en 6,25% y anticipa pausa prolongada",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnNtcnJnbWtTOXhjNDRTLTNHeDRYNzBnUVFmbHRreWlmV3MxejZiQ2RGaW5HLVRMNlVoVlZjTk1mR055cjhNVHlRZVFWai1QbW44OGNUQkh3YXY4V0pHd01yRVh0T2dTenh0cmhVS3p6Y2Jvcm4wbTJGV1ZhOURoeUN2NGY5bFRWQ251Q0hTRzVJem9hNERxWHpaRnNLLTU3aUZ2TjllNElPZw?oc=5",
+     "fecha": "2026-12-18T13:48:04Z",
+     "medio": "BNamericas"
+    },
+    {
+     "titulo": "El banco central de México mantiene su tasa pese al alza de precios y del tipo de cambio",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeFg0bjhjTW94aHNyblZjSWd4VU1NWElFTnRDS0txV3JsREFrMFN3c0xRblRkMnpXdW9XRW1lcm0tcUpJQVpXVjl3YTJYNTd5eUJXQnR4a0FpVmJqU1lzZjhLN0EzcnlUNzB0SGF0SF9IaDlmcVUyZ3pyR1hqaFk5cjJLbGZRWkNLbkM4MUFGRFNRa0Z6enNkTnUxZTZYai1mTDQwY2ppa2VMc195dllzalpIYWZiWmtXRzlPcTR0OHNDaEUxSmMxZ0pjYWRjSTVQeS0xcmQ5ck5DSjZEVnFB?oc=5",
+     "fecha": "2026-12-18T11:41:39Z",
+     "medio": "France 24"
+    },
+    {
      "titulo": "Banco Central publica el Informe de Política Monetaria (IPoM) de diciembre de 2026",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMVVXMms2RWVZUU1fV1NIbVlMb1RyNGVQYUhLMjdCbGdlQ3R3dVgxeGpWRkI2SVIyV1plVFpLUk9aOEc4SlJFWWt0NXpFRUZJY2tObHR1NE80Yk1lQ3VldklwMWF0X1pHb1J5WXZnZ1owZmoweVFodk1PU0tmclVMZFJudGNOa0Z0d2xETXZ0SnpUaGR0b0FHVmUtSXpqQVkxOXhWdml1T0VfaG85QXdsQ3d4Rzc1UzVsV2ZrSHo3WDJDNWtwV0htLWFtdG92dmFaWVp3UlJuQlRvQUtqOFk0?oc=5",
      "fecha": "2026-12-17T23:20:22Z",
@@ -160,36 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGE2UDZkakxfNmw4ZTNpRTFrMTRKckFWRHNFd3RjWnJ2UDFxaXp6ZWpxbWxBeWhUTnhtcVU2NGVWeU1fMFZOSVl6LVdsLWJXQVNEcWhSWGhvWC1aRjZrU0FpaWw4RnJNV0QzSWY5T2VxVEZTUE5SYUxrZVZNZkpxb2pyMjNEeVpRVEhLYzJlTWhpRWRBdE11clNPWG9tVXcyelhNSmNDTTRRY2p2WUlVRTJXQTduTms?oc=5",
      "fecha": "2026-12-17T19:14:24Z",
      "medio": "Canal ViaX"
-    },
-    {
-     "titulo": "Rosanna Costa en ICARE: su último IPoM y la inflación",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzI0ODZDelR0OV91Q1FOVG5EYTdDYnl0UEV2YzhxcnluLVdySkJZM1llcUdpNWlBdWFqZVhJQUR3emhNUmRjRTF1RVF0RWk5dUM4ajdYd2xsZmNlMUMyY0xpSHhvcDlxd2x5R2d5SjdrUlRzNzlLSDFYQmdsZXltT1VENzduWGNva3UyLUdmYW84WG41YlFhX3ktN3ppeGxTOG9EVW5jSlY?oc=5",
-     "fecha": "2026-12-17T17:22:28Z",
-     "medio": "Portal Innova"
-    },
-    {
-     "titulo": "Banco Central Europeo sube la tasa de interés y retrasa al 2029 su meta del 2% de inflación",
-     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNUFowVElveXk5dlpHLXgtOFI2eWx3TDBqMXA0S3RpYk9SLVZBbjMteUJwM05lbUh6Uzd2M0RDQ2FjbnVLem02eXVzSnJGYllRVFhqejVRNFlqOThEZUQzTEpYOGJaQlB6d181a2FnckFUZkJGRjZVeGkwdUJ6cFU2VUg0YnZjb2hoX29TNjNBQUFCLS1mN2hGZUZsQnVDV1VnV0wyRTc2Q0N3TmswOTh2c3BjUU9fbC04M091UFYwaTc2OW43dUdNRXV0NGJRZmtBa1gzVzNFRTZBLW96OWFrSF9iTlBVMjF1VHY5eXE3TzIwS2VwWVpTZXFFT1JDY0ttLUFr?oc=5",
-     "fecha": "2026-12-17T14:33:52Z",
-     "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Sergio Lehmann cuestiona al Banco Central y apunta a errores de diagnóstico del Gobierno",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOay01MktpQkhHWEE2YXZGM1gzWmZSeWdxbjNORHJadzJxWjVnNHhpWGFPSEdpYTM2WG4xTlBmejNocElUeWsyS25tbXFuMDVmU3RScjA5U3hMeS01Z3VqUWZlakhXLWRnNE0wWm1DWTN0a1dOeGdKejREU2xJZ3VzUjBtdnlCZ09lUkxMYXJfSFVnbXg3ODdwaWo3Z3dZcmZ5TDB6Yjl4OEd6NkR1QjJOQl9ibDB2UVVLLVZkTC1aTTZLZUtOSmd5dXhMRHVUQUhxVzB4UjdEX0NlTWVRb2tmdlBmS3ZmM1dWVWJR?oc=5",
-     "fecha": "2026-12-17T08:06:56Z",
-     "medio": "El Mostrador"
-    },
-    {
-     "titulo": "El Pulso de la Economía Nacional: Claves del IPoM - Diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ENGhadEhXZ3h4bjZfMVQxbm16Y3RfblVpZlQ3aG5TcHhBSE1WbkN6dXE2aXRUUFU5LVNPMmxkcWpXRFdmTFlxcnpDZGxjdHIyRmtIbzRrbDVTbERKU0NyRFFnMlpHc29RNklScVdJMXREUQ?oc=5",
-     "fecha": "2026-12-17T07:00:00Z",
-     "medio": "ICARE"
-    },
-    {
-     "titulo": "Banco Central publicó el Informe de Política Monetaria (IPoM) de diciembre de 2026: inflación en aumento y recesión presente",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOa3B5SkFhYmlvMzVjbWdvT0hwY1RhWWUyVWoza044dHB0c202ZTltTzRiTXhDeVNheEZ1aFBCYTY5WDJLSVFub3hDQmVKemJwb2pteWtfdlB0clBPc0N3UkRvVHdnWU9rTjM5dHh6cnJkNDZLd3ZYMi11S19MVTZpTHZodjdpbWhfWHoza0RCaHY0ajkwR1FNcjVfMFFUdHowcHdFVjdNeGlsY1FsX0R1eDd1NW9DbThNd1lOY1EyOVdyQTFJUFFnRXdycDJTeG9uMXlxbndDRV8yY29PV3VLeWMzOHFBNm1mUDVoZHhDbnc5UQ?oc=5",
-     "fecha": "2026-12-17T03:01:33Z",
-     "medio": "Diario El Heraldo · Linares Chile"
     }
    ]
   },
@@ -220,12 +220,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHRDZmw5dXVOUHN4b2xjb2s0dVh2XzV5aEhRQWc0aU1hMlVMMTVTUUZIZlZzTkV2MWg5TGFsc0U5TTVCZlFrcVg4SVVWdnVJTDBtSjYzdV9jWktLdnpULUIzTEFnaGNpWlFrNFFyZHp1VE1CMjJOdzQ2a3ZGVkt5TGRqQUpIUjl5cUVXMnRhaFgzOGdNREFydWcySnVrMzNITG5VaHBxdWQyUS1tMjJTYWRrUFQ2Mi16dTd5THhISXBDNjRCd1dmNHM2ZGgyODNFckJnSzdR?oc=5",
      "fecha": "2026-12-16T16:36:31Z",
      "medio": "Primer Plano Online"
-    },
-    {
-     "titulo": "Cientos de miles de empleados del sector bancario participaron en actividades culturales y deportivas.",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2xia0p3VlZRSlBIdUZPZHp2eS0taHBZNUxCQ2Y5LXQ5ZXExUVZZVS03M0N6TDdqZkY5VW93S2IzbWVqeTlMem96TUZsaWp3bzVnUnIxTl94TkFORE04TnRnUWhxWkRyRzRSZzdydUdiLVNFXzJLazJWTThWcGNoSlllM2NXcU91RjVqZmFoY3ZVaVlxMnM1d0dmTU9OQkxwOE9JeC1TeEtQWnNHWnRFR25XZ0I?oc=5",
-     "fecha": "2026-12-16T09:40:42Z",
-     "medio": "Vietnam.vn"
     },
     {
      "titulo": "El sindicato CIC innova sus métodos de trabajo y mejora la calidad de sus dirigentes sindicales.",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1BraDBGMHRoWUd4MVEwTDN6MExqOHUwWG1BalpVOTNJd1FuOTVwNkpYMzFCRlVyYlZKb2Y0cVJXTWtibzdKVkwwSXE3MV9kMmpnLXl4ZmhLRHFnb1ZUOHlvTDRDOEhya1EzajhNb2YwUXBIT3p4cHRZT3RFMldxZXV0T1hQWGpXS1I1SWNEM0I1bGU1SnlPT21R?oc=5",
      "fecha": "2026-11-25T08:00:00Z",
      "medio": "Gestión Sindical"
+    },
+    {
+     "titulo": "La Bancaria de Neuquén elige autoridades: dos listas se disputan la conducción del sindicato",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFliR0p6MllqVGlmdjdpYmFmX0dWalFuVElPT3hZWG1wbUZKMXFHcGUzNk1YNTNrV3dZV2EwRGRfTFVDR1dUMlR6dnRXU2VBZVo4WW9qXzg0YVFyVTNKUDlQd3czSVNTem1TVk9mN0pVVE5sY3dMN3NqbDdrTTNxLUxGVk8zWThOU3N0NGM2VlNURVEyWENEdzdoZ2xVZEYyVUFKbnd1UnVTcGQzdU9qTFpEeWJkdWZzdnV3TmFzd0JWOF9MMHBLTWxvONIB0AFBVV95cUxQR0szV3Y1dDBXNXRnSDBDVHFFLU15akhiR0dEWk1Tc1dhOS13ZFpKZ1h0SENkRGFOUktRaVdNTV9OX3IyZVRiTmNvRjhMQ0NRbDdhZTgyYmdjYkJqSmZReWVsRkhDbjdrbFpZQ051TW9RYm9NcV91WHNJWFpEbVhfQ3lSNnJLS2RlVjhQTzlHVW9BZE5vMXFGMk5lcWlhSjRGbnRiMjdwUzJCR1U3dWo4UUk0TWEtaDBodThVRERBV0ptYm14M3hneUhDLVVNNzRI?oc=5",
+     "fecha": "2026-11-23T08:00:00Z",
+     "medio": "Lmneuquen.com"
     }
    ]
   },
@@ -293,6 +293,24 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
+     "fecha": "2026-12-21T14:32:22Z",
+     "medio": "ADN Radio"
+    },
+    {
+     "titulo": "Gobierno abre debate sobre eventual postergación de la jornada laboral de 40 horas en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNUF3cXRYMXdwUFVXNTU1aFl3M3NZQ3RfS01HZTJ2bzU0TzdxWXRYeThhSDI3cU53VG1ELU5DbFRwY1RDZVktY09hVUgxRDczMWNtQlBDODJpNnRNWmdIUHp5ZkRneHFtenZjNnlBbnlmOElfWHpJdmlsdTZZSmtqYUZBLVZ6N1pidkpQYmdQM2dURkFWVmdhMGY4V213N1c5RE5zVFBxVHk3LUFLb1NlSnAzZXY?oc=5",
+     "fecha": "2026-12-21T10:44:58Z",
+     "medio": "Publimicro"
+    },
+    {
+     "titulo": "Gobierno abre la puerta a revisar la Ley de 40 Horas para enfrentar la crisis del empleo en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUZJRTVtVmlWN2t0eG5NTEstSVBzNS1kNGRTa3BVZXVVcU1tRkE1ZmkxU3pZOEVpVWNrY29ZcG5fbmdCNG9URHZTNlY5NHBRNWpySkZpZXBSdkpKUmYyZGJnUVNHWk40ZmhLWG1iUFV1NjVjTE9jbzdzeEVlamx2cVB3SGNsTzhkSTlKdXdfTkpIcWs3dVlzTjdjVDdiZTJheEF6MVF2N001YTZnNDdXWVVVUEhsUlo3cFVKMw?oc=5",
+     "fecha": "2026-12-21T10:34:38Z",
+     "medio": "Publimicro"
+    },
     {
      "titulo": "El Gobierno de Kast propone revisar la jornada laboral de 40 horas semanales",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblZVRXgxYTZucTFCMnFhd0p3THJUd0cydnY0eEVDVUVDS2VMWkFBLVVyUjVLTm9YbUhOUV8zZ3E5Y05KTlZvbHlOUXJYSkMwOEdITV9ZSGNqYlBNMUtabTFEdkFxN3ZHRnl4dmZSQjJIOUdQWFNpMTE2RWNvX0pWX25HMFR4ZEl0MkpLTUJNNzg4WTlOQWI1YjFUODh5RExvOFBtYTBuNGJNMkFwSF84NlhhUnJ5d0Y40gHMAUFVX3lxTE54ZTRpMWlmaDdzc0Q2S003TG02bUJibmlVZW9DMzZzRDVVRDVvYXYzWXpyRFE2UTI4UkhYNjQ1d3NvOHkxTXVrU0p2aDlQUUVFaDI4OGN5anZKTFpTZlUyVFdrMHhtSkV6dXpkWGVpOG01SlBQdi1HZUtxWnNSMjN6Um4zNFBwWDRkVjZla0VnMkJOSUdLWVpqbWRGOVNrcGRJYVM4WnhZMDdLc000S2c3eHpwM0xqSjlNTllIODFnS0YxZ3ZUZ0x2Q2ZPMA?oc=5",
@@ -364,24 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
      "fecha": "2026-12-06T08:00:00Z",
      "medio": "Diario Constitucional"
-    },
-    {
-     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7: se mantienen las 10 horas mínimas de descanso entre jornadas",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
-     "fecha": "2026-12-06T08:00:00Z",
-     "medio": "Revista Digital Minera REDIMIN"
-    },
-    {
-     "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
-     "fecha": "2026-11-30T21:17:13Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "Banco Santander Chile : Santander Chile cierra negociación colectiva con foco en conciliación de la vida famili...",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdGdKNGFjRnU2UWR4N0k0dk9OTFRhajVUeF95TzdkTWU2a3BUc1dsR3JZa0U0Z0sxX0hrX2k0cmxMNW1KZDdXMFN0alVsWkJXT0QwTERuX1Q2ekx3T1BkakJpVzVwTDRKbmw4dDNsQlpzVTR6UGhtN1E2dGhveF9zVjNtcTF5OXdhM0xGamwtT0FRN3RtQS1hOFhmbkgtanBLREQ2UkxzVkxQb1ViNF83blpuWUdMODNTbmNGaDJKWkZLT1B5Wmc1X2VxdktWQmlhRFRaVW1zaUlpNTFZYTFUQ0xZX1dhV2dN?oc=5",
-     "fecha": "2026-11-26T14:41:06Z",
-     "medio": "MarketScreener España"
     }
    ]
   }
