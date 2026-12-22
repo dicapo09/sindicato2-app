@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-21T23:18:01Z",
+ "actualizado": "2026-12-22T07:00:53Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Cajero/a Productos Financieros Reemplazo Tda Copiapó Banco Ripley en RIPLEY",
+     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDUyamR2TTRkY1ZlMlFiSkdLLTRFLWFXREQyaVl2MXJDVWY0S2RxbWY3Qks3Q0IzLXRxbXlXcGlrWDFMUUVQRDUwajFSYmVucG9WNUJiV2dOVHk0MGxuWlZId2U1cU5NeU5VTkZqREJsNW43bHhWV2RqSG1GX1ZFc1NXb294SUtCQ0NUNTVoUUdHOVN4Wm9faVhJcGdmSXRCNUNnRnNWOElTdm5IdEdjZl9OMU5ubzZSLUE?oc=5",
+     "fecha": "2026-12-21T03:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
     {
      "titulo": "Qué marcas del retail lideran en las respuestas de la IA en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUDZxbjNLREFXeGhPVGhwYWJKZDZZQ0QzdmdHMnFobXluQTFWMWZWZ0t0UzdxZk9ha29SMHZKWmlyWV9VWnBveWxTZ2JGOGk2bE9JcEpPRnlENnY2bzBfRWoweXBlUzV4ZU42QkVQU0N2OEZTQXB0QkpGLXRUUTY3bm91WWhwbndFaU8wdDU0QnRTMnp4Uk1aVFRwWUcyODE0SlJCWnE2Ukp4SWVuNUJxTlBhRDlQbGRvUVhBMFU4QlhMZFdaa1F4WkdUaFdGWWhHdVBHckhVSzE?oc=5",
@@ -78,22 +84,16 @@
      "medio": "ADN Radio"
     },
     {
-     "titulo": "Colusión de los pollos en Chile: ¿quiénes podrán recibir la indemnización que deberán pagar Cencosud y Walmart?",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "ADN Radio"
-    },
-    {
      "titulo": "Walmart Chile abrirá en 2027 convocatoria para proveedores de Valparaíso",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Golpe multimillonario a los supermercados en Chile: condenan a Cencosud y Walmart a indemnizar a los consumidores por cartelizar el precio del pollo",
-     "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOTkh5NjE0QXU0X3VVdVV1VHg1SHBVVVNnZEtDeW5HTXV5VUxjWndUNVUxX2hOS3NBMnpmbEI2MlFWS0FaUGxuNmNqTENqRmdlMmVPUTVxU2pHSTExU0NrSlZJN1VOcl9qV19qQU5DVFRFTFFPeE1VWFFMNW5Sa0k0R21qNzYyZ1lFam40TlZoRkhic2FwTXBvY1F0R1E2VzZrZXhDWmhiYkd2UnlhWTl2V3VJVzNNQ29SRnh3NzZsT3hwcTZScXRKMWhfNEhxLUg2ZnpKWEx6Q3ZfTEp2ZElnaWtiWDlCWmdSaUo4elJWMFZMUm9mRlVjWFdwem4wZl9ubVc4WFhFc2VESGEtN2Y5eDBpSnhCTXczQ3h6Q2QwMHVVdw?oc=5",
+     "titulo": "Colusión de los pollos en Chile: ¿quiénes podrán recibir la indemnización que deberán pagar Cencosud y Walmart?",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Tiempo de San Juan"
+     "medio": "ADN Radio"
     }
    ]
   },
@@ -198,6 +198,12 @@
    "nombre": "Jornada y comercio",
    "items": [
     {
+     "titulo": "Navidad y Año Nuevo: revisa desde qué hora comienza el feriado irrenunciable",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHlWTXRRLUxBTnFzVTAzZC1nSGNMUDM2eWNBb3pxOHcwblBYVHRNbHBlV0FYQXRicUV3Znc5YXNSYy1ZcU5Wd0VMbnpfNVR4emJhbVJ2MllhYktGSU91VmE0VXlyNXpOUlJjQU1pMTFScnRuYkNadGxBT2VvZUlMblhuOXVFVzNQWHZHV3E5Q25jZ0pyeWNwM0JrX1JqVHFDSEVZNXQxNWMzc0VtXzBwektwaWg?oc=5",
+     "fecha": "2026-12-22T03:11:54Z",
+     "medio": "www.soy-chile.cl"
+    },
+    {
      "titulo": "Feriado irrenunciable: ¿Qué locales pueden abrir este 25 de diciembre en Navidad?",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFpfTHFxSG5uWHF2dVl1Nzk3LWpwT1VXbmJGd3Q5U1RSaGpCRFc4Vko5WFBHdHJnTlBwMUJ6c0U1djJma1hnYVVVU1pHRC1zdVdXQ1l0cXdEY1d4QzAtNV9KRjJvRTg5QTVINjNaS3hvWUZZMjlNTy14bU9pOVF3b21DdnJodUlsRktOSG96b2V0RVJvT3ByNjJHX2VIaUpseTczN21uQmlBTmlBX210SHg2emR3RGZG?oc=5",
      "fecha": "2026-12-21T15:28:25Z",
@@ -232,12 +238,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONW11OFZMcUFMNFBGRjQ2Smkya1FyaTlZZ3JuREREM3NhY1FoemdLejdFdnE0M040bzVJZ1hDNVFSMEc2M3dqcm12NHRoMUxTSzF1Mi1sTS1FUERsMmI0VTBBSGdOLUROeXQ5S3RiRlNzSlNPVENXVExNRXNWOEdVWnllaGgwNEJfd3FNcEp5a3lJY2RaakV2elQyTkZxTUpjcFRxSFV6MW9rdC00Q203NnBpektIUC1Fd2RhUg?oc=5",
      "fecha": "2026-09-14T07:00:00Z",
      "medio": "notichile"
-    },
-    {
-     "titulo": "Fiestas Patrias: Cómo funcionan el feriado irrenunciable y el aguinaldo",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQS1NRSzZNdkNic0VHWWNrR29vazNONUdPYlNndmlmVUJDejhUbmwyTVFTSmJ4S1BvUmdnR3FQYzFLYnVGRUZ1MkFYa0hvWmxiMHh4RUlucVFQXzhQWG5scUMyOHJnUWVSZ2tlVlJkTTNKWVpsZnNkT0ZtN2NTNHA2VXN0a0JEc2NzczB5QXRiVE5QcEc3MnI5MTVLalE3M3ptdXNpd2tzNG8tMWxlbHVxR2hGX1JVMjNFN1dOT0FINEVmTGpSemp2WGNZNE9yQTJrbDdqYlVrZmp1dm02YzBxcnNvV0NZZGtWQzB5MHEtVU3SAYwBQVVfeXFMTnJYTU9lMWZSczVXR3BMUnJMUnJCZS1GOHBYWE1abnR5V0tuREJjb2lISG11Y1VBUThTVlZlb1RfODlnYmdRdXBPdzdCS0diYzRlVGl1OFpPRlhTUi1FLVJ5SWJRMXJ4MEcyTUR2VTh2ai04c0FLa2U4M2daMlB5a1NWZGxIdzhmRGlyNEI?oc=5",
-     "fecha": "2026-09-11T07:00:00Z",
-     "medio": "Cooperativa"
     },
     {
      "titulo": "Confirman multa contra McDonald’s por no otorgar feriado irrenunciable: Empresa obligó a trabajadora a prestar servicios durante Fiestas Patrias dos años seguidos",
@@ -336,6 +336,12 @@
      "medio": "El Periódico"
     },
     {
+     "titulo": "Temuco se sitúa como una de las ciudades con mayor victimización comercial del país",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcnBhRFNuOTFmRk80a1UyN0NSQWJ3M1NwRDZIcnRYaDVZa3NGYVlIZkFpZGxDS01nUDN6U3RXVV9QVUFDMDA1Y0piSmFvaEVreGplLUN4M1g0Q0x2OWt2ZVV0b201dnpFS0YySWRJVjJpbnFhbDZBV0RIWEpQRktZT211dmxrQ3dDTjhmSVdTWnZjQWttOVVFMEJ4VmlPNTYtV0wxa2lsa0dOVHM?oc=5",
+     "fecha": "2026-12-18T18:11:20Z",
+     "medio": "El Periódico"
+    },
+    {
      "titulo": "Temuco revive su centro histórico con restauración de fachadas, nuevos paraderos techados y el reinicio de obras del Mercado",
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaXRTZTA1QWs4U2VPZE9TYWpIZEZ5TFowRG1xV1RiSm9zNFNBeWRsR0M4MWU5X0o4bWNiYXk2REo3RzEwWnEwSkMybGlLVFQwRy1hQ1RFbjFJSjBjWWljYWtpdFVOUjY2VUNCRnVOYTFtak9XcmU1YV9CWXFWVjRRbVVldFlwaTZZeHZXWlc1a3FkZW42SmpGbUxGcHNRdWtPeGpLYW1mWnkxXzE1aGYxWmpOSGpOU2tfbzhWSE9yaHNTQ2lQakhwbXRycVEtSnlyU0xSRHFRQ1Y0RkZvWlJMWjk0UHdCZXp4YnF0NFFzeVo?oc=5",
      "fecha": "2026-12-18T09:54:03Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVVlETjBOMzVEQ1JBXy1FaHRvNXpER1RjR3lEblhpWHViVFRSdEFXcGhmS2t1aFJZNGpWajhxVGh4cDdqbTE1bWtaUU1rZkRMaW5iVEZoZEhVaU5CWHM5Q1BnVUE0dUkzRW5rYU4ta2hGelptLUtWN29ycXNFU3N1TzRzQTF2ZjhlSXpwOV9nZW1NblJ3QzFRUnhMaUZsNTVTNDlqSFZhang5ZWoteVFreGJINnFfMVViMzBNeG1NOWNNVG4zUzZGTk45c3VGb1NSMmx1OFBMQzlyTXY0NU1adm5TSTZYdzBUV296TDg5bGZXQms2S0wxQVMxNGhuWnJnZVlfYmV5UkI2MXdlTWc?oc=5",
      "fecha": "2026-12-11T08:00:00Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Natura inaugura su tienda número 54 en Cenco Temuco y consolida su presencia en casi todo el territorio nacional",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeF9fcWRId3c5bnAxMDdwY3IzYjUzUWFlb25LNTFnbTA3b3NIVFZlQ2xWV0pyWUtjeGZnZHhsM3lEMGxsRVVJa05sLXdtY2FRME5qazlpSVFtZjZHSHVRTmFpVHpmeWdGVkpIQ3U3amNjREtsWGF4V09jekxzRlBKZTFiU3JGTHd2dWtPVHotOUllamkwVjRvSXFqUUZaUWRkeS1QQUw0eWJJWVpUZUJ2SGVOalhhdU44dGxUZ0xiV0x2VV82ZUVFZTlPZWFzNHRCY1haYURsa251ZGthdnR2YlM0QTFQblVzQWs2VVZESnF3bVRpOTZiNGdhQ3h2Tm_SAYcCQVVfeXFMT0JVSVIxUFhoTUsweFRDMEhZc055dFQzZG9GSXNYbW1aMzZIZ1g2Z29HMUF6MEl5dlVJdTZkS2JHNTRGcHNFWEoxVlFsX2dDV0lISG01Y2hoUHN4MXk0eFVIT29ZaHR2OGYtbEF5RlI4UjBURUFpTy1IQm01OWY5b0VJMFhRM2JuODF6Ni1zN05Udm9ab2NIS3VwSHRmbjlKYTRHSndoVFVtVUtQTnJSQ2c2U0JtUEVCVXJQYW5GR3M2Z3V5TmRDXzdsOENzQzdHM2k0ZWp0TU4wLVZuZ0k2T3dvbmV0UFNYTDZyazJUNHdLcnpOckF0SlFUbXY1UFBSMkdVa0VZX28?oc=5",
-     "fecha": "2026-12-10T21:12:40Z",
-     "medio": "Mestizos Magazine"
     }
    ]
   },
@@ -389,6 +389,18 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "Ministro del Trabajo descarta modificaciones a la Ley de 40 Horas en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVJHQkdMclRNV3BZWDZ0SWdwdU1waWlnd1R3X2NGbmhJMmhIamM3RXloUkpCa3MxRVJFSVByYWJGOThueklsbnQya0FGRTU5MnRFRk1YRzVJOXZFWWNfdlVMU2lrNU1fc19hdG5UbU1GNHhja2hWWFhFbVhCbGhMUExFM0dUbHJqdFdzQVh1MlIxd3dOTHFlZlJPUEdGczBCeUpQbTJRSV95WC0zQzlQT1Fn?oc=5",
+     "fecha": "2026-12-22T00:58:45Z",
+     "medio": "Radio Maray"
+    },
+    {
+     "titulo": "¿Qué pasará con las 40 horas? La propuesta del nuevo ministro del Trabajo para flexibilizar jornadas",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWERtTHNHdC1qOEVNS3RVTmV4R2luREtqNFRCSDd2b09mVUd1MHlTNEVSNVlJdFlVZFNHbW5ibEVISEVJWEo4eEhOZmxBQm9sWGcycXkwVDZhUVdadzdUay1pVElPLUwzdm10UVYycUxsa0c3eERxMEpiLTVMc1dfM2dpUEUtZ3NIT1AwLVpuS0xidEVwTnVFNVNlaHlNeWZkTmQxU2VFSFB2MnJZNnhnbEl0WmhJdm5JMVFQTHZTUUc3a1JEVF84QQ?oc=5",
+     "fecha": "2026-12-21T23:58:19Z",
+     "medio": "El Observatodo"
+    },
     {
      "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
@@ -465,18 +477,6 @@
      "titulo": "Ley de 40 horas en Chile: cuándo será la próxima reducción de jornada laboral y qué pasará con los turnos 7x7",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGNMVHNkYUdVeHZvNTdXSGdwc29NVVFQSXc4Xzl0elYxOUNaQVBEMnhUV19sbkhpYVVuVzl6OS14Zy1WZE54a3EwU0FqLU9HN1J2WXNrY3VtOEF3MFpocVVsVXZVM1NaeVgyeTBOMjI3djczVTVQdXJoV3UtYnI5OExBVmpFLWJZTnNQX0wtbXJzZnZWcUdzWnEwbW9nV2JzQjlKR3RGTmZ4c21YaDV1eFkyVGh3LWt3enVTWjJFN2RzSUZvYzRnTkVZTQ?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
-     "medio": "Revista Digital Minera REDIMIN"
-    },
-    {
-     "titulo": "42 horas hasta que el empleo nacional repunte",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
-     "fecha": "2026-12-06T08:00:00Z",
-     "medio": "Diario Constitucional"
-    },
-    {
-     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7: se mantienen las 10 horas mínimas de descanso entre jornadas",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
-     "fecha": "2026-12-06T08:00:00Z",
      "medio": "Revista Digital Minera REDIMIN"
     }
    ]

@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-21T23:18:13Z",
+ "actualizado": "2026-12-22T07:01:20Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "SAG Biobío realiza censo de aves silvestres en Coliumo",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbnJfMXp6alpmbjh3TFdLeXppdm1WRkU4YXRaeXFkd3VtQWFUYWRCODRHSGdZdEs5a28zV0dQTTNoSllaWFhzcGhodDkzajBXM2NBZmF4VDdHb2oxSDBvZDhsOXR3OTY1NmFpemhtdEVRLURoRlhJeXFhb0pjRnNPb3hRTXByVXdQUk9wUjF3bGtiWkRpUEdEYzFOdGZ1QQ?oc=5",
+     "fecha": "2026-12-22T06:04:46Z",
+     "medio": "Portal Agro Chile"
+    },
     {
      "titulo": "AGRYD propone mesa técnica entre agricultura y minería",
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVd4dG81QTlPRUJxSDZLUHdhSklBaE9hMUMwdWZoWnBydXhQMTFlOUx4cHIwbXVpSkcxSjlac1JuOXZSMVlQRzkwdlVlck5PbV9TSzZBMFlWRzJ4Y0FoZGxkUWxHdUhaWkI5MjF2X21lNDVwMEJvMGVDM1RkQi0tT1J0MXZqUnQtQUIzS2NRMnR3MlNkQVRlNkZjY1RBUzdF?oc=5",
@@ -60,12 +66,6 @@
      "medio": "AgroLatam"
     },
     {
-     "titulo": "CORFO e INDAP firmaron acuerdo que tendrá impacto en el mundo agro de la Región del Biobío",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOFNNa3BNcndSbG15RmNoMzBVekR0ZDRhWm1WSjZiRzZ2dVRQOVRJdm5WWnN5RXVnRVZObVFuSGFDcFJCWDZjV000OHlWLUxlTVAzSUpSSEZtbWJyMUFCUGlTZ25UdmxTY0lEcWIyTmhZSl9wSVZBTFhldkZqTGNLTzRKX1h5UmtKcno0WERNNkJoUC0tTG4yOTlKaUw4M2tfSE03VzVlY3ZUVjhadVhZQkhLQlN0aTMzNlhWTQ?oc=5",
-     "fecha": "2026-12-21T12:42:46Z",
-     "medio": "Hora12"
-    },
-    {
      "titulo": "Gobierno Regional e INDAP impulsan la producción de maíz en O’Higgins con $800 millones para más de 500 agricultores",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLWYwVEZybUdqTmNwSW1GeU53WWV5b2FZSmw4RkhLTmJKc2tCVFdJd3VDSDduWnYyWWxaR3N1TTdsMHFKQTVza3Q4YW81cDhxX3FwMnJLSEJ4OFBacWpraUFobmJmakFucWF5eDF2QTJlR1hGa2lWblVieUJFcXZPZEtpTkNnVlFoWHlnTlRMRjU4aTJyZ3VlVW1temY2ZHRWSmFMV1pzc05CZWt4bk5hQ0E1YTZlT2dTVk1fcGxaQlVGZw?oc=5",
      "fecha": "2026-12-21T11:23:57Z",
@@ -102,16 +102,16 @@
    "nombre": "Agro en La Araucanía",
    "items": [
     {
-     "titulo": "La Araucanía concentra la mayor inversión en el convenio entre el Servicio de Biodiversidad y Áreas Protegidas y CONAF",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMEF2dmFpU2hkYnFyaDVpdTZWSWFhbTNSN0lRX1NSVnpaanF1ZUJScDdfNzVDY0pmS1JheGRzS0RTa3dVSFNiVWZBVXNsSm1RX0RCdldTYzJrbVRUM1dYQXNfUVZzMGNmOFNWM296WTl0SHc2UEd2SU5sdTZaSVhIZ3RZY29UenlEWWR3Smd1bmdDWnktZ0dLTFNUbk51LWdoUU42R2MzQUJYREFlNU1EbEpucEQwaHlRMG1lZVY1RE43V29nRl84TlRpRy1GQU1WNDZpdGRfSWk2TEJwOHhLUFZn?oc=5",
-     "fecha": "2026-12-21T09:17:39Z",
-     "medio": "Radio Temuco"
-    },
-    {
      "titulo": "Agricultores de Malleco destacan mayor representación del sur en los principales gremios del país",
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmdYZEVuNUU5WHVJbkJyd2JqWGU3eE1OV1dGdG8ySGRNRXVJeVJJMFh2VnJKcEFUakJXRTNEczZTSTNfR3B0N2VsdXpHRzJobDFaQWlfdlo4VW93VUlEdkU1NHBKdWpDTUY5S3ZqbWwzVkY0ZnVwdEpoSmZiUmtSMVJfTTh1YWNYS01CXzkzd1FfV2kxT2h6bDJkZW8zeTJFSEhHSXc5MjlPZVRuUG1Id2FOSnhfcWxkX01Tay1qcw?oc=5",
      "fecha": "2026-12-20T23:59:12Z",
      "medio": "Diario Tiempo21"
+    },
+    {
+     "titulo": "LA ARAUCANÍA CONCENTRA LA MAYOR INVERSIÓN DEL PAÍS EN CONVENIO ENTRE EL SBAP Y CONAF",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN2ZhdXFHLXlkcW1jZHAtMXFaY2NOdmdWRkhxSXoxTUhFMi0yN01pMHY5VVJWN0hER19OS1QxZHI3M1FRVmpDb1FBYWRtVWMtT1ZRWkRWa0tXMkRxOFFKVWxHd3JmdjZkM2U2UHhUdFcxSWVmbHVtajQxV3FKa3FXR1lDdk03SWdzVjhpV19lVmE2RWxDV1pnVHFfSXZkSzRiWkF1WkJyNWtvY19GOUxwUFloTkh5R3czT09ibVY3UVpDYVVKeHlSbg?oc=5",
+     "fecha": "2026-12-19T16:01:38Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "PRODUCTORES DE AVELLANO EUROPEO ADVIERTEN CRISIS AGRÍCOLA POR EXIGENCIAS DE AGRICHILE",
@@ -156,12 +156,6 @@
      "medio": "Diario Tiempo21"
     },
     {
-     "titulo": "INDAP fortalece oportunidades de desarrollo para más de 6.200 jóvenes rurales de La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdzZpVWlDLWxDUUhibVNPWFNXUTg5YkhOQ0cyNXN2OUJleEM1M2ZxekZzcVEtTm9TdnRDUkVMZVJLME82RlZHYUtrMTNXZmlHcHNyQkQwNnZuRkQzcnlMN19WWGJpYXpUa0ZCTHlUUHkyeDdfZGpFSHNoT3VJY3JjT1dpb05FaE9uQnY0R0F3dWg2QzhYV2cwcjI4cWJkZUlOS3NweDRUZTNQa3RlYVNFbHlFNGNPSVE?oc=5",
-     "fecha": "2026-12-16T20:12:25Z",
-     "medio": "Indap"
-    },
-    {
      "titulo": "Despiden a brigadistas mexicanos que apoyaron el combate de incendios en La Araucanía",
      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTk9QTVBfMXhGZ0tuN2lWbHVFdVFYNFFrSHZtbnFHYVVVRzJ6NmRDU3FILVQ5aUxjcU04ZEVraVg1dGsxYlZUTGRhZUZBZ3FjREM0QjAxeGlZaGVHMnFodjktMW5aYmtvdUlTS1NWby1qbWJBVE1yNkNlY0lHNHVWeFhKTQ?oc=5",
      "fecha": "2026-12-16T12:30:59Z",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFp0S01WT0tzeUlacVpVUWYwOGJWWUsxcXkwcndQRXVGRnQ3SXR4N0dxWV9zVXVTUTRUNGdIVnA5S0cyc0lRR1ZhZnMxVXZGVG9YODItNjZodmFabXB3X2h0eHVoampVVDJSWW5WVS1nRmp5dmczOF9aRnJpbVpwMDEya1ppQXZxMUh0RkRUQUpQa2Y5SXk2b1ZHc3NYNmp0ZURqUjRYQmM2ZkNFbHNfbGU0RlFpazJWS2xpZQ?oc=5",
      "fecha": "2026-12-14T18:33:55Z",
      "medio": "Indap"
+    },
+    {
+     "titulo": "La paradoja de la papa: La Araucanía lidera el cultivo en Chile pero arrastra una histórica dependencia de semillas externas – Novena Digital",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbEFQSFBxenhqM1R4b1puYUNsWU9wblJiQVp0YnBCcUxteV8zNXhWVElOejNCdmdOa0JlTFJCeGpCM3l0bk41YjloZzRycVhLTlp6RGw1bGJyN1pJUmhJaU9CcmtnNFJTOGtpRFFscTVISmJuWDlXb0FxV0VIdERtaW5EV3lwMC14MWswQVlDNS1tTUcxMF9MSE9udDczS05NT3hRQi1tM2FQdTlOdEpOZU4wLUFEbWJ6N2hEUGQ1MkZKWm5WbGt0QTJLYktZb2RvQUdPSGo0WmdYbFJyTVRaN05zMA?oc=5",
+     "fecha": "2026-12-14T18:30:01Z",
+     "medio": "Novena Digital"
     }
    ]
   },
@@ -282,10 +282,10 @@
      "medio": "Infobae"
     },
     {
-     "titulo": "Chile acelera cambios para evitar la falta de trabajadores en su agroexportación",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmdjWnN0MnBIR05ISEhVRmZJdGdfb1VxRnVXVEZhWWxXaXZGcmNGb2NieFhCYmprMXNzeG5EdUIxUjZJRkNUTV9GOWJCQWZyendXY1V1andCYkdmZk9vMHhjek9UZmNaZ0s4THF5dXhseXhoXzRXOUhOMnFkTnA2d1FOendRQW1rNzBMcVYtcUlVdEdFYkEtWWtCM3ZWVjBEemMzZ0JBb0pWNVZ1UnlyQVpCdzFGZGQ0?oc=5",
+     "titulo": "Diputado Jaime Araya oficia al Gobierno de Kast para dejar sin efecto resolución que facilita ingreso de temporeros extranjeros",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTC1PTFhkdVpOY192MTNmTjFrMnhhemtpRS1pR3JnZklsN2lzTUpReVdmXzQ2NEtOZnBRcnFrMFpjYUhfcjNySXc1bTJRQnAwRXhVVHVXMldBSlVoTHN4UmtZVFo0LUpJdklYdUJWeTUzR2p1bmc2U2pRV1VYRjlwOWh1c3JRdFNXc3NfdW1ranFTbU53dEtoRS1GeXFfTExkSldNaFhFcVBPMXBaZ01kLWdnTzNXMksyVFB3d1d2M2dCOGFuc0NBaHMxM0Y1Nmpnajd3dnNIM1lvS3VkRkFsTmlyN0Z0YTJiMU9feA?oc=5",
      "fecha": "2026-07-10T07:00:00Z",
-     "medio": "AgroLatam"
+     "medio": "ContrapoderChile.cl"
     }
    ]
   },
@@ -312,6 +312,12 @@
      "medio": "Resumen.cl"
     },
     {
+     "titulo": "Surgen nuevas acusaciones de abuso sexual infantil en contra de César Chávez, líder sindical de EU",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT1R5bjVDX1F6OVhUNG5DNVF4c0tqMnMwbEFIRkMyLVF1MTRwUHZwT0pCMC05UjBwMW44THNfcEdRdGJjc1lZSjlVNmEwQWVVZWdzNlBBaGNicUlrWmMxWEM3anN5cnlNTlNIR2NrRjhWU2hqR1FYMjhmeHBHR2JTR2Y3bmN0YXdVVmJ5NTMyVkxqaGNWSnBmeXp1S21QbGJPRG1ObjVlZE43OWlqazhMd1NtT2ZndGc3Z25LTjdjTFhuVHdZR3hBeGxNOGRZdkpuU3dGbGdzbGU?oc=5",
+     "fecha": "2026-12-10T02:39:27Z",
+     "medio": "LatinUS"
+    },
+    {
      "titulo": "Un incendio en una nave de Cervera amenaza la Harinera del Sindicato Agrícola",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFVpc0pNcTdVb2ZQajRtdGxkVTg2eDUtZmdia0lXNTJWVV9zTm45SmJQSmt2Smg2cG9na1JFdmMtSmRuQlphdUwwQ0FYX1VTaEpjd3VUeGhFX2s3cjBxdzdsMjU4TTl0amdySERCU2d0d19NQ1VmejZoNFBkQ05FaWUtdXFWaTUzWTlQc1JXZVQxRW9qMXA2eEQ1a2w3UHBabkcwRGotRkN0ZFIwSlE?oc=5",
      "fecha": "2026-12-08T08:00:00Z",
@@ -319,9 +325,9 @@
     },
     {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTNSbUUweWE0b0JfdVIweWY3aXEtZlR3OXBjd0hKZ2NSVmYyZUx1X01EeFh3MF80V0VPcDdSZUNKZVBPbzVaU255OFFuZFh0aks4aXVoUjNIT0J1OGxxLUd4R0NKZjhaQ3hyS3Bwc1dhZTY3SWdVMnVpVTJIbG5HaFA0TTQwSy1YclFKdmJveE1FdUdIU1h1ckRWQQ?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Infobae"
+     "medio": "Yahoo"
     },
     {
      "titulo": "La “huelga de la uva” de California: el hito sindical liderado por Dolores Huerta y trabajadores mexicanos",
@@ -340,12 +346,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPVHZ5cTllRHNSSUpoM1prOUdaNzBuUW02VjlTaHhZNEFiejZMeUluUVV2Wk1qSlktcUJDamtSZGhUSXBDZU9YWUJsUXV0d243ZFM0ZVRHalAyWGdsWlFMZDJ0ckRqS0M2WU9XYk5SajhsVXZhT05vb1VFb19fUmJpV285VU1DQjRnbThxMm1NMXprTGVvTGowLVNnWnFyMlB0SVA2Z2JWVFVJLW9zelR6a2Q3T0x5cjd6bWVUTnZXU0x5SG52SXdJN3J2WVpvWGVQSkxKTXVGWGFJV2hPNml5dkVYbDI1UFZfLXFpSjFtaVNoSkFqeUVPRTlOMTdiYUd4MFhLWUNWX3MzRjNoTzU1cUtFWDRIcURVblNKNFdwd3VJNkJx0gG_AkFVX3lxTE1LdV9iS08tVzJSM0txYWJFeWpDT2RuaWQ0N2lvV3ZHeGhXSGt0VElhRUJaRDNFZVVNQ1A5aXc1NlJoblROLXdzcS1zNkZ1WWVyOFpSZXAwVWwzM1IwNFJqWks4bHFQYmhOTTA2Z082YWkyOWp2YWdKUXZVdGVxMU1SLWd5cC10eXhHYTVoblE2TTJ6c015U3J1M252cy1lVUl5WjdlUklBanZlWDlNZHNhYnF4am1hQ3ZPSkV6LVNDdzcyQ1N1S2xUS1I1alVOLVl5QVB2Rms5V09KWFRmY0RweFU3clVCTVFvQkowUEVmQko0cWVlZXRvdmdlZENneTJZU3I4bkFfMnpteW9QdXpfaFhGVGlURW1xUXZWSDRpbzBOUnNwc3d4XzZQRmtPS3BNUVhtR1ZSMU50UDNENVE?oc=5",
      "fecha": "2026-10-29T07:00:00Z",
      "medio": "Infobae"
-    },
-    {
-     "titulo": "“Fue una luchadora”: Dolores Huerta, emblemática activista y dirigente del movimiento de trabajadores agrícolas de EE.UU., fallece a los 96 años",
-     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWY1dHlsbzdCWTRmTE94MGhUTG5Wazdnc3ptV1dwZzd1SlNXa3JxVVlqMm5SWnF4elN0c01qSEZhdTk5dDRUelRwS1Z2ZW5zOWZRR2RHbE5uZVY2bFpwWm5vR211UE9Bd2FzLWlQLWxvaDZtZVB0ZC00OTB2VkVMNVZiNGI?oc=5",
-     "fecha": "2026-10-29T07:00:00Z",
-     "medio": "Democracy Now!"
     },
     {
      "titulo": "Dolores Huerta, líder sindical y defensora de los derechos civiles, ha muerto",
@@ -389,6 +389,18 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "Ministro del Trabajo descarta modificaciones a la Ley de 40 Horas en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVJHQkdMclRNV3BZWDZ0SWdwdU1waWlnd1R3X2NGbmhJMmhIamM3RXloUkpCa3MxRVJFSVByYWJGOThueklsbnQya0FGRTU5MnRFRk1YRzVJOXZFWWNfdlVMU2lrNU1fc19hdG5UbU1GNHhja2hWWFhFbVhCbGhMUExFM0dUbHJqdFdzQVh1MlIxd3dOTHFlZlJPUEdGczBCeUpQbTJRSV95WC0zQzlQT1Fn?oc=5",
+     "fecha": "2026-12-22T00:58:45Z",
+     "medio": "Radio Maray"
+    },
+    {
+     "titulo": "¿Qué pasará con las 40 horas? La propuesta del nuevo ministro del Trabajo para flexibilizar jornadas",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWERtTHNHdC1qOEVNS3RVTmV4R2luREtqNFRCSDd2b09mVUd1MHlTNEVSNVlJdFlVZFNHbW5ibEVISEVJWEo4eEhOZmxBQm9sWGcycXkwVDZhUVdadzdUay1pVElPLUwzdm10UVYycUxsa0c3eERxMEpiLTVMc1dfM2dpUEUtZ3NIT1AwLVpuS0xidEVwTnVFNVNlaHlNeWZkTmQxU2VFSFB2MnJZNnhnbEl0WmhJdm5JMVFQTHZTUUc3a1JEVF84QQ?oc=5",
+     "fecha": "2026-12-21T23:58:19Z",
+     "medio": "El Observatodo"
+    },
     {
      "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
@@ -465,18 +477,6 @@
      "titulo": "Ley de 40 horas en Chile: cuándo será la próxima reducción de jornada laboral y qué pasará con los turnos 7x7",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGNMVHNkYUdVeHZvNTdXSGdwc29NVVFQSXc4Xzl0elYxOUNaQVBEMnhUV19sbkhpYVVuVzl6OS14Zy1WZE54a3EwU0FqLU9HN1J2WXNrY3VtOEF3MFpocVVsVXZVM1NaeVgyeTBOMjI3djczVTVQdXJoV3UtYnI5OExBVmpFLWJZTnNQX0wtbXJzZnZWcUdzWnEwbW9nV2JzQjlKR3RGTmZ4c21YaDV1eFkyVGh3LWt3enVTWjJFN2RzSUZvYzRnTkVZTQ?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
-     "medio": "Revista Digital Minera REDIMIN"
-    },
-    {
-     "titulo": "42 horas hasta que el empleo nacional repunte",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
-     "fecha": "2026-12-06T08:00:00Z",
-     "medio": "Diario Constitucional"
-    },
-    {
-     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7: se mantienen las 10 horas mínimas de descanso entre jornadas",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
-     "fecha": "2026-12-06T08:00:00Z",
      "medio": "Revista Digital Minera REDIMIN"
     }
    ]
