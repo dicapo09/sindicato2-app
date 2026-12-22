@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T07:00:43Z",
+ "actualizado": "2026-12-22T16:08:21Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -22,6 +22,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFBGN0dGUVRNd1ZNS20zYTdBWF9zd1dsNXYzOFVnVlkyYUdEcmtrZEM3N05qa1RhUURWaEt2X3ZhUGxTRWhpdERNVzZFdHYwUUVjNGI0aFF1TWJma0h6TXlaNVM3VUIwLUpiQlhQQ0hKUi1iX0JaVUlvTG4wUng5VmNsNjVDeHpseUdQWkNBTWc3d2ZPTUxCb3p0ejZRa1NMV0Fxc1RIUjhNM0FpWWtjeXQ2YkJGSVpFUjUwWnBSVzNkSWRqbFY5NXJLalU?oc=5",
      "fecha": "2026-04-12T07:00:00Z",
      "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "José Quiroga; Gerente General Minera Pacífico del Sur, respecto a eventual contaminación de las aguas \"Todos los índices están bajo norma\"",
+     "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNYjY0cThFVnZEQWNvVFo0MU5hUWVFeVdTdEs4ajVsTFE1ZzNwajlNS2hWWmxXbV9rR3ZxbFNqUXNmc1NFaG40V1RzRVZMa1pKUmpKZTFpelNkcjNKT25lakJOUS1nV2F2NDhFZmRRSEZDYkxNRVloT1BncTNqdlNMMENLRjV0cW9uMTByeVhCa2xyN0c4T1p1UE9VYVphUUpoU2pCTWhiaEJscUx1M3ZlOWd6VDZxWUtlSzE1SURTMTk1LS1VUXZDaVlwSkhqYV9YSmVnMWVGVXNDelNVSmRPU3NqZDNpYVJtbThCNlg3Tk1fZEI0MjJjQkJONEFJM1NVTjlVUy1hek5CY2pocEpaWWxDZy0xUHo5cHQyZmwxV0NQY2lsbktJUjRRRXRnZw?oc=5",
+     "fecha": "2026-04-10T07:00:00Z",
+     "medio": "El Divisadero"
     },
     {
      "titulo": "¿Buscas empleo en Minería? Así puedes postular a las vacantes de El Toqui, gigante de Oro y Zinc",
@@ -66,6 +72,72 @@
    "nombre": "Portal Minero",
    "items": [
     {
+     "titulo": "Ministerio de Minería reúne a especialistas de la industria y la academia para abordar emergencia en Los Bronces",
+     "enlace": "https://www.portalminero.com/ministerio-de-mineria-reune-a-especialistas-de-la-industria-y-la-academia-para-abordar-emergencia-en-los-bronces",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Ministerio del Medio Ambiente anuncia tres medidas para evaluar impactos de las descargas de Los Bronces",
+     "enlace": "https://www.portalminero.com/ministerio-del-medio-ambiente-anuncia-tres-medidas-para-evaluar-impactos-de-las-descargas-de-los-bronces",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Codelco aclara información sobre eventos operacionales en División Andina y descarta nuevo incidente",
+     "enlace": "https://www.portalminero.com/codelco-aclara-informacion-sobre-eventos-operacionales-en-division-andina-y-descarta-nuevo-incidente",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Guacolda Energía obtiene aprobación ambiental de proyecto BESS en Atacama",
+     "enlace": "https://www.portalminero.com/guacolda-energia-obtiene-aprobacion-ambiental-de-proyecto-bess-en-atacama",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "CDE solicita medidas cautelares contra Anglo American para evitar nuevas descargas en los ríos San Francisco y Mapocho",
+     "enlace": "https://www.portalminero.com/cde-solicita-medidas-cautelares-contra-anglo-american-para-evitar-nuevas-descargas-en-los-rios-san-francisco-y-mapocho",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Los Bronces: Cámara Minera pone a disposición expertos para abordar la emergencia ambiental",
+     "enlace": "https://www.portalminero.com/los-bronces-camara-minera-pone-a-disposicion-expertos-para-abordar-la-emergencia-ambiental",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Exploración en Chile: desenterrando valor",
+     "enlace": "https://www.portalminero.com/exploracion-en-chile-desenterrando-valor",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Estudio revela diferencias de casi cinco años en aprobación ambiental de proyectos en Chile",
+     "enlace": "https://www.portalminero.com/estudio-revela-diferencias-de-casi-cinco-anos-en-aprobacion-ambiental-de-proyectos-en-chile",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Encuentro AME 2026: de la construcción de comunidad a la incidencia en la industria energética",
+     "enlace": "https://www.portalminero.com/encuentro-ame-2026-de-la-construccion-de-comunidad-a-la-incidencia-en-la-industria-energetica",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Lomas Bayas cierra su primera Academia Minera con 120 estudiantes de Antofagasta",
+     "enlace": "https://www.portalminero.com/lomas-bayas-cierra-su-primera-academia-minera-con-120-estudiantes-de-antofagasta",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Estudio revela un aumento de hasta 49% en la fatiga de conductores durante la madrugada",
+     "enlace": "https://www.portalminero.com/rutas-mineras-bajo-alerta-estudio-revela-un-aumento-de-hasta-49-en-la-fatiga-de-conductores-durante-la-madrugada",
+     "fecha": "2026-12-22T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
      "titulo": "Los Bronces: ministro de Minería encabeza fiscalización en terreno y anuncia creación de comité de expertos",
      "enlace": "https://www.portalminero.com/los-bronces-ministro-de-mineria-encabeza-fiscalizacion-en-terreno-y-anuncia-creacion-de-comite-de-expertos",
      "fecha": "2026-12-21T00:00:00Z",
@@ -88,72 +160,6 @@
      "enlace": "https://www.portalminero.com/planta-el-salado-de-enami-registra-su-mayor-produccion-mensual-de-cobre-en-cinco-anos",
      "fecha": "2026-12-21T00:00:00Z",
      "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Cobre Limited reporta importante descubrimiento de cobre y plata en proyecto Cobre Atacama",
-     "enlace": "https://www.portalminero.com/cobre-limited-reporta-un-importante-descubrimiento-de-cobre-y-plata-en-su-proyecto-cobre-atacama",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Minera Vizcachitas impulsa segunda edición del concurso fotográfico sobre patrimonio e identidad de Putaendo",
-     "enlace": "https://www.portalminero.com/minera-vizcachitas-impulsa-segunda-edicion-del-concurso-fotografico-sobre-patrimonio-e-identidad-de-putaendo",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Generadoras de Chile llama a dar continuidad a la Agenda de Generación Eléctrica tras cambio en el Ministerio de Energía",
-     "enlace": "https://www.portalminero.com/generadoras-de-chile-llama-a-dar-continuidad-a-la-agenda-de-generacion-electrica-tras-cambio-en-el-ministerio-de-energia",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Inteligencia artificial en minería: las brechas en la protección de datos que enfrenta la industria chilena",
-     "enlace": "https://www.portalminero.com/inteligencia-artificial-en-mineria-las-brechas-en-la-proteccion-de-datos-que-enfrenta-la-industria-chilena",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Agrumin: “Esperamos que el ministro Daniel Mas le otorgue más tiempo a la pequeña y mediana minería”",
-     "enlace": "https://www.portalminero.com/agrumin-esperamos-que-el-ministro-daniel-mas-le-otorgue-mas-tiempo-a-la-pequena-y-mediana-mineria",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Inteligencia artificial: ¿está Chile preparado para pagar su costo energético y ambiental?",
-     "enlace": "https://www.portalminero.com/inteligencia-artificial-esta-chile-preparado-para-pagar-su-costo-energetico-y-ambiental",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Arcadis cierra 2026 con 45 años en Chile y pone el foco en los desafíos de inversión para 2027",
-     "enlace": "https://www.portalminero.com/arcadis-cierra-2026-con-45-anos-en-chile-y-pone-el-foco-en-los-desafios-de-inversion-para-2027",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Folovap realiza balance del año y proyecta los desafíos para 2027",
-     "enlace": "https://www.portalminero.com/folovap-realiza-balance-del-ano-y-proyecta-los-desafios-para-2027",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Seguridad minera: ¿y si leyéramos la caja negra antes del accidente?",
-     "enlace": "https://www.portalminero.com/seguridad-minera-y-si-leyeramos-la-caja-negra-antes-del-accidente",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Los Bronces informa que detuvo las descargas al estero San Francisco",
-     "enlace": "https://www.portalminero.com/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Voces Mineras expresa preocupación por derrames en Los Bronces",
-     "enlace": "https://www.portalminero.com/voces-mineras-expresa-preocupacion-por-derrames-en-los-bronces",
-     "fecha": "2026-12-21T00:00:00Z",
-     "medio": "Portal Minero"
     }
    ]
   },
@@ -161,6 +167,24 @@
    "clave": "mch",
    "nombre": "Minería Chilena",
    "items": [
+    {
+     "titulo": "Corfo adjudica $12 mil millones para fortalecer sectores productivos de la Región de Valparaíso",
+     "enlace": "https://www.mch.cl/corfo-adjudica-12-mil-millones-para-fortalecer-sectores-productivos-de-la-region-de-valparaiso/",
+     "fecha": "2026-12-22T13:52:25Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "CDE presenta querella criminal contra gerentes de Anglo American Sur",
+     "enlace": "https://www.mch.cl/cde-presenta-querella-criminal-contra-gerentes-de-anglo-american-sur/",
+     "fecha": "2026-12-22T12:47:05Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Cámara resuelve crear comisión investigadora por derrames de Los Bronces",
+     "enlace": "https://www.mch.cl/camara-resuelve-crear-comision-investigadora-por-derrames-de-los-bronces/",
+     "fecha": "2026-12-22T12:20:00Z",
+     "medio": "Minería Chilena"
+    },
     {
      "titulo": "MMA anuncia nuevas medidas para evaluar impactos ambientales de descargas de Los Bronces",
      "enlace": "https://www.mch.cl/mma-anuncia-nuevas-medidas-para-evaluar-impactos-ambientales-de-descargas-de-los-bronces/",
@@ -180,7 +204,7 @@
      "medio": "Minería Chilena"
     },
     {
-     "titulo": "Los Bronces informa que detuvo las descargas al estero San Francisco",
+     "titulo": "Anglo American asegura que se detuvieron las descargas al estero San Francisco",
      "enlace": "https://www.mch.cl/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco/",
      "fecha": "2026-12-21T17:50:00Z",
      "medio": "Minería Chilena"
@@ -202,24 +226,6 @@
      "enlace": "https://www.mch.cl/los-bronces-gobierno-anuncia-nueve-medidas-para-enfrentar-la-contingencia-ambiental/",
      "fecha": "2026-12-21T14:53:00Z",
      "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Ministerio de Minería lanza cuarta versión del concurso de buenas prácticas de inclusión",
-     "enlace": "https://www.mch.cl/ministerio-de-mineria-lanza-cuarta-version-del-concurso-de-buenas-practicas-de-inclusion/",
-     "fecha": "2026-12-21T12:44:22Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Lomas Bayas cierra su primera Academia Minera con 120 estudiantes de Antofagasta",
-     "enlace": "https://www.mch.cl/lomas-bayas-cierra-su-primera-academia-minera-con-120-estudiantes-de-antofagasta/",
-     "fecha": "2026-12-21T12:40:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Los Bronces: Senado abordará la contaminación ambiental en el río Mapocho",
-     "enlace": "https://www.mch.cl/los-bronces-senado-abordara-la-contaminacion-ambiental-en-el-rio-mapocho/",
-     "fecha": "2026-12-21T12:35:00Z",
-     "medio": "Minería Chilena"
     }
    ]
   },
@@ -227,6 +233,12 @@
    "clave": "reporteminero",
    "nombre": "Reporte Minero",
    "items": [
+    {
+     "titulo": "Alto ejecutivo de Anglo American no asiste a reunión con ministro Mas por crisis Los Bronces",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUs5UFN1ZV9qTUxCRHVBd3MzUTQySTdJTDhqUDg3YkZoUk9OS2dIV3J3ZmR2LVRSRzNfWUF6aTRpaEV4SVFjMHdDajdfeFctSkgtTWl6U3pOSWVwUFdvZFpHTm92Z3BLS3hpR3NCVG9CNDFMXzFxRkdyTERpQWpSZXd0SWt6YWNXT1QteE9NQVRhV3lzYWVLMi1BbDh4YkJsT0NfLUhEQ3NSUm9nVUNfTlE2UzZWdw?oc=5",
+     "fecha": "2026-12-21T17:57:00Z",
+     "medio": "Reporte Minero"
+    },
     {
      "titulo": "Tribunal autoriza frenar Los Bronces por 10 días tras nuevo derrame",
      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0pvOERYcjI1TjNwcjFqOFlvSUlTZzlDaFA4RThaaTR0bHA4U2J1cmFkaUVvZ0lyY1FRLWZDb19XX3l1VmhWUHRaV3VEeG9hY3VCZG8ybEdlUFBlT20yMlZqVE1fUlJaYnNzc2E2Y1c3U1VqTU1qS3dlb0tiR0RaRkU0UzJPbm00WWJzdTF6ZlFlcjBhYURhMjdRR1Uwb3lzU0lUYTNuUnh1RjVVY0hIVTNVU1pTVEpVQmc?oc=5",
@@ -264,6 +276,12 @@
      "medio": "Reporte Minero"
     },
     {
+     "titulo": "PDI desarticuló red criminal que exportaba cobre robado a China en operación Dragón Rojo",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYkhOMEtJdVBKS205cEF6QV9maW50V2hhLWRXWkJzM1dnRW91b3VRVWlScFpUMUYwR3NYbGFrbXh0c21UUUhUNUNPSWtpZ201SEhlaEZ6cU45M1ExV3NSVTJsUW1YMTVUdUsyTW1iNk1qTW41VVR6Y1UzTGtDZzU4RXN5UEFqb1hrRTVvSUlmLUpNdk5Ya3NVRjR3?oc=5",
+     "fecha": "2026-12-16T21:42:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
      "titulo": "Sernageomin formula 11 cargos contra Teck por fallas de seguridad en Quebrada Blanca",
      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1Y5UGV6akl2aUl3a3lyVnBFYW9WYWpXdlAtN0E4ams4RUNCbWJ1NjZOMHBGN2wwYldSOFM2WS0tejZoX2ZoQW5lVjVkZE1Pd3lQT3VZeHE0MzlzaWhuWVV5QVd0TW9aeGtacnA4U25oQTJpYkhaTWlPdkE0aXFPSmhmVFJjWmRZdFZCWk1BN3BvajE0SktPOFJteWtZdmN1THlkQWNDaFE3OWVLeFZSeFF4LU4xdWxRRnpOYVFn?oc=5",
      "fecha": "2026-12-15T19:38:00Z",
@@ -285,18 +303,6 @@
      "titulo": "IIMP propone cerrar Reinfo sin renovación e impulsa nueva Ley MAPE en Perú",
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN2g2MmMyZkwwaFBxQzdPQWZyREVSMFJITUtBUGxaaUowckNZaWk5OHBrZ1B3bHFhcGNPWVpVcUc2TWVPOGtPbFU4M3Jtd3JNemk2NnFkWk85NnY2S0Nycm1uWGlCOGtpYllUeXFrOVVGbW1HLXdLVlg2b0RHbUtONVlSVzJ3TW9mTFFnY0ZYVXpTM1lVQnREWGR0ZTlOYjE0N0RhWTBWRUtfSm1X?oc=5",
      "fecha": "2026-11-29T08:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Schwager multiplica ingresos y consolida posición en minería con cartera hasta 2032",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2dFZlI4WktQX1I0REM5NGthZ3lZb21naWItbGhxTkZFeFdDSXNMckl1dDNLZDNpa3R5bVN5Q0JlRkc1Uk1UdldkQWZkSmRWZWtkNnNzSEJRTlVKUU96dXREMXRZSTRhel82TUhiSm43clFEYjd6Z3RveW05elJZYmtaYzBwRmFlSFBzRlRaNG0zRmdqSHZzRGU5bWMxNkthNF8tcg?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "AMTC y Codelco fortalecen colaboración en geociencias para minería profunda",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWNTQ3VZOUpuaUFRWXhMRUN6dlhSVEFBSzluQ3pRc1hzNzdhdU1YdXZvX0tfNkxUdE40UkJWVkFLNGQwb2FsR1dmd3NTdm9YY0NrSjQ0LVJESy0wR1o3QWdLcVR1WWpKcjhnUnNYNDhPUmpvZEZidnNzUjhxOHI0SEYyTk9na3ctRlc5T1B0dnBSbEhkZ1dsMmdLYXE0bkhWd1ZOQjgyamxSWGMx?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
      "medio": "Reporte Minero"
     },
     {

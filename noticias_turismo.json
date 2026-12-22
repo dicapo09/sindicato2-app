@@ -1,21 +1,45 @@
 {
- "actualizado": "2026-12-22T07:01:13Z",
+ "actualizado": "2026-12-22T16:08:41Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
     {
+     "titulo": "Turismo del Quindío: más del 97 % opera con normalidad",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS3NCcDNVUXZ0VkZ3WUxaYkJxWm5aSVBTX3BueUFTZXhNckhlbVIyaEkyN3YweFdHWFZrYUxfUHpaSUFQM0VQYnBtVUJqajBmdHE1cGZOdDdsaFpwcjJoQ1RPeFRTdTVROXo5UFl4bUZud2l2aXJPNkgwcE52Smpwb1VxYnNBSFNOcGVKZmlqTUtibjJfVDVB?oc=5",
+     "fecha": "2026-12-22T14:06:35Z",
+     "medio": "Crónica del Quindio"
+    },
+    {
+     "titulo": "Bancor suma beneficios y nuevos atractivos para disfrutar la temporada de verano 2026/2027",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZUtTOHVMbE9IOHdydk5JUkJWTER3dUtiUlFPUy1FWHljVGliLWY4LWlyeDZXdGR0TjVwZ3M2U1JhREstakZrNkttbmJJeVhSakZQcUJZM1JYdGJyLWJiaGprX3VtN2hlNlp2SHBUYWxtTHBpZkwzUXBQWUM1c194T3VNSzQxNDJrZkpZZ0ZmdEJOQmVjd3p0VG5zQlNEU2IwV2M5c1RMTFRQS2NhMFRtT25GVldBVVEtY1RqZjEtNXl0Zl9rcTdqb21DOA?oc=5",
+     "fecha": "2026-12-22T13:52:46Z",
+     "medio": "Córdoba Turismo"
+    },
+    {
+     "titulo": "Dirección de Turismo llevó su propuesta turística a Chile y promocionó la Fiesta Nacional del Chivo en el Festival de la Guinda",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaFA1UHBtX2hsR1RFOUpKU2ltTGVpZUM4alJyMVl0Z2gwSWlubXZfdENGTjdrc0xCeFRFVF9XM0VEQkhzWmlUaEVZU3B2THgzOEFQOTlFWl9jeE5oLTgwN25mb1lSTFlxR000S3psclZBV3ZxZ2k5TzhidldldmFjUU5MU3VDZXN1YmlxV245T3V3YnlnWWRQMkhpS3dGYmhnRHVpQnRLM05qV3dpdXU5ZTRfUUo0THlUWFV1N0tTaWlyZ2RZVGRobHdENG9LY0w1TVdNMWN0T2xhS0pBYUxUdjNKUWFtaW0yRXlDLQ?oc=5",
+     "fecha": "2026-12-22T11:39:24Z",
+     "medio": "Municipalidad de Malargüe"
+    },
+    {
+     "titulo": "Presentan en Romeral el Pase Andes Conecta para fortalecer el turismo entre el Maule y Argentina",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcUs0VjV2TmJ6VS1IbC1pd3N2WUpjWm1LSjRMQzJlX1V5Yk02SVd4MmxITDdsbEZKNW9zSkwzaWctSGI1Ykt4UjN3dU8tWTBLSUxyQUFqRDdybmFRby14a3I2LWpXcWltYnIwVUctc3A1a09OM0FTR1Rjb0JmZjFzUC1KdEVnUllaUHJubDFUWklFTXNCVmFxak04WmRkeHhzQU12UGpNUjgyNVF2MmEwX2tzaUhXVUUtcmlHZ1k1WjVfVTFUTlZlcFFBeDh3elFndGE5aDdhYzNNVVBQdHBhZDFVM0c5SUpqTzNnZVp5dTBMMWF3cmNPbWstZWh2dw?oc=5",
+     "fecha": "2026-12-22T11:13:58Z",
+     "medio": "musicaynoticias.cl"
+    },
+    {
+     "titulo": "Tesoros ocultos de Chile: cinco destinos espectaculares fuera de las rutas turísticas tradicionales",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTjlxZVJYZ1c4aUlDZ0dxYWNvVHAzbkZ4dXVUcHptVmhMZWtzcjV5T1NCanUtUm1aYzRVM2xXeTN1R1NTZDdJQ28zMDVBUGxYNmlIMktBX2h1dlljaDhHSTd3dFVubjVTbjhiUmlUT18xVTBLOXZoLXVpdzJvV2RqeGwwZHRQcDExU0RtdUY1aTJya0RzUHk5X21QQ2Itc3lFclVYRkwxUmJiRE5EVWxYVGJDRGVERHVDeHVvZUk4bHFOak9vR2pYcDZDaHg4bk9lZGdpZTdnbEVENHRUbjF2WmlzRHZNOWtmcWtyUHdjMkRBZw?oc=5",
+     "fecha": "2026-12-22T09:16:33Z",
+     "medio": "Europa Press"
+    },
+    {
      "titulo": "Aerolínea estadounidense inaugura una nueva ruta directa entre Nueva York y Costa Rica y amplía su operación en Guanacaste",
      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY2JJbXR5dHo0bldsV3JrYm1TNVFRUnNzNHhvZG0tbGpYSksta1pNcUI2TUxQQmxza0Mza19jT0syd2dTUXpGNUlLQTREQTBnVzlmVjNUbzYwU0tXaDY4M0JtRnRFdzZrTXhZM0ZNRTg3azVEOXBlallBSXZ3MnVremFqT0dGMlhJZU50SFNuRXQ4c21QNGdBRHplbmFxSXFSSEhFLUYtaVYySS1ZMjJodGNoRmdqNWJCeUN0RTM0bEpZS19LT3BpUWwtdndSck9NZWRWSVZFN3RSVEFmNWduVVVBQlRkX1F2MjR2eU9FZUZCelAyMUtsTTlicnZUZ9IBmAJBVV95cUxPXy1JUkhfNTE5TWMwVGJ0ZGg4ZFFXM1R4c1U5YUppRDFQbXgxdGMzbmFScEJpdlBjblpHSWREa0dvTjFmeXRZdFhUV2UzX21GRWpTUVowdmNXTVAyd2FTUEtLS3pNSGRjczh5UlFXcndMbHRlaFVUUndSRG1GNm91WXoxUVVzdmhTUHRmR2NGQWg2b1hmNkFzSXVHbk13TjVqem9ZUWtXYlB4d1FMMTFoUXdvTjQwdkdtVnltcG9CNWsycmxEN3lJRUN3Ymo1cURzUE9YQjIwMDNMb1ZCVjRyc3Nza0Q5bjFxNlhvakMyRGwwZ2h4ZkdqdmtULWhuQTlMaDQtek54aXdvM0duRmFpNWQtdzBZWTNQ?oc=5",
      "fecha": "2026-12-22T03:38:00Z",
      "medio": "Infobae"
-    },
-    {
-     "titulo": "Guatemala promueve su oferta turística ante más de 30 agencias de viajes de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbjlnZmpGalNZd3gwN3VMbkdROURNN0h2VUpDVTJLZmhxSi1BTHhweUdmekZjMVlfRUtkSmt6V2tFbm04Sy1iTDR3WGRkczlSVnhvaUJMUndGNHg2UjZ1QmdHbF93UWFfLXJiUDBMdmNITVVMN2NRZkFOMGpBVEdFT1VNakhmVkJUTmJFaTBCSFF3eEh2cDdnbWliZFR0Z3liOFc2b2R2QWs3ejFxeDlvZGczQk9ucjB5NnF6Q21kUXNDaGI5eDhvVzRmc3hieTFQ?oc=5",
-     "fecha": "2026-12-21T21:46:00Z",
-     "medio": "Prensa Libre"
     },
     {
      "titulo": "Licantén abrirá oficina de turismo en Iloca para potenciar la oferta local de cara al verano",
@@ -60,40 +84,16 @@
      "medio": "Infobae"
     },
     {
-     "titulo": "Villa Pehuenia firmó un acuerdo de cooperación turística con Cunco, Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjhDX1dtdVJxbXFkWDlubE5nWW1kUktxNmZUeUhpN3JUZjZ2V3JpRl96UFpidFRwZEZOQnlwOXNoWUJ4REE4V1NmbDU4WTB3VEhfTjVKa1F6WFp5LTE4RUM4YS1UVW9qdzNvR3pqWDV4ZUlrN2V5aElXZENMTmZUWmxGWFZmejhOZUNRZ1B4OFo3MktIUy1Wb0hBaEdzVTlWZFVZMDBqbW5LSU5fVVN0T2NRU2xZcUd4dlJlS1NYcjBsTTBTUGF2d0pR0gHPAUFVX3lxTE03bGNhbmMtT0FRLUVCZ1RnQ0hvQkg1TnpQVmtlQzd3UmZsdE5jM29LWUJxRHduZGdlS3pUVFQwdXVpZW1fSkwzQm00cUx6RzN6RmhISUhVUk9wa24zT0VaNWZYenpsZDZsZWNDVEVkRTd4YWgyemMzZ2ZoWlR3TW56RGNNSTZUcHRURVhCTXBONUp2aGZWM3VwNjRDRGxQb3V6bGZ3RmotWE5wX0VrSWhENzFHdEVZb0NlN3dDdEUyTmNpMlFlcGI0dmJZSHVxQQ?oc=5",
-     "fecha": "2026-12-19T11:54:50Z",
-     "medio": "NoticiasNQN"
-    },
-    {
      "titulo": "Chile: la Embajada de Israel lanza una campaña para promover el turismo responsable y prevenir incendios forestales",
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWXBaWTlWQmRvSVF0LVZhbWVwT1Axa2tvQ0ZNSU95d1JBM3gwaXI2VVdMQkpXNDRnZEwzSXoxNkl0VTc4TC1IMjVXbnRBaWx4UEdObm9KcktrbjAtdW1reENvZ1RfNXV0dmxPOGFHZS1VY1JGY19pSXF6TnV1SW02TXItOXdTUkwtcGswVlpDMWtBT3dsQ3ROTnlaTFBJMDBYTFA2N0pNZWN6UnhNNWh0SFZGZExSZnlCMzRYamRIYWpyNVcxMjN5RHFXTktaTGp2T3VzT21pcWhheDd6c1VIb1FwTWNZWVU?oc=5",
      "fecha": "2026-12-18T21:49:28Z",
      "medio": "- AJN Agencia de Noticias"
     },
     {
-     "titulo": "Fuerte caída del turismo argentino en Chile: Brasil pasó a liderar la llegada de visitantes",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZUNodTJXMUt0OGJhSzJId1dZUjRwUXBsVHltUUlicFNOckg5YWFHY0s4RnRkaVBEOWhYcHJKRTVKaXZKcmw4Q1BoN3oyYW13U3VGMDdmR1NJUEFpNEVLSXg5dWxEdmw0TThsWmJvVlNxNExoMG1GQy03cUJoZ29ZQldZX0wtNjVUR1MxMEZsWVptU2JraHJPLXJJcGFpWGxRUzBLdFpvNTBFeUVsMWZzNThTVm4tMXF0c3VCRHFVRExhZWJUTjlTTDhScXFvakxDY01YRWhB?oc=5",
-     "fecha": "2026-12-18T16:24:00Z",
-     "medio": "Tiempo de San Juan"
-    },
-    {
      "titulo": "Brasil prevé ingresos récord por turismo en la próxima temporada alta: estiman más de USD 41.000 millones",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcjdoZHYtaGZvUEJUaEtmY2tObUFLcDlNeGw3UThFbXpMajNWTUcxN3h2TlpjaDBicXg1aTlnTVIzQ2pRQ0ZTc2Vnd1l3dFVCX2ZlLW0zY1ZMX3hjc3RTRUxaUjQ5Zm5tWHM1ekN0WmRyU0dtZ3R1LW1sN2x3dE9uZzVKNG9tZnBwZnRKel8zSEpxUHByeE1mNkctbFMxVldzZkZ2TlRuX0xiVGVKdFoxbkU4d0txbTR0MVV2eWMwTzVlVGFyOEV6QW10dXhWTU1vN21UMklKektjVmdsS04tejhVVm1JaVdFekNQMG1YTFpqcDVf0gGPAkFVX3lxTE1WT2huUGlCOE41WDQ3RHR1ZzNIYmxyR3FsenJEY3FLOUZ5NmpJTUhkVnhFOHA5dkV5NXpWa2tVaExLWEs3ZThtYUFtWlA1eGJ4WkZGTFdCZ1UzWEs3MnA1VzlQTExLQUpIaWtJZFNQQUhCeTZUeFlGcW1hNVp0Smw4TjY2SXpOSW1sT2xOdmRoNW9GbDNxLW9oN3EtdXFGbnB0b3IwYmIxUU1EZnBlS3Mzbm9kT0YwZ3U4bHBBQ0FpdXVSNkxVbnFLbk03aGsxWnIwRERPMWVHT2hvYU5hOHBKb2c3YXQzUE00eWtvV1FfeTBSaFlyVnNKRnZQZUo5V2ZnZkpiZnFKRlNLdUYxc0E?oc=5",
      "fecha": "2026-12-17T15:48:00Z",
      "medio": "Infobae"
-    },
-    {
-     "titulo": "Fedetur: Chile debe convertir su liderazgo turístico en crecimiento",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWNoT3NWdFZvWWpVZ0h1NzhNY0Q2MmpJMERGVmkzWlpGYUxDQ2dpa1VfZTFsU2E5aWotWmFyaXYzc3JzR2twRFZ1cTh1cDZYdjhJUVQ1a0FuNUVQT1hPaFFBb3JkNjJyOVBELUJjb01vMEd0VUd6c2c0dmxQUG5yZHY3QTN3V1N2Yl9BVk43X0NMWWN3djNaX3llM0ZRN2c?oc=5",
-     "fecha": "2026-12-17T01:01:20Z",
-     "medio": "Portal Metropolitano"
-    },
-    {
-     "titulo": "\"Chile Conectado\" recibe un nuevo premio por su contribución al turismo, el patrimonio, la cultura y las tradiciones",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjFVWnc2ak42X3VZM2NaY0pDVXBkY3AxajMybGdtYWlnOVRON29udVViSll4aVdwV3pPNFlLQ0NxM1Ryam1JSDBodFM4ek1GdXVPRTBDSXV0aFZ0YmNsY2NrS0RKWlpFNkFOemRRTllSU01YcmlqLUhpR3ZSbEo3ZklHWW1YTmpMeE94R1RvVGdNQXRiWnIyVVEzLWs4YXhW0gGmAUFVX3lxTFBUaWJDU3VlSlF2ZkJlU3ZjbDUxcE9nWjJBcTE3QVliRnpDNU5qdHIwYklQNlFrVzFtdFM1eWxHbUs1Y0t5RHY3UzVpWTJVQTczRDdNXy1sYlA4S1JTT0xWMFpYQXJQV011UU1IQmhKd016QUxOMi1kN1FkTjFJek5vdlpqNW1fX0E3NlRZeVBHZXJvT3I3TUZNV3ZnSHlSLTdoWU1BeVE?oc=5",
-     "fecha": "2026-12-16T17:03:00Z",
-     "medio": "TVN"
     }
    ]
   },
@@ -106,18 +106,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWNkZVpoNmZXcUQyaDBrellqdkQ3dEd6ZWFJYW9wNWxZLTJId2N2d0R4ampZdVNxMnBJbmRaWC0xdmtPOEktX2dfQ2drMFViUkJXOUFMSDJ0ZDRZTjl5d1cxblpDYm5MTDhlUnk1aTBuUDBTbHBVUzhJalBZaTNPOEpOT2FVWVVENVZQTDQ3N1NtWmppV1ZVZNIBmAFBVV95cUxOcWNkZVpoNmZXcUQyaDBrellqdkQ3dEd6ZWFJYW9wNWxZLTJId2N2d0R4ampZdVNxMnBJbmRaWC0xdmtPOEktX2dfQ2drMFViUkJXOUFMSDJ0ZDRZTjl5d1cxblpDYm5MTDhlUnk1aTBuUDBTbHBVUzhJalBZaTNPOEpOT2FVWVVENVZQTDQ3N1NtWmppV1ZVZA?oc=5",
      "fecha": "2026-12-17T23:51:27Z",
      "medio": "Loncoche Informado"
-    },
-    {
-     "titulo": "¡Vuelve el Festival Noche del Lago! Villarrica y Lican Ray dan el puntapié inicial a la Temporada Estival 2026-2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0FNVkNqeGpDdndXLVM1Q3huS044cFFraC1aVUtkZHdCV1pxRzI3VFZScGFQNjJveW50OXJSenhpdW5JUG9WTTZKcVIwUGlzYk1sTVZHLUw0RlJwLXdiR1ZfbXZfU1dQLWVmYXhrYVdLUk5PclRkY2xuWXEwZXdJdTV3OE1JRmtmckU3elgwTU5TWXl0ZFllcTR2NzhOYmVSdkJLVms3b1AtdmF4YjlhVThSSExiOUhsSGNia1ZjNDM3QQ?oc=5",
-     "fecha": "2026-12-17T16:16:08Z",
-     "medio": "La Opiñon.cl, Noticias de Temuco y Araucanía"
-    },
-    {
-     "titulo": "VILLARRICA Y LICAN RAY DAN INICIO OFICIAL A LA TEMPORADA ESTIVAL 2026-2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzc5Vlp4UmdOc0lYaW81QXZHTk1yZGRHWnA0cUg0N2FjRXBNR05jTjh0SUVxdnV2ekU3b2dUd2hHeldpUHRITFZSdDB6M3IyeGozTHVqZ2JPbk93eUVkZloyYkQ1Z0JDTU12NWFrU1VIanF0WkROWkVhU1NxQUR6WFVWeW5JWkZ5aU55NGx0R1RNaUtIV2NDLTVCMzg3UlQ0WTRWZEJJQmRNcVRjeTJVMWtQdEltdzBWQUs4?oc=5",
-     "fecha": "2026-12-15T22:49:58Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "Saffirio exige reformular proyecto de Aguas Araucanía en Licán Ray y advierte riesgo de contaminación del lago Calafquén – Novena Digital",
@@ -142,6 +130,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU0xiMlJkWGhaYk9sZVBWYW1Sc0twMUFvN3pHTk5ud2x3bHJlYTZyQVE4MHNQVno4aFo0V2pLWkpVdWkzTHZBTlNQQmZwSUNhclhwTXpzdGRxdUM2eWhJN3lrY0RjaW82blB4TjJRWVRKNHlNQUNMYzBtTkxMQ2VGZi1tQkpMdWtxN0pnNFNockdsT2tnWEM4MFdNcXZLbDBxYXJtMjhlekRUYTJEeWNnYUo4SUNOQXZmUC1MbjZlZ3gwbGxJNDg4aEV6b2NIU1BvQWhF?oc=5",
      "fecha": "2026-11-26T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "villarrica lican ray",
+     "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43dHhOcUNzbUlvQXhwZ1ItOFBlYkFsaWx5dG91NW03T0JvSlhSbXpGamdhRWEzMTYzQmRLVXVNd0FEUDZzc1c4RGw4QnZkWHVVLWpYS0tIMmNFdGREMDlHTFB6QQ?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
+     "medio": "araucanianoticias.cl"
     },
     {
      "titulo": "Industria del turismo advierte fuerte impacto en el empleo, la inversión y competitividad del sector ante la decisión del gobierno de no recuperar la inversión para promoción internacional en el proye",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTUtNWW1sXzM4REdKZGJUM0kwN25TUnZXWmV2VUpmUHBCTnVqRE1NRVNrQ1h2ZFRrRC1BSkhSS3ZTZ3lvZDhzak8wcVo5OEZFOWNsMGxsVGE4TGk0SjRLZFQtbUZiZEdSY2hpMjM0WHpBN2VDbEp3Q3BaMnlXLXdWcUZ3T195aFJhVGdNdnVFaWx1d3ZmUlhhOFJYRmRIenBUenBfWE9GUEVCMW9fYU5YTEVzUkJObXVLbjN0bTJkYVhnbXBNeDZoWHY5NnpsQjR3V0F3aVhR?oc=5",
      "fecha": "2026-04-29T07:00:00Z",
      "medio": "Temuco Televisión"
+    },
+    {
+     "titulo": "Qué ver y qué hacer en Lican Ray (o Licanray) | Lago, playas",
+     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82eURqMEhBOXRORUlzZUJzZzZiOG80RUk4N2ppamVTeGhJSVdQMVRINHI3dVVobDdfb0lYTmhYaGZTdUVjLWdIS19xTW5aSk12dllrc1J1WWxuZE1uSFU0NUk1TnYzUUg3ZHRhclhBZlhoR0FR?oc=5",
+     "fecha": "2026-04-14T07:00:00Z",
+     "medio": "Quiero Viajar Sola"
     }
    ]
   },
@@ -204,10 +204,10 @@
      "medio": "RadioGennesis"
     },
     {
-     "titulo": "SalmonChile y destacados chefs de Les Toques Blanches visitan centro de cultivo de Marine Farm en Puerto Cisnes",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSERoTEhtQ3JPb2VYc0tNaVpQRjBKQUhuRFgzRFBua014NGsweUdNenB6cDJOTXR4aWZPUXEzOTNwdU1wLU5aS05oRDVab2pWRUtZNkJzYjdoeWRBMlEzRS03VmJQcjhRdWNXYzZib2ZsVTh6TDBWb0FpdnBaRWdrcWUzam9YSzlaZkc2ZzJycGVFalZsdTRsN2pPbG45emZXMjlQT2dRT0xOUmU0STFnNnd5ZFdQTVZjdDZQQjRTa0lMMmVTRmJkeTZWLUhMV2Z5d3BVRUdOSXdRNE1m?oc=5",
-     "fecha": "2026-11-19T08:00:00Z",
-     "medio": "SalmonChile"
+     "titulo": "Newrest Chile ofrece trabajo en minería: revisa vacantes, turnos y requisitos para postular",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG80NGpJU0dyay1mNi1oMERLc2ZxZEEtWW1MUlpQdWFrSE9IQVNoc2pEMDVxNFp6R1ZtS0ZFd0Rzd3ZSOVR4V1BuR3Y3VExiMURDeE1Kc1hmVTVvb1FHZGJNc3pGRWxWcTFncnFsZ2FvWmVfV1dIRGloc01NWlRWLVZMdzB1UzZScHFTWDlfaDlYUmNBb0JvWVk4TW5PbzZCZ01UUmJJRmtGZHFDbFBoRWxB?oc=5",
+     "fecha": "2026-11-12T08:00:00Z",
+     "medio": "Revista Digital Minera REDIMIN"
     },
     {
      "titulo": "Sodexo busca trabajadores en Chile: revisa ofertas para minería, alimentación, aseo y mantenimiento",
@@ -270,6 +270,12 @@
      "medio": "elobservatodo.cl"
     },
     {
+     "titulo": "Ley Karin cumple dos años: qué cambió realmente para los trabajadores que sufren acoso laboral en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWk9TRW1DcEJFUmFtOHVKbjdjMC1PVC1ScXN6aWhhOHQ0MXZyc1QyX2czU1VOTVI3ZGRLeWJTTU53dXJaQWFsZTdxNHVjRFdCRWpFZGFseGJQSmJ0OTNoM0h4VTVmSjJiVE5BVFFtRS0xN2lqZHhkQm94ZGRLTk1EUnAzSm1VcURFelNRU3NvZUhWZGVmZzdmN2VkZ08xYWI5RnFYemVLTDlEZVhXc0J0ZWw0YzNMNHk0QnB3ejNzWTVKYTljbUJJ?oc=5",
+     "fecha": "2026-07-06T07:00:00Z",
+     "medio": "Prensa Eventos"
+    },
+    {
      "titulo": "Reducción de jornada laboral, estatuto laboral especial y productividad",
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVIyaEtOYVFUa1N1UnlZeU03UHctRlc1NjFzMnhkQVdsRXp1UXRPMm5pNHdVcnZPRHJvT2YwNnNxTFZId2ViUE4xS3dKX21uR1QwZlVaT3VaaGxuaERqWm91clJfNGZUSXpfRzNXWFN5MzlOSExaTXN6N2dIbEFlVHBVRWk4ZjdEY3pZVklmUEpfaV9oOGt2MmRoTWRCak5jd0VXcE53?oc=5",
      "fecha": "2026-05-05T19:14:53Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TQ3ZUTVdQTkloc1N0YVo5QUh4RTlISWJVU3M0eFZWZ0l5WHFBS1c2X1Nwb3FELXNBV2pJX19EclF6WGZRV3JvSWJzU2RnXzhWaEZiREp1ek9QcmJ1b1Z1dEotNzUxV3J5NkNB?oc=5",
      "fecha": "2026-04-08T17:22:26Z",
      "medio": "Chef & Hotel"
-    },
-    {
-     "titulo": "De Iquique al mundo: la historia del chef minero que llevó la cocina chilena a la cima internacional",
-     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQXzRtLUthblF4S3lydnRmckJhaGM1cGhEeU0yWVV0dTEzYU0zdmtCV0w4clo1dVN5TDZZczR3eTZGLTZTVjktU2R2TWt1SlVYMEdMcG4zblFDUk1VazhpcUsycW10OWdCdVJKMzFwZXM4c3QxRlRpUUpqak5QSUdTVWJoQUF5SVFoMnk3ai1fWHZqdWo0VU5CN0hLUV8xbGRVWlNudlk2VHc3SlhXaE13SjhPb1ExZzFlaTJ3dTRjTE9WUTI0RDBxcHVmdEZ3a1dnVER2MzNDTnFDNEsxamhmb2J5VG5ySWw0X3dVdjBBcVhjY3ptZjFMZFZrOA?oc=5",
-     "fecha": "2026-04-07T07:00:00Z",
-     "medio": "El Mostrador"
     }
    ]
   },
@@ -342,12 +342,6 @@
      "medio": "Diario Financiero"
     },
     {
-     "titulo": "Sindicatos de Centinela concretan protesta frente a Antofagasta Minerals y suman respaldo de la CUT y la Federación Minera",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnZXanVPQU16RnA2WGEtTmt1aGtfNFEyaUxEMzUwM1hRR3NaSERXSVZ0NTJJTFRqQS1OTm1Xb1ZBSDcweThDWTI1OWxXNWxuSG83YV9TNTFzak5QeG1NUno1R2Y2MEpOZkRHcXh3Y2FlZFMwTl9WWTlHblpqTzJTeEZZbkJjOFAxb0ZqeV9kS29kNVQzaGtIVEtVX1pXS3BpRnNpakk1UThNRy0wVVpOVw?oc=5",
-     "fecha": "2026-09-29T07:00:00Z",
-     "medio": "Diario Financiero"
-    },
-    {
      "titulo": "“Es algo que venimos avisando hace bastante tiempo”: sindicatos de Escondida reaccionan a muerte de trabajador mientras realizaba mantenimiento",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2swVktHUjVwOEJhc2Q4SkwxSXNya01sM1ItTWxwUUZNT2I5aHFabFBrMUNNN01zUUtaS3lxNmRDUXNUQXlTSmVjajR5UGVFVnlpaWJxWnVZUWQwWmUydVYyX1EzemhPSXFEVExmY2MxQ05UcDB4eG0xR280dUlHWWFRYjdlOEZXSjRiMmtsVFZrMGxPTTFSaTRyZlhDZklJV2k0MmVsajlnbTZWbkE?oc=5",
      "fecha": "2026-09-23T07:00:00Z",
@@ -372,16 +366,22 @@
      "medio": "Diario Financiero"
     },
     {
-     "titulo": "Estafa en Camioneros: Cómo descubrió Hugo Moyano que estaban robando al sindicato",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSWUzVGZDdmI3QVdjMjFLNmJ5aDl1VTg5QVVJRWNaUWppNUc3Z2RET3NmQnljT2pNQi1UM05uelR0d1NvT0lfcE9RdDF2VlZJMHhaQlJ2NGg4OXQybDNIMUVvdkEtM001THdTMndBdklTNlBxSFo3dm5CX2hKMkVpZVE4c2llU0VwOVNZNmt4NS1ZVlBUUVl6UVJfZW5kaHgzWGNtSE1lZW5fNDVXR3NCLTRUQXc2VHduTTk1NEcxV2Y5WVdyRUHSAcsBQVVfeXFMTWVMMHpzRndoWlNrVWFsUzBwWE91V2ZPWU5sWWZmRmJLZ1ZhQTY2djRQeENndElDRjBldmdPblNFRFJCUjBGY1FoUGZMaGI1Mk5sYko5T0NydTUtNTl6Ry0xd1d5QXp1a05GVnQ1eGNmbERwQ19fOHVIZ0o1R0o4bElrTFZEbElONENEYkhkTDVSVVV6c1NYaFFjU0JWT1I3bE1TOGVPc2wwRmhScTNvOXppTzZaRDN6ZkozSFlObHZzd1pIYU5Ta3pTSnc?oc=5",
-     "fecha": "2026-07-24T07:00:00Z",
-     "medio": "Urgente24"
-    },
-    {
      "titulo": "“El viejo hotel Conrad va a cambiar mucho”: trabajadores advierten por impacto laboral tras venta de Enjoy al grupo JHSF",
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbFQ4OXJwYVZnRW5CY1VpeDAxdVlENVVBRVdERFF1Vnk5el9tZnFFQzEtNk1HZUctcGFVZFZqT1FEMkRkUmx5WjEzREYxUDN2Y1NDQmtUa2w2TzNNYlE3RHZFbmxRVWdEY0hhMkR3d1VpSzZTU0twVzlzTld6amhEVEdtOUFzOXZNMEc3by1KZG9xZ0pUV2UxaHNGTTRYcTU4M19ub3hXeWl3VHFkVzhTV2liejZzVVhsODBQUTl4VHNldDFqQy0xbUxxZHJpTl9Nem1scjlaOHNDVjJERVFZcHZuX2xocmNtcllxSXVOR2J0VWs?oc=5",
      "fecha": "2026-05-19T07:00:00Z",
      "medio": "EL PAÍS Uruguay"
+    },
+    {
+     "titulo": "Miles marchan en Chile y acusan \"amenaza\" a derechos sociales bajo el Gobierno de Kast - La Prensa Gráfica",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSDV5NUIxYjE1aUVtWjdLdS1MaTMzdXNERVlFc1l4TndsT3RDR3hRSTh5Z21IUW9aU1kyYnBfLUdzNENkVDVMMzRfVlZJaWJWcDE3WC1QTF95a2ZnZWdkYW9Oa2xuRGNYSzVOVnRXdW1IZGNPSVl0RVRPRjByYlpTNzQ2UkRlR3FyRjBlaEpubDBYelVldGlNN1N6NWRweHFveEVoNUdxdWtVc0ZfTW9JSUlfSEc0NTFJYk1XWHZWdWNrLVVVRG5oRk5UNVdNNHczTGNjazc5UlRtRkFsdC1QYm4wNNIB6AFBVV95cUxPa0h2WDBUY1g4dWgxVFNlQmJQNU1qM0ZEUXY4VFlONWJOSWhISUFrbWIybWpkLUxJcXNfQjZhSlZMWHFZQm1sWnpPeV9FQUEwOWVqX1FSQXVFTkxONkM1Ukw5ZTljTlMtTW93T2dVWHVvYkVVMkZQbXozNVgyZS1kYU5WcGhsNVlpVXJfOURKTnIzV0FOd0t1SjNzVlJtQjQ5LVlBS1FfdXY2c2VodnZhU2Jjc3FhTDlIcG9qejRoWFJLWVA1Z1QxMjNvNVIxemRSbDgyOWQyY21DamRleXFVMFloQnZ4VnNw?oc=5",
+     "fecha": "2026-05-01T07:00:00Z",
+     "medio": "La Prensa Gráfica"
+    },
+    {
+     "titulo": "Condenan en Chile a militar retirado por el secuestro de una mujer uruguaya en 1973 - Teledoce.com",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnlHRVV2eDlDWDNsQTZiQmt0WlgwOGh6VlNwNmVIdVVSc2k0VFRoREs4NnZuVm9IRHpBRXZCdGVnLXpSams0WDNSUGl4VkJ5dGxkRFB1Z3ZtU1RqT1BCRlFnSVYtMnNCQlI3NHFfeXgxMFAtTWpDY2hrMUNZblZYc2thTFZfS0pxSHFtVEt6UlJMUUF3VHRKaTlBaDVFWFpMakJ1WWNkclJkdG94UDR3SHJhYUxQTkR1VktSTE5MNXFLTmNzZm1SUzJ30gHPAUFVX3lxTFBJd1dPNWdpZHhBLTFfUENfR1d1X0lrdXdQLUVRWnRfT205cUR0b21WVmlIamNQc1ZyOTdQN0JwLXFVUGxMTHZzaUhFT1R6T2lXbGhxUFBQOE4tRG9kSTlDRDk4bEZUc0FsNHVZb0ZuTnltbTVNalgwWUQxeUpGYjg4T2xEbks1VG1zbzBEU0o0U191bFpiM1NlRDJIcHF3SmU1UVU2SG9fSzlvc2ZYQjRveE1pUU5taGNOM0xqelVoOUZGVGJ6amd3enFvM1dPdw?oc=5",
+     "fecha": "2026-02-19T08:00:00Z",
+     "medio": "Teledoce.com"
     }
    ]
   },
@@ -389,6 +389,30 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
+     "fecha": "2026-12-22T14:40:26Z",
+     "medio": "CNN Chile"
+    },
+    {
+     "titulo": "Jeannette Jara defiende la Ley de 40 Horas y critica a la ultraderecha chilena",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZGYllHTDdLdEdrOWNiaDZ1M0RLSW90MXYyUGRXYXo4cHVya0lfQV9pU2h5dG5kbkZhQ1VlbW8zMDBVN3lJQjA4Z1ZDUFpmRHBLdW9ucm5aaGlsZi1nRVVsc25Zc1RCTHlEYjJOd1Yyc05ZV0RfR0phLUU4Yk1ON2tPblFXZzBoUUltVmo5cURtUy1MdkNsZmREby1mRTJ6cHVZNHNEQ0w?oc=5",
+     "fecha": "2026-12-22T14:02:30Z",
+     "medio": "Enfoque Digital TV"
+    },
+    {
+     "titulo": "Con dardo a Schalper: Jara defiende las 40 Horas y niega relación con alto desempleo en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWnpDNlh1aGpCd0tjUm9XSEg4UFNmNC1uWFotUEx6aU9JT09KOTl0R0NhOUJmRVNxR3g1YUFWRFVTekQwMUVxMkRwX0liOC10UlZZQ2JPUXBzQ3ZudG9NcjhrZlBqUWhPZ0ZLeXJLTFhZb2Niejh5clo0LWZScGxiNE1GZWVWOUdRSERaWll1XzNCMk5NNGVqZXNEUjd2UEtFTzYzTTJtUklhMUVDNjJYbDNzMUtTRFFDOGJKdjhVY3pUTkFYbE5PRXhXV0VoSnVyNkYzQ1dSMTVmSzIxSHJRVjQwMlFsVHR4TUtrSHZIbDh6Zw?oc=5",
+     "fecha": "2026-12-22T13:31:31Z",
+     "medio": "BioBioChile"
+    },
+    {
+     "titulo": "“Son un Gobierno clasista”: Jeannette Jara arremete contra Kast por debate sobre las 40 horas",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXZJMUVBQzIxYUZqYUJzOUlZWkNES0hjU1h2VVR1dGt1VmU3UXJIZWVzdHVKQ0VfdlF4YW9CNFFFYjVkN2FYazZNMjY5ZE02TmNKclUwbEhHNFJSQmJoWUt2dVpxMWs0Y0kzOU5HVFRWT3hxZ0Q1SlRfdjNLaElfVmZvMzIxUFBuNWVObmV6YklfaWJSa01EQmpkYkthQUM0YzNPN1ljYVhEY3Mwbk81Z0laVDd4Q0lieWV4V3B4ZzFZSGxF0gHYAUFVX3lxTFBqRWtDLS1ERFVwcTZYZTRDQjlHOVU3dEk5WFhnTUhReXE1Rkw0azlQRklGalh3bkprVmo2TVVCMndEWDhpckNna3NrSERBUlA3djIyRU5xVEVoWE9xNmotamI1S3VpX2pDSS1ISnY5aHBkckZOaUFERlM4dGhFSjBfMGpTSkN6SzI0cFoxYUpHODV0WHB6ckRmY2tsbGZleUtLczY1TVk2dWtTenRDbVBUWTJlZmdFMjhqMFpTZWhjQl81VzA0dVp3ckctYkdKWnVrbXQwNldKSQ?oc=5",
+     "fecha": "2026-12-22T13:12:41Z",
+     "medio": "ADN Radio"
+    },
     {
      "titulo": "Ministro del Trabajo descarta modificaciones a la Ley de 40 Horas en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVJHQkdMclRNV3BZWDZ0SWdwdU1waWlnd1R3X2NGbmhJMmhIamM3RXloUkpCa3MxRVJFSVByYWJGOThueklsbnQya0FGRTU5MnRFRk1YRzVJOXZFWWNfdlVMU2lrNU1fc19hdG5UbU1GNHhja2hWWFhFbVhCbGhMUExFM0dUbHJqdFdzQVh1MlIxd3dOTHFlZlJPUEdGczBCeUpQbTJRSV95WC0zQzlQT1Fn?oc=5",
@@ -400,12 +424,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWERtTHNHdC1qOEVNS3RVTmV4R2luREtqNFRCSDd2b09mVUd1MHlTNEVSNVlJdFlVZFNHbW5ibEVISEVJWEo4eEhOZmxBQm9sWGcycXkwVDZhUVdadzdUay1pVElPLUwzdm10UVYycUxsa0c3eERxMEpiLTVMc1dfM2dpUEUtZ3NIT1AwLVpuS0xidEVwTnVFNVNlaHlNeWZkTmQxU2VFSFB2MnJZNnhnbEl0WmhJdm5JMVFQTHZTUUc3a1JEVF84QQ?oc=5",
      "fecha": "2026-12-21T23:58:19Z",
      "medio": "El Observatodo"
-    },
-    {
-     "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
-     "fecha": "2026-12-21T14:32:22Z",
-     "medio": "ADN Radio"
     },
     {
      "titulo": "Ministro Schalper descarta modificar cronograma de la Ley de 40 horas: “Este año son 42 y en abril del 2028 son 40”",
@@ -460,24 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWDQtS29MMEhwSDZkaE9wYTM1X2x4TnRadGVJazVPa05uR29LXzZoR2ZMSmN6UkEyV3U4WUdiVnNSQ0Z4bHJsczdONmVNOXVjRlJTZjFSajZwM3dVdWFoZF81YkVHRklyVnp1M1AtNllxYmJTRFh4ZFd0Sk5TT002V0xUNWFJN0pqei1uZnBOYVZJeDY2dXV5Z2ozUDM2UmRSRnlNeGc5emQ4WVNUaFQ5VGxya0x3WG9nSmpUWHFnTnl2YmE3MldlLU15REd1UTRmYnh6c2psQWxtUGU1U0VpYnFycUo2ZG1CM0g2RHNYRXNkdkJtakVpeXB1ZXhuZEt5UnBHblFYZlZhMmpwWUE?oc=5",
      "fecha": "2026-12-15T17:22:05Z",
      "medio": "Resumen Latinoamericano -"
-    },
-    {
-     "titulo": "Ramírez (PDG) rechaza postergación de las 40 horas: \"Las grandes empresas tuvieron tiempo necesario para adaptarse\"",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdmJXMEpTQVJveUJTcHFIcndEUk1kcVVVWExOMjBsZnRCckxnUFNLNkV6QVc1QWNTZEp2OGo2WHJGd0ZMSkZxOTBfX0dMMU5jX0o3aHhIMjQ4WnVTVC1SRVUxazBsYWpxUXh0bk1wMXlHVWEtZlgxcDhac0hacnZpODFVNkF1Y1QzNE1vcHg5V0RELTdrRlM3ZXZHa1VvdXhkTWFDSUlvdk1DRnhrMmhfVXVneTlEb0NPTWVVbVg4N0ZPTXN5aHpOVGI2UlEyemo1RklreFVPTzNLVzltMHVV?oc=5",
-     "fecha": "2026-12-14T16:04:35Z",
-     "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "Debate por postergar la reducción final a 40 horas laborales gana respaldo tras alza del desempleo al 10% en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPemhOeVF5QU1lUS12UWV2S082NjcyMUVpd3JxN0kxazVIeWd3Vm1Kdi1RUE9wZzJ6SWM5Z19LcHo2clRiMklCQ1Z2SHppU1p4MGl2M0Z6a0xZV0twbWZyb1ZJY2M4OWI4Q2dzQVdobkxZLVJ3a2NBcW1vM3JNQTJkZEpDZmFFNDdrdHRGUjlBdHhCaHpwU2otWWF4dG5KSHczNWZpd08xV1RfdEZ1UF81UVhON0MxSEhWUktYdzBjbm1GWkpmaHlWOFMxTXpGcWJBeVFzQm9fR2V2c01FSWZOUC1XYVM?oc=5",
-     "fecha": "2026-12-14T14:10:21Z",
-     "medio": "El Pingüino"
-    },
-    {
-     "titulo": "Ley de 40 horas en Chile: cuándo será la próxima reducción de jornada laboral y qué pasará con los turnos 7x7",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGNMVHNkYUdVeHZvNTdXSGdwc29NVVFQSXc4Xzl0elYxOUNaQVBEMnhUV19sbkhpYVVuVzl6OS14Zy1WZE54a3EwU0FqLU9HN1J2WXNrY3VtOEF3MFpocVVsVXZVM1NaeVgyeTBOMjI3djczVTVQdXJoV3UtYnI5OExBVmpFLWJZTnNQX0wtbXJzZnZWcUdzWnEwbW9nV2JzQjlKR3RGTmZ4c21YaDV1eFkyVGh3LWt3enVTWjJFN2RzSUZvYzRnTkVZTQ?oc=5",
-     "fecha": "2026-12-10T08:00:00Z",
-     "medio": "Revista Digital Minera REDIMIN"
     }
    ]
   }

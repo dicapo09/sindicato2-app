@@ -1,21 +1,51 @@
 {
- "actualizado": "2026-12-22T07:00:49Z",
+ "actualizado": "2026-12-22T16:08:26Z",
  "fuentes": [
   {
    "clave": "subpesca",
    "nombre": "Sernapesca y Subpesca",
    "items": [
     {
-     "titulo": "Detienen a persona sorprendida calando redes en el río Bueno",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYjR3aWpEMWViczBOaEZ4NTZmUUtkUmFuUjVBSzl5Uk85dlVXREJjNm1CdnF0UDIxVk9Mb2ZrTTZaVVdrNVY3UUJSWU10SWdXejRrXzJRMFlUd3o3TTlwZUxCbEM2bVZ3RFp6bU5TaE5icFgzLU41YTJ1ZTA2c2g0UUNTbHFRQ1gzYWRvbkUybi1NWm15cjFsUGxSbXc?oc=5",
-     "fecha": "2026-12-21T18:58:16Z",
-     "medio": "Sernapesca"
+     "titulo": "Sernapesca denuncia descargas de Los Bronces al río San Francisco tras detectar metales",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHI3TVZINUJDbUV6M1A0SEZBVmZpWDViU0w3Si13eUJIMGl1b1lpR2wtd0ZnYVhCbURwek5kNWtBUXRpSy1PdW9QUHF2WWwxNS1NMXM0Q0c4X2NBajdVdDdpOS00ZXFBSWowVVI4WEhKRkJlNHBfT3pvQ3BqdVFtQWpSV05kdDVDSnhNdW5qRXVRMjBLeDJuSkxJRkVLd2gyQ2QybExmb2l6c2t3UmtiZ1UzaXdYMHdYRDVkNFd1bG8zdFR4MnJWUTRNZEFCc0JaMWVpZ1Rsbmlka01wb1E?oc=5",
+     "fecha": "2026-12-22T15:14:29Z",
+     "medio": "Canal 9 Bío Bío Televisión"
     },
     {
-     "titulo": "Operación Bajamar II deja nueve detenidos por extracción ilegal de machas en Atacama",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY0dEa1hKNHRwUFZKaENCLTZYTnVQTF95bjlBQ2MtNGRaSjRsejRkelVmUG52a25OS0drVEVpT2ZtWG92dUFOYVh5Z3JrOFFoQ2VBaXRzUDVHcGcyWTNsdWw1MnZMVURyZHJrbFNmU1ppZ0tBY28wQkFSdzBQSUFMcDRQa0FLRzZtRm1SVmg2UzA0REh5U0h1UG1WRzhnd0RNYnd5TFZkcHFJMkEtVWhZQ1hWN08ydnRBTlY5bQ?oc=5",
-     "fecha": "2026-12-21T17:22:42Z",
-     "medio": "Sernapesca"
+     "titulo": "Sernapesca presenta denuncia por descargas de Los Bronces a río San Francisco por presencia de metales",
+     "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUkNROFhYNFBqYnQxMHdMbll2bXNYWVFEUHJjWEwwWGlhMFpRSXRzSmYyRWxPbnN4M2cwUzZjeVRQSFRwQzZEU1pXWVRNd1VBQk9sWDhxaUtYS1VqVGp6Z3BqUVEtLWUzVncwSThFbHFCNGo0OTRpMUpTVjBWeWhiSXJObEZ3bmtJdDNwQXRaRE5tNTJ4aGVfNnhlVU9YR2s4V1JSRFhjTTRpcmh2QnVwVFRjVWJqNTVsdHJ2XzMwVWNORklfTGU0d1JQOEZIZVBUd0Y3OVM0M1NmdjRUbkRITVlnWlk3MFp3ek1ibURjRUZCeUIxSndvUm5wT1JlZHFGSWFqUzFMQjFWbmtvWWlaR0Yxaw?oc=5",
+     "fecha": "2026-12-22T15:05:34Z",
+     "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Dron permite detectar campamento de pesca ilegal en el río Bueno y detener a una persona",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPanpCR1Y5UWMzVGtNYVIyLTZ1dnhxTmhGbGdRcXRaMlpyUG9qYk0wVnZIUjIyanFyNjd4RlBvSWJKR1J5Z3htZW56UUQwZnhTeTVQdlNycmRVTnNKdHZPMUdmakF1ckFfNXFiLVZiV21XYklnMTllU29VLVRKVnYweUh1aXcxUlNSS3NXWnJ0b194RlNYNXU3R2JDblczTVhQNGhsd1NVSTFuU1RaSzc1bWd0eGZER29nSXQ3ZTlwQkpNbnRlbm9adFhNWQ?oc=5",
+     "fecha": "2026-12-22T13:59:58Z",
+     "medio": "noticiaslosrios.cl"
+    },
+    {
+     "titulo": "Un hombre fue detenido en campamento de pesca ilegal en el río Bueno",
+     "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOampDS2w1enJOc20tSm1SZWRrUjhuV053SmpsWDJtS1ZlTGc2a1QtNFVkaWVueW1RdWlBWDN4S2lPMnlZbjBINnJuekNMejBGaExSazJyTjZMSEtOWndqS1F5V1Z2Y05fRjdiUXBRUGFQd200bnNjQUc4UU5sWnlFdXZ0Yk9lR0Z5SGZsRG5ILVI?oc=5",
+     "fecha": "2026-12-22T12:48:22Z",
+     "medio": "SoyChile.cl"
+    },
+    {
+     "titulo": "* PDI, Fiscalía Regional, Armada y Sernapesca: Operativo conjunto arrojó nueve detenidos por extracción ilegal de cerca de una tonelada de machas en Caldera – Diario Chañarcillo",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaUJtWXUwRTM1SF9BT21jNVRLNW1HOEM1Y2kyOW9RRUduMElDc2Z2MDJzTUhiai1uMFNBdzk0dHktT2FXYmV6X0RjSEp2S3BaTFNIbGJfUGZ5VUZJMy1rU3BEQzhiMjRxNDNpMjRTc0JJNFllM3Z2UGZhRjdzeHJMMUVNbFlQVzlOc3U1WVBueGhiTXowMkphekZyem01UHVNSVRPQ0FlaWd0UEp0U2xOVlZxbmY1RUpfd2lmMExIMVNXNzBnaFNySXlKQ1djd2s3VVpvN1owNHJwMG01ZHpacmpiN210VDgydHlHNVpGcVg4a2RUQ0xlaTVoRUFZOHl4LTd3ZjdjYXRxV1U?oc=5",
+     "fecha": "2026-12-22T09:09:30Z",
+     "medio": "Diario Chañarcillo"
+    },
+    {
+     "titulo": "Pescadores artesanales alertan por devastador impacto del “Súper Niño” y acusan a Subpesca de no tener un plan para proteger los recursos marinos",
+     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQjFKTXljWEhmRGRPOXVSMWlqSGNzeUkwUEJSekp1M2g2aVdWODRmcjNybnVsYmV4cDJuSTk1bG9oRms5MWJVNjY2YlNCd2dtMUxTaW5RcThFMEJmUl9mOVQ5RW4zVkpBYVVwaEtDRHE5OVBuR25oUDdGS3hKMXZNdlRKM3RqQV9rUEczT3BucFdvVEpSdUZyUzRPdUpHNEczZXQwRzB1RFI3LTNLbkJlYXlGbmZFNlhYM1o1bV8tRE9FQlQ0Nk5Ed1NZNUt1ZFpCYURFbWphUlNNV1ZWc2V6cG1faWFYU2o4YUthc3c0OU9NSFJEUVBzak5qeGczRWlyZlpB?oc=5",
+     "fecha": "2026-12-21T21:12:05Z",
+     "medio": "David Noticias"
+    },
+    {
+     "titulo": "Detienen a persona sorprendida calando redes en el río Bueno",
+     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcG5EWkVZZ1FSVUJOa0NvbkdZZ1RWOWF3NlRjSWFWVmE4VnhrZmNoY2ZablF1V0h6ajhnZ3RhWjU2UDV2WGZRelFhUllkR2tOMEhkS0pDeEFGNFFwVkZadzNiMHA2RHNhV2gxbW9VMmhHcjdlelRISnozeTNnR3N3STBDTFNGR1JUTDNSQ1NrNmVJV0VkMTZfWjFRQUlkdw?oc=5",
+     "fecha": "2026-12-21T19:01:59Z",
+     "medio": "Diario El Ranco"
     },
     {
      "titulo": "Sernapesca refuerza presencia en Palena con fiscalizaciones y alianzas territoriales",
@@ -28,18 +58,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT210Z0UwcjhvV2ktRHUzWDFmN1hjYUZBYUdyUmFBdTFJR0twbC1kMWVnNkpHbjBpa1ZoR1k4WFFqSFkwZlViOW1nVDRiakhaMmtXaXFFbmxtaWxBZURzQmlmdDFDWm1xZlgzc0gtTjBrZHdJZ2NadGg3X0pyb3lYcHFZR2hISTJPQTltVGlWdnBjRlNMQVBGSThrOVp5NG9mX0pJYk84dVZxMGd4dnc?oc=5",
      "fecha": "2026-12-18T22:57:32Z",
      "medio": "CLG Medios"
-    },
-    {
-     "titulo": "El mar de Antofagasta se calienta y ya deja señales: Varazones, huiros perdidos y especies inusuales, ¿qué ocurre?",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONmRiaklkTW1IYnhSYUJFMzV1S1hsdTBXTHZ0bVg3aW45LTNyV0FIdUFHWllvTGNRV01vZjV3QmR0TGlEOGlKNHRlUm12ajdvMGxPclFpZTNDb0VJeXBYSjBlNjZ0aThyUmJfeXdydmhLQi1Tc1FZV3JVS2tJUTVfU2VCZGtDVDNuVWtUWkJ6Y1lBZ2pFWVAxbnpwcnZpT3I3N2J0Y19ZdE1tWVJ1a0NfTXMtWTJjRlRLM0w4VXdTMHpqOGs?oc=5",
-     "fecha": "2026-12-18T19:08:36Z",
-     "medio": "El Nortero"
-    },
-    {
-     "titulo": "Sernapesca refuerza su presencia en la provincia de Palena con fiscalizaciones y alianzas con instituciones presentes en el territorio",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaGd3VkFRcGZPOFl3MV9nelNFNWpySVZsWElValRWMVB3WU95X2FPZTZYbVV1elcwd1F2QzRDMTJqcVl2TTlpN1VnNklVZHJmRWJmU2JjNTl2R3F1Y29XU3Y4Zk4xcVZsVnNqYjNqTkhIYXlfQ055TjUzd25oYkFIT0xXdUxkdTExel9VVGhhTTlkcU9TNDhMQ1JqVW9pcXJIdTYyQjlMaFZFbWtZN1RsUEcwcUhzMGNUOWZBZmVNbHFSMnRUR21wWWYtSEQ5QnFNMUEwY3F3QVZPd3ZGTWJtZHpydmNtaW5GMkNaNm15cG1FX3pGUXAteGlyQTlPV2s?oc=5",
-     "fecha": "2026-12-18T16:42:18Z",
-     "medio": "Sernapesca"
     },
     {
      "titulo": "El Súper Niño aún no alcanza su peak: temperatura del mar llega a 22 grados en el norte y genera alerta por ecosistema marino",
@@ -76,24 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMGNsWGNXcHE2ZElzOUNkeGhKaXBtVWFjR2NESjBlazFtbHhfaFJTdGJva2lHOTdZUU9tQTJ3SHhrZmdJc2JRYzNnaDd0cUM2aWpIQmtzS040WVdJcGptc0h3WXk3RjFnc21xaXY1YXRIajVZeWlfZVdzaF82YVQ5dk5IdUNqTWl5bF9ZYmxuUVpXVE1zTHBkN1dTUWE2YmltM1FlTWVuX21QVVloTTlXcElkMFU3d2FVRElkWU4xVmlyRkVBZG1RT1NPSGJVb0JfZkF3eUo3NHF3bTJMYlVpYjJtazRsRklFcDBWaVlCaUhVYkVHeFQxanZGcGV3UVpBTTZLcnhB?oc=5",
      "fecha": "2026-12-17T21:35:28Z",
      "medio": "elpinguino.com"
-    },
-    {
-     "titulo": "Crisis en la pesca artesanal: Gobierno adelantará vedas y permitirá capturar nuevas especies por fenómeno de El Niño",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOekVhR3hsUUxNRGtJazNjclhFc1RWZ090dHV0cFA2OEdSLWd2cFpqUlc0Qk1UWnktUS1MaDktRFhiNkgzYUo1VHlqajlETUplT2dGTXhwVUhQRkQzd2FrUlhJbFJqcGtkcXI1X2NlQXZLR0NzTWtkMjNCSVcyUFR0VHhnNE9qeGNLWngzMjdIaw?oc=5",
-     "fecha": "2026-12-17T18:41:29Z",
-     "medio": "Mi Radio"
-    },
-    {
-     "titulo": "ANCHOVETA SE DESPLOMA 89,4% EN IQUIQUE: SUBPESCA ANUNCIA MEDIDAS DE EMERGENCIA ANTE FENÓMENO DEL NIÑO",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPemc3N1NTWVhEQ0FfdV9aTkU5MGtmRlZ0M29oLXpHdVBjdlIwU0ZUeUphLXlYSVU5Q0llRC13S2VOWTFrRThRbnk5WnJZSVJHbE5kVzVlTDV2R2pkVmxoNWlMRjlicHhMQkQ1TGJLQ2tKUWRkazhPbGhhM1FaeUJiZTJwUnNCZDdHbmhQSzUtVHdWZGFmXzlVM3JjS2hSckZTTmVkVENwaWVCSWZuaGpxM3Qzd0FEN3hnYkNtbV9n?oc=5",
-     "fecha": "2026-12-17T18:00:00Z",
-     "medio": "Vilas Radio"
-    },
-    {
-     "titulo": "Subpesca anuncia medidas para enfrentar efectos de El Niño en la pesca artesanal en el norte del país",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkM3MkFGaTUyYm1yTnJYcnJvS1pVWkQ1SUZ5NjNCbFlPSzRjNDc4WnZvOUFMZnBrTVhKU3RmWTgyVkhhMGg4M2ZHVFozOFFySXJTY3RnZjRqNE5WQlJxdjMwVWdrNkMxMWx5Mzkwbi1rVFRfQWpqbXNZdUl4YzFmNDVsdUNGNmRTLVN2RUlPZGlNYXJieGRzTy1FTHo?oc=5",
-     "fecha": "2026-12-17T17:43:05Z",
-     "medio": "SoyChile.cl"
     }
    ]
   },
@@ -102,63 +102,63 @@
    "nombre": "Aqua",
    "items": [
     {
+     "titulo": "IFOP y SHOA integrarán información oceanográfica para monitorear El Niño y el cambio climático",
+     "enlace": "https://www.aqua.cl/ifop-y-shoa-integraran-informacion-oceanografica-para-monitorear-el-nino-y-el-cambio-climatico/",
+     "fecha": "2026-12-22T14:00:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Blumar destaca su aporte a la salmonicultura y economía de Magallanes",
+     "enlace": "https://www.aqua.cl/blumar-destaca-su-aporte-a-la-salmonicultura-y-economia-de-magallanes/",
+     "fecha": "2026-12-22T13:00:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Patricio Melero: “Contamos con las soluciones técnicas y nuestra plena disposición al diálogo”",
+     "enlace": "https://www.aqua.cl/patricio-melero-contamos-con-las-soluciones-tecnicas-y-nuestra-plena-disposicion-al-dialogo/",
+     "fecha": "2026-12-22T09:51:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Loreto Seguel: “La llave para destrabar esta industria está en Chile”",
+     "enlace": "https://www.aqua.cl/loreto-seguel-la-llave-para-destrabar-esta-industria-esta-en-chile/",
+     "fecha": "2026-12-22T09:50:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Hendrix Genetics Chile anuncia nueva gerencia general de a partir de enero",
+     "enlace": "https://www.aqua.cl/hendrix-genetics-chile-anuncia-nueva-gerencia-general-de-a-partir-de-enero/",
+     "fecha": "2026-12-22T09:49:50Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Alianza Yelcho: revista científica de la OMSA destaca su modelo para enfrentar el SRS",
+     "enlace": "https://www.aqua.cl/alianza-yelcho-revista-cientifica-de-la-omsa-destaca-su-modelo-para-enfrentar-el-srs/",
+     "fecha": "2026-12-22T09:47:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Nuevos requisitos de importación en EE. UU. podrían afectar a los productos del mar noruegos",
+     "enlace": "https://www.aqua.cl/nuevos-requisitos-de-importacion-en-ee-uu-podrian-afectar-a-los-productos-del-mar-noruegos/",
+     "fecha": "2026-12-22T09:46:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "AquaChile apoyó formulación de proyecto para renovar sistema eléctrico de Guaitecas",
+     "enlace": "https://www.aqua.cl/aquachile-apoyo-formulacion-de-proyecto-para-renovar-sistema-electrico-de-guaitecas/",
+     "fecha": "2026-12-22T09:45:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Emergencia pesquera en el norte: declaran zona de catástrofe por efectos de El Niño",
+     "enlace": "https://www.aqua.cl/emergencia-pesquera-en-el-norte-declaran-zona-de-catastrofe-por-efectos-de-el-nino/",
+     "fecha": "2026-12-22T09:44:00Z",
+     "medio": "Aqua"
+    },
+    {
      "titulo": "Patagonia podría enfrentar una severa sequía en 2027 por El Niño y otros factores climáticos",
      "enlace": "https://www.aqua.cl/patagonia-podria-enfrentar-una-severa-sequia-en-2027-por-el-nino-y-otros-factores-climaticos/",
      "fecha": "2026-12-21T16:00:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Chile y México impulsan alianza de $318 millones para fortalecer la acuicultura en Los Lagos",
-     "enlace": "https://www.aqua.cl/chile-y-mexico-impulsan-alianza-de-318-millones-para-fortalecer-la-acuicultura-en-los-lagos/",
-     "fecha": "2026-12-21T14:00:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Salmonicultura de Los Lagos activa una agenda común para anticipar riesgos y proyectar su desarrollo",
-     "enlace": "https://www.aqua.cl/salmonicultura-de-los-lagos-activa-una-agenda-comun-para-anticipar-riesgos-y-proyectar-su-desarrollo/",
-     "fecha": "2026-12-21T13:00:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Guillermo Turner: “Estamos a disposición para trabajar con las autoridades designadas”",
-     "enlace": "https://www.aqua.cl/guillermo-turner-estamos-a-disposicion-para-trabajar-con-las-autoridades-designadas/",
-     "fecha": "2026-12-21T09:50:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "TOPTAINER adquiere motonave “Logimar II” para potenciar su operación naviera para la industria salmonera",
-     "enlace": "https://www.aqua.cl/toptainer-adquiere-motonave-logimar-ii-para-potenciar-su-operacion-naviera-para-la-industria-salmonera/",
-     "fecha": "2026-12-21T09:49:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Puerto Montt, Aysén y Punta Arenas concentran nuevas vacantes en acuicultura",
-     "enlace": "https://www.aqua.cl/puerto-montt-aysen-y-punta-arenas-concentran-nuevas-vacantes-en-acuicultura/",
-     "fecha": "2026-12-21T09:48:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Estudio revela cómo influye el tamaño del salmón chileno en su precio de exportación",
-     "enlace": "https://www.aqua.cl/estudio-internacional-revela-como-influye-el-tamano-del-salmon-chileno-en-su-precio-de-exportacion/",
-     "fecha": "2026-12-21T09:47:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Casa de Moneda busca fortalecer trazabilidad de salmones con nuevas tecnologías",
-     "enlace": "https://www.aqua.cl/casa-de-moneda-busca-fortalecer-la-trazabilidad-de-salmones-con-nuevas-tecnologias/",
-     "fecha": "2026-12-21T09:46:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Intesal fortalece agenda de ciencia, sanidad y seguridad laboral en Aysén, Valparaíso y Santiago",
-     "enlace": "https://www.aqua.cl/intesal-fortalece-agenda-de-ciencia-sanidad-y-seguridad-laboral-en-aysen-valparaiso-y-santiago/",
-     "fecha": "2026-12-21T09:45:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "ADL Diagnostic impulsa jornadas de inmersión entre sus equipos de terreno y laboratorio en Villarrica",
-     "enlace": "https://www.aqua.cl/adl-diagnostic-impulsa-jornadas-de-inmersion-entre-sus-equipos-de-terreno-y-laboratorio-en-villarrica/",
-     "fecha": "2026-12-21T09:44:00Z",
      "medio": "Aqua"
     }
    ]
@@ -167,6 +167,24 @@
    "clave": "salmonexpert",
    "nombre": "Salmonexpert",
    "items": [
+    {
+     "titulo": "Vaxxinova Chile fortalece su presencia en la salmonicultura con experimentado ejecutivo",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa2UxbV9qYjBxX3YzXy04djFtcW9mWl8zdlRZaFdHaGZJV3FkT2U4NUxvYUxRVnZRdTFZMXdlLWtidHBOdml5R0twblpvNjJQekMybVBlNWVwWS1rdW9xc0YzenU0QU1QbWNXc2M3YUQyTHg1cnN6cVpCNHdrZEEwVHZYbGk4TjhHX0p2RmJVLWU4V1hxSVRBYkZkR3dUcm4xTG9Fd0Q3RmpTaE9QQVJiRTQxTm1mSlRVbEh3Q1dHbEp0WExGdW1wd2RXazc3MVFhRWdTVFp4NGdlU2Q0NWJTUHVkWGdmNG1jYUtSR3lhM2I?oc=5",
+     "fecha": "2026-12-22T12:35:00Z",
+     "medio": "Salmonexpert"
+    },
+    {
+     "titulo": "Ministro Jorge Quiroz: “Tenemos que volver a celebrar que se haga más acuicultura”",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0VQQTd6eVV6SzkxQjZNM2JCQ1VsVjVDRGZxUU5VU1JHRHo1RWdSV2dCTW5VS212WF9LT1RnMmdBekp4ak1CUWhJODdvazREWDJ4QldaTW5JNlE1cmFDWEZiQ1BlbDVQanQ3Tm1GSFdSamowWDhRRU96dGZhLW9LVVUwbnl0WTlqWDJtVXVPWlNxQjI3ZFJxTTlkWFVySEwzbm9LQW5teEZwd1JTTWJLLUhjY1M2SDc0Q1FzeXpCOTlpY3BqUWk4dWdmM0hWRkpMN21GVGhadGFXVnN2bmdhenRB?oc=5",
+     "fecha": "2026-12-22T08:30:00Z",
+     "medio": "Salmonexpert"
+    },
+    {
+     "titulo": "Hendrix Genetics nombra nueva gerente general en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWFVM09kcDUtNTJJMFpWZEo4YlZ1anVHc1FnbnZsUGZubncza0g5X044MDVnRTJ6eXlBZjEwa2tNbWkxeGFXVUM3T1h1d2lvM1hiYU9ZX3RQMU95N3h1YXloU3J2UVhqRnMzOVhJUG1QVGxIUUVkREdBWU01WVdPVVYydUVQb3lUMTBNaURfakhsM0FDR1BuMXRackN4Wm4wb25vYUlqa0JDQ0Yza1lBdmRhTjJ5cWZCVWxlTzkySWk?oc=5",
+     "fecha": "2026-12-22T08:20:00Z",
+     "medio": "Salmonexpert"
+    },
     {
      "titulo": "BioMar niega haber participado en una colusión y afirma que apelará al fallo del TDLC",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdjZWNFUyekV2OWpucnptSWp3T21qQTJ2d1U0ZWpqbUdLdGc3SDFTYWFDNVFwMzRhZlJUYlBYQUFacWw5ZFpzOC1qZ3l0YVV6T3BNTGJVVnhKVi1Ua2N6eHZkMEpGWjZxZFI5QzNVVFk3WEltMm1ELVRWczhfTVZXR1FvMWEyaHd3V2JQRXgtQWJHY1QxcWFER0xjbi1yY0NxVFN5Tm9DUWg3QTdqSVVud1ZSb0JUVmxIbW81U1dITEFudlRKaGQ5MUUxSXRfdWhjeDU0TWphc1JreVVlQkVtV1hDTVY?oc=5",
@@ -177,12 +195,6 @@
      "titulo": "Cuatro de cada diez dólares: ¿quién gestiona el mercado estadounidense del salmón chileno?",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNXpYLWdBQndMdkZaajd5MEd0X1NZZEZ5MEdvTklsR1ZPU2hoZGFJV3psbFJTT0tOR0REX3FzQkx3aXJtZUE1bjVGcFUxYTlFRTZLS1YwWlA4RldZZGNRTXJ0M3NhRjY4WEhFUmJtRHZYV01DaXZrcHZZQnN6b2s5dWg3Rmx6cWVnNHM4VV9LNlE5NzlMVXZ0VEJlMjh4QUxLeTlKOXgwRlZNNlpldWZRRHNiUUdaZjNoeVlpSDVDZ1hTbGdEbkVHRmMwXzN4SEZySndsbkhET1EzU0xsRmQ2NlRYNnlfTUQzOGNfb2xn?oc=5",
      "fecha": "2026-12-21T08:50:00Z",
-     "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "Los avances que motivan a plantear el consumo de salmón como política de Estado",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUFVPclJPYlFieFd4cVMyMnBkTW14djh3bVJUTG1ualZrRjB4eU9SNHItSUROZ0x5Nms3aDJQaDV2cF9maFhmc2RBZEd6Rmstb29MQUZrRGJDbUtQSy1mWVp3VTMyeGJUVzNTcDV5NWg5TmV0U1NuN3NhR1BiYU53RWk3dmdlS1RWaHUwT0VXanJwNlBLQWVWaWI2UkhsT18wU3U4dDRTZjZYcTdfSXp0amItUVMyNkxjaXlWVE1Ua2g5bE44dVNfenNabTh6Uk9JajkzRUJuYWlvZEw4dWZEbnBNcjYzZw?oc=5",
-     "fecha": "2026-12-21T08:30:00Z",
      "medio": "Salmonexpert"
     },
     {
@@ -234,12 +246,6 @@
      "medio": "Salmonexpert"
     },
     {
-     "titulo": "Salmonicultura chilena queda a menos de US$40 millones de superar los retornos de 2025",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2FmQmE3T1NrcFotVG02VTNtZGZRNHVCZTBZSVZuYW1xb0Z1b3pwajNYYXE3LXhtMGE4YjlIa0xFSFRGMkFOdmV1eHF2Q0xLeXRqcldGeFRUYXlld3llRmdkMm5adEJTOEVpdUZ0RE4yVUdpZG5Jd0o5blJXNjFRb0pCbGlKejlpVTVrcG01Q25JV2VCdWxTWTJKSFgwcXlPVWpUdS1UTkxxdUs3Z21NcnJ2TVgtMTFmNEFxOXhGdU1GZFUxeGhHUm12eWF2eWpUTkFIVlJrXzk?oc=5",
-     "fecha": "2026-12-15T08:40:00Z",
-     "medio": "Salmonexpert"
-    },
-    {
      "titulo": "AquaChile suscribe contrato con Blumar para la compra de su filial salmonicultora: los detalles",
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNlJjU2dVUm1xUjFTMDdCNEVFMXVSRVdJNDBhbEowVmFRVW9NcGxZb0tqTmZKOU5KVUd0UkJTb21aWHFraXNXcEVId1I2ZVFZbktQbVpYd2pNeFdDQUtIZDdZejlFZjRYdC1hWlJyT2cwbGJzRWRNMUVCNXpMdXZOaUlseWMtemR0OHg4bUljNUVoZzhsSVF3cjZwaXdPOU16NFd4SkNrUkVJZWN4RjhTLVJYUWtFNVM3eG5CY0tVZmtKd3ZVcU5hdmpzcldLVjVZbnh5Um9JejFVZWxORGlFekRDSGpwaXg2Y3lIS2VoWlQ?oc=5",
      "fecha": "2026-12-15T08:30:00Z",
@@ -250,12 +256,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd040MjVnYWI1RnliMllzU1pZV0lkZWJ5WUhWWlJsZFlNN3kxVmZlZDllemhCRUh0d1RCa2pvbko5dnZ3bEE3VEh2VGlKeFhnVHJweEloeFJEU0ljb2swdTNyRG0tS2FmSE9CbU5iNFNJSzNJbFpoYjliWHg5VEJWT2ZoTGNqaEwxWGItZ0RqVlVMLU9uUTNmNmFTa1Q5dVdzeXp0LWphYmtPVXgtTms4cWRFM2xheDV3cng2Rnp6U0tiSFlxTXR4QmZCMTlSZHByMFBDamEzZHI0dw?oc=5",
      "fecha": "2026-12-14T11:10:00Z",
      "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "Las perspectivas desde AKVA group luego de su adquisición por Yanmar",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMXVIejhkc1I1dWIwajhIMGNvWkV2Y2ZvNl9GaWJZR2hNcUtZSkR5UWJ5U1VEX2FTQmtwOGx4WWF5dl9TX0NxUTdROUVqTTJaeXhRakE3UGNxcDNWVGpfcFBDRXhRajh0UXpBRWx5aDl0cHFuM1FzdDFtcjBRc2FOdnhNclFDMlRaZHctMF9fVUIyM09BZTJMOUNZejdDaFFvcmxBMm9JUjY0V3lkMlV6cUVPbGRkZzFDNHFBQUE3Q0RSend1eW1UVXdxQzI0UQ?oc=5",
-     "fecha": "2026-12-14T08:50:00Z",
-     "medio": "Salmonexpert"
     }
    ]
   },
@@ -263,6 +263,24 @@
    "clave": "mundoacuicola",
    "nombre": "Mundo Acuícola",
    "items": [
+    {
+     "titulo": "Investigación del académico UCSC René Cabezas es seleccionada para portada de revista científica internacional",
+     "enlace": "https://www.mundoacuicola.cl/new/investigacion-del-academico-ucsc-rene-cabezas-es-seleccionada-para-portada-de-revista-cientifica-internacional/",
+     "fecha": "2026-12-22T16:00:53Z",
+     "medio": "Mundo Acuícola"
+    },
+    {
+     "titulo": "El mayor tamaño del salmón chileno no siempre se traduce en mejores precios de exportación",
+     "enlace": "https://www.mundoacuicola.cl/new/el-mayor-tamano-del-salmon-chileno-no-siempre-se-traduce-en-mejores-precios-de-exportacion/",
+     "fecha": "2026-12-22T14:00:57Z",
+     "medio": "Mundo Acuícola"
+    },
+    {
+     "titulo": "Casa de Moneda presenta al Senado proyectos de trazabilidad para salmones y otros productos",
+     "enlace": "https://www.mundoacuicola.cl/new/casa-de-moneda-presenta-al-senado-proyectos-de-trazabilidad-para-salmones-y-otros-productos/",
+     "fecha": "2026-12-22T12:00:01Z",
+     "medio": "Mundo Acuícola"
+    },
     {
      "titulo": "Duoc UC y ScaleAQ Chile impulsan la formación técnica y la empleabilidad en la industria acuícola de Los Lagos",
      "enlace": "https://www.mundoacuicola.cl/new/duoc-uc-y-scaleaq-chile-impulsan-la-formacion-tecnica-y-la-empleabilidad-en-la-industria-acuicola-de-los-lagos/",
@@ -303,24 +321,6 @@
      "titulo": "Sudvet aborda los desafíos de crecer con bienestar animal en la salmonicultura en plataforma nacional",
      "enlace": "https://www.mundoacuicola.cl/new/marcela-delgado-aborda-los-desafios-de-crecer-con-bienestar-animal-en-la-salmonicultura-en-plataforma-nacional/",
      "fecha": "2026-12-21T13:58:32Z",
-     "medio": "Mundo Acuícola"
-    },
-    {
-     "titulo": "De la ciencia al mercado: Startup Lab Patagonia abre convocatoria",
-     "enlace": "https://www.mundoacuicola.cl/new/de-la-ciencia-al-mercado-startup-lab-patagonia-abre-convocatoria/",
-     "fecha": "2026-12-18T19:03:32Z",
-     "medio": "Mundo Acuícola"
-    },
-    {
-     "titulo": "Cómo los gemelos digitales apoyan decisiones para anticipar cierres y planificar cosechas en acuicultura",
-     "enlace": "https://www.mundoacuicola.cl/new/como-los-gemelos-digitales-apoyan-decisiones-para-anticipar-cierres-y-planificar-cosechas-en-acuicultura/",
-     "fecha": "2026-12-18T18:55:20Z",
-     "medio": "Mundo Acuícola"
-    },
-    {
-     "titulo": "Consejo del Salmón se refiere a cambios en los ministerios de Economía y Trabajo",
-     "enlace": "https://www.mundoacuicola.cl/new/consejo-del-salmon-se-refiere-a-cambios-en-los-ministerios-de-economia-y-trabajo/",
-     "fecha": "2026-12-18T18:39:28Z",
      "medio": "Mundo Acuícola"
     }
    ]
@@ -426,10 +426,16 @@
    "nombre": "Pesca en el sur",
    "items": [
     {
+     "titulo": "Blumar destaca su aporte a la salmonicultura y economía de Magallanes",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenF1SnAwUDFYeHlHZHRzaDZKM3ZIRDQ4c2E1akdiakZqQUVaZ3RUZ3IwVmtnWjctS0thVFhUYmREXzZXcmJPQUs0ZF9fSnRkVy03dW9ZRWsxZ2xLTmZ1ME9IRDNOTnFJVXNVMXJqcm95cWhVVWd2elA2aXdKYmlRY0lUQ3pFSzRhUGVPclhmUHVBQXFz?oc=5",
+     "fecha": "2026-12-22T13:04:34Z",
+     "medio": "Revista AQUA"
+    },
+    {
      "titulo": "Salmonicultura de Los Lagos fortalece su coordinación frente a desafíos ambientales y estratégicos de la industria",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMGFuRHEtYkFrb3luUDdmaFFOQ3FYaXBENWpiRW5vRG1yN3gtWE5RaHllZFF6MEtJUnhJVGg3NUsxaTRTSk5teTVIOXN4VEhYOUprNzFsRnhDVkJsRXBmYWpaOVllNmF6bUpFZG5XbWZ2RW5TR3N4NkV5MDFLYTh6blFZZDI1TFlSdzI1WW5Hakp5bEtBcExaek53Qml2cm05WUxWQlJOTEZqMHZIVnhHRnRXaUNqNnlmanVpTVNfbjVUVHppTG9YYmNtV3ZZZVp6bzlzTk9R?oc=5",
-     "fecha": "2026-12-22T00:22:43Z",
-     "medio": "Portal Innova"
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUVVGbkp3UlFncVNxYnZvaExVM0pWZkFGTWpvZjYwMVFHMkYxRkJhTlUwZi0xSW1XTEtvdEZPazFybUFFeHFDYUdBeGRTVUlFLXZTazZrVUVxaVlsSm5ZUk9XZGJhS1RNTkVwRkZ2MEpMRVFTU2dLN1U4SHA2TXhVX2tRQ3k4aDNhSWFXMGtIUW1KdUV4aDUtenZud0VNSmNkZUFFUjVLNlpFYjJPQXVlcnpub040NEJCSTZ3aXRTRFhrZUlWajRaWGtSdkRFS3FIWmtiXy13?oc=5",
+     "fecha": "2026-12-21T20:35:26Z",
+     "medio": "EntrepreNerd"
     },
     {
      "titulo": "CIEP detecta alta presencia de anémona invasora en Isla Melchor y estudia su impacto en la pesca artesanal de Aysén",
@@ -478,12 +484,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzVReEpzbkZubkZBNnBpLUpPZ1MzLU54N3JXaWtfcFE5VGxFU1NySVFkZnRFb0pKbFpmcXdhR3lHaDFxV015cF9pbjRJcW5FTG94MEVKR3ZOVWp0ZGRmYkEtaHMwWEQwMlhrTjBLdW9BV3NUbHA3NTM4aE9xRDlCUlE3dWVPLU10aThoelEzdEx5WTJZb2trRW5JMVUyZE9LMUE5TndrNDhQcWRUNWtPYnlHT1kySU5ka2VqZFJVa2lDSVcza2Nj?oc=5",
      "fecha": "2026-12-17T16:39:25Z",
      "medio": "Radio45Sur.cl"
-    },
-    {
-     "titulo": "Más de 200 empresas proveedoras de Los Lagos y Aysén fortalecen capacidades para los desafíos de la industria salmonera",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSlVyeE9xNnRMWjRDLVhJZ1ZzNnVkUlpHbFl6V0IyQjhGTmlXbjlwMG5nTzA2dkVwSGV5VnNxdW56NC1jYkZrUXQydG0yd1hYd0c0QUxjSFFzd01sT2lOemQ5UlVVamlmNnZzYzlLeElENWlZZ1dqSTlmLWZJcmRuMThGQmx6YjU2UFBjVmxkRFpXY2tLbG9QdEFTbS1kRHpRWW45bzF3eURIeUdKSUtCcjAtRmJGWnpwZTh1YmhTWUpRMTFCQnViQ25oTlBwXzFwNTBtN2d2ZDhiYlZvYlNSZE9pc2FCdEY0?oc=5",
-     "fecha": "2026-12-17T14:36:56Z",
-     "medio": "Mundoacuicola"
     },
     {
      "titulo": "Sernapesca detecta 11 embarcaciones ilegales extrayendo Luga Roja en Aysén",
@@ -536,7 +536,7 @@
     {
      "titulo": "Biministro Mas aborda empleo, cuotas y jibia con sindicatos en planta de Blumar",
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2t4LVM4OG9Jb1BESkxzRlZWTkFwNjljdUw5dExKSE9hekpvYWxMVXRVNDlhenlZRnZ0dzF6X3RPUkRqTWxQbDZLelM4ek16MmpYNVZQb3ZKQ01QZFVzbkgwZFZjako0OVc3dm9MOFNYbjBGNFBDem1GR2JDZFNmX3ExazlVU01WeXZIQWVEZEVKVDBEdzVLTzFvbFBOMjJrZldkaVYtRWwzTkYyNTIzS21n?oc=5",
-     "fecha": "2026-09-29T20:57:24Z",
+     "fecha": "2026-09-29T07:00:00Z",
      "medio": "Mundoacuicola"
     },
     {
