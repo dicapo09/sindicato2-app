@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T16:08:21Z",
+ "actualizado": "2026-12-22T21:40:04Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -138,27 +138,27 @@
      "medio": "Portal Minero"
     },
     {
-     "titulo": "Los Bronces: ministro de Minería encabeza fiscalización en terreno y anuncia creación de comité de expertos",
-     "enlace": "https://www.portalminero.com/los-bronces-ministro-de-mineria-encabeza-fiscalizacion-en-terreno-y-anuncia-creacion-de-comite-de-expertos",
-     "fecha": "2026-12-21T00:00:00Z",
+     "titulo": "Ministro de Minería inspecciona faena Los Bronces y advierte que la emergencia aún no está controlada",
+     "enlace": "https://www.portalminero.com/ministro-de-mineria-inspecciona-faena-los-bronces-y-advierte-que-la-emergencia-aun-no-esta-controlada",
+     "fecha": "2026-12-22T00:00:00Z",
      "medio": "Portal Minero"
     },
     {
-     "titulo": "Tribunal Ambiental dispone paralización temporal de Los Bronces por contingencia ambiental",
-     "enlace": "https://www.portalminero.com/tribunal-ambiental-dispone-paralizacion-temporal-de-los-bronces-por-contingencia-ambiental",
-     "fecha": "2026-12-21T00:00:00Z",
+     "titulo": "Codelco y Enaex firman contrato de desarrollo tecnológico para el uso de equipo robótico en la División El Teniente",
+     "enlace": "https://www.portalminero.com/codelco-y-enaex-firman-contrato-de-desarrollo-tecnologico-para-el-uso-de-equipo-robotico-en-la-division-el-teniente",
+     "fecha": "2026-12-22T00:00:00Z",
      "medio": "Portal Minero"
     },
     {
-     "titulo": "Anglo American presenta a autoridades plan de trabajo para resolver la contingencia en Los Bronces",
-     "enlace": "https://www.portalminero.com/anglo-american-presenta-a-autoridades-el-plan-de-trabajo-para-resolver-la-contingencia-en-los-bronces",
-     "fecha": "2026-12-21T00:00:00Z",
+     "titulo": "Sello Lickanantay lanza su catálogo digital y vitrinas para llevar la artesanía atacameña a nuevos públicos",
+     "enlace": "https://www.portalminero.com/sello-lickanantay-lanza-su-catalogo-digital-y-vitrinas-para-llevar-la-artesania-atacamena-a-nuevos-publicos",
+     "fecha": "2026-12-22T00:00:00Z",
      "medio": "Portal Minero"
     },
     {
-     "titulo": "Planta El Salado de Enami registra su mayor producción mensual de cobre en cinco años",
-     "enlace": "https://www.portalminero.com/planta-el-salado-de-enami-registra-su-mayor-produccion-mensual-de-cobre-en-cinco-anos",
-     "fecha": "2026-12-21T00:00:00Z",
+     "titulo": "Puerto Ventanas inicia embarque de 31 mil toneladas de acero verde producido en Chile con destino a Perú",
+     "enlace": "https://www.portalminero.com/puerto-ventanas-inicia-embarque-de-31-mil-toneladas-de-acero-verde-producido-en-chile-con-destino-a-peru",
+     "fecha": "2026-12-22T00:00:00Z",
      "medio": "Portal Minero"
     }
    ]
@@ -168,9 +168,27 @@
    "nombre": "Minería Chilena",
    "items": [
     {
-     "titulo": "Corfo adjudica $12 mil millones para fortalecer sectores productivos de la Región de Valparaíso",
-     "enlace": "https://www.mch.cl/corfo-adjudica-12-mil-millones-para-fortalecer-sectores-productivos-de-la-region-de-valparaiso/",
-     "fecha": "2026-12-22T13:52:25Z",
+     "titulo": "Gobierno remite antecedentes al Ministerio Público por posibles hechos constitutivos de delito en Los Bronces",
+     "enlace": "https://www.mch.cl/gobierno-remite-antecedentes-al-ministerio-publico-por-posibles-hechos-constitutivos-de-delito-en-los-bronces/",
+     "fecha": "2026-12-22T20:27:13Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Gremios mineros reaccionan a emergencia en Los Bronces y llaman a reforzar estándares ambientales",
+     "enlace": "https://www.mch.cl/gremios-mineros-reaccionan-a-emergencia-en-los-bronces-y-llaman-a-reforzar-estandares-ambientales/",
+     "fecha": "2026-12-22T19:27:44Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Anglo American «reitera categóricamente» que descargas al estero San Francisco se detuvieron el domingo",
+     "enlace": "https://www.mch.cl/anglo-american-reitera-categoricamente-que-descargas-al-estero-san-francisco-se-detuvieron-el-domingo/",
+     "fecha": "2026-12-22T17:36:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Autoridades exponen en comisiones del Senado nuevo antecedentes del caso Los Bronces",
+     "enlace": "https://www.mch.cl/autoridades-exponen-en-comisiones-del-senado-nuevo-antecedentes-del-caso-los-bronces/",
+     "fecha": "2026-12-22T17:20:00Z",
      "medio": "Minería Chilena"
     },
     {
@@ -180,51 +198,33 @@
      "medio": "Minería Chilena"
     },
     {
+     "titulo": "Fiscal regional Metropolitana Oriente dirigirá investigación por Los Bronces",
+     "enlace": "https://www.mch.cl/fiscal-regional-metropolitana-oriente-dirigira-investigacion-por-los-bronces/",
+     "fecha": "2026-12-22T12:40:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Webinar de Syntec aborda diagnóstico de vibraciones mediante simulación con Método FEM",
+     "enlace": "https://www.mch.cl/webinar-de-syntec-aborda-diagnostico-de-vibraciones-mediante-simulacion-con-metodo-fem/",
+     "fecha": "2026-12-22T12:37:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Corte de San Miguel declara admisible recurso de protección por vertimientos en ríos Mapocho y Maipo",
+     "enlace": "https://www.mch.cl/corte-de-san-miguel-declara-admisible-recurso-de-proteccion-por-vertimientos-en-rios-mapocho-y-maipo/",
+     "fecha": "2026-12-22T12:35:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Tribunal Ambiental sube a su Sistema de Gestión de Causas resolución que autorizó paralización de Los Bronces",
+     "enlace": "https://www.mch.cl/tribunal-ambiental-sube-a-su-sistema-de-gestion-de-causas-resolucion-que-autorizo-paralizacion-de-los-bronces/",
+     "fecha": "2026-12-22T12:30:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
      "titulo": "Cámara resuelve crear comisión investigadora por derrames de Los Bronces",
      "enlace": "https://www.mch.cl/camara-resuelve-crear-comision-investigadora-por-derrames-de-los-bronces/",
      "fecha": "2026-12-22T12:20:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "MMA anuncia nuevas medidas para evaluar impactos ambientales de descargas de Los Bronces",
-     "enlace": "https://www.mch.cl/mma-anuncia-nuevas-medidas-para-evaluar-impactos-ambientales-de-descargas-de-los-bronces/",
-     "fecha": "2026-12-22T00:03:04Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Ministro Mas encabeza comité de expertos para evaluar y levantar medidas urgentes frente a emergencia de Los Bronces",
-     "enlace": "https://www.mch.cl/ministro-mas-encabeza-comite-de-expertos-para-evaluar-y-levantar-medidas-urgentes-frente-a-emergencia-de-los-bronces/",
-     "fecha": "2026-12-21T23:42:16Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Los Bronces: Las medidas cautelares que solicita el CDE contra Anglo American",
-     "enlace": "https://www.mch.cl/los-bronces-las-medidas-cautelares-que-solicita-el-cde-contra-anglo-american/",
-     "fecha": "2026-12-21T18:15:39Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Anglo American asegura que se detuvieron las descargas al estero San Francisco",
-     "enlace": "https://www.mch.cl/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco/",
-     "fecha": "2026-12-21T17:50:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Codelco desmiente ocurrencia de nuevo incidente operacional en División Andina",
-     "enlace": "https://www.mch.cl/codelco-desmiente-ocurrencia-de-nuevo-incidente-operacional-en-division-andina/",
-     "fecha": "2026-12-21T17:27:49Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Enami revela estudio que identifica altas concentraciones de cerio y cobalto en Atacama",
-     "enlace": "https://www.mch.cl/enami-revela-estudio-que-identifica-altas-concentraciones-de-cerio-y-cobalto-en-atacama/",
-     "fecha": "2026-12-21T16:40:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Los Bronces: Gobierno anuncia nueve medidas para enfrentar la contingencia ambiental",
-     "enlace": "https://www.mch.cl/los-bronces-gobierno-anuncia-nueve-medidas-para-enfrentar-la-contingencia-ambiental/",
-     "fecha": "2026-12-21T14:53:00Z",
      "medio": "Minería Chilena"
     }
    ]
@@ -276,12 +276,6 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "PDI desarticuló red criminal que exportaba cobre robado a China en operación Dragón Rojo",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYkhOMEtJdVBKS205cEF6QV9maW50V2hhLWRXWkJzM1dnRW91b3VRVWlScFpUMUYwR3NYbGFrbXh0c21UUUhUNUNPSWtpZ201SEhlaEZ6cU45M1ExV3NSVTJsUW1YMTVUdUsyTW1iNk1qTW41VVR6Y1UzTGtDZzU4RXN5UEFqb1hrRTVvSUlmLUpNdk5Ya3NVRjR3?oc=5",
-     "fecha": "2026-12-16T21:42:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
      "titulo": "Sernageomin formula 11 cargos contra Teck por fallas de seguridad en Quebrada Blanca",
      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1Y5UGV6akl2aUl3a3lyVnBFYW9WYWpXdlAtN0E4ams4RUNCbWJ1NjZOMHBGN2wwYldSOFM2WS0tejZoX2ZoQW5lVjVkZE1Pd3lQT3VZeHE0MzlzaWhuWVV5QVd0TW9aeGtacnA4U25oQTJpYkhaTWlPdkE0aXFPSmhmVFJjWmRZdFZCWk1BN3BvajE0SktPOFJteWtZdmN1THlkQWNDaFE3OWVLeFZSeFF4LU4xdWxRRnpOYVFn?oc=5",
      "fecha": "2026-12-15T19:38:00Z",
@@ -321,6 +315,12 @@
      "titulo": "Especialistas chilenos presentan experiencias en seguridad de relaves en congresos internacionales",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmsySlJ5QjRlSFU1dS1LSlRob3pyZ0hDYTBXNUNYY0tCWGZjbnVkUlVEbllCdWVOb0JVZWZQdmRBZHQ1WmhLd1czMFJkM25QQWViU3o0MUlhMjhjaEZrOGpnRkRUOVVSU3dLcHNsb3RIQS1YanNXUTU5Y002MkNORWtEaGtZUDhYR2RhYXVfVFJ5Wm5aYWJuWXl0Ti1qbWZta0xoMmdaMGlCNF92a1dnakktN1Vvd3NYYWt3dw?oc=5",
      "fecha": "2026-11-19T08:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Producción de cobre nacional cae 15% en septiembre ante debilidad sectorial",
+     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXBnVS15dUxvYU9HcEQ1b2hDTURrUlFqSEVWUGVjcmY4dTRZSElYTUVVSHEteERrYzlsaEhkMXZyaE5ZQ0xNS1BmbTgySTRZSTRjdVVyQ19NRkptVzgtWkZqQmRXcklfajVoaGU0c1o0SC1uVkY1WWdoS1NHNzctYTNuUXQyZ2tRTnJyZ1JIcVZ4VnV3WkFtMi1UcFBVd2Qw?oc=5",
+     "fecha": "2026-11-11T08:00:00Z",
      "medio": "Reporte Minero"
     }
    ]
@@ -426,6 +426,18 @@
    "nombre": "Mundo sindical",
    "items": [
     {
+     "titulo": "Fiscalía formaliza a 21 imputados que usaban sindicato minero para encubrir violenta asociación criminal",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR25IRWFkbTN3bVFkWmVHTm9Oa3pYMGE5UUFKQmxTVl9pc0xNX1lmXzJLY25vS0dVMGVHZE9fNmo3YWhjc2FQUzBubDF1SVVnaFczWVotUzN5N1hBMjVpTENzSnlnbUE4MWNIaGtSWU5iak8zY3hGelFHdUV0ZGJOU04xU2JobTdDZHcyZmlaazhDSFZYVjhCcVNIUVpiN1hxby1hSTl2bFl2Ull5WXgwSU5aamRRNk95Mnl5TVpkcGRVeHItb1YzNktGY1UzbEdNdlJRanJpcUo2Vnd5elhsNEt30gGDAkFVX3lxTE1wWmdsUUxHTU5iZXg2VExYTmY0TXNPRnNmSHRlRUdGRWFwWllwYUJCVV9pNzFYeDN5NlBfbG9YYVVyRHB3dWk3OFd1alJfRF8tYV9lakQ2WHItVl9nOVprY2s3RmUxYjFSOUw4aVdqTk1JcWhHVEJoN1ZVdmpGX3Y5RFF0SFliclhiR0Vld3JPVWt2eEEzTWI1UkZ6R0ZleUhyOG1maHJ5Slg1Uy11NHo2TVpsRWtrcFZ0MkkxM3IwT3BBWEpqRnA5cEpLUUgycFFkLUlpYzNzWnkwZFBmQ0dTRExRMnpQdFppVENkbTduSTdRVXhzS29Ba2pqYzNxWGZiT0E?oc=5",
+     "fecha": "2026-12-15T23:42:47Z",
+     "medio": "La Tercera"
+    },
+    {
+     "titulo": "Robinson Romero, el soldador de Lota que controlaba el sindicato minero investigado como organización criminal",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNXNQMTBlQUFBb3FGVkg0T3dqVXhrX2ZsSW5nRDhQWV9zdW5GT2E2UDdXcl96M3dtcy1JVGJpY25TSUF0M0RKZXpxVUd1MWUwV3NyQVhBd1h2bnNpYXpDY2o4Szg2am9DNnV1Mnlna2V4WGlhVFNZX2l5N1BNSXRhdjBIME5na3dia25QX0lXZG9iVUZLMUlMWENLSkJ4X0J2RXB0MFlsTU9pZlVCbnp2TUhHWFRvYVQxdEVGU1FYejhMZ21Dd1RuY01tNGZuTmxoZFRyc3FoUkF2M01YaWhUUS0wZmdXZmdt0gGKAkFVX3lxTE1fc184TUFjcnhjSGlSV2MtdXN2TzdCbWdCa0FNUXpVNFZjUkRKN1hVaUF2dEZ2dlRVLTE0S0RNT1h5ZExLY2wyZTBhN1ZkZ1NZVGtiakw5emo4bU1ZeFBFcU1PTUY3T0MxZ05Vay1TQTFjakNobkp5TFp0Y045VFpjc3NaNVZydlg1WVZPUUQ1cXBmdnE0d1ItRTVzZlFxTTdCMFJhY0tod3BxckV0VDJDWHdpZ2VVY1FUX2VfVFNySTA5d250WjdVVmx2ZHdwMG5GcHdTcFlCT3pvT3JlVWNlQmszMkNHUUw5OGRGdjFYWVhyQmhJeU1lMUozdnk2bGY2ako5V2RIWkln?oc=5",
+     "fecha": "2026-12-15T12:55:53Z",
+     "medio": "La Tercera"
+    },
+    {
      "titulo": "Votos falsos y millonarios traspasos: las pistas tras presunta red criminal en sindicato minero",
      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVXZWc25PY2tZeTh6WTRPOXhtRXNBRnk4NzhqejctMFFPMEl4NjFEbjNXeWIxOUxQR1h2YTlkSXRibzd3S0xiZnVaamU2Z1pEM2lzNkV0WFdKemZwcVdtazhPcHRIVVlUajBya1EtTDJfVzBfVDZPVlF2Z3RMaVlOcmV3eEhnamg3aVNZUk9kdjhIVFVyb0loZVZSWlBldDhnY2JrZHctaGgxbzVVVWZJdVpsUDBzb3ZsRUk0UTdRR1NmRWR4R3VEUGpZZWlzc2xiZFBNenRGYmhxWldHNlpKWEFIelUxczNhM3lUdHJKRmJkcm0zLUVKd0liWHh3YW9zZ1JDQTBR?oc=5",
      "fecha": "2026-12-14T15:48:14Z",
@@ -502,18 +514,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2k1SU1MTXVtcHUtdEJxdERBVml6c18yZTZxR0ZmWVlLdXV2dGt2X2Y5VWxnRlpsbENpeGVsOWV2WHRQLS0wTW04bVN0d1U4d1FsdjhBZm5ab2xFQjlVOVlfWmJIemZkbWhqdlhfeVVjR3d1UVRobDFVZkQ2SEZxSWR2QkloMUM3UFNXYUlldXZCbTRkbDBOQkI5V2Ryb055YUFSZ1RHQVBHanJYaFQxWXp4dnhNcXVaTTRkQWR0dUdXMlZpMC0zZkstbURoOWRi0gHWAUFVX3lxTE1JeFF6Wi1MUWJHU1VJRi1BWXNNV2l6MDBNZFgyc1pxSjAxOVluWUZWVWIzWHdWN0ZyUGY4MWQ3bm5US3BvRndpTGQyeHMzeEF4OFFkQWYxZ09ZRTJjczB4Wl9RRUxnNDBEbkFRMWFWM1JzQWNJS2tHQ28wWFBLSWc1OGJkLVg2Q2ZCRzZiajhTWFBETldETV9NRlI1YzF3S3RwNE8xb3M5azd1aTY2UzVKQ050NElQYUJIaU5hVW9tUUwyNnV1RS13ZlRtOTZQR0NKRnVUd3c?oc=5",
      "fecha": "2026-09-24T07:00:00Z",
      "medio": "24horas"
-    },
-    {
-     "titulo": "Sindicato de Trabajadores de Aramark aprueba la huelga con amplio respaldo",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFRyV1pweDJPUkJ0X3dQSmlHb1lZbVlOcGlXMlB3Tk1ldWgxRWU3YWJJcldOdTNWM1M5TzhaTzVaYXByekNLZDV6TXQ3ZzRfRk5NQWZNc05mSlNwdlhwYzlFM0VGaUxjczFtVWRDTy00bjlnX1BmVEE5b1BydnRjdmljNkZfa1E2QUJoZEdKMTZuMGl3SkViUUpfZzNnWlg4YWlDM2M1LWxYZVFJWFAxYnhiY2kwbjZyeTlVUGdTQkVyaTd1WWQ5WWp2U09XUQ?oc=5",
-     "fecha": "2026-09-02T07:00:00Z",
-     "medio": "Confederación de Trabajadores del Cobre"
-    },
-    {
-     "titulo": "Chile. Despido masivo de trabajadores de Antofagasta Minerals: Sindicatos organizan la resistencia",
-     "enlace": "https://news.google.com/rss/articles/CBMiygJBVV95cUxObDZoYlBoY2hCWTdmeUNkcER6ekJoRXRmMnRSV2p0R1NXYkhMbzRBTm1mSkhSUERrdm1iTVhUcVRuZzFHTlRxTENMcGdMZzF1VGk4SnFGZlo2Yk8yQWFmY1Q4RjQ1Vi1EUW9vcEJzSXVJaEdTemRkOThCdklid2MzWXpqMVkxVFdDYnhqNUVJZ1NlZkEtN3lnUk1VTWQwNE4wd2VlbDFpSDlZeU8yMVY3RTFBYTk1VUhBM0pNMnJnUDFaRGVIcmpVODZSRlFqcEdPMVYyd3ZMTnhncG5JWEpLQXhoY1BQVkZQcTU4WFRaMkFBQ0piNVlfUEpZM2ZnZE5UMm03TmNybGdFbEZiWU94VUxUQ0tNZDFzdGJXbE9UTWVxNVZJc0ZRLWVNSzdKbEZSVFVLaGpTeV9sNjByaEQzMXpxSWlJbTZJb3c?oc=5",
-     "fecha": "2026-07-11T07:00:00Z",
-     "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
     }
    ]
   }

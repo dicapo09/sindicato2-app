@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T16:08:37Z",
+ "actualizado": "2026-12-22T21:40:18Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -16,6 +16,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVh0NnBCbTRsQkNVdGtYaGt0eU1xQ3d2Y21mRGRiU1BDWFkxVjQ3TVVSTndHVlNRLTdCZjA1RVNsT2ZLTUNkYl9DVFZoNVM3TDRhdUIxb1FPaTlFT0dVQVB0ME41dXhyMFo2SW1WOWVDNjhwUTJoano5OTFreFlWU1BNZWpiUUMyY2pVRGpiUF8zQmpKVEQtbzVQcVNueXJIa3NwLXpoamZtWThWWWF6Q1d4dlVnUzRReG9XWm9GTXp5UGhXZTAxQ0VyX2Z5UdIB4gFBVV95cUxNcE96SWVOcFhKcUVRMy1fT2Iyc3lHNkxNMXdscEdOWWNYTTY5elNSX2F4cnhwcFdVdXhRb3puZUpGdkJwN1R2bEZjamFTMlNZRDVOT2NPdmtoaUJoaTUxXzBaS3BlS3A3RG52amxZUG5fckdVUk5JUXBORnlFOHJCbGZoWWFqLUJGYThNRmhjVDlDTG93ekVMejFIN1MxQ1hnUGU1NDVLMEY0MDFHZlNYTUw3SFotUnZfZ2IzMlh2ajFHT3hhMFFIM2JmZmpnbzloeDN1VFlxcTQ5ZDZ2ZTRxcEVB?oc=5",
      "fecha": "2026-12-16T16:36:21Z",
      "medio": "EL PAÍS"
+    },
+    {
+     "titulo": "Ranking de bancos europeos: los bancos más grandes de Europa en 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOEJySFpVbU1oRk9MTVlyLTdTTHpMQndvSTRvZnVtWmRfeUctS0k1LXVEUnNIQlRxRkRVNUlfV0p3czZsb0RsN1RJWTBmTW5JdGpYVEY2ZGp1eUd4V0d1RXI1OVpmeXpGeGxRb2NmZ0tiS0tRU1M0U0tKWEppTXUyTUtSaw?oc=5",
+     "fecha": "2026-12-16T08:19:48Z",
+     "medio": "Rankia"
     },
     {
      "titulo": "Caen 21 miembros de banda ligada al robo del Banco BCI en La Calera: trabajador bancario incluido",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1JVQ0FvR1lZNlhsaWJNRHdjaGVmelExdk9FZS1WTXFfSGtJaExaYlJrblRvYUpZVHpzRVRGSk9xWWY0bGpuQUdfV05uLS1RaTEzaXdJZnJWektmZC00c05LLWpXUXNqQ3FWcHpxSWhULUZZWDhGcmxpZW80UHhvdXlaSVhucmNEUkVIT1E4eFJXc0hzaEdReGRLQk51RHJtM0twcFYxMWFCWTBLU0IxSVBWRnotWWUyQ2hZempGTm1UOF9mT2s4MkxmTERNUnpqUEcwa29CS2thNGY3SmozVXc1clliM3ZUaHhQVGtYZGtmYWNNOGFPTU5xZ0JvbEE?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
      "medio": "The Clinic"
-    },
-    {
-     "titulo": "Banco de Chile deberá detener cobros a cliente por operaciones fraudulentas cuya responsabilidad no fue acreditada",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQmljLTRHak9kM2plN09jWjB6cDBySXp1eWw4M29PTnB6RkJTb0JHZDI3cmV5YjdLYVYzUHJxeE16U2JPWkVjWXdudnYxa0c3V3lia01fNWFBOG9HQ3pMQWxid0ZDSUZOZk1JYnVhLU80SHhwdVNrZnVpQnVpRUM0MmdJY19pZzNTdml5N1l0bW5yR25yS0d1T0UxZ3V5WE5JdWszaFNIbG1qMl91WnhrYnBTZHNmWFRvdVZWVnRya0lfZHhMWUlGYUlBMFZhd0dMU2ZPN2w0c29OWUNDSWREVk9GbjEteHk2SGtlc3Jn?oc=5",
-     "fecha": "2026-11-05T08:00:00Z",
-     "medio": "Diario Constitucional"
     }
    ]
   },
@@ -198,6 +198,12 @@
    "nombre": "Mundo sindical",
    "items": [
     {
+     "titulo": "Insólita pulseada por la atención en bancos el 24 de diciembre: el sindicato pidió al BCRA que se otorgue asueto",
+     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNy10VWFiWXRSb0lMbE50MDQtOFZ1RWh3VGxnT1JJbXdKLTJiRkNiM0tZR1pMb0xxZy0yLTRzM1Z0WlV5Z1VSS3lEUHhLU0VrdUZkODAxQWRfaXA2cWItRTl0VFBFd2lyYVcxXzVpNHZSVTZTS0I4OHBaWFRWbFZZRVlIU3d0WDdZWEtKeFFvTWZGMVlydzZsd3FYVzBpWTZsMGo3SERnYXFoTTRnLUYtWGNNWllzS0tMMDl2TE9oc1Fha0QyUHVObTRGWlhvN1d1cnlPSkdfNVlnZmdzdFlhaFZYRmhKLVZ6S2NBbdIBhwJBVV95cUxORmMtNm9MZkFvUGNHUkNpZVo0WW1DQUFENWtLOEpvUWVFMjd2Z003cGFxNWUyX3NueWMtNzF2b2I5d3lja29oem9rRWxSQm02THNuU3JmajRvMVBYRWNaVnpKNnRlLXdPbHRBeEh0Q3RScldEUlRsdHFxaTRzQVExUlhWcF9Yd1VHSmxfVUJUZVQ4TFNmaF93YXlxTWxLaFphWU5ISEk4bjhkeE5oZVZ4VFlVbFVkVUxIWFl0VUtYYWVkSEk4ZHpsQ3JPRUZ1NkFtS2xtTnZaeVZJUUtZa3kxem9YOWdUdVlsQW1NSUFFWHJ5UDMzaGhYU3hMSFA5T0gtUGVoZFlVWQ?oc=5",
+     "fecha": "2026-12-22T16:58:00Z",
+     "medio": "Infobae"
+    },
+    {
      "titulo": "Sancarlino es premiado por ayudar a recuperar el feriado bancario",
      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnpTLTU3Y1A2TEhEVE9hNUtyYkVOemJOT1Q5ek5FRVMxTnUyT3E5bTBoMzVCT0pYMVJCUDFqZzZod2VSMHZ4SE1KMnh2MFZwUGZBV2NvRWUtN3Z5UDJfc1pxazg4elpjTGxaSTdjWFBjenVUS0JLUVVtSUVncklmLTR2bw?oc=5",
      "fecha": "2026-12-22T11:07:00Z",
@@ -226,12 +232,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHRDZmw5dXVOUHN4b2xjb2s0dVh2XzV5aEhRQWc0aU1hMlVMMTVTUUZIZlZzTkV2MWg5TGFsc0U5TTVCZlFrcVg4SVVWdnVJTDBtSjYzdV9jWktLdnpULUIzTEFnaGNpWlFrNFFyZHp1VE1CMjJOdzQ2a3ZGVkt5TGRqQUpIUjl5cUVXMnRhaFgzOGdNREFydWcySnVrMzNITG5VaHBxdWQyUS1tMjJTYWRrUFQ2Mi16dTd5THhISXBDNjRCd1dmNHM2ZGgyODNFckJnSzdR?oc=5",
      "fecha": "2026-12-16T16:36:31Z",
      "medio": "Primer Plano Online"
-    },
-    {
-     "titulo": "El sindicato CIC innova sus métodos de trabajo y mejora la calidad de sus dirigentes sindicales.",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMi04S2ZYMVgweWxqcm4zN1daN0xoSjc2NDM3ZUZtSTIxaXlmSUNUX2ZMdUszY0dlVWxwdXFaczRIaW9qaFpSb0s1MXBsajVvbTBKcXF5cU50RzZFajFNY3pPRjJSeVgzdFAwYUhlWmtndTFWa29HMmVVNl9KS1AwcFlxanIwc295ekxWZGptZFVRbmdwLWpoRmduZGk0VFZFeTIyWEo4YjQyVmpkX3hqRkRrTjg?oc=5",
-     "fecha": "2026-12-14T16:50:52Z",
-     "medio": "Vietnam.vn"
     },
     {
      "titulo": "La CUT respalda al Sindicato BancoEstado y exige el cumplimiento de los acuerdos colectivos",
@@ -294,6 +294,12 @@
    "nombre": "Leyes laborales",
    "items": [
     {
+     "titulo": "Jeannette Jara arremete contra José Antonio Kast y rechaza atribuir el desempleo a la Ley de 40 Horas",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbHVmMkw3di1QNVJFNmFkVlJ4WERsOEpsc0pKX1ZTdW9xNnBWM2w1ZG9rWlhWZVVqeGxucG5YLW02NnR2VWxCR28xa2RMaGZocTY0MmtQM2ZuaU9SN3JVYUtZbGNvUFYxdVpFSHRudFdzdnZ1LUw5UjJWc29zUzI2OHJZUHNMQUp1M2xKRGI1SDM5Nkl3Y3ZDUFVmQ2RQeGtoLU5PRlpEV0I0ZEkzZFFjMGhpNXo1ZVA2cWNtRG5iRk55LTVwWm9YY0d2NmZoTTdsYXZpa3h0Q0hQaHNRLU5JR1lR?oc=5",
+     "fecha": "2026-12-22T16:08:01Z",
+     "medio": "Publimetro"
+    },
+    {
      "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
      "fecha": "2026-12-22T14:40:26Z",
@@ -328,6 +334,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWERtTHNHdC1qOEVNS3RVTmV4R2luREtqNFRCSDd2b09mVUd1MHlTNEVSNVlJdFlVZFNHbW5ibEVISEVJWEo4eEhOZmxBQm9sWGcycXkwVDZhUVdadzdUay1pVElPLUwzdm10UVYycUxsa0c3eERxMEpiLTVMc1dfM2dpUEUtZ3NIT1AwLVpuS0xidEVwTnVFNVNlaHlNeWZkTmQxU2VFSFB2MnJZNnhnbEl0WmhJdm5JMVFQTHZTUUc3a1JEVF84QQ?oc=5",
      "fecha": "2026-12-21T23:58:19Z",
      "medio": "El Observatodo"
+    },
+    {
+     "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
+     "fecha": "2026-12-21T14:32:22Z",
+     "medio": "ADN Radio"
     },
     {
      "titulo": "Ministro Schalper descarta modificar cronograma de la Ley de 40 horas: “Este año son 42 y en abril del 2028 son 40”",
@@ -370,18 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
      "fecha": "2026-12-16T14:01:44Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Becker propone revertir las 40 horas y dice que Alemania trabajaba hasta 100 horas para reconstruirse",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOXNvU3J3NWxGVFhuQ05Fa3p5RldNLUNSaHFjNlFNWjM0dEl2bjRtcGFHVGtoenFzOEMybmJ3NGM3WGJvT1dwckQzS29xQUtlLXVmZDZwVXNYa3BNbXM0VUhETEhhWS1va1hvenowcW5hQ2p0NVh0VktJT3dkUHZPS2RWYjlOcFJzYU5ocW96cm5IbzVSRGpBX0RsaDVIeGRQTFVrSE43czFMX3JnNXlkQXl4cTU4TkFtdE5PZEswYWFuWTNpMlNwNVBKVUlsRG9DUnlqOXpCVnpwZ2tDeFU4WVhKMHFpUXVZa2NGTW1TRkJ6Q0tVbXdLUXk5RkhWQQ?oc=5",
-     "fecha": "2026-12-15T21:54:15Z",
-     "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Chile. El giro ideológico de la Dirección del Trabajo bajo Kast: exdirector advierte que está dejando de proteger a los trabajadores",
-     "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWDQtS29MMEhwSDZkaE9wYTM1X2x4TnRadGVJazVPa05uR29LXzZoR2ZMSmN6UkEyV3U4WUdiVnNSQ0Z4bHJsczdONmVNOXVjRlJTZjFSajZwM3dVdWFoZF81YkVHRklyVnp1M1AtNllxYmJTRFh4ZFd0Sk5TT002V0xUNWFJN0pqei1uZnBOYVZJeDY2dXV5Z2ozUDM2UmRSRnlNeGc5emQ4WVNUaFQ5VGxya0x3WG9nSmpUWHFnTnl2YmE3MldlLU15REd1UTRmYnh6c2psQWxtUGU1U0VpYnFycUo2ZG1CM0g2RHNYRXNkdkJtakVpeXB1ZXhuZEt5UnBHblFYZlZhMmpwWUE?oc=5",
-     "fecha": "2026-12-15T17:22:05Z",
-     "medio": "Resumen Latinoamericano -"
     }
    ]
   }

@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-22T16:08:31Z",
+ "actualizado": "2026-12-22T21:40:13Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Retail refuerza programas de lealtad: FPuntos, Puntos Cencosud y más",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ3NHT2FsOUdUR18zUkpZSXRwcjdERFNUNEhqM2dORW9mejgtQjhWMFpma0w4RUs1ZE1GZU1fczhnYXIwR2k2U0hxNVpaalpNUnl1eG1KZl9BdmhaTGNJNHd3Y3NmSUJJV1I0MklMZjMzbXA3eGVDUUpYYnlZUlBPVUVjYmhoZnlCR0hyYy1uMzh2V28yUmFkbHA2d0NrY0FXY1YxQTdCTlhjRTE5SXJHRTdlaU5xS25ieVBJNg?oc=5",
+     "fecha": "2026-12-22T20:02:44Z",
+     "medio": "Supermercado Al Día"
+    },
     {
      "titulo": "Cajero/a Productos Financieros Reemplazo Tda Copiapó Banco Ripley en RIPLEY",
      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDUyamR2TTRkY1ZlMlFiSkdLLTRFLWFXREQyaVl2MXJDVWY0S2RxbWY3Qks3Q0IzLXRxbXlXcGlrWDFMUUVQRDUwajFSYmVucG9WNUJiV2dOVHk0MGxuWlZId2U1cU5NeU5VTkZqREJsNW43bHhWV2RqSG1GX1ZFc1NXb294SUtCQ0NUNTVoUUdHOVN4Wm9faVhJcGdmSXRCNUNnRnNWOElTdm5IdEdjZl9OMU5ubzZSLUE?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "Junto a Copec mostramos en MAS Pitch cómo la colaboración acelera la descarbonización del retail y la logística",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2ctcFR5OEtCNDc0WTQ3Q0I3dU9FX3VETVNfeVpGWWpRamp2alJpRGVtRmRJSm1UQUh3MHpKc1pTZVNLVDRsaE54b2RJck9TN1M5Q1AyTGVyaHF6cXJZR0JyWjExM09hOVJFam1NWlQySGZsQlZWQmtHTWRIeTNMMi1lSzFRZFo2a0pzTDV4RzdwekZqU3BsWlRPam1wbVBEdzhQbENPVV8xN19JbmtVR2xXS3RlelU4a0tySjVtd3hYLWlpUWVYcjBCY1p4RGt0WmhLbXRIRQ?oc=5",
-     "fecha": "2026-11-26T08:00:00Z",
-     "medio": "Walmart Chile"
     }
    ]
   },
@@ -176,8 +176,8 @@
     {
      "titulo": "La propuesta de un Walmart en el antiguo Kmart Plaza genera debate sobre empleos y desarrollo",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYldMVTVCLV85OVQtSm1FbzlwWk9VT1VSYjNNRVdkcFM3Z2dvUjFuejhaRE1kNTFkZWNHUFUyWTVxcXVmMWtBcFpGUW9QbVJSZE40elBTTmtqb2stOXJWRE1nTnA3X19LWm5nbUkyV01XSG1jUUJvSG14NmptNUdteHJGN0hQREdpY3p2YTBjR2JmT3BGUWN2M3ozNTc5TkpRSUFvc2R1SXlRVVdWeUsyemN6cnR6WVpyN0xaRWZySmxFQ1RzUW9ycEwyOEV5a0NnUWIzUnBRUWlyU1B5VGhr?oc=5",
-     "fecha": "2026-12-11T14:10:00Z",
-     "medio": "MassLive"
+     "fecha": "2026-12-11T08:00:00Z",
+     "medio": "MassLive.com"
     },
     {
      "titulo": "Detenido el líder sindical Antolín Goya en la operación “Spider” del puerto de Valencia",
@@ -197,6 +197,12 @@
    "clave": "comercio",
    "nombre": "Jornada y comercio",
    "items": [
+    {
+     "titulo": "Navidad 2026: horarios del comercio y feriado irrenunciable",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEV6QUtKYnFKVUtOeWNScXZJM0N5QWRidzIwYjEzUG5XN1hmQkRPemtCOTRZQ2VrUjJBTFM2em1DQzlvUmF5WThPSnlqM0pBYUQ5eFpVbldlb2ZVM25zQ2Vhd0Y0b2lQdlMxSFRIQXJmQ2hsMG9CdXlRd2RVMy0zWDg4NjNobTdtaEFzaWFfRWN0UXNmVlFj?oc=5",
+     "fecha": "2026-12-22T15:49:45Z",
+     "medio": "diariosol.cl"
+    },
     {
      "titulo": "Navidad y Año Nuevo: revisa desde qué hora comienza el feriado irrenunciable",
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHlWTXRRLUxBTnFzVTAzZC1nSGNMUDM2eWNBb3pxOHcwblBYVHRNbHBlV0FYQXRicUV3Znc5YXNSYy1ZcU5Wd0VMbnpfNVR4emJhbVJ2MllhYktGSU91VmE0VXlyNXpOUlJjQU1pMTFScnRuYkNadGxBT2VvZUlMblhuOXVFVzNQWHZHV3E5Q25jZ0pyeWNwM0JrX1JqVHFDSEVZNXQxNWMzc0VtXzBwektwaWg?oc=5",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3haNm8xcFdYTzlwQzJoNF8tX3UtLWt6bTdKaWNITnQtUnJJRUlmS3djT0c2R2tZYnhiZ0xoMmxDWFQzZWdPdG54UlRMQ2ZzeE0yVXN4VDAxU0h0a1dYcEM3bi1qU1U5LVMxSHgzTEFycWNBeFhGeE5lekV5aEFiaktKeHF3aDRSVFdDYVNtWmZJVWl4SEgyQ1JkZnh6UTZHQ2tGNkdlbm9HWnhmMjRUbVRVVjFBVEY2dVd2Y1JwcGZIWGRWUm14aWExS2k1cXRrNWfSAeYBQVVfeXFMUEVjR2lVRFUydW93MkZxU1U0ZmhmTUxQZW5nV3A3NDBHUC1PS05fdjU3U2Y5d1NxTGJJZHUxQTZ0eVhWSW9yVXpBcUNWVWZoMXZpS3RlTkZUbnRDUGx4bl94RldNLUVsc2N1ZUJSZmwtaEJyV3NWemlhSHk4UzA4N0VsTkhQSl9obmhqSGs4YUVuRDdPbHdITFRGVUJ2UWt3TmNyaWlJQ3NBYmVLU0VmQU9BWl9UODdpNUhUZXZpMHduVS1iUkxwYWxsY1A4RllvS1Q4LXVVWTJKcGZKZVh6WG9Zb3MyMnc?oc=5",
      "fecha": "2026-06-11T07:00:00Z",
      "medio": "AS Chile"
-    },
-    {
-     "titulo": "Cámara de Diputados aprueba proyecto que pone fin al feriado irrenunciable en elecciones: avanza al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlBUZ25WVEhucUthbHZ4T3pCTWp3dW9TQ2p0NFB0Tk1tTmFNMnN3bEFmZEdzdWlkZmJWaDNyWEwzZ3ZJb0pFX1RCRjJ3S1MwQUc0SnFCVTBCdlZpQk9PdExTSXFuY3FqSFVpZEVDeDZveDQ5UGVqZ1FqNDRaMjZZOXJRN0laWXI5VjY1ZjhzLXNLZ1F2RGhtRXhnMGJIZjZuQlVCeEVsQ3NqWmNFX1JWRmp0WEFOQ043ZGJ1RGVXOWF4MUNzMlBuSnZPdUJzcVI2emxUc29YNHXSAewBQVVfeXFMUG1IREg3ZkRpdGFHamFNc1BPY2ZaeHN0N2k4dUFCQkRyX2FCRG9ubUV3cmtSRXZqQUJpaEdtbjdZNEMwem5tUWxoVWNXQjJEa1MtOUVrQ09MaW5pMkktZm5YWGVWb2NTeE10Y1k3T0hvRlJzWEIzM01XRmlyZF8wVVBFLXZyUFBtbTIyTU1NZUk3dG5PSE93SWlnVmxvcHdxNE1PVHdOdWU0OFQxX0Y3clRBbEpIUVlMa1ZkNnN2XzhXdC1qa1dXNktEbVUwN0JHV3podndBZW1wRFFPOXpIRkhublhRRnJFTUtvQ0M?oc=5",
-     "fecha": "2026-06-10T07:00:00Z",
-     "medio": "ADN Radio"
     }
    ]
   },
@@ -294,10 +294,10 @@
    "nombre": "Comercio en La Araucanía",
    "items": [
     {
-     "titulo": "CONADI INAUGURA ESPACIO TXAFKIN EN TEMUCO PARA IMPULSAR EL COMERCIO DE EMPRENDEDORAS MAPUCHE EN NAVIDAD",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTmFoVFpkaFE5Ry1adDNRUWRDYWVDNUtZb2x2SWp2WUhLVHlHSDBnNW5GaGlWYnJUN2d2UGFoRWFTMjlubU50cmVCRzhndG9qb3NmcFRRT0VYMXB6TUR3MXp2eHJUVE9HQzI0NkZpSkdqOE9FUXpfb3VIUl9JeWYta3l6MnowVnlpemZkWF93aVVfLWpSenpNZzR3dlRoX2taWHFLdS13ODV3NVdqSjVVbUlyakZVcnRTYjBVdElXcm1zODhuSjNGMk54aDl4UkxzODk4S0RQc05RYXM4VVpDc3VR?oc=5",
-     "fecha": "2026-12-21T18:33:06Z",
-     "medio": "Araucanía Noticias Temuco"
+     "titulo": "Inauguran espacio Txafkin en Temuco para impulsar comercio y regalos de Navidad elaborados por emprendedoras mapuche",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVVVkZjVVdjBaeWNkNzFNUWVkVENfb2dYdXlFZ3hOWG0zTk5EbkR4VUhQcG9KZUd0b3MwaHdlN1VTWFpMMGI4WXJ5NHBSaTRuNVdpYmJLcTctM3g1bG1PeE5jbk1QM0gtQnZlRVBHY1RLNmJRMFdRS1ZBVWk3YWQxTl9GQXBkX1JzQkg4OWstb01Zd0JVcC1VUlJzQVg5Q1k1MEQ2Zg?oc=5",
+     "fecha": "2026-12-22T18:52:20Z",
+     "medio": "SoyChile.cl"
     },
     {
      "titulo": "Una decena de locales comerciales ya ha sido multada por vender productos sin Sello SEC",
@@ -390,6 +390,12 @@
    "nombre": "Leyes laborales",
    "items": [
     {
+     "titulo": "Jeannette Jara arremete contra José Antonio Kast y rechaza atribuir el desempleo a la Ley de 40 Horas",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbHVmMkw3di1QNVJFNmFkVlJ4WERsOEpsc0pKX1ZTdW9xNnBWM2w1ZG9rWlhWZVVqeGxucG5YLW02NnR2VWxCR28xa2RMaGZocTY0MmtQM2ZuaU9SN3JVYUtZbGNvUFYxdVpFSHRudFdzdnZ1LUw5UjJWc29zUzI2OHJZUHNMQUp1M2xKRGI1SDM5Nkl3Y3ZDUFVmQ2RQeGtoLU5PRlpEV0I0ZEkzZFFjMGhpNXo1ZVA2cWNtRG5iRk55LTVwWm9YY0d2NmZoTTdsYXZpa3h0Q0hQaHNRLU5JR1lR?oc=5",
+     "fecha": "2026-12-22T16:08:01Z",
+     "medio": "Publimetro"
+    },
+    {
      "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
      "fecha": "2026-12-22T14:40:26Z",
@@ -424,6 +430,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWERtTHNHdC1qOEVNS3RVTmV4R2luREtqNFRCSDd2b09mVUd1MHlTNEVSNVlJdFlVZFNHbW5ibEVISEVJWEo4eEhOZmxBQm9sWGcycXkwVDZhUVdadzdUay1pVElPLUwzdm10UVYycUxsa0c3eERxMEpiLTVMc1dfM2dpUEUtZ3NIT1AwLVpuS0xidEVwTnVFNVNlaHlNeWZkTmQxU2VFSFB2MnJZNnhnbEl0WmhJdm5JMVFQTHZTUUc3a1JEVF84QQ?oc=5",
      "fecha": "2026-12-21T23:58:19Z",
      "medio": "El Observatodo"
+    },
+    {
+     "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
+     "fecha": "2026-12-21T14:32:22Z",
+     "medio": "ADN Radio"
     },
     {
      "titulo": "Ministro Schalper descarta modificar cronograma de la Ley de 40 horas: “Este año son 42 y en abril del 2028 son 40”",
@@ -466,18 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
      "fecha": "2026-12-16T14:01:44Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Becker propone revertir las 40 horas y dice que Alemania trabajaba hasta 100 horas para reconstruirse",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOXNvU3J3NWxGVFhuQ05Fa3p5RldNLUNSaHFjNlFNWjM0dEl2bjRtcGFHVGtoenFzOEMybmJ3NGM3WGJvT1dwckQzS29xQUtlLXVmZDZwVXNYa3BNbXM0VUhETEhhWS1va1hvenowcW5hQ2p0NVh0VktJT3dkUHZPS2RWYjlOcFJzYU5ocW96cm5IbzVSRGpBX0RsaDVIeGRQTFVrSE43czFMX3JnNXlkQXl4cTU4TkFtdE5PZEswYWFuWTNpMlNwNVBKVUlsRG9DUnlqOXpCVnpwZ2tDeFU4WVhKMHFpUXVZa2NGTW1TRkJ6Q0tVbXdLUXk5RkhWQQ?oc=5",
-     "fecha": "2026-12-15T21:54:15Z",
-     "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Chile. El giro ideológico de la Dirección del Trabajo bajo Kast: exdirector advierte que está dejando de proteger a los trabajadores",
-     "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWDQtS29MMEhwSDZkaE9wYTM1X2x4TnRadGVJazVPa05uR29LXzZoR2ZMSmN6UkEyV3U4WUdiVnNSQ0Z4bHJsczdONmVNOXVjRlJTZjFSajZwM3dVdWFoZF81YkVHRklyVnp1M1AtNllxYmJTRFh4ZFd0Sk5TT002V0xUNWFJN0pqei1uZnBOYVZJeDY2dXV5Z2ozUDM2UmRSRnlNeGc5emQ4WVNUaFQ5VGxya0x3WG9nSmpUWHFnTnl2YmE3MldlLU15REd1UTRmYnh6c2psQWxtUGU1U0VpYnFycUo2ZG1CM0g2RHNYRXNkdkJtakVpeXB1ZXhuZEt5UnBHblFYZlZhMmpwWUE?oc=5",
-     "fecha": "2026-12-15T17:22:05Z",
-     "medio": "Resumen Latinoamericano -"
     }
    ]
   }
