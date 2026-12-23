@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T02:54:08Z",
+ "actualizado": "2026-12-23T11:48:38Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -71,6 +71,18 @@
    "clave": "portalminero",
    "nombre": "Portal Minero",
    "items": [
+    {
+     "titulo": "Ministro de Minería y CEO de Anglo American abordan efectos de la emergencia en Los Bronces",
+     "enlace": "https://www.portalminero.com/ministro-de-mineria-y-ceo-de-anglo-american-abordan-efectos-de-la-emergencia-en-los-bronces",
+     "fecha": "2026-12-23T00:00:00Z",
+     "medio": "Portal Minero"
+    },
+    {
+     "titulo": "Los Bronces: remiten antecedentes al Ministerio Público por posibles infracciones con implicancias penales",
+     "enlace": "https://www.portalminero.com/los-bronces-remiten-antecedentes-al-ministerio-publico-por-posibles-infracciones-con-implicancias-penales",
+     "fecha": "2026-12-23T00:00:00Z",
+     "medio": "Portal Minero"
+    },
     {
      "titulo": "Ministerio de Minería reúne a especialistas de la industria y la academia para abordar emergencia en Los Bronces",
      "enlace": "https://www.portalminero.com/ministerio-de-mineria-reune-a-especialistas-de-la-industria-y-la-academia-para-abordar-emergencia-en-los-bronces",
@@ -146,18 +158,6 @@
     {
      "titulo": "Codelco y Enaex firman contrato de desarrollo tecnológico para el uso de equipo robótico en la División El Teniente",
      "enlace": "https://www.portalminero.com/codelco-y-enaex-firman-contrato-de-desarrollo-tecnologico-para-el-uso-de-equipo-robotico-en-la-division-el-teniente",
-     "fecha": "2026-12-22T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Sello Lickanantay lanza su catálogo digital y vitrinas para llevar la artesanía atacameña a nuevos públicos",
-     "enlace": "https://www.portalminero.com/sello-lickanantay-lanza-su-catalogo-digital-y-vitrinas-para-llevar-la-artesania-atacamena-a-nuevos-publicos",
-     "fecha": "2026-12-22T00:00:00Z",
-     "medio": "Portal Minero"
-    },
-    {
-     "titulo": "Puerto Ventanas inicia embarque de 31 mil toneladas de acero verde producido en Chile con destino a Perú",
-     "enlace": "https://www.portalminero.com/puerto-ventanas-inicia-embarque-de-31-mil-toneladas-de-acero-verde-producido-en-chile-con-destino-a-peru",
      "fecha": "2026-12-22T00:00:00Z",
      "medio": "Portal Minero"
     }
@@ -246,6 +246,12 @@
      "medio": "Reporte Minero"
     },
     {
+     "titulo": "Alto ejecutivo de Anglo American no asiste a reunión con ministro Mas por crisis Los Bronces",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUs5UFN1ZV9qTUxCRHVBd3MzUTQySTdJTDhqUDg3YkZoUk9OS2dIV3J3ZmR2LVRSRzNfWUF6aTRpaEV4SVFjMHdDajdfeFctSkgtTWl6U3pOSWVwUFdvZFpHTm92Z3BLS3hpR3NCVG9CNDFMXzFxRkdyTERpQWpSZXd0SWt6YWNXT1QteE9NQVRhV3lzYWVLMi1BbDh4YkJsT0NfLUhEQ3NSUm9nVUNfTlE2UzZWdw?oc=5",
+     "fecha": "2026-12-21T17:57:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
      "titulo": "Tribunal autoriza frenar Los Bronces por 10 días tras nuevo derrame",
      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0pvOERYcjI1TjNwcjFqOFlvSUlTZzlDaFA4RThaaTR0bHA4U2J1cmFkaUVvZ0lyY1FRLWZDb19XX3l1VmhWUHRaV3VEeG9hY3VCZG8ybEdlUFBlT20yMlZqVE1fUlJaYnNzc2E2Y1c3U1VqTU1qS3dlb0tiR0RaRkU0UzJPbm00WWJzdTF6ZlFlcjBhYURhMjdRR1Uwb3lzU0lUYTNuUnh1RjVVY0hIVTNVU1pTVEpVQmc?oc=5",
      "fecha": "2026-12-19T15:24:00Z",
@@ -300,9 +306,9 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Sernageomin formula siete cargos contra Codelco por accidente fatal en El Teniente",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEJOd3RBMVItVVFXTmVYQkVpMzlCRUZMcWJ4akZyYmh5aHhSbFNzVFFveHZTS3c2VWExZ1FpN3JzT2x6V1hrSGJIbDBxYlNaaE9OWFZqMFBpY0x0Tkp0bXN4QUlrOXh2X2pkUWRRalFEa1RfbkFZX2Z3SVVlVE5NVEFVMlNSb1BxZDdSenRKNnVBUWM4ZlNxaHhJMGV3VElfam0xUjFkWmtiQ3ViWnFQTUl2bw?oc=5",
-     "fecha": "2026-12-11T13:23:00Z",
+     "titulo": "T13 C37: Nuevas alternativas para la producción de litio en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1o1WTViRHNVLWZZUml3QTRrV1o0TFM1Z0IzTFRrWVFNSEw1Ni0wQU9KeXZyQ003S2VWOXhSVGFBSmZOVm1NUW83eE1Ud19mVUhETnphRzVQYllkVUc2MzhoVVA0aVZad0hyT1l1djhMclE2cmMzUDN5T1NaU3ljWE9mV2drZ2VrOVRCcnhJczJqOHNnUmhLM0RWVE1CT1k5UnVaUldIbG9EUmxRNWtOeGdDb3U0TU1mNlZTa3I0ZERKaExOb0dF?oc=5",
+     "fecha": "2026-12-10T16:32:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -315,12 +321,6 @@
      "titulo": "Cobre cae 1,09% a US$ 5,52/lb en cierre de noviembre con inventarios al alza",
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3U3dmxReFJ0UzVqTDZRV1VqOGtfNU9LTEZJRTE0VjlIdmpqeTVneGJVM1VIV2xva3YzX2dOWGh1eGJUZXlzRDlBVXJoT0N3dzFSVk5EMFN6dzdjYzV1X2x5dTh6dEdoY0tvSjFvUEFaSm5wWjFZUDJhY09CeUh4QV9fa3VJczNvdGVVMTBxSllNaHBKOVpfM2sxMWhqYVM3d3NuVmVVaEdzVWVGMEd5REptSEFlcDcxeWJlUGwtOA?oc=5",
      "fecha": "2026-11-30T08:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "IIMP propone cerrar Reinfo sin renovación e impulsa nueva Ley MAPE en Perú",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN2g2MmMyZkwwaFBxQzdPQWZyREVSMFJITUtBUGxaaUowckNZaWk5OHBrZ1B3bHFhcGNPWVpVcUc2TWVPOGtPbFU4M3Jtd3JNemk2NnFkWk85NnY2S0Nycm1uWGlCOGtpYllUeXFrOVVGbW1HLXdLVlg2b0RHbUtONVlSVzJ3TW9mTFFnY0ZYVXpTM1lVQnREWGR0ZTlOYjE0N0RhWTBWRUtfSm1X?oc=5",
-     "fecha": "2026-11-29T08:00:00Z",
      "medio": "Reporte Minero"
     }
    ]
@@ -396,6 +396,12 @@
      "medio": "Radio Las Nieves"
     },
     {
+     "titulo": "Seremi de Minería de Aysén destaca nuevas medidas del Gobierno para fortalecer la seguridad minera",
+     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPamJBc0ZLR2h4NG1WNHl1VTZ5Z0R3cGp4LUhvN1pMTUdJZkxvQmMzQ2owMUROMzB1ZVZMMTZjazBoamVHS1ZKZWtHSXNQdjJWM2ROb25WZDR5dWpNOFkyeC1xUHA4Q0Z1SW1KRVhEWUM4MFduZ01XMk9JWms5cjJHbzRNcEZfT0RoaVd6eUtaLTFfRHFvZmNaMTVCX2JTUkNTZ0pxOTdFWWd3YUtVV1BmcFNxdGFJZkxzUDBNaUtJY05yMkx3RnJYamwzc2w3MmfSAdcBQVVfeXFMT01XRlN0bmFGR1FzMko3djNURUs5SjlZY1UwNE1MZWlua1pxUW05Nnl4bzdEMjhRMjRvUk5fX2VCZTBNREpWMXo5b3o5b3pfWU5kcmpYVGNNX2lVSUFGak1ZQk02REUxM0dGMkRrc3NhMFJoY0ZpWTNDeGJKZ25UOGpjMlZHVkZaTGcteXZzUVhJM0xjN0xuS25PMXhRTlR3ZGUzQkNPWkV2RU5zcWpPRHVxSGp3NHFYTmJ2SnpteHpqY054UVJ2YmhhN1VpX3lNdFdzWFhQUG8?oc=5",
+     "fecha": "2026-10-22T07:00:00Z",
+     "medio": "Radio Las Nieves"
+    },
+    {
      "titulo": "Encuentran oro detrás del Parque Nacional Queulat en Aysén: proyecto se define en Canadá",
      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zeVhDY0FBQm95U2dNT3VrWS02bkYzaUxXQWN4ak5WZHhzX2N2TWpJeFVmYWJ4UE5iZGh6VXRfNnVCX0NKbHJSYzBEZDhIdHZta0llVGRJUkRZdDJIRk45XzVwSm5ER1lpOW0taUpJNzVoYTVLTWQ2dVNB?oc=5",
      "fecha": "2026-10-19T07:00:00Z",
@@ -412,12 +418,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX0lob0xDUmlJZm1FcnFFS1kzb2xNeEF6ZVlDWUtsZ2ViNllSTHdsQXdDNzN0ZjFMbG81NC0tbjVZZ3Y5SGNKYUZGY0pzNnE4N1BtZWxySjBNRTRobWF4NE1vcDRhTE9pdk84Vm9VcnVIYVUzMVdPSENoZUlkVF9tcmxfU1k5UUh6ZmRnWTBxVXVoMm13djJHWTNqakRIek1VZ0FTYlVXdWlOT2hwMjh4NWx5amgtTGJ1SUU0X3Y4Uzk0YXd6dkdRZlY4TXU0V2ppbGJ1TlpJZkVwVjhDb0NN0gHnAUFVX3lxTFB4QUtreXZXNUpJd3Y2YXhQUG1zc21nM3NVVVY3SUkyamE2M3ZHQi1lLTNhNGFkMGhyV29XdEczaDVwSTVEVzZDOGYzS1NtMEp4QkZCLUh2bnhudkd6d3ZzelVnSDFzeUJ5SXc0N0lUQ3hNQU5nUS1TZjhXazFYMUp1LU1oSVNuY2ZUOXJpbTR0UkQtaHZyWnFsZmo2c1FuZVFJcW0tR1EtR3NEMVhsRUVFRE8yZnRQdXNPMnowWGdJdjNtS1NfTkdEa0F3TkR2YWtzbTFBWmFHMWFVSGY1RDJqUU8xbzlSNA?oc=5",
      "fecha": "2026-10-15T07:00:00Z",
      "medio": "Radio Las Nieves"
-    },
-    {
-     "titulo": "[Opinión] Oro aluvial: una nueva oportunidad para Aysén",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZXIydWNFVlhTYjl2NEtINUpHRFFPTV9xSTlIUUV2QzZpSS1UOXloVHNqbmd3VFJ0MUZRM2dRTGF0Y3h2c2xxSi1sZERqLTEyZmVPUVdrM3lxR0dyUlVyMlhaNmoxLVpmSFpRR0c3cTdXT01lM3NtREQtR2xfZzBUdUJwclhEcjBPSDVVQ2JFWQ?oc=5",
-     "fecha": "2026-10-11T07:00:00Z",
-     "medio": "Radio45Sur.cl"
     }
    ]
   },
@@ -465,7 +465,7 @@
      "titulo": "Mediación obligatoria de Sindicatos de Minera Centinela termina sin acuerdo y se hace efectiva la huelga legal",
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLXhOUHQzLUtvVzZ1clo1RTZaZGVqN3FpVlFkQ1MtazA2eFNOeWFwSklnVnZaZlpqck43MG9jcjRXUDNqd19wczBnQVN5N0htNER0QWNBa21KaG5JQ0t4ampFNlBaOHE2b3BDODNhQm5RcmRWN1Z1QU93d0NQWERnbzYxQXByUEJzRUNNSEZvZmJwaTBqOW1CTEZXUTFqYTNmbXBiV01UZFZQZ0dYVlhMemhyV20tYk8taDQ4ZTJ2NURGOHZYUlFqM0hB0gHSAUFVX3lxTE16MkJXVWpLNkN4ZWxfNWk1OGt1eXJxbTYzNV9IU0ZRV2l0czhtUDFobGJoWE1qZVJXZWVPam1JTTMyeVk2LXBiOEZDb1NsZzRXZGYtMHJLM1hMQTdlZWR4YW5HVktqVUNZM3Y1UllGeWhVTHUwdkVmOE9FTTg3TDlDOFgyaVl1R242c0tSakRVRHR2ZXA1aW9ZUHhFWC1YU3NSeENCRWtMSDRJVWR5TkJBZ1pwUVJmaE50QjAxR3N2WUFveEE0cVFYREZEbW1oZ3FNZw?oc=5",
      "fecha": "2026-10-08T07:00:00Z",
-     "medio": "La Izquierda Diario Chile"
+     "medio": "laizquierdadiario.cl"
     },
     {
      "titulo": "Antofagasta: Se hace efectiva huelga tras fracaso de mediación en Minera Centinela",
