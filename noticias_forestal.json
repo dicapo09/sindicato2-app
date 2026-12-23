@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T21:40:16Z",
+ "actualizado": "2026-12-23T02:54:21Z",
  "fuentes": [
   {
    "clave": "forestal",
@@ -198,6 +198,12 @@
    "nombre": "Forestal en La Araucanía",
    "items": [
     {
+     "titulo": "CONAF refuerza combate de incendios en La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGlJZkp6TFB5OVI4SUxhcFdranRadUFVaDBRZG1OaEtOWS1qTWMzWUlRc2MwazN2c1VpLW45UDRYbzVLM2k1MHBrS08zWC1TbnBMZHl2b0hrcGxKY0VGSm9rQndqWEdkNVhDNTJFZll4MG1MNk1uSjZLbnlUMUl5WXQ5UQ?oc=5",
+     "fecha": "2026-12-22T20:59:58Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
      "titulo": "La Araucanía acelera preparación contra incendios forestales: cortafuegos alcanzan 96% de avance",
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWThGcjNTZDh4UzV4WjlTRmJsM3FOWmVkUnNRQTlzTk9FblhjRUpLUlQ4cWFqV3ladVdGc0d2OWFORC0xbW5vRDZHVDdGVzdLSUMwOTdqSUZEaFF1VlJWNVFTcGdUYnFQVlJ2QlRLWXlnbzJva25lUU50WDJaSm1xY2RZWlNzZkptNHRoY0tlTHRWdWNVcnRTdTNaeU11bkZxcHBBVzhqNHNwTUZpZjdBRnZPejk2ejJreFA4?oc=5",
      "fecha": "2026-12-20T12:51:31Z",
@@ -235,8 +241,8 @@
     },
     {
      "titulo": "La Araucanía refuerza la protección de sus comunidades educativas ante incendios forestales con programa Escuelas Preparadas",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0w4M1VfcXJqMjluMVFwRzFVd3BMa0pNREtqSEJyQVlxazBsY0dKeEFiQ1p0dzZpMkxqb2wyLWNlM2JwYThkZk1SbTZBTzdOUTRyQXlWRG5YclVJZnU0ZGk5aTA2UktqUlZxY3J2dWVIZGhMZHh0VG9nWC1lMm0wQUZCT0hYV1N5SXhOSUhXMlp3QTlwekdzc2V0ckJhcEVLNVE?oc=5",
-     "fecha": "2026-12-09T10:22:34Z",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSWdDb0RYdy03U0hjM2Rrd3ppTWJXQTQ5d2Mzcy1QQnQxX2x0UmJsd01KUVhQWlc1WXFUUkxVYVg2S19VTWRVemtCMWRMTTVMbEZrZGU0azRob05weUdmbnFHNUJpVy1McFJEdU83djhUQ3Jjb3hhVXBZd21ZRWFzRG05NzI0dld4X0xvTEhJN3FfSmJFcFkzdXdhYXZVWkcxQlE?oc=5",
+     "fecha": "2026-12-08T08:00:00Z",
      "medio": "SoyChile.cl"
     },
     {
@@ -246,16 +252,16 @@
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "Escuelas Preparadas: 60 establecimientos de La Araucanía han participado en programa de prevención de incendios forestales",
-     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDFZTjZqSGFRNFZfOV9qZlBndE9xYmVUNnNNVmpXZTdscWNWelNIM192Ukh6YnF1Q0RseldrQUlTVEdnZk9Pc0w5elEtWUJnS2dWYjNsSUE2QVhPb25OVEFtZ3pYR0c0a2hJcGVKdWxQQk1BRVI5a21RZTA2YjFDR0VaVzJVeDVnVVVr?oc=5",
-     "fecha": "2026-12-07T08:00:00Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
      "titulo": "LA ARAUCANÍA REFUERZA SU PREPARACIÓN ANTE INCENDIOS FORESTALES CON CORTAFUEGOS, ALERTAS Y EVACUACIONES",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUW02ejdBZmE1NGJLdWJyd1BMMHgyNlFnUk9sYVhGX0RCd2JLNWlsNzVZdk5PbmJtVWwxeF83RDN3bkhJSmFGTWhCSlliQ0VHN01MS2hITnl4NWp4YTRvQVdKa0J4NVhIbWtwUG0yakkzVFJnOHJnZWRlWUwyajRTUjhwbjJ0X0U3aG5NNnhJNldHOGhCRlpZakFFczZsVGN1LUNjdWFqcEhtdEZpVGRVaDRlVS1sSFZDZFBzeUVGeGR6MHZvd2JFSVhlcjVpUHRNTEhWUkRTcFNHVjMzc3Fn?oc=5",
      "fecha": "2026-12-07T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Escuelas Preparadas: 60 establecimientos de La Araucanía han participado en programa de prevención de incendios forestales",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDFZTjZqSGFRNFZfOV9qZlBndE9xYmVUNnNNVmpXZTdscWNWelNIM192Ukh6YnF1Q0RseldrQUlTVEdnZk9Pc0w5elEtWUJnS2dWYjNsSUE2QVhPb25OVEFtZ3pYR0c0a2hJcGVKdWxQQk1BRVI5a21RZTA2YjFDR0VaVzJVeDVnVVVr?oc=5",
+     "fecha": "2026-12-07T08:00:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "RAYOS IMPACTAN ARAUCARIAS Y PROVOCAN CINCO INCENDIOS FORESTALES EN LONQUIMAY",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYmJDRlNJTGpWOTVTcGVROUdJM0Q4TER1MFBzYzBENXIyX3BuYzJJcXpDa25oR1lrV09RajhaMGxheTdzay05d3dzeEJaamt6NUVqc1dFQ0pNZzBuVlhxVU1OSGtnU3ctb2RReFl3N003SC1kOWlsaEVDZGctc0lUZW1UWERLa2ZIV0l1UVY2eHV1bk1SU1R0UUpvTmRYM0JsclpoMEJRU1Azdml2NElnTnduT1NNTk5HVVdFekRwZlRvaXJpQjg0QnJGYlBBZno5ZXZVZDBGRHhaZTJ4M2VXNHRXZ2MtUlhzUm5mR3ZkUQ?oc=5",
      "fecha": "2026-12-01T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "Decretan alerta temprana preventiva por riesgo de incendios forestales en La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnJOa1RVdWp4b1VTRmtwbWg0QTloaG9LT3p1cmh1Q3l5N0pfWXM5YlJKb2x6b0dnRTdOQjZrNUt0QnN4c2tIMmI2WlVKZ21zSW5pLVZhTWFzQU5ibGI4LUdlMks0WFZRVGxpcm1RaXdYakpGZFpjNDF3cFNxcndoU0Q3VkZna0tkaHlia0tyazFSQWtOLVAtc3VaY1lubVdIak1ucldBZDA?oc=5",
-     "fecha": "2026-12-01T08:00:00Z",
-     "medio": "SoyChile.cl"
     }
    ]
   },
@@ -390,6 +390,12 @@
    "nombre": "Leyes laborales",
    "items": [
     {
+     "titulo": "“La ultraderecha chilena le tiene ganas”: Jeannette Jara descartó relación entre 40 Horas y desempleo",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTldUa0ZMOVk2UUJUaFhqVzNtd1UxMUxaMHFRSTZMMEdUbXJ1R1A3OUZQZzhJUnNUcnVxV2p2V3pLeFRmaklVZGFMT2k0UnRnOG9qRUlBNHZoSWF4MGg4SEk3RUVaazdoMTRIMU1DZHR1YnJjbXZnbWlhV3hmdEhrRjFkbVBZTXFEclh3U2pQakxEaGxwbVR0dy00VmJPdVNEZ2lDb3oyVUN1dUFlSmMzRGpCYVJkblA4MGY3LW1jM0lUVnpQTnFrNEdGUFpyOHBLZXpoRXBBQnMzeHM?oc=5",
+     "fecha": "2026-12-22T21:08:45Z",
+     "medio": "El Dínamo"
+    },
+    {
      "titulo": "Jeannette Jara arremete contra José Antonio Kast y rechaza atribuir el desempleo a la Ley de 40 Horas",
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbHVmMkw3di1QNVJFNmFkVlJ4WERsOEpsc0pKX1ZTdW9xNnBWM2w1ZG9rWlhWZVVqeGxucG5YLW02NnR2VWxCR28xa2RMaGZocTY0MmtQM2ZuaU9SN3JVYUtZbGNvUFYxdVpFSHRudFdzdnZ1LUw5UjJWc29zUzI2OHJZUHNMQUp1M2xKRGI1SDM5Nkl3Y3ZDUFVmQ2RQeGtoLU5PRlpEV0I0ZEkzZFFjMGhpNXo1ZVA2cWNtRG5iRk55LTVwWm9YY0d2NmZoTTdsYXZpa3h0Q0hQaHNRLU5JR1lR?oc=5",
      "fecha": "2026-12-22T16:08:01Z",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNmVpeHFDWE55bktGa2k2dWV4TmlsaWdqOTFNcnpZSzJfbUo4emhMRTVZYUxvMGlJTGtpMVVFekFYNmJ2VER3Q1hCc1BvZjd0SmZ2Ni16STBHWU1ZY3FHVmc3MEkwQjJvTkFiTnlrbk5Wek1jLVN4VU5IT2FZRERvOHpwUVVQSmJTVUVfSUFjMDEyQzlMNng1LTJ0dGZwekJzbnpSNGxlRFRyM3ZTbHZ4aWhFS3NRQm5zMlVmTXktZ3NCWWY4MzRFb1FqY1Z0dWhrNnQ5dXU1cUlKcnMtcmVMOXVSeV82dw?oc=5",
      "fecha": "2026-12-20T13:49:17Z",
      "medio": "Radio Contacto 90.7 FM"
-    },
-    {
-     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
-     "fecha": "2026-12-16T14:01:44Z",
-     "medio": "Revista Logistec"
     }
    ]
   }
