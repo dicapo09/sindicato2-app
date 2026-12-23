@@ -30,18 +30,18 @@
   "fuente": "INE"
  },
  "oro": {
-  "valor": 3594.58,
-  "fecha": "2026-12-22T19:27:37Z",
+  "valor": 3602.61,
+  "fecha": "2026-12-23T01:27:37Z",
   "fuente": "gold-api.com"
  },
  "plata": {
-  "valor": 41.31,
-  "fecha": "2026-12-22T19:27:36Z",
+  "valor": 41.51,
+  "fecha": "2026-12-23T01:27:36Z",
   "fuente": "gold-api.com"
  },
  "zinc": {
-  "valor": 3550.5,
-  "fecha": "2026-12-21T00:00:00Z",
+  "valor": 3565.0,
+  "fecha": "2026-12-22T00:00:00Z",
   "fuente": "LME vía Westmetall"
  }
 }
