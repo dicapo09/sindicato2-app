@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-24T17:26:36Z",
+ "actualizado": "2026-12-24T23:14:46Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "INDAP entrega ayudas a agricultores de Paihuano afectados por deshielos",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3FDWlJCYjZxVVM0R3B6OHZ6VkF1czY3aUQ1NHhVdGRMenZTTUplN2VnWDl1SzZ3djlNbzFYNmlzOFAzUFRBdXZQa3VHaVMwOU9CdDVDeWFZYWcxX05weGd5Rzk5NE5iVVVqOTFYS1Y0WEs1S2xFTG96QUZ4dEJTSlNYTU5EbjlRQUN2Wm1hbEQtOHFhVVZ1enRKSVRZbUlSc1VteW43YmR6T2dXY2Z5bg?oc=5",
+     "fecha": "2026-12-24T18:20:27Z",
+     "medio": "El Paihuanino"
+    },
+    {
+     "titulo": "Gobierno solicita no vender lechugas regadas por el Mapocho tras hallar muestra elevada de cobre",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkV1ZTVKanU1U1NsMWdYTVJDa0NoS25jYkRNbVhDLXNaU1NDTW93dnZPTWlmUFNsakoyUWlHRXdlclN1X3AyYldXZ0RJeVFJTEc5a2Q3TTFqSHBxdHk2Y093RXF0STRwc0VuYnN3TzFiVFp2cTFhQjgxSFRPZ3VsVW14S0dyQVJmR0NkaWxWcW1VV3RYUEFCdW52TDljZXYyWDJOLWtZbVBCMnpIb1kzYTVyOUU3X2REakZXLVhNZUxOZlFqZzRvaG43NV9HRC1DWFBlNUg2Rno?oc=5",
+     "fecha": "2026-12-24T17:23:49Z",
+     "medio": "El Informador Chile"
+    },
     {
      "titulo": "Subsecretario de Agricultura aborda muerte de animales en Club de Golf Los Leones: SAG no pudo analizarlos porque ya estaban enterrados",
      "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMmEyMm5WelRNN2JJbDZRT3Y0a3ZlOVRBOWR0aVlGVFdIM0NtS09jczNxZjFuOHUtbHhXS3lxNnkweWtsMThDOXpaN0gyUnJhWG5TN3FSSDNzZ19JRzNHUjY0a1VaVUhSek1LWVUxZlJPR1BqRzhOMTE0MFl2MWdfcl9KcEptWThhLWNFV29kX1d6Q2k3VzFYWnc3eVhRTTg5c182R3ZGM09NNFVPdmtkVGgxaVA5ZGdPM3kzTlR6ZjJldWMxUnFMVXBYa0JIX2tMamx2TUp0bnVaYlkyTUZFdjM4clpfdWNTTGpLNE5tOHFjUFg3WnNVbElBdU9NbkZkYndkRk1vVGlUUdIBqwJBVV95cUxQaDZ6SFM2bGtVNzBvY2tnOTZXSm80aFJfaVVucXdDZHRmU2dMT3RFWmtKZ21iNFZVeXpmMjhFd3BmRlRUQ2NMcXhWb0ljdjZaSHdtbFZRLVJGNW5hbkpyb1c4UENZUkpMbVRvVVhmZ3JyLXZzQlFiSTU1RDNKSi1scmprTWlEbFhLQi13ME1Lc2wtSUhDSDNPOGQwZmNjcTRkeTFIMFZEOUxfM0tUcW84VnhhcVpRTTl1S2tpV01hVVlIOFVEalVtUUZzemY1WWlKaDVEY1JPVllreWZ1RHdfYTZzdXctMDVTeVdxU005cVNqUzc1Mml3ajhEVEE2cE04WnNkTjJNV2V3V0VfVElxdG04eWNZdjVOMTV4SkVDSzJYQS1qV3VWeFFSSQ?oc=5",
@@ -39,12 +51,6 @@
      "titulo": "SAG y PDI indagan muerte de aves y peces en Club de Golf Los Leones tras crisis en el Mapocho",
      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmZka2ZuMF9CT1ppOHJweEZaNldTc2hjdlZFdmFrU3VqTlN0SHIxdVJUbjYtR2xXVDlRRGwzdVFlQnNXWGl5R2lzWTNkc29iMUkyOFhKVWtmWm1ycTdxZnlmdGpfc1JqOFFtQnQ4RllIZTZ5YXJ6YWYzSGdCSzZ1a3JCX2E2cFlDVXhFZQ?oc=5",
      "fecha": "2026-12-23T17:29:58Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Agricultura de precisión: investigación de UDLA identifica desafíos para los pequeños productores chilenos",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTUswc0xYU0FVMmdrYnNXeHlKTFI5WjRYeEFzN2Z1RU4xWUdtTktHQlNfa29kRk43UFhXMGJWM2xyUVNTYmtDeUY2azZqX0o0bzF3N1cyZU42Z1ZJSWhNNG91cEkzNzVVZ3VoUmRTTlB6ZGVrV1J3cXl2TjFyY3ZVSWRSVWhZekJOX1NzZlFtZi12TTRPTzBKWHl2QVc4OXR3WldMamdWOXZVZnlhbDJBbXlQNkwzU1UtX2xCOGh0OHhnRUxCdGJfWHgzaW9RWkxTZGczMENUNFROZ2ZYYkp0LTB3?oc=5",
-     "fecha": "2026-12-23T12:50:07Z",
      "medio": "Portal Agro Chile"
     },
     {
@@ -84,12 +90,6 @@
      "medio": "CNN Chile"
     },
     {
-     "titulo": "Edición genética vegetal: la actualización normativa que sigue pendiente en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHhwZWNIeExsbzdaT09xWDlNMFZTZ3BGR0pZWm5pOXlheUE5SC1VeG85T3VFVUU5M1pSQ2RlRnc4VF9pZXdtWkJlNzlRbXNyQkJNNzloS0JuZm5WZWl4dUFpZDB1c0FmMDl2b1h0eE56MXNxcTU0al9JS216UFQzYlVsc0FGNjh6c0Jna2RYejhXZnFQWER0ckNzcU9TazlTRFdOdjNjZTZLX24xUThHNWxLZE1POUdpM083VHlCSFY?oc=5",
-     "fecha": "2026-12-22T21:38:37Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
      "titulo": "Mundaca y la PUCV toman muestras del río Maipo",
      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NZzVnMGJtS2MzazR6UXBzRlczUHhZSWVVZkY0TnBBSUZUcngxbmhhUXdGY2dTNExYNEVQWUhzbUt6bHpWZzZvUjg5X2wxejdIRXc2WTFKbkptLU1nRXBhdUdld1FGVVJieXd4N1V6Y1NKbkZwZUVPajQzT0tHOXM?oc=5",
      "fecha": "2026-12-22T21:00:17Z",
@@ -102,28 +102,22 @@
    "nombre": "Agro en La Araucanía",
    "items": [
     {
+     "titulo": "CRÍTICAS AL ALCALDE NEIRA POR EL RETIRO DE HORTALICERAS DE LAS CALLES DE TEMUCO",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEJfVU16dlRJVTRaODBDUlJkN08ySW1ZZXd4VGF1Z2ROWklUaDZRRkpRV0hPVTlEd19lMGJKZXFLUGdNZ0RnVDFGWm13WVNfTGVrRWVORzZIMGU1eVl1dEM1bEp4dEF2X0FCTGM5elVSUngzVm5WM0h5dklDVUhacG9tTHE1cmtHMnMteUhhcHVrUUpXZk51b0JoUWxrVHRYU2FBeHl3OFlud051RHdxS0M3RGhuLXF2dEFCNFBPQTBpUQ?oc=5",
+     "fecha": "2026-12-24T12:33:53Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
      "titulo": "EMPRENDEDORA RURAL DE LONCOCHE INAUGURA SALA DE PROCESOS PARA LLEGAR A NUEVOS MERCADOS",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnZoYUFsN0laRlpaSXprem9LYW80bUtMejRVSEE5dlMza3NDa0lDckZKTGdlNkRXNk16elVzZEZVajJjbEx6djBnSUhyN3djUjM1eDdIUUhlZkljWTVORnBjYlp2QkFmLW9QYkM5bHFlcWZKRm1zWmJxVTFQUGVtN2ZXUG92dENWOU1yU3gyOWV5R1RJai0tOXFPRVBCcGx4M0tYVnVhOXJrRmhqM3F4c3hBTmU0WHpsa3BnS0xpOG5rQ1dEb0pLVFp2SQ?oc=5",
      "fecha": "2026-12-24T12:05:16Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "De quesos de oveja a turismo rural: INDAP fortalece emprendimientos innovadores en Curacautín",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaUVFT2hTMWV4c25qa1lvWGdhc1hRaC1MRVRwSGtFc2RETnhMREpmR2xVQVJzUHNESlZZNmNPUnRtYTNYSzczVy10amVxM1pNdGI0N0twQWtaNmc1Mm41RlN3ejk1Z2ZNSk14d0w4bmRieE9PQ3ktYlh0T0JnZ1dVaFJhcHNSSHBNZ05veWhDWnk4VmxqWXBPZzV4V3M1ZnNNTDNpRVdfdW9ZSWVSUmVLdVNYYTB1V2hMYmJyNXVSem9uZjdndXVj?oc=5",
-     "fecha": "2026-12-23T22:01:26Z",
-     "medio": "TemucoDiario.cl"
-    },
-    {
-     "titulo": "Proyecto en Victoria evaluó tecnologías para proteger al ganado ovino de los ataques de perros asilvestrados",
-     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTV9EWnFjM3NFclN1TlpmRGZUQWx1eldiNXhhNkFCZlFvTkF3MlVZYUo3NzExSWJjaW1JUnVfVTJ3X1RVX1FIbmQzTXdiUG9fMzJZWkRSU1ZYMEFLWDR2N0hBcHNIdzgzUEFZNmllbDQ5ZTlDeXlZWkxqY3NMNEM0UUxvdnpJWGNKaWV6eVlST1U2SU0tTUdZQUJXOWVqUW9U?oc=5",
-     "fecha": "2026-12-22T21:33:36Z",
-     "medio": "El diario de la Araucanía"
-    },
-    {
-     "titulo": "DELEGACIÓN PRESIDENCIAL ARAUCANÍA DISPUSO DE UNA BALSA PARA PEATONES POR INTERRUPCIÓN DEL SERVICIO DE TRANSPORTE EN SECTOR LOS PINOS DE QUEULE",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQM1hqTnVGUFdGaXZZVWhrdi1sVTV3bXlLQ0RWZTlUNFBJY2xuRlVjOTcyY0Z1alFUYTN0MzFQc0l1dmtMOC1mSm42MDd0bm9EUnM1MHJBb2NWclZwUk1QcTh5ckk1ZTVDcG1kVkdlZEpDaTVGSlFWaS1VWVQ5d3ZQRHBPOVZURWptbDN4Zm56d3dhazVMZDhPNnhLcm90YjJZT2FEeTlNbFQtekZxdzduTWdKcHdMWEI0Ylpnb19zM0tVdERIRWtmTldYTnJDZG84aXpDWmFabkprSE93Rk1uendTT0Q0a3UybFlSMGQzdWFtUEhTUzhDZ3FzRGVWd0tsVkNuLUFB?oc=5",
-     "fecha": "2026-12-22T18:04:50Z",
-     "medio": "Alerta Noticias Temuco.cl"
+     "titulo": "INDAP FORTALECE EMPRENDIMIENTOS INNOVADORES DE QUESOS Y TURISMO RURAL EN CURACAUTÍN",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnk0NjZnNTJwQnZKeGtEajNrWTEyZmQ0ZVA5VDNfeTluRHZmY1kyaDJlaVRGZ21peVlPYk5NaW9nM3hsMktXemNrdFVKSjJiMmNOTEtHa0dWeU1DVWNCa2V5THlkd0gzOFk5eWF0NGdTNVcwR3BSSm1xN3Z2Nzk5RHVjREVRWjNzbjhDZXM2S2tOT3I2S0pva3pVcy1xZ0tKVHhKY09YbWdjVHphWnlJbmhCcUtHaC16RjhNdHZONTZkTVNZQklr?oc=5",
+     "fecha": "2026-12-22T21:34:07Z",
+     "medio": "araucanianoticias.cl"
     },
     {
      "titulo": "INIA CARILLANCA IMPULSA LA INNOVACIÓN Y COMPETITIVIDAD DEL CASTAÑO EUROPEO EN LA ARAUCANÍA",
@@ -136,6 +130,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWVwemFzR0w1VDZmZWtrNDNlWXNoZDNVR2xpVXg4YWZFSFNVZklRSEF1cWFXYjJJWGRZbE5EUEZyNG9iclNGUHBCV2ZrMUhlalJLbVI2OGhGTXQ5ZXZKNlBsMU5XbDIwTFM2dE9rdWNXUHUzdEtKcFE1WmRjMFp2WmVYVWFvMGtwdXJuQjA2ZW9qc1pNRG5aNGw3aGNLaV9mYkhYSWF4a3BreVRKYy05ZmlzdE13RHRqZGZYbnB3d2VXWjFLd0VFVWlSSGlGMzFLenFwa1EtOE5tNkU0Xzh4MFQtY3gzVFpfd2xV?oc=5",
      "fecha": "2026-12-22T08:00:00Z",
      "medio": "conadi.gob.cl"
+    },
+    {
+     "titulo": "La Araucanía concentra la mayor inversión del país en el convenio…",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOHUzSzdwRUM0WU1UaGpORmtiUWxCdXdWN3pjcXR0QmxLSHR5WWxQWENmczk3ZTNqaTYxX1hjTkNCOV93QURkMkdfdFpJRUt1SFBWYXBFeUpwMEhGOUIxN01zaW9OM0lKc3RLaUxyX3JUNktKUmJ5UFczUTVVMnpVVndqdzNmc1Fkc0xvTHNWRHpqRVZYOHhNSUlIZWhEeVk?oc=5",
+     "fecha": "2026-12-21T09:38:33Z",
+     "medio": "pulsoangelino.cl"
     },
     {
      "titulo": "La Araucanía concentra la mayor inversión del país en el convenio entre el Servicio de Biodiversidad y Áreas Protegidas y Conaf",
@@ -174,6 +174,12 @@
      "medio": "Loncoche Informado"
     },
     {
+     "titulo": "La Araucanía produce papas para Chile, pero depende de otras…",
+     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZEhXdlFzZTh6YW9oS3JianpwaUxGWkRFUzNFOFltaGJQdXhmaFN5cWEtSEsyTTR4OXlkWXF6c1JCYi1BWVI1bUZmUFo2YlJlWGJWS2gza0FyZUM0ZXVESFlhdl84XzZVWnd5VWxaQVZXUG1WY3Y5RnViazREeF96VGdReGstUlVVVHg2dUlDYmc2Tlpqc1A4?oc=5",
+     "fecha": "2026-12-15T01:50:28Z",
+     "medio": "pulsoangelino.cl"
+    },
+    {
      "titulo": "Semilla de papa: La Araucanía depende de otras regiones",
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzM0dzdSVjUyRjV4V1dsWGZqM3JHdFp2eEVFaGttSjBVN0lFT1dCOW1rUlBZVlpCN3hBMHlYV3pId2F5ZEJ5aG9NQmNWV2dRSTg0WXg1eE9Sd19fbFJUZnZ4NkMzWTYzOVZlWWo2RWxKWUVEbGY2VVBZNTJtdkRyRUpTUC1QVkRvVmtNcGhua1ROUQ?oc=5",
      "fecha": "2026-12-14T22:50:28Z",
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSXlrQlUzRGFIaS1LRDkwSHo1dGFReTFvVkMzLWlobGhlSm1VT2ljNVhPTzZwM3VoMnhVQlpZTWgyWkFkLW9ULS1sUVg3SHFYMWNaN0hCNVVBVkw5NHh2SEtrZVN0WjdWSjN1dEU2cnRDZWltbkd5OXNlS0N1NHZxUlN3SHVzMUVIbVUxaUJJM19oTlF0a2hvRGRRNG5raDdONW5YUTdwWXlfTjZvYnZMZWlBZC1SQQ?oc=5",
      "fecha": "2026-12-14T20:29:13Z",
      "medio": "Diario Tiempo21"
-    },
-    {
-     "titulo": "La paradoja de la papa: La Araucanía lidera el cultivo en Chile pero arrastra una histórica dependencia de semillas externas – Novena Digital",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbEFQSFBxenhqM1R4b1puYUNsWU9wblJiQVp0YnBCcUxteV8zNXhWVElOejNCdmdOa0JlTFJCeGpCM3l0bk41YjloZzRycVhLTlp6RGw1bGJyN1pJUmhJaU9CcmtnNFJTOGtpRFFscTVISmJuWDlXb0FxV0VIdERtaW5EV3lwMC14MWswQVlDNS1tTUcxMF9MSE9udDczS05NT3hRQi1tM2FQdTlOdEpOZU4wLUFEbWJ6N2hEUGQ1MkZKWm5WbGt0QTJLYktZb2RvQUdPSGo0WmdYbFJyTVRaN05zMA?oc=5",
-     "fecha": "2026-12-14T18:30:01Z",
-     "medio": "Novena Digital"
     }
    ]
   },

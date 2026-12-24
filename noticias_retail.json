@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:26:27Z",
+ "actualizado": "2026-12-24T23:14:36Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -102,6 +102,12 @@
    "nombre": "Mundo sindical",
    "items": [
     {
+     "titulo": "Gómez Urrutia resalta la unidad y lealtad del sindicato minero frente a las amenzas externas a la economía de México",
+     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYTVYSDBfa3hnRUVMZmR0NFRQaFVkclBZWGxodHpZdkN0RFV4SGtuTW5tTElZYVgtcTljdkxIU2dvM3poUGR3U1BHa3Mxaks1dXFJcVN6YkZGNV9yeHEwR0pDRk1wejVsZFhveW1TTUZjYnphcnZodGZwVWtoNkhFR0dRNF96bUVOWXVTUnhfR2RIcmgzY3pIM1ZFRE9PVFd3YlZpRDA0ZFZQNmFuZWpUQnNWeHpzSmVCb0tBVVZRTGhzYzQ4dk9wbEZ4RnB6bWh1My1UQ0dISnpyRXItbzI4aE5obUFCVTY1VE8xdmJGbmdpUk03MzhtWXdUaXZkRVdx?oc=5",
+     "fecha": "2026-12-24T21:07:00Z",
+     "medio": "La Jornada"
+    },
+    {
      "titulo": "Sindicato denunció a Ripley y una cajera fue despedida semanas después: Corte Suprema rechazó su reposición, pero mantuvo su indemnización",
      "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lc3hHWWVoMUhwXzNfZGNvbmV3QWlNT01fUHlfdEpLQll0REF5d283RW5MMTZLX05CLXh3SVhsbjNzZGxPaHVIeHU1ZVhHLXV1UmwybmpaZVRvUkZBa3ZlZFRtRGN5QWt3LUg3a0ZCNU4?oc=5",
      "fecha": "2026-12-24T15:23:09Z",
@@ -132,12 +138,6 @@
      "medio": "Cooperativa"
     },
     {
-     "titulo": "Fiscalía pide prisión preventiva para 13 de los imputados en caso Fadechi, incluido el líder sindical",
-     "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVFZDcDVhZnZ1elpkc0pIVDZrZHA5Rndwd1MxSjV6Zm0tLXJOQ3gteUk4al8wekNZRk5FVFFDVkthUG5wQWl2TEwzbDc1Y0JwVVF2aUlSckR3aVh4Y0RpZTRPQ0FoeEdXWDYtalJ1VUhrSEVZR0NoUW5tQ3BzQ1hwd2dSZGNEbjZleE1VRTA1ZllZc0p1NDZsVy1FZGh6UXRyUTZ5b3Rxdlg0MEFSU2VhanpHbnZDbmRQT05kNXFrWEpiWThPUnlieGZRQnhmaUZqM1dGZUtvSFJyTjJXR1FJbU9nRHZxRlItR3pDTnZFYjhhVTFlVjdfLXV5Sm9LeU1wRmh3U2pkUnlaVHVfM3c?oc=5",
-     "fecha": "2026-12-18T13:02:14Z",
-     "medio": "BioBioChile"
-    },
-    {
      "titulo": "Líder sindical vinculado a una red criminal queda sin abogado y envía un saludo a Osvaldo Andrade",
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanFHWXZDMEl5N1V1VU5FS1ktQXg4UkJVMmRTeU1YZVRFZUFYd0hpUUNUZG9vNkNTbXZjc2hsT2xOTVNlTWcwRzRyaXgzRkxLaFBIX0ZjNV9SMGFjQ0NjOGdmVDVYb0pORDhJdl92RGFwekM0cmpSS3V0NXpUY2JVSnpXVkcwOUxWX2JBSUMzSXlGZS1qc3ptbjFlbnozQ2ZDS3g2TlBYY3RlTTFfcjZSSGllRTRGTE9oOVY4ZGFEMm0tV2FEdXlIU2taa0xsLW9JUDh1UFlWQQ?oc=5",
      "fecha": "2026-12-17T16:01:44Z",
@@ -158,7 +158,7 @@
     {
      "titulo": "Líder del \"sindicato mafioso\" tiene una piscina semiolímpica en su parcela",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM2ZHdHJNX0pWWWZtYlN6b1hhUThPaVUwNWVOVjl4eGMyRS1fNWhRa1Y1ZkhsT3ZnVm85SERvUU1qdFYya09RVDkyY1UyWXFZdnQ4T0RiSG8xLTZadXI2emYtbGpaLUVnUmM0QWdPaFNYSjBSZVdhdmVkaGxBVi1sSmZHN2tGbWFIYWs5MkZYY01EYzFuVi1DLWc2QmYxU1lOTVVzWVJkNk5xV3R2QVlGWldydEpUbXdad1kxeTJlWlZtV3ZacTI2cTNjczBLMHYxLU9RNUpwZ0hDeGRTVG9V0gGMAUFVX3lxTE8yNFJRblRoVWlvUkxsR1AwV3lQVzM1Q2lXSWpvNm0tWHFGaHcxY1gzVGVEM29aZHZZNFhQcFlHckN3STdGTTFZa3ZUTlQxbUFvUngwUXBkTE1YNGtTeGFmMUJSZ3B3QktRZmlJWDNDMWlGdENFZ3E3MzVfUWRUczgwMXdTU2tnZXcwUUFm?oc=5",
-     "fecha": "2026-12-15T17:28:00Z",
+     "fecha": "2026-12-15T08:00:00Z",
      "medio": "Cooperativa"
     },
     {
@@ -198,6 +198,18 @@
    "nombre": "Jornada y comercio",
    "items": [
     {
+     "titulo": "Quiénes pueden trabajar durante un feriado irrenunciable y qué dice la ley sobre su compensación",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQT0h6TlVCd09pOU44MXI1VU1aZVp4eVpmZmNZNWI2b1J1UHFoWFJmczctTDRUV1BNYTc1X1JFa0s4SUhqbFhWQmVNQVJvd0xCOFNLZHZDNzBfNUREazdSRHh3M3lUeE5kOHowV1VWREdsTWs5UFlxRHphVFg3alFZcl9DLXFXWjlVdi1zMVJWblVRLVhpODNxdUNhRlM0VnBKLVBiV001OHp4dGU1aFRhdnZjaTJ1a2U2X0plRUxXRi1KRHlmQTBlNkl1Z05jc201YzBYSU5FcmUwX0ItQXQ2SXRSTVM4WE1BZzZRWVZkamVfeVVLLVVqajlYanJlUQ?oc=5",
+     "fecha": "2026-12-24T20:43:25Z",
+     "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Feriado irrenunciable por 25 de diciembre: Revisa aquí las farmacias de turno",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGU5V3lPWWlVM1RZLWZZRE04TTZrV3N1YTJ6MkY0ZmZxS19VUXgyaE1tNnRUemwwZDgtUGl2cEp5SXRqb2FPLXBzUGZ0WlgxQk5aTE01TnFoWWQzb0xFckczcEFMbW5zdEJOdS15bkhHdXprV1J6X0E3VEJaLVJ3QWxxRdIBiAFBVV95cUxNMGxEMmpNQWd0Vkh5Umc3dWRQX1VhVVN2Rm1PcGxUc2l6MTZVdFNJaGZHWXhjWmI0V2NsOFltY1BIR19BdFVlcjBZcVVyQUdFV1oxUnJOTWdLTTl2a1NzQjlnNG9lRjEwbklsZ0YxcEUyd05UYUZZRlZPRk5hdDdpR3ltS0xCQXh2?oc=5",
+     "fecha": "2026-12-24T18:04:00Z",
+     "medio": "24horas"
+    },
+    {
      "titulo": "Feriado irrenunciable: ¿Qué locales pueden abrir este 25 de diciembre en Navidad?",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFpfTHFxSG5uWHF2dVl1Nzk3LWpwT1VXbmJGd3Q5U1RSaGpCRFc4Vko5WFBHdHJnTlBwMUJ6c0U1djJma1hnYVVVU1pHRC1zdVdXQ1l0cXdEY1d4QzAtNV9KRjJvRTg5QTVINjNaS3hvWUZZMjlNTy14bU9pOVF3b21DdnJodUlsRktOSG96b2V0RVJvT3ByNjJHX2VIaUpseTczN21uQmlBTmlBX210SHg2emR3RGZG?oc=5",
      "fecha": "2026-12-23T14:00:00Z",
@@ -213,7 +225,7 @@
      "titulo": "Navidad y Año Nuevo: revisa desde qué hora comienza el feriado irrenunciable",
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHlWTXRRLUxBTnFzVTAzZC1nSGNMUDM2eWNBb3pxOHcwblBYVHRNbHBlV0FYQXRicUV3Znc5YXNSYy1ZcU5Wd0VMbnpfNVR4emJhbVJ2MllhYktGSU91VmE0VXlyNXpOUlJjQU1pMTFScnRuYkNadGxBT2VvZUlMblhuOXVFVzNQWHZHV3E5Q25jZ0pyeWNwM0JrX1JqVHFDSEVZNXQxNWMzc0VtXzBwektwaWg?oc=5",
      "fecha": "2026-12-22T03:11:54Z",
-     "medio": "soy-chile.cl"
+     "medio": "www.soy-chile.cl"
     },
     {
      "titulo": "¿Es feriado irrenunciable este martes 8 de diciembre? Esto pasará con los malls, supermercados y tiendas en todo Chile",
@@ -274,18 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN3IydkowMXRmbHRiZ1B0d1VKdFd3NTZiZThCQXExUFhhX21xTDhDYnVTU2VKVGdCMWlDS0FtRlZPMS14RmFWX05XYWl2WGl2dFVWX1dBUUlHTGdtU2xFVVNCdkNrWlhMcm5XODNmNXJaYjQ4MFF6TzMxV0JDR1pGMjdTTUtGVTJzZ2xBVHVqNFBMbDNzLV9VeDNhTmxfR2JOMFJfQVFwLW04eWhOMnVEdmg0LUFMTmx2?oc=5",
      "fecha": "2026-07-13T07:00:00Z",
      "medio": "Teletrece"
-    },
-    {
-     "titulo": "Día de San Pedro y San Pablo: ¿Es un feriado irrenunciable?",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOXZmRzFVYmhCNXVLTElfZERVUXhrQnFvVGRpYWNsZFNrM1lGZ1dZQnd2WWUxcDVBMTRHVndzNFRDa2toNHhXbGZXQW51QlBWdzRrYnNoYmZlZXEwMlJTLVE3MEYta2pja2Q2YngzMld3cWpneVc3bWc0RG14cExwcERVdEZNejFlRnh4UERUbFFLWE1DUjVTUXlWYw?oc=5",
-     "fecha": "2026-06-25T07:00:00Z",
-     "medio": "Chicureo Hoy"
-    },
-    {
-     "titulo": "Avanza proyecto que busca derogar feriado irrenunciable en elecciones: fue despachado al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZ0FiZk9lTEdVWHltMHNJUTRNMWQ0VTNzMTFMMFlxR3hHZWt4WTI3VThOWkQtX1lVTnk1OUppZnRKZllFd3pEdW43RE9hV0p5THNYZGo3bFhiNGEteVBUV2s0Wi1DNE5TY2o3S29Vc2p0WVY3RmtoM1JfMFJWZDdVTUc0SnBzLWdWX3dVWFUxRnhyMGpDeG1lQW9tOGpqZFFUZXRSckF2SWszNkhJMjlDVzRsNk5TMUJmRTdPQzVYZHQyQ1lDQ0ZVNFhjZHhobTFPbXBhbzIyVWxBanVZdHY5VjRkNktlcGVPdmJmNDlvamJmV2Rh?oc=5",
-     "fecha": "2026-06-12T07:00:00Z",
-     "medio": "BioBioChile"
     }
    ]
   },
