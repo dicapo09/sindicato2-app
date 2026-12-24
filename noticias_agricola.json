@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-24T00:47:07Z",
+ "actualizado": "2026-12-24T09:19:41Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Agricultores de Arica y Parinacota concluyen gira técnica por O'Higgins con el desafío de replicar experiencias",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0Z4S3hrcTJxNjdTd19LYmd2ai0yajc3amVLbGttOGZlOGY0aVJkNTd2TW5BczVpWVp4Vld1MVJ4Y0hIQTZLQWJFMFlfMEhKMldldTVmMnRwajlzNkZxWHBBbEpTZE9mdno0akVsVmNnYkNlUUxyTGFOd0xYUE81aVNaVlNQcjV6dHlsamZLMmNlT0lST3JzU0pHRDhMX05Ic21wa24tdXZTaTNDZEtqVTBLUFMtVzkxT29NdGh1NW9BdnV1V1NyMlpKV0JFZGQ1VUduSmk0dG52VkhkV1J0QWh3?oc=5",
+     "fecha": "2026-12-24T04:57:32Z",
+     "medio": "hora de noticias"
+    },
+    {
+     "titulo": "De quesos de oveja a turismo rural: INDAP fortalece emprendimientos innovadores en Curacautín",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaUVFT2hTMWV4c25qa1lvWGdhc1hRaC1MRVRwSGtFc2RETnhMREpmR2xVQVJzUHNESlZZNmNPUnRtYTNYSzczVy10amVxM1pNdGI0N0twQWtaNmc1Mm41RlN3ejk1Z2ZNSk14d0w4bmRieE9PQ3ktYlh0T0JnZ1dVaFJhcHNSSHBNZ05veWhDWnk4VmxqWXBPZzV4V3M1ZnNNTDNpRVdfdW9ZSWVSUmVLdVNYYTB1V2hMYmJyNXVSem9uZjdndXVj?oc=5",
+     "fecha": "2026-12-23T22:01:26Z",
+     "medio": "TemucoDiario.cl"
+    },
     {
      "titulo": "SAG y PDI indagan muerte de aves y peces en Club de Golf Los Leones tras crisis en el Mapocho",
      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmZka2ZuMF9CT1ppOHJweEZaNldTc2hjdlZFdmFrU3VqTlN0SHIxdVJUbjYtR2xXVDlRRGwzdVFlQnNXWGl5R2lzWTNkc29iMUkyOFhKVWtmWm1ycTdxZnlmdGpfc1JqOFFtQnQ4RllIZTZ5YXJ6YWYzSGdCSzZ1a3JCX2E2cFlDVXhFZQ?oc=5",
@@ -22,12 +34,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWC1kZ1gxVl9qQXRYRDJKaU5qNE1KeTItR0dUNERqd2xFOVRIeFJtdXdSaXFmTnoyOXp4UFRNcW5BRnA1SEV4T3ZIQVZmMkY4Qm05UlBRRURPdWtwemY2amtxUE14cFNWTUVGNFlwbGRXdFRGLU1YQjRqUHdZNjJHSlRWQlA1SjFUV1kwai1laGdkQXMzeWhHSjJFMlZEZTdvQnZmLUdyNE1RMUUxNExldjVOMWlmUVZOeVhoenJLRlBuZU9tbWNvV1cxNG9ZcXVzbWFkRkM4Q2c1eDJHQzVHQ0pWT3JBbFE?oc=5",
      "fecha": "2026-12-23T12:46:41Z",
      "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "De quesos de oveja a turismo rural: INDAP fortalece emprendimientos innovadores en Curacautín",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaUVFT2hTMWV4c25qa1lvWGdhc1hRaC1MRVRwSGtFc2RETnhMREpmR2xVQVJzUHNESlZZNmNPUnRtYTNYSzczVy10amVxM1pNdGI0N0twQWtaNmc1Mm41RlN3ejk1Z2ZNSk14d0w4bmRieE9PQ3ktYlh0T0JnZ1dVaFJhcHNSSHBNZ05veWhDWnk4VmxqWXBPZzV4V3M1ZnNNTDNpRVdfdW9ZSWVSUmVLdVNYYTB1V2hMYmJyNXVSem9uZjdndXVj?oc=5",
-     "fecha": "2026-12-23T12:35:10Z",
-     "medio": "TemucoDiario.cl"
     },
     {
      "titulo": "Cuatro artesanos apoyados por INDAP fueron distinguidos con el Sello Artesanía Indígena 2026",
@@ -84,16 +90,10 @@
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "Chile busca su próximo equipo para Brandstorm: jóvenes competirán con IA por un viaje a París",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVEpUT0steXJpdDRHT2dpMnBlVTB6emV2NjhRU1FGeTdiOEdsZGVIcDlXQXV6VVpqX3g5cjdvM25HZGhuejdQa256bzhQZGxUZWZqMTVFQjVET2lidmhsYVZnWWpZRFJVNVVQNmRFSXBsVUtqb0hMbnJHN0RGM2lWRW1tWHhKMS1PeC0tbzI4RWtQUTY5OHJBZVFzQzRyYm9ienp4WjZuOTM0elBNNVQzdnpReHRmcWF2eVB1WjFoWV9BTE40TXpzZE5vM1IxWnRQQXhmVjNjR0hmMjBTbHc?oc=5",
-     "fecha": "2026-12-22T19:17:11Z",
-     "medio": "Radio Agricultura"
-    },
-    {
-     "titulo": "INDAP refuerza acompañamiento a agricultores que dependen del río Maipo en San Antonio",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRW5KUjlaNHB2Y041SzBGNkpyWFNqZlVBbTBRcXlnVE9ZLTNRMTJ0Q2VScGZnWWk0UEE0eDRxV2xobzVIeEI2VXFZajZQdGRFYUpic0U5MzB0U1R4dE5fTXEtTFNSQ3dPQ1RWWFRCaTZKa0EzNlphQjJZRVRnbWdsOG9TRXJnYlc1R0VMWmRKUzMwOFMxbXMwSk1VQkcxeHBxWjU1aGlmWGpYck1YaHl5NzJSTFFzVl9TV0dhMA?oc=5",
-     "fecha": "2026-12-22T18:32:41Z",
-     "medio": "G5noticias"
+     "titulo": "Agricultores de Arica y Parinacota conocen experiencias de innovación, asociatividad y agricultura inclusiva en las regiones Metropolitana y de O’Higgins",
+     "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPY0hlcVRPM0k2aFNJQ3F3Sk5NSEhGYVgxaF9kXzU0VXo1VUFveTdzaFI2Tk5pUlBqX1hXUFZWc1dWc2RUTzdsV1J1MC1iUUtjZ2tKS1o4dDQxOHRScFVKTnpKSEhOOVlNRkMyc0xYdldzYkh6N3pUc2VWMEZWa3JsaWhraTBfY0NsbE92MHlaclBHMjhvVk83NFNIOGZrb3QzSmw3Y0NvZXVWWEV2aW9jWHRUUjVWMlN4SnQ5UkhVelRWOXVQbHRGQ2RqVkNVYjVCNkJXaXpyVHZtc1B0R0Q1WUhMdXowN18zbWdYM2hyUmRjOXVTWjJQYk5Rc3ZrY0FMdXl0WTFraGFHTGpzQkZiRXpjcVRwblJjME9LdFdnbw?oc=5",
+     "fecha": "2026-12-22T18:17:52Z",
+     "medio": "Portal Agro Chile"
     }
    ]
   },
@@ -105,7 +105,7 @@
      "titulo": "INDAP FORTALECE EMPRENDIMIENTOS INNOVADORES DE QUESOS Y TURISMO RURAL EN CURACAUTÍN",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnk0NjZnNTJwQnZKeGtEajNrWTEyZmQ0ZVA5VDNfeTluRHZmY1kyaDJlaVRGZ21peVlPYk5NaW9nM3hsMktXemNrdFVKSjJiMmNOTEtHa0dWeU1DVWNCa2V5THlkd0gzOFk5eWF0NGdTNVcwR3BSSm1xN3Z2Nzk5RHVjREVRWjNzbjhDZXM2S2tOT3I2S0pva3pVcy1xZ0tKVHhKY09YbWdjVHphWnlJbmhCcUtHaC16RjhNdHZONTZkTVNZQklr?oc=5",
      "fecha": "2026-12-22T21:34:07Z",
-     "medio": "Araucanía Noticias Temuco"
+     "medio": "araucanianoticias.cl"
     },
     {
      "titulo": "Proyecto en Victoria evaluó tecnologías para proteger al ganado ovino de los ataques de perros asilvestrados",
@@ -118,6 +118,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQM1hqTnVGUFdGaXZZVWhrdi1sVTV3bXlLQ0RWZTlUNFBJY2xuRlVjOTcyY0Z1alFUYTN0MzFQc0l1dmtMOC1mSm42MDd0bm9EUnM1MHJBb2NWclZwUk1QcTh5ckk1ZTVDcG1kVkdlZEpDaTVGSlFWaS1VWVQ5d3ZQRHBPOVZURWptbDN4Zm56d3dhazVMZDhPNnhLcm90YjJZT2FEeTlNbFQtekZxdzduTWdKcHdMWEI0Ylpnb19zM0tVdERIRWtmTldYTnJDZG84aXpDWmFabkprSE93Rk1uendTT0Q0a3UybFlSMGQzdWFtUEhTUzhDZ3FzRGVWd0tsVkNuLUFB?oc=5",
      "fecha": "2026-12-22T18:04:50Z",
      "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "INIA CARILLANCA IMPULSA LA INNOVACIÓN Y COMPETITIVIDAD DEL CASTAÑO EUROPEO EN LA ARAUCANÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb19YZEtBQ3paZUJFaHE0bVFJc2ZMSk1Hb0lBcXRsZHZtZnR3cmxDWURDdVJfV1lIaUlXYjBwLWpxSlI5SGR1WHRzWnpRWHRMRjNLWGtKSFdQSnhLVFF1SVNlU1AyUWNNX1hid3NmaVp2eXpZSlhQNEFWYmxHWV84cF9CNzE1N2w2dy1WX00wQjU1eWNYNTRFTi0zYW1CRUxnTjBPS3hmTGVLTXlaREZFSW9VeEJsMHZvdjVuVzhiWjRWM0hEN1dhVWFfdk9QSFVn?oc=5",
+     "fecha": "2026-12-22T13:02:57Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Más de 226 hectáreas de tierras mapuche se integran al circuito productivo de La Araucanía gracias a programa de Riego de CONADI - Corporación Nacional de Desarrollo Indígena",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLWVwemFzR0w1VDZmZWtrNDNlWXNoZDNVR2xpVXg4YWZFSFNVZklRSEF1cWFXYjJJWGRZbE5EUEZyNG9iclNGUHBCV2ZrMUhlalJLbVI2OGhGTXQ5ZXZKNlBsMU5XbDIwTFM2dE9rdWNXUHUzdEtKcFE1WmRjMFp2WmVYVWFvMGtwdXJuQjA2ZW9qc1pNRG5aNGw3aGNLaV9mYkhYSWF4a3BreVRKYy05ZmlzdE13RHRqZGZYbnB3d2VXWjFLd0VFVWlSSGlGMzFLenFwa1EtOE5tNkU0Xzh4MFQtY3gzVFpfd2xV?oc=5",
+     "fecha": "2026-12-22T08:00:00Z",
+     "medio": "conadi.gob.cl"
     },
     {
      "titulo": "La Araucanía concentra la mayor inversión del país en el convenio entre el Servicio de Biodiversidad y Áreas Protegidas y Conaf",
@@ -156,12 +168,6 @@
      "medio": "El diario de la Araucanía"
     },
     {
-     "titulo": "Despiden a brigadistas mexicanos que apoyaron el combate de incendios en La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTk9QTVBfMXhGZ0tuN2lWbHVFdVFYNFFrSHZtbnFHYVVVRzJ6NmRDU3FILVQ5aUxjcU04ZEVraVg1dGsxYlZUTGRhZUZBZ3FjREM0QjAxeGlZaGVHMnFodjktMW5aYmtvdUlTS1NWby1qbWJBVE1yNkNlY0lHNHVWeFhKTQ?oc=5",
-     "fecha": "2026-12-16T12:30:59Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
      "titulo": "INDAP Araucanía convoca a reforzar el trabajo en terreno y focalizar el fomento según la realidad de los agricultores",
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2lMQU9iUEc3NkVNbFFBZkVnMi1oN1dyY2xPRURfV2RhdWQ5N3FUc240eWhmeW9SWlR3SjYxdmxka3Jjcl9EemJNMGJHSDZkQWxsclNHWlREc2hJZ2VOUmhiaTJ6cF9td3dpQ2VOR3VkNFowSHRqR2k0MkdXNVpfTlNmM0VTZ01BRHpUOG0wcU5iUUo10gGUAUFVX3lxTE9zaUxBT2JQRzc2RU1sUUFmRWcyLWg3V3JjbE9FRF9XZGF1ZDk3cVRzbjR5aGZ5b1JaVHdKNjF2bGRrcmNyX0R6Yk0wYkdINmRBbGxyU0daVERzaElnZU5SaGJpMnpwX213d2lDZU5HdWQ0WjBIdGpHaTQyR1c1Wl9OU2YzRVNnTUFEelQ4bTBxTmJRSjU?oc=5",
      "fecha": "2026-12-15T02:16:29Z",
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbEFQSFBxenhqM1R4b1puYUNsWU9wblJiQVp0YnBCcUxteV8zNXhWVElOejNCdmdOa0JlTFJCeGpCM3l0bk41YjloZzRycVhLTlp6RGw1bGJyN1pJUmhJaU9CcmtnNFJTOGtpRFFscTVISmJuWDlXb0FxV0VIdERtaW5EV3lwMC14MWswQVlDNS1tTUcxMF9MSE9udDczS05NT3hRQi1tM2FQdTlOdEpOZU4wLUFEbWJ6N2hEUGQ1MkZKWm5WbGt0QTJLYktZb2RvQUdPSGo0WmdYbFJyTVRaN05zMA?oc=5",
      "fecha": "2026-12-14T18:30:01Z",
      "medio": "Novena Digital"
-    },
-    {
-     "titulo": "Más de 100 emprendedoras campesinas se reúnen en Villarrica en la 7.ª Expo Mujer Rural",
-     "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OMzM5Z0RkQzk4UGt1ZVNCWU53cmVETEI0d1lMWXhIYnNKeHJ1NTVXSTVJYTRWN2V2Zzg5WDlKVTBqcGRxUVFxNVN5RUdxbE5kLWxjVFF6c1ZjcU5MbENmMktKRWdLVklmXzZKNjNZemJtbmpnZVBmTk9B?oc=5",
-     "fecha": "2026-12-13T12:12:45Z",
-     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   },
@@ -302,7 +302,7 @@
     {
      "titulo": "Sindicato aguacatero lleva denuncias laborales del campo mexicano a Washington rumbo a revisión del T-MEC",
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSjI2NTZtWTd3T2YwcEVJazgtYXM0cFkwdHdhcTBhVlFGRGRZVEc5dmNqVHJpOXp6cGRNWXhYeEUtRDQ2WHBCbkV6b3M0U2tMcmVvc29WdGd1YV84eHQwVmFUS2s0elVCaTltVEtldVgzNUlaREtHQVhTQ1Y4Mm1sTWw3Z3lyVjk0azRVQld3SFZGcDRsc3JKTlRHTU53N3pUOFJzczJUQ09TQ0FIRXd4UFNXb0s2UWp4NVpzLTVnN3ltSl90c1pZZlBkSVc2OGJ6RDdhVTNGUDdGVVY2TDZJU2ZVbjVraEh3TDJv0gHwAUFVX3lxTE5nX1FUQ3R3QWYzTnMzQUNDM2dJdnlISkkyOHA4Uzkzc1ByaUk5WDdNQ3NnYWNOTEpXeFZ2T0FDVmJSY2FmTHBFMi00QklhQ3Zid3FXQW5MOGt0MGp1b2NhYUVQMDRvckNQR0J6RnlxZ3Z4Q1phc0FTOTcyN3VBaVlZMlZaZjNoVUR1QUJXYV9DanJoYzY1TXhaNTd3NUtTVVpzdENub0dSUm9rcmpNQS1wcU8yX0hnTnpSYVd3Slpkck9MTWNPa3poREF0XzhKWWxCaGd2NXNZc2R1SnBIamo1TlNnY3dDczRON2hoUWJwOA?oc=5",
-     "fecha": "2026-12-13T17:31:36Z",
+     "fecha": "2026-12-13T08:00:00Z",
      "medio": "El Economista"
     },
     {
@@ -312,12 +312,6 @@
      "medio": "Resumen.cl"
     },
     {
-     "titulo": "Surgen nuevas acusaciones de abuso sexual infantil en contra de César Chávez, líder sindical de EU",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT1R5bjVDX1F6OVhUNG5DNVF4c0tqMnMwbEFIRkMyLVF1MTRwUHZwT0pCMC05UjBwMW44THNfcEdRdGJjc1lZSjlVNmEwQWVVZWdzNlBBaGNicUlrWmMxWEM3anN5cnlNTlNIR2NrRjhWU2hqR1FYMjhmeHBHR2JTR2Y3bmN0YXdVVmJ5NTMyVkxqaGNWSnBmeXp1S21QbGJPRG1ObjVlZE43OWlqazhMd1NtT2ZndGc3Z25LTjdjTFhuVHdZR3hBeGxNOGRZdkpuU3dGbGdzbGU?oc=5",
-     "fecha": "2026-12-10T02:39:27Z",
-     "medio": "LatinUS"
-    },
-    {
      "titulo": "Un incendio en una nave de Cervera amenaza la Harinera del Sindicato Agrícola",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMFVpc0pNcTdVb2ZQajRtdGxkVTg2eDUtZmdia0lXNTJWVV9zTm45SmJQSmt2Smg2cG9na1JFdmMtSmRuQlphdUwwQ0FYX1VTaEpjd3VUeGhFX2s3cjBxdzdsMjU4TTl0amdySERCU2d0d19NQ1VmejZoNFBkQ05FaWUtdXFWaTUzWTlQc1JXZVQxRW9qMXA2eEQ1a2w3UHBabkcwRGotRkN0ZFIwSlE?oc=5",
      "fecha": "2026-12-08T08:00:00Z",
@@ -325,9 +319,9 @@
     },
     {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTNSbUUweWE0b0JfdVIweWY3aXEtZlR3OXBjd0hKZ2NSVmYyZUx1X01EeFh3MF80V0VPcDdSZUNKZVBPbzVaU255OFFuZFh0aks4aXVoUjNIT0J1OGxxLUd4R0NKZjhaQ3hyS3Bwc1dhZTY3SWdVMnVpVTJIbG5HaFA0TTQwSy1YclFKdmJveE1FdUdIU1h1ckRWQQ?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Infobae"
+     "medio": "Yahoo"
     },
     {
      "titulo": "La “huelga de la uva” de California: el hito sindical liderado por Dolores Huerta y trabajadores mexicanos",
@@ -360,6 +354,12 @@
      "medio": "The Nevada Independent"
     },
     {
+     "titulo": "Fallece Dolores Huerta, cofundadora del sindicato de trabajadores agrícolas en EU",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXo2MXFybmlGbDdMRUFxZjZ2cEszV0RzT3BxbFI3S3htalctOHEwRE04M1VvLVBfRHRTNWlOd3RsbURmdV82NTVQTWZUSXh3eGpKX0JRTi1qbXEwekttQlp0cnE1bjBBUkxXVnJVa1E2aVVHRWdKTmJOdlhIV01sRjZvS2NWQUJ2cl9qUERhaVJNdlJQU3hjS3hzd0pqRXpReGQyX19SVjUyZjhfY2FtVW9kNERxcTI4dExqa09YQlE5MVBPbmlMcVRCTndudw?oc=5",
+     "fecha": "2026-10-28T07:00:00Z",
+     "medio": "MVS Noticias"
+    },
+    {
      "titulo": "Dolores Huerta, la histórica líder sindical latina detrás del lema “¡Sí se puede!“",
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQW1VODJobzYtMzVSN2xPMGM2UE55X1Y2RHh3djRXVDdvNjB4czZLX1NkOHc5Q3lJMGF4UnJUTUhMX0E2b2dTZGxMcVhId1o1aVpyT2lIbHBqYWVDWkxEQUVSRzU2Qk9ZRUJpanprcm1sVjQ5bi1BazdHZVpMMVZOUUFWOTBpTkJRM2FsQ2VpNVY2S3F5cHJzZ1plazNaMmF1WDljY0Q5UU1NV1Fkb20zNVVnaFEzbXBkNkNIemlDUWJkeWQ2V09seUYxZHY5MDM4?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
@@ -372,16 +372,16 @@
      "medio": "Acento 21"
     },
     {
-     "titulo": "Fallece a los 96 años Dolores Huerta, pionera del movimiento sindical y campesino en los EE.UU.",
-     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qUmtNWllvTGh4THNWNUtYczlhSV9sdS1wWDRyTWRpZXpibEZ1Y01aU2p5azhlU0RFQ3VsbHk4NXNoeEN5RlIwU2ZmaFctUWdNSVhDSjB5Z25RWjJSLU0tbmNwTlhGVFl0UldZWWlwTjVrQ0xa?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
-     "medio": "teleSUR"
-    },
-    {
      "titulo": "Murió Dolores Huerta, pionera del movimiento sindical e ícono de los derechos civiles latinos en Estados Unidos",
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXFCX3J3S1pVMHlBMktXRmxIM3pPd1Y5X04xVXRfcWFnSFI0dnY3QnhXLTVyWVBCMkJ1eDQxd2VrN252TjAyNEt0a1JmXzU2UUUyUG56enRhUS11OGdOek4yR3k1LUFMWXl5bzdzS1lfc21RMHVSd2pnR2lONWo4MW41TjNBeXRESV9MZXp1SzlrMUU3Ql9CN1dKLWFTTkptRTg0bk40SVRkMkM0WmxRTzRpamNVTGpIblc1UnZHck91c0gwMEdnVzZta1FnSVJYcDJmT2RaR3pGT1R4MHp0UlJFYUZyRERJV1pNNUtZZXNJWHPSAY4CQVVfeXFMTjZFMXp0TmZRUkNaSEVfVHVMa1h2ODh5Z3RLb1ZqVmxPS0Q4M202cENSZHd0R3NFT0lCcC1VLWgwaWd6TjJ6SldGRHczeUJ6WEZRV1p5cFZnWm1UYkpPXzhiZU1KbUxVWU5nX3RqOWZlTjRaemFFY0lZcjVYLUNSS1JMV0RqYmdrU0J6clFGa0VpeXlDNDdYVk44OTBtTlJjUzUyRXBFb3lZZWNLUHotbzZ4LVhuZzM2b2JCeHNhU2txd1BfWVlYRmVCTmN0S2VpTlRyUHNvNXhJVHpLcnBUa3AzbXNzNHBrS1V5cEw4OTktVU5sU2wtSFJZbXNqNnQ3X05pVnB5MEp6R19mTHJn?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
      "medio": "Infobae"
+    },
+    {
+     "titulo": "Fallece a los 96 años Dolores Huerta, pionera del movimiento sindical y campesino en los EE.UU.",
+     "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qUmtNWllvTGh4THNWNUtYczlhSV9sdS1wWDRyTWRpZXpibEZ1Y01aU2p5azhlU0RFQ3VsbHk4NXNoeEN5RlIwU2ZmaFctUWdNSVhDSjB5Z25RWjJSLU0tbmNwTlhGVFl0UldZWWlwTjVrQ0xa?oc=5",
+     "fecha": "2026-10-28T07:00:00Z",
+     "medio": "teleSUR"
     }
    ]
   },

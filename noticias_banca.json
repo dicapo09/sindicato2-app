@@ -1,15 +1,27 @@
 {
- "actualizado": "2026-12-24T00:47:02Z",
+ "actualizado": "2026-12-24T09:19:35Z",
  "fuentes": [
   {
    "clave": "banca",
    "nombre": "Banca y finanzas",
    "items": [
     {
+     "titulo": "Incrementa el uso de banca móvil en Tamaulipas, pero no el hábito del ahorro",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR0xQT3RIQkU5SG1LN292SXUzb2FtODhtb2VMTGxuMVJvbXIwMS1zb0RIcWR1QUVOcDBDMWtKTGJCSlBrOTRPd2ppSnhFamk1ak1Ccm5rejFXVWtvRGZPMEF4ay1MMTNKMFhsOUMzbFNPdS1qeU83eVVnUXBVOXZmdTluSmJOemNTakVwOUtCR19rNDF6T0YySDh5d0cwcEJ5eHMyejZ6d25mc1VHbmhLM0UySGxzbFU2VWZZLUFaZDI1azJxbXc?oc=5",
+     "fecha": "2026-12-24T06:19:41Z",
+     "medio": "El Sol de México"
+    },
+    {
      "titulo": "La banca recomienda a los clientes afectados por el ciberataque que renueven sus tarjetas",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVh0NnBCbTRsQkNVdGtYaGt0eU1xQ3d2Y21mRGRiU1BDWFkxVjQ3TVVSTndHVlNRLTdCZjA1RVNsT2ZLTUNkYl9DVFZoNVM3TDRhdUIxb1FPaTlFT0dVQVB0ME41dXhyMFo2SW1WOWVDNjhwUTJoano5OTFreFlWU1BNZWpiUUMyY2pVRGpiUF8zQmpKVEQtbzVQcVNueXJIa3NwLXpoamZtWThWWWF6Q1d4dlVnUzRReG9XWm9GTXp5UGhXZTAxQ0VyX2Z5UdIB4gFBVV95cUxNcE96SWVOcFhKcUVRMy1fT2Iyc3lHNkxNMXdscEdOWWNYTTY5elNSX2F4cnhwcFdVdXhRb3puZUpGdkJwN1R2bEZjamFTMlNZRDVOT2NPdmtoaUJoaTUxXzBaS3BlS3A3RG52amxZUG5fckdVUk5JUXBORnlFOHJCbGZoWWFqLUJGYThNRmhjVDlDTG93ekVMejFIN1MxQ1hnUGU1NDVLMEY0MDFHZlNYTUw3SFotUnZfZ2IzMlh2ajFHT3hhMFFIM2JmZmpnbzloeDN1VFlxcTQ5ZDZ2ZTRxcEVB?oc=5",
      "fecha": "2026-12-16T16:36:21Z",
      "medio": "EL PAÍS"
+    },
+    {
+     "titulo": "Ranking de bancos europeos: los bancos más grandes de Europa en 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOEJySFpVbU1oRk9MTVlyLTdTTHpMQndvSTRvZnVtWmRfeUctS0k1LXVEUnNIQlRxRkRVNUlfV0p3czZsb0RsN1RJWTBmTW5JdGpYVEY2ZGp1eUd4V0d1RXI1OVpmeXpGeGxRb2NmZ0tiS0tRU1M0U0tKWEppTXUyTUtSaw?oc=5",
+     "fecha": "2026-12-16T08:19:48Z",
+     "medio": "Rankia"
     },
     {
      "titulo": "Caen 21 miembros de banda ligada al robo del Banco BCI en La Calera: trabajador bancario incluido",
@@ -28,12 +40,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUVhLXFFU1JaM2lfQjV3MUI2Yk05RHRmaWxaX2pBV0R3TmxDQjV3Yy1pVG1tSUNxeEZWeHRUTU1HdUpFa0xUNmhobllBQVcxaTRMdjhtZlBRS2VhMHZzZXBaNURpOTZpVk9vT1BlbnFHYzgzdERsMG9MZ0lOQWtaYUNNUVZKa0l5NWtFQ0RkUG5YdG5iZDBLd29DVXVuQkN4OUF0WlZJYmVRdUtraGdSOE5obXhQODRZSUlZRWJn0gG-AUFVX3lxTE1fN1p2N1JzNS1WSFBMVEx3SGVYZ1lGTG9wZW9GdWlrdU9QVWE3dDFBY3dvbGdHaDQ1c1RhSENvV3FjNWNfMVNZejJNcExqbUE0RjNFR2h2clRCRTVjYjIzX2RpRjItdUVzZ0kzTmtnTnNrR0tweTdHNUVFYW1MdUlzbW9famhOUk15Rzh2cFhmaXA5RXl6RlFFaVZGNGFKQndNLS1DUURZZDRZaUIzdUF2cm1HY2o1NldoZzR4RlE?oc=5",
      "fecha": "2026-12-09T08:00:00Z",
      "medio": "Expansión"
-    },
-    {
-     "titulo": "La Bancaria advierte sobre una ola de despidos y reducción de sucursales: preocupación por la situación de los bancos Macro y Santander",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcFpUMnY2VHF0WGZCRWsxNjVZbmFaSGl0V0xlX2Jad28yMWxkVEVLWEVQSDR3NWJDX19jZ0xXMDFGd3lRaUNBT2c0RVI0ckZRQnYwRTNhMVdyQnVsZi05NXB1Z2NzWXp0X3A5a1c4MVZLdTYwOW4wVWpNUUNTS2hHRGVBWERCTm00SnlVX2l3Qng3OW9xRDVEQ1g0VnJHcXN1ZkVraG9qcDVyVjhKWXNvYnN2X0JZc3Q0MXZlal9aYVB0dzlXTnVnZFpOMFVMTFRlQl9SeFFpR3RYZlgxNHg3Q1NVVXN0VlJRUWRYT0YybkZvbl9HSEdz?oc=5",
-     "fecha": "2026-12-04T01:21:00Z",
-     "medio": "https://diariolapluma.com.ar/"
     },
     {
      "titulo": "Preocupación en La Bancaria por los despidos y cierres: los bancos ya eliminaron casi 100 sucursales en todo el país",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2lkVjVKZjRGS3MweVFpRV9kWW9TSWxtOHI5MGY0LUZQSHppT0M2bUJROFp1MG5aRC1UYUV0cmpNOFN4M29VU2kzTkMxcTRSYnQ2Rm83Y3Q5X2ItSGZMTUN3ekVfbE4ydUE0SjBsczBvdUphTTBNQk5KdXJOQXc3SFlWOXBweHVrRmxPdGhCWlE1SUxYSVluOFpwNlN5NWY0OVpSQg?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
      "medio": "EL PAÍS"
-    },
-    {
-     "titulo": "Los bancos pagan hasta un 4% por los depósitos de las grandes fortunas",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcW1hdER0V2t6eHpaelpsSzhONkxOUGJSbUZXRkc2ejhwLXVBVkJ6R3JMVjgzZHd1UUZ3ZGw0Q205T0N4eEJLTFhBdUxZR1BnbGRIOUpIY18wM2dxcUxDRUhjMERkeTlfM0Y5NUI4Y25TVWJRWGJmbWlSc1R3cF9IU1AtR2JkSVpJa082Mm9UNFljVEVnX0lJREFXTVhIRDjSAZ8BQVVfeXFMUEhOSlVkVnJZendsajNIak42QnFma1NRb0hKdExtblFyU0VtcmlhRkpOYkM1ZnkyY19rWi0tNVJQeVoxM21UUnY4YUw2N2lVRGgySWdxUS1MUTlJbTJuMC1GTlB1Njh3dDl3bGE5T25RdDdXRW5RQ3lLb19KRF85cy05clJiWDVXZG5TdkY5a2JYSnNDSm13MWFOMC05TGZ3?oc=5",
-     "fecha": "2026-11-24T08:00:00Z",
-     "medio": "Expansión"
     }
    ]
   },
@@ -120,7 +120,7 @@
      "medio": "La Tercera"
     },
     {
-     "titulo": "Minuta del Banco Central: Naudon votó por subir la tasa en 50 puntos",
+     "titulo": "Minuta del Banco Central: vicepresidente Naudon quería subir la tasa al doble y no se descartan nuevas alzas",
      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb2FPS2VpRVFzajVqaGZDT0tuOGE5bzNpcUhRdUlNb0V5OG5PcUt2cEs3U002Qmk2NXpTR182dTJEZVN5RTFKbWpzWEdmVk1IcnBiamVpSGhMaThTMkdvVHZQRUNnejd4cWFqbW9mNkFMUmpOUE1ZbTFseUVLZTduelEzT1EwbEN2clktUDhFMzZPSkU1NEE?oc=5",
      "fecha": "2026-12-23T15:25:00Z",
      "medio": "Radio Paulina"
@@ -136,12 +136,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0k3aVFhU1dyVWpuay1aT2E0bkNfVDV0YWRvendkNVl2NXVuRmN2c1VIbGN1N0VQTW85anlKbTNDWFNMTDNWeEROX1FxN3dxdlFYcFU3N1FsdVREa2E1cVlQcHVBZExrd3ByMmFUdnNaNlkxWVNhWC03RGNCU3cyWGdIRU45dEJGblVfS3UwUUh0NGJDMkdqR3FqMEd5RTJtMjlZRUJCeGZjZnMtWk4zS0xQTQ?oc=5",
      "fecha": "2026-12-23T11:48:00Z",
      "medio": "Diario Financiero"
-    },
-    {
-     "titulo": "Banco central de Tailandia mantiene tasa en 1% en recuperación desigual",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYVRYZm1JV09wVFVzT3pCS3BNUG4tM2dFbDA4engtSVo0cG9NNXNweThlWEhWdEhPNHFsYlRCUklYclc4dlQzUS1aTF9nbEFzUkpyWVFVaU9rcGVmcFV0MjNfX05md25KYk5JR2tJWWc2czllbWpzMjVhQ2hFd3pTX055MWNRdmhmVmNwZFlpMWpILXlkRURJSmdPNFJVdjZJSmtrZmE3bzlhYldOOUxudlRWd3ZRQVFTbGFXUG9CWjV0a0JmeW5sd1VDaw?oc=5",
-     "fecha": "2026-12-23T11:42:57Z",
-     "medio": "Investing.com México - Finanzas, Bolsa y Forex"
     },
     {
      "titulo": "Senado aprueba a Juan Andrés Fontaine como consejero del Banco Central",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXNVLUthdzB4eEhYdVNpQ1RtcjVQWHVTVERISm02amM4U050bURxRl9UVlk5cE5rVno2LTNpeGpxdUw4TVVMdU5tQndRNTZXSVZSNWtrV2lYZjI5Q1hqXzBrdTlHczdTVXdFT0NoVHJxd04yQm5XM2tjVGtDXzF4M0llVnU2Qkc3d0g0YW5TbWQyQQ?oc=5",
      "fecha": "2026-12-18T20:23:19Z",
      "medio": "EFE - Agencia de noticias"
+    },
+    {
+     "titulo": "El banco central colombiano eleva la tasa de interés hasta el 12,50 %",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNejRiMnhSb0xxUnhVZW45N2pUUVQzaXdDLUdmaE5kWHdNTmVvTHU5RFhGV0JsVmd4MVZZMC1UMHFWMUZzN05Hemw4djZrdnVuR3g4UEM3YURKbnVPVDNaRkdzd0d5ajBCajRQMUxfVXJhZ25YN210bFdSS1F1R1BGdFJTQTFmRTNfNjVoUG51ZmlvWEVMZ2Y0MWJCT0E0VzdLbHNSeGZKZUZGSFNXU19iUnhrU2VoRGFmMWFz0gHWAUFVX3lxTFBuR0ZPcktuZ3hhQlhDVkVqM3hseTgxLU1HSm9KeFFFRFQwWFR5dFhCUkxFa3Z6ekQ0dHlPQTlRRE9WbE1uNUU2VWxFOEhCcDRRcUlXU01MVzBDN3ZHY1hqNjdycnotajk5SW1RSlppQVpmb2lTTmVON1ZtY3lPaHJzaWlaYmNjaGs1S0dQQk9VLTlicDd4RGlNRkwya21TQ01KU1FqcFBobjBIb3c0bW9GcTVQUHpBclFxMWJWaUltR2o0YmpVTFZWeWdTR25iY044WEZHdFE?oc=5",
+     "fecha": "2026-12-18T18:48:00Z",
+     "medio": "Infobae"
     }
    ]
   },
@@ -204,16 +204,16 @@
      "medio": "Los Andes"
     },
     {
-     "titulo": "Los bancos abren el 24 de diciembre, pero el sindicato busca revertirlo",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOTI0SFNxdEJuWlhwTl94RGw2SmtmemZKVlRnUGpXbEg0blN4eUdmOEI0RnZ2TVptTjdpSXllamU1RnFUczhHMC1PRVJ2MFRWdDk0ZWNVaWZtNFVhSXJPYjVMN0JjQ25DU2VVVGtxbnJtVlV2Z2Z4cHV4T3Fnc1g1MzJvQXFEcTdEWEhpdGF1aGM2b3NnanViMUR3OWEzdkc1X3o3Y3ZPRFRiUFZxZUVqYVBJYw?oc=5",
-     "fecha": "2026-12-22T21:08:30Z",
-     "medio": "Diario El Sol Mendoza"
-    },
-    {
      "titulo": "Bancarios ratificaron el paro para este jueves",
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVmJib2wtbXRWSW52aHNkd28yX2JPbVdCbFdmV242MVV0LWhZRUZOalZ6bFpaUW1hZUlfXzBsUFpZbXhYSTFsMC1aTm01Wm9vNmlSeVptWmlQY3Q4cUxIb2xWcklJSEJLcDJBMnYzV1BuNTk3ZW1DNUF2RkhOM0F0NTk5TXhLRDFDRG81dG9obUw3T0RX?oc=5",
      "fecha": "2026-12-22T19:56:08Z",
      "medio": "El diario de Tandil"
+    },
+    {
+     "titulo": "Los bancos abren el 24 de diciembre, pero el sindicato busca revertirlo",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOTI0SFNxdEJuWlhwTl94RGw2SmtmemZKVlRnUGpXbEg0blN4eUdmOEI0RnZ2TVptTjdpSXllamU1RnFUczhHMC1PRVJ2MFRWdDk0ZWNVaWZtNFVhSXJPYjVMN0JjQ25DU2VVVGtxbnJtVlV2Z2Z4cHV4T3Fnc1g1MzJvQXFEcTdEWEhpdGF1aGM2b3NnanViMUR3OWEzdkc1X3o3Y3ZPRFRiUFZxZUVqYVBJYw?oc=5",
+     "fecha": "2026-12-22T19:16:32Z",
+     "medio": "Diario El Sol Mendoza"
     },
     {
      "titulo": "Insólita pulseada por la atención en bancos el 24 de diciembre: el sindicato pidió al BCRA que se otorgue asueto",
@@ -282,8 +282,8 @@
      "medio": "Data Diario"
     },
     {
-     "titulo": "ESTALLÓ EL CONFLICTO EN UN GIGANTE BANCARIO: anuncian dos días de paro nacional",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFVSRXNGeXVqMHZOcktwVmdWdTJCWHk1S1J6WkpPeVU3MkVlVlVuS3hGN1p4TWNwODF5QnVrc0pDN212VXFrbld6WUtLQ3BVZl80MkQySjBTUnQ5ODJCUE9PVmtwSjZVTjB1V0lKYnA3SUZyR3hEUHpDeTlwRFlNRUVHbkZEZ0RDTVpUb3F2b3FfNEN5RXlCM3M1TzVVTW1oUm1fSy1adWVXaThrYnp30gG0AUFVX3lxTE9jTTg4OHdXb3MyV1dGQWxWTEl3S1h2eDZ4VWlPZkg4WEQzMXBwQW1PVC1QNnVWcWh1Y2paNTJYRUZYdWJUdUt4NnZyNHRzRlJBSHFDNzRrdVJlcmJGeFVYUzJiV2g3OGNZYU5lb1NxY1dTSjQwT2hIdWFLdHBUMnBHaUdLdWVHYTZXZ1BORzVGSFFYY01BOUxPb2pzbE9XMHVNbWRLeEN6NWR0RDZyZ0NVZUtCSA?oc=5",
+     "titulo": "Paro en Santander: dos días con atención reducida y tensión por despidos y cierres",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFVSRXNGeXVqMHZOcktwVmdWdTJCWHk1S1J6WkpPeVU3MkVlVlVuS3hGN1p4TWNwODF5QnVrc0pDN212VXFrbld6WUtLQ3BVZl80MkQySjBTUnQ5ODJCUE9PVmtwSjZVTjB1V0lKYnA3SUZyR3hEUHpDeTlwRFlNRUVHbkZEZ0RDTVpUb3F2b3FfNEN5RXlCM3M1TzVVTW1oUm1fSy1adWVXaThrYnp3?oc=5",
      "fecha": "2026-11-26T08:00:00Z",
      "medio": "El Economista - Últimas noticias económicas y financieras"
     }
