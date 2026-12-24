@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T09:19:29Z",
+ "actualizado": "2026-12-24T17:26:27Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -12,12 +12,6 @@
      "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Falabella y Cencosud renuevan sus programas de fidelización y modifican sus sistemas de puntos",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2lpUWcxWFJySVRUWW44SjVxYVhSRzhnWXBmaEYyNzQ3MVZ2Mkh5bXdpMk5WMGNkMFhubWFNOXJrdHpFYlV3Tmd2SVRjVXlhSVNqdDVJZnViVTdvTU5UZzhKUHpseHZIeHA3bHRfeXR3V25xVXF2Y2FZNld2a1FlbzFMcnRHbDBDTVpyVVB4QXFpeHVVZzdqOFRxbVZ4aVZob0NXa3RBcUd4LUxLZjd6RWtmeGp4ZHlRakFjekloUlA?oc=5",
-     "fecha": "2026-12-22T21:58:29Z",
-     "medio": "Perú Retail"
-    },
-    {
      "titulo": "Retail refuerza programas de lealtad: FPuntos, Puntos Cencosud y más",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ3NHT2FsOUdUR18zUkpZSXRwcjdERFNUNEhqM2dORW9mejgtQjhWMFpma0w4RUs1ZE1GZU1fczhnYXIwR2k2U0hxNVpaalpNUnl1eG1KZl9BdmhaTGNJNHd3Y3NmSUJJV1I0MklMZjMzbXA3eGVDUUpYYnlZUlBPVUVjYmhoZnlCR0hyYy1uMzh2V28yUmFkbHA2d0NrY0FXY1YxQTdCTlhjRTE5SXJHRTdlaU5xS25ieVBJNg?oc=5",
      "fecha": "2026-12-22T20:02:44Z",
@@ -27,12 +21,6 @@
      "titulo": "SMU repasa su 2026 y fija objetivos para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenBxRTNlUGlsczhZMW1ZQS0wQW55NmZSVjVUc0Z1ZUZSOXZDR1cyNDdOZ3VhclExZTZIcjBOVzN3eEdacnhwM0ZPRm9acl9sOE01bHVYN3NHMERZUFFGN0VuUjlqaElVWEdITndyR0xMejg3eGRJU2pCTDJfMjRzS2M2bVFSNXlhcE9r?oc=5",
      "fecha": "2026-12-17T18:13:49Z",
-     "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Cencosud sube al tercer lugar del ranking Merco Empresas 2026 y Falabella entra al top 10",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczZXZUVYNFdvUGprWWg3SUZHUUpLSC1aLVdjT3AxSXNkaW1ja3Jldk10X1ZiZkVKQ2I5RUlidl9HVU1NZVAxaGpFTVBCOS1VbEw1aUtLWHBjNkRPcHM0M3R5RUkyaFduY2IxU2o2QTgxcEYzYzJsOXU2WXdYR2JiVnFySURFZW56WC1IWkZSQ1luNDFlNzNhNzFDeUJBZXhYUWVmbFJyQi01UjZGQmpmaWYtT2dxTW9qYkNtVkxSMHhFZU1LV1E?oc=5",
-     "fecha": "2026-12-15T16:03:50Z",
      "medio": "Supermercado Al Día"
     },
     {
@@ -84,16 +72,28 @@
      "medio": "Canal26"
     },
     {
+     "titulo": "Walmart Chile abrirá en 2027 convocatoria para proveedores de Valparaíso",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
+     "fecha": "2026-11-27T08:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "Colusión del pollo: condenan a Cencosud y Walmart a indemnizar a consumidores en Chile tras histórico fallo",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "ADN Radio"
     },
     {
-     "titulo": "Walmart Chile abrirá en 2027 convocatoria para proveedores de Valparaíso",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
+     "titulo": "Colusión de los pollos en Chile: ¿quiénes podrán recibir la indemnización que deberán pagar Cencosud y Walmart?",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Supermercado Al Día"
+     "medio": "ADN Radio"
+    },
+    {
+     "titulo": "Junto a Copec mostramos en MAS Pitch cómo la colaboración acelera la descarbonización del retail y la logística",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2ctcFR5OEtCNDc0WTQ3Q0I3dU9FX3VETVNfeVpGWWpRamp2alJpRGVtRmRJSm1UQUh3MHpKc1pTZVNLVDRsaE54b2RJck9TN1M5Q1AyTGVyaHF6cXJZR0JyWjExM09hOVJFam1NWlQySGZsQlZWQmtHTWRIeTNMMi1lSzFRZFo2a0pzTDV4RzdwekZqU3BsWlRPam1wbVBEdzhQbENPVV8xN19JbmtVR2xXS3RlelU4a0tySjVtd3hYLWlpUWVYcjBCY1p4RGt0WmhLbXRIRQ?oc=5",
+     "fecha": "2026-11-26T08:00:00Z",
+     "medio": "Walmart Chile"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Sindicato denunció a Ripley y una cajera fue despedida semanas después: Corte Suprema rechazó su reposición, pero mantuvo su indemnización",
+     "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lc3hHWWVoMUhwXzNfZGNvbmV3QWlNT01fUHlfdEpLQll0REF5d283RW5MMTZLX05CLXh3SVhsbjNzZGxPaHVIeHU1ZVhHLXV1UmwybmpaZVRvUkZBa3ZlZFRtRGN5QWt3LUg3a0ZCNU4?oc=5",
+     "fecha": "2026-12-24T15:23:09Z",
+     "medio": "LP | Pasión por el Derecho"
+    },
     {
      "titulo": "El Gobierno retira medallas a franquistas como Pilar Primo de Rivera, líder de la Sección Femenina, y el Sindicato Vertical",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWklVY1NYRHhBNHVZZ2Q1QWhkb0FPWmhhLTg4Yl9iaC1ERzNLTmxISTkySmpXVjJONHdOdkV5V2ZRUnNqb1plbFVDcThZdkVmU1dIT1pSM3BFWnpXRVV3TU51Nk1sSkFlMllCbXpxQlh6NHU0Und1djFyTi1nclVMVUxhaENTem9fSVNxUGJPWlFXZXRKOVhZQ2hKZGVPcWxfX0xDa0Z3Y2loNlpoT1JzV2xVM3VyWjc3eHdGUVVXdDZ0a3M3b2NHZlIyTUkzTGdreFV3MlhYa2VEX0c3Tmgw0gHkAUFVX3lxTE9TeWxDYWFGOW1sQVFkVE5HdENMNUFxNWZmWko3dVBpTjdHaEQxV1c4RWNYRy12THRLaGcwMHM3TUNieHRleC1WdDYwNkJwSDIydUNFN2F1d2s4UHZpeWEzU1FBRllzQ2ZINkkxM0RJZlRCYWlvUUxzR3Y3a2YtcTRZMndzSEVybWdXVUNEOERRdEVzOGs0WHU3ZFZBTGM4QmJJUm1yUFU1STN0T3JSeGZxOXRyRzUyV0hwVWhjTnFHQWY4RVdCUDNHZXNKOUdRX3UtNEpMcnZ4U0lsN3g2YWxLbTkzMg?oc=5",
@@ -130,12 +136,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVFZDcDVhZnZ1elpkc0pIVDZrZHA5Rndwd1MxSjV6Zm0tLXJOQ3gteUk4al8wekNZRk5FVFFDVkthUG5wQWl2TEwzbDc1Y0JwVVF2aUlSckR3aVh4Y0RpZTRPQ0FoeEdXWDYtalJ1VUhrSEVZR0NoUW5tQ3BzQ1hwd2dSZGNEbjZleE1VRTA1ZllZc0p1NDZsVy1FZGh6UXRyUTZ5b3Rxdlg0MEFSU2VhanpHbnZDbmRQT05kNXFrWEpiWThPUnlieGZRQnhmaUZqM1dGZUtvSFJyTjJXR1FJbU9nRHZxRlItR3pDTnZFYjhhVTFlVjdfLXV5Sm9LeU1wRmh3U2pkUnlaVHVfM3c?oc=5",
      "fecha": "2026-12-18T13:02:14Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Sindicato 3 de Marzo continúa en protesta, afirma su líder; pagos no han sido liberados, dice",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeG9zanowMV9rS25tUTV1VGZkMmdEbTJJLTc4elhSZzE2cENHOVlSalIxeEVMS1YwaXp6V1FudUxZeTlRdkY5YjRpX2VMNW5UbmxpY2FQZ0NpSGVhM2pJTlF3ZEVId1hOcUFHVm1taWNLdkxQaGZIcGp1LUlTZjIzd1Yza21WYWh2ZjhkeFk2Tm16RFJmUFI3bVVBdWFZT0pvRmRpTFdvWF9Zd3hDMmdiY2tvdjlVcVJ2ZFNocEc1WV9WQktQSmFCWk5R?oc=5",
-     "fecha": "2026-12-18T03:26:43Z",
-     "medio": "Primera Línea"
     },
     {
      "titulo": "Líder sindical vinculado a una red criminal queda sin abogado y envía un saludo a Osvaldo Andrade",
@@ -198,6 +198,12 @@
    "nombre": "Jornada y comercio",
    "items": [
     {
+     "titulo": "Feriado irrenunciable: ¿Qué locales pueden abrir este 25 de diciembre en Navidad?",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFpfTHFxSG5uWHF2dVl1Nzk3LWpwT1VXbmJGd3Q5U1RSaGpCRFc4Vko5WFBHdHJnTlBwMUJ6c0U1djJma1hnYVVVU1pHRC1zdVdXQ1l0cXdEY1d4QzAtNV9KRjJvRTg5QTVINjNaS3hvWUZZMjlNTy14bU9pOVF3b21DdnJodUlsRktOSG96b2V0RVJvT3ByNjJHX2VIaUpseTczN21uQmlBTmlBX210SHg2emR3RGZG?oc=5",
+     "fecha": "2026-12-23T14:00:00Z",
+     "medio": "Canal 13"
+    },
+    {
      "titulo": "Navidad 2026: horarios del comercio y feriado irrenunciable",
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEV6QUtKYnFKVUtOeWNScXZJM0N5QWRidzIwYjEzUG5XN1hmQkRPemtCOTRZQ2VrUjJBTFM2em1DQzlvUmF5WThPSnlqM0pBYUQ5eFpVbldlb2ZVM25zQ2Vhd0Y0b2lQdlMxSFRIQXJmQ2hsMG9CdXlRd2RVMy0zWDg4NjNobTdtaEFzaWFfRWN0UXNmVlFj?oc=5",
      "fecha": "2026-12-22T15:49:45Z",
@@ -208,12 +214,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHlWTXRRLUxBTnFzVTAzZC1nSGNMUDM2eWNBb3pxOHcwblBYVHRNbHBlV0FYQXRicUV3Znc5YXNSYy1ZcU5Wd0VMbnpfNVR4emJhbVJ2MllhYktGSU91VmE0VXlyNXpOUlJjQU1pMTFScnRuYkNadGxBT2VvZUlMblhuOXVFVzNQWHZHV3E5Q25jZ0pyeWNwM0JrX1JqVHFDSEVZNXQxNWMzc0VtXzBwektwaWg?oc=5",
      "fecha": "2026-12-22T03:11:54Z",
      "medio": "soy-chile.cl"
-    },
-    {
-     "titulo": "Feriado irrenunciable: ¿Qué locales pueden abrir este 25 de diciembre en Navidad?",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFpfTHFxSG5uWHF2dVl1Nzk3LWpwT1VXbmJGd3Q5U1RSaGpCRFc4Vko5WFBHdHJnTlBwMUJ6c0U1djJma1hnYVVVU1pHRC1zdVdXQ1l0cXdEY1d4QzAtNV9KRjJvRTg5QTVINjNaS3hvWUZZMjlNTy14bU9pOVF3b21DdnJodUlsRktOSG96b2V0RVJvT3ByNjJHX2VIaUpseTczN21uQmlBTmlBX210SHg2emR3RGZG?oc=5",
-     "fecha": "2026-12-21T15:28:25Z",
-     "medio": "Canal 13"
     },
     {
      "titulo": "¿Es feriado irrenunciable este martes 8 de diciembre? Esto pasará con los malls, supermercados y tiendas en todo Chile",
@@ -294,6 +294,24 @@
    "nombre": "Comercio en La Araucanía",
    "items": [
     {
+     "titulo": "CRÍTICAS AL ALCALDE NEIRA POR EL RETIRO DE HORTALICERAS DE LAS CALLES DE TEMUCO",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEJfVU16dlRJVTRaODBDUlJkN08ySW1ZZXd4VGF1Z2ROWklUaDZRRkpRV0hPVTlEd19lMGJKZXFLUGdNZ0RnVDFGWm13WVNfTGVrRWVORzZIMGU1eVl1dEM1bEp4dEF2X0FCTGM5elVSUngzVm5WM0h5dklDVUhacG9tTHE1cmtHMnMteUhhcHVrUUpXZk51b0JoUWxrVHRYU2FBeHl3OFlud051RHdxS0M3RGhuLXF2dEFCNFBPQTBpUQ?oc=5",
+     "fecha": "2026-12-24T12:33:53Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Temuco refuerza los patrullajes preventivos ante el aumento de compras navideñas",
+     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TXN6OWhtUE42Y0cxX2Rwd2xvZTZ5UFFXdUNUTi1CSmZVTWlqT1pFaG9wZFEzRjE3TzZEa0FiSEpESHN0U3BDV28zUU9zOTBjWUtwOWprYk1tTzE0T05pVzNFQ0wyZ1Q5UVhTRVdId1Z6a0xLZlE?oc=5",
+     "fecha": "2026-12-24T11:00:42Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Seremi de Gobierno llama a realizar compras seguras e informadas",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYW9kbWNyOG9IOVo3T2p0anVRZ1l4WGhJUUNYUEJJSjJSVVNSZDdhZTZiNzZLUldUSV9obkRVdFIycFktVE83elBNYXNMU3ZudElUNUVDZ3V5Zkx6Zi1LdzZCYnhRWDVfdUpsZDF0UjdEYXhwWlFSRTVJdFhsdFgySWhvRG1FbWlEVmpjLTdlNDktclBNdTM4X2xR?oc=5",
+     "fecha": "2026-12-24T09:31:25Z",
+     "medio": "Radio Temuco"
+    },
+    {
      "titulo": "ESTRATEGIA EMPLEO 360 IMPULSA 125 OPORTUNIDADES LABORALES EN PUCÓN GRACIAS A ALIANZA PÚBLICO-PRIVADA",
      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORWxTRE51RkFDV1FoY3cwQjhqR3ozSm0wWU1nNW9uUmlIcm9jRmVaUHNTZUxJMmVtSUVhQ3lpbng0NlFRQW5naXpDSUJCVTZlRnZ3RG4tdmRXX0ZMaFgtWmR6ZlhvQ0FkWk11SjVJY2xaWWhhVWVEdy1LTWVsemdpSU9WeklyMzVjNGN6MzV2RXFBMDMxbnEwVVVXUTAzWTJpUHVSd3hlLUtGRHF3SU8wekQ0MjFlcUU0V0xVX2VQQTFBMS14bVFuSEp1RmtUNTNfZkFJOEV1dWJ6Ri0wUmc?oc=5",
      "fecha": "2026-12-24T01:46:14Z",
@@ -312,22 +330,10 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "MISS VERANO TEMUCO: EL CERTAMEN QUE BUSCA DESCUBRIR NUEVOS TALENTOS FEMENINOS Y DAR VIDA A LA TEMPORADA ESTIVAL",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc1c2Umd3VThLSnE0cFdVU1BqWGNDRW9pLXNMXy1EWktsWkphSXphNDZXcGdZa29YR0JGTkp6enpQNnlzZldBUWV0cjF2R3ZXR2xCMUFPWEJCcHc4ZE1zLUhIOHlodDVmRG11bExmc0tPQmU3ZXZwa3VJdFYwLXNoN0x5WnhBczdkXzc0SEh4QWJWT3dNeFRHUlk5Ny1fb2JGYU9ERG90bXNDTThzdmNNZjlzRXBRSWJRYnloVloxb2dUN3RmRzkwNzdTTTFDWGRRLVRnUGtsZzRjVlREdEFueTBQOGJqQ3B6QVpV?oc=5",
-     "fecha": "2026-12-24T00:05:07Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
      "titulo": "Temuco refuerza vigilancia navideña y reporta 80% más detenidos en flagrancia",
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGtKZzBLQnpieDJpZTJIamxqX1VxOThtWXZmc2Z4Q0tGUWFiNTZEV3llalhHMUpyQnk3MUVfODloVS10WThxYk5KQUd4dGVjQ3FMUEo3UGdtQmpyZktmWUlPRGs5MkRHZHc5Rmx2bmkzUlJLN1g5V290X1U5RXpOMTFseTlZLWR2bzFZVUZuanFvbjRvaTdDaHJHdGVrYTNFSUJn?oc=5",
      "fecha": "2026-12-23T17:49:50Z",
      "medio": "Diario Tiempo21"
-    },
-    {
-     "titulo": "SEREMI DE GOBIERNO LLAMA A REALIZAR COMPRAS SEGURAS E INFORMADAS EN TEMUCO",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWdjTlkxOE5vbzM4elB1OW5HLU9WbUlQcnl5TGZvWkZPVlpJRGtGZ0ppRER5RnJ2VzVuZ25nOWd2TE9xSTluNnFLaW94WXhCazhnTHgyWGQyUHdHWVhxQW9KbWhXeWtNWGxDWFdwR2ZBaFFQV2p2OXlCSW9hQldCSEQ1X0JjdHhLc25QdjBRajdYb1E3b0p1Z0xwdjdvOG4zeUFyblFSYlBaX2p3NnFSWFZONjVVUk9fYUhz?oc=5",
-     "fecha": "2026-12-23T16:16:12Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "Seremi de Gobierno llama a reforzar las compras seguras y conocer los derechos del consumidor en Navidad",
@@ -354,14 +360,8 @@
      "medio": "SoyChile.cl"
     },
     {
-     "titulo": "CONADI INAUGURA ESPACIO TXAFKIN EN TEMUCO PARA IMPULSAR EL COMERCIO DE EMPRENDEDORAS MAPUCHE EN NAVIDAD",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTmFoVFpkaFE5Ry1adDNRUWRDYWVDNUtZb2x2SWp2WUhLVHlHSDBnNW5GaGlWYnJUN2d2UGFoRWFTMjlubU50cmVCRzhndG9qb3NmcFRRT0VYMXB6TUR3MXp2eHJUVE9HQzI0NkZpSkdqOE9FUXpfb3VIUl9JeWYta3l6MnowVnlpemZkWF93aVVfLWpSenpNZzR3dlRoX2taWHFLdS13ODV3NVdqSjVVbUlyakZVcnRTYjBVdElXcm1zODhuSjNGMk54aDl4UkxzODk4S0RQc05RYXM4VVpDc3VR?oc=5",
-     "fecha": "2026-12-21T18:33:06Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
      "titulo": "Una decena de locales comerciales ya ha sido multada por vender productos sin Sello SEC",
-     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcENOa2daTS1Na3B1bjJySEZqR1dKVElnd2duaHFnWDBXcFRGMTh5cGVkbFNySU1hbUZRY2NVeEdxajR2dXJ3VHlURjV1Rm5nTXNJQUxvbkVLcTlMc0FlZlZDV19XendmZUZMY2F4WXF6dDNwMFVsbTJxdFB1dDB2NVk0SDZEdw?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU3NkQmpaRWNveXF3SUNXRWRsY25qVHBjVFctbGJSZ0FUNzVxMTR5Y3p1Ulg0cVdqX1FxZ0FqWktqQTZFQzNPcjF3Y1FjbWVGTTVZOEltVDZNZnUwOUJqdkxVbEZYd2RRM2VEUXZwdWllTE5KejdYSzZWYlRmaC1SbkVYVEVMUQ?oc=5",
      "fecha": "2026-12-20T14:02:15Z",
      "medio": "SoyChile.cl"
     },
@@ -390,10 +390,16 @@
    "nombre": "Leyes laborales",
    "items": [
     {
-     "titulo": "Jeannette Jara arremete contra José Antonio Kast y rechaza atribuir el desempleo a la Ley de 40 Horas",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbHVmMkw3di1QNVJFNmFkVlJ4WERsOEpsc0pKX1ZTdW9xNnBWM2w1ZG9rWlhWZVVqeGxucG5YLW02NnR2VWxCR28xa2RMaGZocTY0MmtQM2ZuaU9SN3JVYUtZbGNvUFYxdVpFSHRudFdzdnZ1LUw5UjJWc29zUzI2OHJZUHNMQUp1M2xKRGI1SDM5Nkl3Y3ZDUFVmQ2RQeGtoLU5PRlpEV0I0ZEkzZFFjMGhpNXo1ZVA2cWNtRG5iRk55LTVwWm9YY0d2NmZoTTdsYXZpa3h0Q0hQaHNRLU5JR1lR?oc=5",
-     "fecha": "2026-12-22T16:08:01Z",
-     "medio": "Publimetro"
+     "titulo": "Ley de las 40 horas: el riesgo de trabajar más en menos tiempo",
+     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2FLTkZMVFR3dm5Ca2E1QTRFOS15Tkk1ekNoZnNnSFAwaGxxLW4xbVU5YVo1SVBzSWJLTUJpZmpYMnNtbzJRTVBaeUN6WUxjZ19hbzdCeEZhTG5IY2kyc3pDYUlHeHh6QXFBdmpLRHNDZ1JCc3J0ckx0S0ZPUk1udWE5QUc3NEhXY1JQUUZFckJnbTJIbU8wTjBXTHlsYzN2?oc=5",
+     "fecha": "2026-12-24T15:47:24Z",
+     "medio": "- CIPER Chile"
+    },
+    {
+     "titulo": "40 horas bajo agua y lodo: el dramático rescate de 26 mineros atrapados en Bolivia",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmVxS1FRblpwZUdudUU5SVFOQ0toN0ZUdWtGQjBnMmZfVWdNcXNFYlk3NFQ5RklON2VFUEhGdVkwbHI5dDdOMTR6ZW9OQnNFOWR1ZjlVQ3d2SGsyUUlnbGJNNWIyTHlOX0tINTg3dFlKNEhMSkhiOUNlYmlnVXM5LTJYY2QxMnhJc3JWZHNiT09fQlBVQ0lXVGdSanUzOFJ3bTF1d2hfU2o3T3pDWUtMSW9naw?oc=5",
+     "fecha": "2026-12-24T15:47:16Z",
+     "medio": "Ciudadano News"
     },
     {
      "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
@@ -412,12 +418,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWnpDNlh1aGpCd0tjUm9XSEg4UFNmNC1uWFotUEx6aU9JT09KOTl0R0NhOUJmRVNxR3g1YUFWRFVTekQwMUVxMkRwX0liOC10UlZZQ2JPUXBzQ3ZudG9NcjhrZlBqUWhPZ0ZLeXJLTFhZb2Niejh5clo0LWZScGxiNE1GZWVWOUdRSERaWll1XzNCMk5NNGVqZXNEUjd2UEtFTzYzTTJtUklhMUVDNjJYbDNzMUtTRFFDOGJKdjhVY3pUTkFYbE5PRXhXV0VoSnVyNkYzQ1dSMTVmSzIxSHJRVjQwMlFsVHR4TUtrSHZIbDh6Zw?oc=5",
      "fecha": "2026-12-22T13:31:31Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "“Son un Gobierno clasista”: Jeannette Jara arremete contra Kast por debate sobre las 40 horas",
-     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXZJMUVBQzIxYUZqYUJzOUlZWkNES0hjU1h2VVR1dGt1VmU3UXJIZWVzdHVKQ0VfdlF4YW9CNFFFYjVkN2FYazZNMjY5ZE02TmNKclUwbEhHNFJSQmJoWUt2dVpxMWs0Y0kzOU5HVFRWT3hxZ0Q1SlRfdjNLaElfVmZvMzIxUFBuNWVObmV6YklfaWJSa01EQmpkYkthQUM0YzNPN1ljYVhEY3Mwbk81Z0laVDd4Q0lieWV4V3B4ZzFZSGxF0gHYAUFVX3lxTFBqRWtDLS1ERFVwcTZYZTRDQjlHOVU3dEk5WFhnTUhReXE1Rkw0azlQRklGalh3bkprVmo2TVVCMndEWDhpckNna3NrSERBUlA3djIyRU5xVEVoWE9xNmotamI1S3VpX2pDSS1ISnY5aHBkckZOaUFERlM4dGhFSjBfMGpTSkN6SzI0cFoxYUpHODV0WHB6ckRmY2tsbGZleUtLczY1TVk2dWtTenRDbVBUWTJlZmdFMjhqMFpTZWhjQl81VzA0dVp3ckctYkdKWnVrbXQwNldKSQ?oc=5",
-     "fecha": "2026-12-22T13:12:41Z",
-     "medio": "ADN Radio"
     },
     {
      "titulo": "Ministro del Trabajo descarta modificaciones a la Ley de 40 Horas en Chile",
