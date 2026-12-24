@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:20:36Z",
+ "actualizado": "2026-12-24T00:47:00Z",
  "fuentes": [
   {
    "clave": "forestal",
@@ -28,6 +28,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaGxrM3pUclh2WmQ1NUFzSkp1d1FIRll1NUZPLWk1ZTdEbGpYZ3RFV21rUjlzY3E1VUlxRExpQ0lrUVl3ak4xZXdnQ0ZJY2VIUGVWQS01TmlaS292cmpGOWp3ZnkwdDZCZVVOa1J1NE5NeWExb2FVRnhaZk8yX0NudEo0UjhidTVQQ2M0THpZSnpOUThoa2E4OUY5VlAzd1JSM2NOa0FnQjJHR0Z0TlNTNWpqalBocHFWTmFDemRYMV82dWpEV2FtdW9LbWtlUERtUVRScWdoaVM4SGNHOWMyVnJ2dU43U0dkNW5EOEd1NFNraDUxaGF4VXNuTEN1QnZvd0VDNFl1eWVWTEE3V21mVER3UlRuX3JDVXl1OQ?oc=5",
      "fecha": "2026-12-06T08:00:00Z",
      "medio": "La Tercera"
+    },
+    {
+     "titulo": "Incendio forestal en Paine: Senapred activa Alerta Roja por emergencia en Lomas del Águila",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFBBbGgzRlBYMlZlOUdiLXhxZFRZOW1tZGJhTlNXVzVMeVk4cm90TzRJbFFFcWlyWVMxUnBYaEdTMHhnXzl6YS1ibmo5RWtFZldTR2taR3hfeGp0SmZveThUWWg1YVktc2NVZlF3MnJNbHRlSkcwUjFlZFFMLTZFUGhULVJoZnd2a3pzeHVFRmt2WGJmODZPNTFoWXhmWWNCZFUxOFh6eVMxMWY4cTdTazJlZDI2OVFWNVVmcGxvUkY1Q3ptb3B6UlA5TE0?oc=5",
+     "fecha": "2026-12-05T22:25:26Z",
+     "medio": "Epicentro Chile"
     },
     {
      "titulo": "Víctima fue baleada 10 veces: indagan muerte de hombre en sector Forestal Alto de Viña del Mar",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdlNYNS1jM3ZHMzFiY2lncnJ5SmdlQ0xZUE9JdVhJS0hSQWViRzQxalpUZWNCLTZBLWtGdDNXR00xWHl6eEIzNlQwNjlQMVVuVUpvZ05DQmJfNEltRlp1TGppRGRsbjd1ZzU2SHkzSjNGX2ZIZnJ4UEhHdldUQzdKUk90a0UzUTJsSVo0Rlc5NEVsS2VPakVuSVhqdVhQMU5YSXpZeUg4U2lsbm1scVZCM3lNeUphWTZxMFJqaUJzRDhNaWVqaUN6VnNwSV90X3g3eHVod1k2cDRfcXIwQkMtT0h3R1BScmZHR3p2SVZaMNIB9AFBVV95cUxQaHRmRnA2NDE0TGlWRF9OQ0xsbWNPTFVFN2tuNUp1M0hTSHNqVXB2c0x2Nndtb1pCakFBU01ub2lVUnFFWklFZ2cxRGdWdDlvYk1DMVh5UElUODNxdjJaVXdjZVVaWXI0RE0teF84VUhnMDFiN0ROZHVPRXpYdjBqQVRNZ2dMb3VTS1pkWmx4aFNCdDdJcmE2QnFWUDY5U1plVGFlU0pfRUlQT3R0elliYnhMeXhzRE5PaHczQUxZUjEzeG14Q3ZGUXlvSElZakZrR3NWUDJWdnREeFp1SFhxZmd3a0UzV2tKUWJvclFEQnNDUlFD?oc=5",
      "fecha": "2026-11-05T08:00:00Z",
      "medio": "Futuro Chile"
-    },
-    {
-     "titulo": "Gobierno alista ley para subsidiar miles de hectáreas de plantaciones forestales y reaviva debate ambiental",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmhPRmhEYVd2QlItc3ZjYWpnVFFJYmxVVWp6aFRUMEJqVmtTdndNazBoMGgwUlFGaFJEbWRkRVlWZ0E2RFBrYm9FYjdtcXFBNXAxN3Y5OE9MVVotMDY2cFFzT1VJdTdaVUtvanYtUmJwSHhIalNta3hCN2xuMUM2OU9qMjJGUXkwZ0pRNjIyVWhZX2FLdEd1c3JEeXFlZWRiYkNTWWpyZnpvZ09YaFRzOFJaNDhYeTg1aGM2NDhqLU54Qi0zVGVOb28zLVZSUHRXQVp4Q2xKV05hUWhHYjZN?oc=5",
-     "fecha": "2026-10-30T07:00:00Z",
-     "medio": "El Desconcierto"
     }
    ]
   },
@@ -106,6 +106,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4AVBVV95cUxPQlE3dzh1bm53OVlQbXVheHViTGdfczNFVFRmMEZ3bTdyMTNkbjZ2azFpQXZwaVdsLU91djZrQkdxaldaRHFYN0RvS0IwOThZNkgxSXBjOXpfTXRMN0ZRQk1PVTRzbW1USXRuSFg2UnhMQVIwNzdpVjljZWJ3b3dqZDZPV3RpbGU5ejR1VDVldHNaeHFyanVPTmV2TmtfWnlvbGhRYW1jZHkzN2VlSm5rcnhINVV0bHpXTmZFTzFlYmkyNTBHcFFkcGgyVGRYVkJ4VzBLNmNNUWNmTUF6SjUteEtVMGNhRFU4bVBaam9YVHpySGRGRDVTcjVzMnBacmlpZUpBVW1BOUJzOVA0eks4MU9qa1pUTlRHV19MNmJMMHByT3VEUG50NlFLNThZNXJTNHg2b0d3UVBWZlVSWmdMdVRDZ1JieW5EZlJhS3NhaE82dnZ6dmppQl90RG8tYXdPaE9odnZ6OHVVRHhGdVVuVDJzMm5mVXdta1d0TFpEVktQU0Z5TE4xOWZRRmE4S3hIV2RzSklkbFdtVFpHeGR2TlVSdFBfRm93SFVOUW9lTEFXNnRGWDhSUU1taVM5STBibWllTHhOeUgzdHIta0VOOWlHLXI3N2l1dTE4Y3kwdTVQRU9UdWxSSGx5c0xOX1QwODYyRzdfTUFZaWprSVRMcmtxMnpHZklyUEh4LXRFa3p6X0NDeTd2T3piblg1a3psNHBvcHM5elBLb2hObDh5eHhfUEhpLUQ1WHRCYmI1elcxZjE4OUM5b2VnczRwajc0ckFDaU1jdVVfRnlQMlY5bDFhbFZ1N01oYlZGYWlyeXVRcG1iR2lta21hZUQtem1rRnFpRlR0WEstMU1vN2x4ZWlla0VCYmU3UzRjLUJTbjU4R2Uwd1FPaUdZdWxicEZqN1VyU0FnYXBkdk84OHpPLW9Jd0o4OVF0bmhpNllaQmk1RzBoVTdRNUpYcEhoWk9R?oc=5",
      "fecha": "2026-12-18T05:19:35Z",
      "medio": "Diario El Heraldo · Linares Chile"
+    },
+    {
+     "titulo": "Despiden a brigadistas mexicanos que apoyaron el combate de incendios en La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTk9QTVBfMXhGZ0tuN2lWbHVFdVFYNFFrSHZtbnFHYVVVRzJ6NmRDU3FILVQ5aUxjcU04ZEVraVg1dGsxYlZUTGRhZUZBZ3FjREM0QjAxeGlZaGVHMnFodjktMW5aYmtvdUlTS1NWby1qbWJBVE1yNkNlY0lHNHVWeFhKTQ?oc=5",
+     "fecha": "2026-12-16T12:30:59Z",
+     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "CONAF Ñuble capacita a Brigadas de Refuerzo de Incendios del Ejército poniendo foco en el autocuidado",
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUs3dUtYNmx1QzgtMnBKclJYdEl0NmlIZUw5SWswc0MyWXdpRzc3WFl1OVJvaExOdmtfVWxvMVU3ZzR6OGdwRnlzR1VDM0lHY3c1Y0RLTVdoZUlwRFhKS3Y4YzZrWWh4bkdTejJHR0NYZjlFSnVQNElWdmI1c3JRdXBvUXhJb3Rrc3pzMjNlYzNMUTVsNjJhX1Zrcno2R3Z3NnI3M1VHUmlwZ2FvNUkwb0pwdVIwQQ?oc=5",
      "fecha": "2026-09-17T07:00:00Z",
      "medio": "La Discusión"
-    },
-    {
-     "titulo": "En el Maule se adelantó la implementación de brigadas forestales de Conaf",
-     "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkRtOE9KcFcwVVFnVm1ibm1DcWJNZGFkQXptcmZkSU1TZnMya1RFYU9WYU5BSkkwN0JfdlZ0THM0UWtZOWFoc0lJRXZFTTRDaXViZlVZRXVELVhDdVMtN25VWGJZMUdlUzYtWlg4M1VpWEZ6TDZLUktnSkNHSGtnYVliel9KNFBvcnhNZ3dvakpkV2tQVzBB?oc=5",
-     "fecha": "2026-09-16T07:00:00Z",
-     "medio": "Diario Talca"
     }
    ]
   },
@@ -300,10 +300,10 @@
      "medio": "Somos de Acá"
     },
     {
-     "titulo": "Un estudio de UGT recalca que un 77% del sector forestal de Cantabria ve insuficiente la gestión preventiva de incendios",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWElpcTdnVU5GTFhpRHpISHJoWW9DZEJVRkR1Q0JXVVpTVl9xS292NDdpdVNCckl2bjZUbUZseTQxWTZNdmw3RlBWbmtyV19iNXZYRnhmaE85TjBzNHBqQ1hHbF9LZnZQcjJ2ajJudnZmemY2SWtEWno3NjhabVJweGFfNWJwMnRQMnBVeklta0VXUTVCNm96VTc0cDl5a3FWU3pLbjV4SERLcGZGMDFfODRiUk9ocDhha0lYMmQ0R2RjaU9WZzdZOWR6NVREcU9tbjAxZkw5M1k2eklId3RzQWFzSjMtdUVQNEZ2M2h3?oc=5",
-     "fecha": "2026-11-30T08:00:00Z",
-     "medio": "El Faradio"
+     "titulo": "El 77% del sector forestal ve insuficiente la prevención de incendios, según UGT",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc21aWW5wb05ESVQ4QzAxQy1kM0xrbW53VjdRekQ2S3hHS2ZVRF9XTkltR29ZczNzWW9TRjFCd1B5TUc2SUJPdjdzQllYS2NxX3UyRDdwTjZHTS00SEFpUnpPc19TYlpKWmtzNGtFMk5iZXVKa2MtTnpHbXVldVB0X011bXFMRVR6aDJIUjBZM281RmlHVWRWNjZ5aF95aTlnaEdVVkt1aU1OTVk1MHYxMEh1Zy1hX1RDTzBRd21QX3ZFdW43dW1ObUdaXzJJTmZ3UThkc2h6ZFI0OHPSAeABQVVfeXFMTVFqY1V2WmVxV3YySmFMa1ZfeGRIZDZaQTkzeWliNGFicVNqSGdlQ2J3VWV5SjgweW9NYzltNjJoTHExMFZBcERaMk5RX25tQW5rMVZCN1RRYWdyYnNLNGxtbnZ2VlBKZWRCeVBVTDJhb2diZTlHOXhTZWJLNnh0ZHdxYXRQWmo3VWkzV0xFOVE3cWR1YndfTEZBa2FERWUwaC01VFFPbS1jZUFlMVBSRDhpSEVxZzlZOWZzYUZ0a1ZvWWhWV1R0VTV0aGJ0VTVxZkdWWGlIX0tNdDZBekQ0TlM?oc=5",
+     "fecha": "2026-11-27T08:00:00Z",
+     "medio": "Ifomo Noticias 24h"
     },
     {
      "titulo": "Chile. En huelga trabajadores de planta Maule de Forestal Río Claro: Luchan por aplicación de IPC en sueldos y mantención de conquistas laborales",
@@ -432,6 +432,12 @@
      "medio": "El Observatodo"
     },
     {
+     "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
+     "fecha": "2026-12-21T14:32:22Z",
+     "medio": "ADN Radio"
+    },
+    {
      "titulo": "Ministro Schalper descarta modificar cronograma de la Ley de 40 horas: “Este año son 42 y en abril del 2028 son 40”",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSTROeldoNHktRTRpM2g3bkVpZWRlSzVpQVBSZ3lkaXdpVmFTYzE0d1VGWHl2Q0ZpZ2thMHJfVXEtbUZtU1ltbGJIbFZzcFdJSmNndlB0dEVhV0VuNFVRRmlVRDdjYWFhMndEYVlNbTdNVzJuZ2NxNWREd0VzVHI5ZlVsTE9uZDBvMkZOMFJlZVFYejRiSHd6dkZKODVCQy1OaXdyak1pSG9VMDBQQU93TWVtTjFQY2pVTTZidGl3SmE5RzVvRy00eC0zQVR4ZkNmYWNCdUhKdC1OUGs?oc=5",
      "fecha": "2026-12-21T13:41:48Z",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
      "fecha": "2026-12-16T14:01:44Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Becker propone revertir las 40 horas y dice que Alemania trabajaba hasta 100 horas para reconstruirse",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOXNvU3J3NWxGVFhuQ05Fa3p5RldNLUNSaHFjNlFNWjM0dEl2bjRtcGFHVGtoenFzOEMybmJ3NGM3WGJvT1dwckQzS29xQUtlLXVmZDZwVXNYa3BNbXM0VUhETEhhWS1va1hvenowcW5hQ2p0NVh0VktJT3dkUHZPS2RWYjlOcFJzYU5ocW96cm5IbzVSRGpBX0RsaDVIeGRQTFVrSE43czFMX3JnNXlkQXl4cTU4TkFtdE5PZEswYWFuWTNpMlNwNVBKVUlsRG9DUnlqOXpCVnpwZ2tDeFU4WVhKMHFpUXVZa2NGTW1TRkJ6Q0tVbXdLUXk5RkhWQQ?oc=5",
-     "fecha": "2026-12-15T21:54:15Z",
-     "medio": "BioBioChile"
     }
    ]
   }

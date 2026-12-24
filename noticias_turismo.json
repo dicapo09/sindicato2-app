@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-23T19:20:42Z",
+ "actualizado": "2026-12-24T00:47:05Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Parque nacional La Macarena cerró temporada turística en Caño Cristales",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ3I2MFIxSUR1T09xa24ydFpScW5zZHNIVWhoVUtXNlk5UzYzb0dvSTE3cEh3NmxxYnRjVTNzemhMa3JNaUxVUFpQbjVUX0YwdUFPUWNrQlFyMF9INGNwVHk3Q2IyZ1c0WlJ0em12OF9WcG9INDE0aG9KVDl3SkVjVVVORjExUElNUUVodFdqOGZ1blZXSUhtMEtTdEgzZWRiQmJ0X0FDdGVsXzFnNGp2dzcxa1lFMU13cWNr?oc=5",
+     "fecha": "2026-12-23T23:10:12Z",
+     "medio": "Revista Semana"
+    },
     {
      "titulo": "Invita Sectur a despedir el año y disfrutar la grandeza de México",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT3B4WDBaZ0NjRVZFSzZjZTlEYTJBWVJuVnhwWGl1UW5CdUsyLUE0cU5lUnRSMWU2WVpDOGtiMXJqYjFhNGJDN0FSTlVKTmVuNFc5Yzl1YnJ1cGgtQXdRWlZKSFpkbzhQZlE1WDVzdk5aVnRXVDBEbFVBMm4zY3ZnVmZkU215TzI0NkpPbTliRGs1Z0J4dzFBS18wamZCaHJIeXB3amV4Vlh5N1JleGZn?oc=5",
@@ -16,12 +22,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUzdoU25mQThuOEtJd2VYZU1reUY4eHhkQzhOZVdsYWFQNkcyNXF3QjFWZnIyS2tBdmFnZHlFZVFRalRtWE5XeWdlVXZDRHVwR0dUcGxONy00R1NDcDl2YWdTTmljV1pmdWs4amUzRDdtZzc1eXo5eGcwaGdWbG00clFkVWd2OHJ1YzRWZVZhZGhJdVVFNTdpQTBpTFQwRkttUTVNTC1rby1yS04ydHVGSTBXUkM?oc=5",
      "fecha": "2026-12-23T15:13:41Z",
      "medio": "Servicio Nacional de Turismo - Sernatur"
-    },
-    {
-     "titulo": "SAN RAFAEL PRESENTÓ SU TEMPORADA TURÍSTICA DE VERANO EN BUENOS AIRES",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMW1vcXFvTDRiZjEwMmtkbE1nZGpYaDdUa0ZuVVYtcjlEblQzdkNwdnVjZ1FUazkxNko0RXFFUUpBUGIweWluMGNKektpbFJZT3U5eVlXQ3BXWFh1MWdISVhHRHU4a2FiU0g0aGticE04TWN4aUZNNjdBeGlzYTd0Ylh0dWlxRnQ2T2hqM2NteXllS2hCQWxLb0dVN3ZhUUE?oc=5",
-     "fecha": "2026-12-23T12:09:48Z",
-     "medio": "Municipalidad de San Rafael"
     },
     {
      "titulo": "Aysén lidera el turismo sustentable en Chile con 23 empresas distinguidas con el Sello S",
@@ -40,6 +40,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcUs0VjV2TmJ6VS1IbC1pd3N2WUpjWm1LSjRMQzJlX1V5Yk02SVd4MmxITDdsbEZKNW9zSkwzaWctSGI1Ykt4UjN3dU8tWTBLSUxyQUFqRDdybmFRby14a3I2LWpXcWltYnIwVUctc3A1a09OM0FTR1Rjb0JmZjFzUC1KdEVnUllaUHJubDFUWklFTXNCVmFxak04WmRkeHhzQU12UGpNUjgyNVF2MmEwX2tzaUhXVUUtcmlHZ1k1WjVfVTFUTlZlcFFBeDh3elFndGE5aDdhYzNNVVBQdHBhZDFVM0c5SUpqTzNnZVp5dTBMMWF3cmNPbWstZWh2dw?oc=5",
      "fecha": "2026-12-22T11:13:58Z",
      "medio": "musicaynoticias.cl"
+    },
+    {
+     "titulo": "Tesoros ocultos de Chile: cinco destinos espectaculares fuera de las rutas turísticas tradicionales",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTjlxZVJYZ1c4aUlDZ0dxYWNvVHAzbkZ4dXVUcHptVmhMZWtzcjV5T1NCanUtUm1aYzRVM2xXeTN1R1NTZDdJQ28zMDVBUGxYNmlIMktBX2h1dlljaDhHSTd3dFVubjVTbjhiUmlUT18xVTBLOXZoLXVpdzJvV2RqeGwwZHRQcDExU0RtdUY1aTJya0RzUHk5X21QQ2Itc3lFclVYRkwxUmJiRE5EVWxYVGJDRGVERHVDeHVvZUk4bHFOak9vR2pYcDZDaHg4bk9lZGdpZTdnbEVENHRUbjF2WmlzRHZNOWtmcWtyUHdjMkRBZw?oc=5",
+     "fecha": "2026-12-22T09:16:33Z",
+     "medio": "Europa Press"
     },
     {
      "titulo": "Licantén abrirá oficina de turismo en Iloca para potenciar la oferta local de cara al verano",
@@ -76,12 +82,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0hPbzR2UDV6dnoyamU0TDFxLV93NXJGbHpxR29VMzAtN3JwUDdTcmhDTmYyR0JPdzRvcjRFMjlPeFZHdnpiZkRnZkp1VnViUThqX0lpZlpQc0hISThjRXBWdjZKSFBkMWlFdV9IVV9oa3loejNVc19FSHpaajZVeGVQVER0dWFQYmhnZDlFOWtsUjQtbHgxV1dCbnhBM1hJM1BNaHJuZlNia0ctVFl0bGxEZlJFeEpnVzJmZlU1VXF2QQ?oc=5",
      "fecha": "2026-12-19T23:10:48Z",
      "medio": "El Día"
-    },
-    {
-     "titulo": "Costa Rica estrena una ruta aérea directa entre Washington y Guanacaste con vuelos diarios durante la temporada alta",
-     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZ1J5VllaLVpFTGVjU0ZveGhjNEU0WGR0WTRodW9XMGRubExkRUZzOEE0SVBIRHBCRXNqNVVwRDRYNjlGeW5KT21hSzllQTZ2NVJ6MDA1Zk1oY29pLUtEWXVDTzU5RVNOa05UVVVxNXZKUzlDbmpiNWVvbHFqck9tbU90N1FKSGNoVGxlV2hPZ01Qd1RuRkJCSW1vaTJYaW5iVUQyNHBubkRZYnppRmZoLVBuWFVRc01nc3RtOU9QbXpxU2dCOWhEbDIwTmUxeFE1M3dZbHBFQXZGNFFlN3pIYWNEZ2x6U1hqdkN0bTVSMjFFVmEwdmfSAZACQVVfeXFMUG5YaG9ndVd4NXNmRDBRRlhaVEZUaEVuSVRtWkZlaE1EaTlRSk5fYmFiaDFYdUtWUUhvMHlMa2xNRFd5NW5LNmdHaFREVlp5dlBOSW1rc3hsczBDQUtObFloRlNZWjROVUFtNExyME5iMkNINldHWDNzd2tZaFV6TS1lQlJheE42VlBISDR1MERYVnJQUzNzTjVrb1R0NEtSbUY2ZndoVGRiU0drM2pPQTExQnY5Qy02RXlkV0xsNzBMNy1ZWE5sTEhKVUZMQ2h1XzEzQ1JyWlZNa2tWT1VuQkItWFlpdE9zaFpYbjEzVjlZWUZwOEhPaVQzdzZORExCZXBlcUdEdUV4Si1WUUZMcWs?oc=5",
-     "fecha": "2026-12-19T14:12:00Z",
-     "medio": "Infobae"
     },
     {
      "titulo": "Brasil prevé ingresos récord por turismo en la próxima temporada alta: estiman más de USD 41.000 millones",
@@ -153,7 +153,7 @@
      "titulo": "LICAN RAY CELEBRARÁ EL DÍA MUNDIAL DEL TURISMO CON UNA VARIADA AGENDA DE ACTIVIDADES COMUNITARIAS Y AL AIRE LIBRE",
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT3RDSlZlbmg3T3MwWjdsNEFGajcxb29GU2lIcVY1WWU0MmxXNlIteWJyd3pzc09wMXJyYklJN21nYzF2VE5rNl9JeGN6d2p3RFlmcWtUSlg2MkY2REotMnlNdEc3RV9OTlhXbVdtUzJCSHp3a0NES2w0cmJRMWZ0RjJNd2xfNEsxZ3llaWV3dFBLcXVOdlZyMTU4MERCdXFENlgzN2p3Ui1XYmJIOVZLbmNoenpIYXVtTUYxV18xLV9RcGVVSUU0c2xUUWtUem5uZVpVMzBIQVp5ekE1QXN6Y0Z2VERzOVBnYWNpblQ0cw?oc=5",
      "fecha": "2026-09-25T07:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
+     "medio": "araucanianoticias.cl"
     },
     {
      "titulo": "INAUGURAN MODERNO CAMINO PAVIMENTADO ENTRE CUDICO Y PINO HUACHO EN VILLARRICA",
@@ -294,12 +294,6 @@
    "nombre": "Mundo sindical",
    "items": [
     {
-     "titulo": "Corte confirma multa por sueldos bajo contrato en gastronomía",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOHRSQk44Ul81TDNUakEwM0t6emRiOWZtaFJiNHBVX2g4MTE1Mno1MzB2RllRQV9yNVBUQkJXb0dTQUFIWEpuYzl2RlNSNjJIX2NQaUpwbU9GMjJRUUdyVVZEcENGOEc3bG9STVFtcjk0ZmNiNEd4SlVWWDF1UGpaTEpaczR2bmJ5eElWM2NRWGM1UmZSMFpPa1k0QVFwMHN0VXRxcVg4RThmY0cwUE9HdlM1R0VRME9vbXdpSEYwcFUyMHptM2dSelJQZ0tkaUZiRmpERXAwd2IxdGF5?oc=5",
-     "fecha": "2026-12-21T14:00:59Z",
-     "medio": "Diario Constitucional"
-    },
-    {
      "titulo": "Equipo Sifup inicia su preparación en la Casa del Futbolista Panini con 40 jugadores libres",
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbmFLS0xZSVBQYXFiRVlPaklFaXpaaGNJbFg2X3JyWHR0MHJzREsxODNYa2U4VVEtcGxnalZyd2tMQm9Gc2tHOE1CWUNsODIwNlhVMzBDcVlNcGVpMHg1VThyckpvSi0xR291V1RMcDBqc0J0M0xMN21WYkxmaWpZS0FVTUF4Y3hwekV1OFRsempFSXNfbFVXVXhkNXlRbm4wVUE5dDlpOW9wZkhpWVI0bFk3OW1aMDFyekM3V1dQcHVlTkE?oc=5",
      "fecha": "2026-12-16T23:45:05Z",
@@ -360,12 +354,6 @@
      "medio": "Instagram"
     },
     {
-     "titulo": "Tribunal condena a sindicato de Mantoverde a disculpas públicas y clases de derecho tras huelga violenta",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmVfYmRmeXpNcFFDVmFqVnhEUkpsdnVCQ0c4NzVyNnd6MXc5MlMzbUR6ZHhNc1pmdFlIVlVGZkNBQi1iSi1zR2xmVVV2RGsyVjhkNUJTazBnb05GRUNRQ3BXaEdIUnZlbkVzWTk5WlE4WDVkSDJVcmNDSktIM2dLNExEWEx4ZmR0dVZaOGU4UEVWdWMtQXlicm9Jb1FRN0NwdmVmUHFqNWlISDg?oc=5",
-     "fecha": "2026-07-29T07:00:00Z",
-     "medio": "Diario Financiero"
-    },
-    {
      "titulo": "“El viejo hotel Conrad va a cambiar mucho”: trabajadores advierten por impacto laboral tras venta de Enjoy al grupo JHSF",
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbFQ4OXJwYVZnRW5CY1VpeDAxdVlENVVBRVdERFF1Vnk5el9tZnFFQzEtNk1HZUctcGFVZFZqT1FEMkRkUmx5WjEzREYxUDN2Y1NDQmtUa2w2TzNNYlE3RHZFbmxRVWdEY0hhMkR3d1VpSzZTU0twVzlzTld6amhEVEdtOUFzOXZNMEc3by1KZG9xZ0pUV2UxaHNGTTRYcTU4M19ub3hXeWl3VHFkVzhTV2liejZzVVhsODBQUTl4VHNldDFqQy0xbUxxZHJpTl9Nem1scjlaOHNDVjJERVFZcHZuX2xocmNtcllxSXVOR2J0VWs?oc=5",
      "fecha": "2026-05-19T07:00:00Z",
@@ -382,6 +370,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnlHRVV2eDlDWDNsQTZiQmt0WlgwOGh6VlNwNmVIdVVSc2k0VFRoREs4NnZuVm9IRHpBRXZCdGVnLXpSams0WDNSUGl4VkJ5dGxkRFB1Z3ZtU1RqT1BCRlFnSVYtMnNCQlI3NHFfeXgxMFAtTWpDY2hrMUNZblZYc2thTFZfS0pxSHFtVEt6UlJMUUF3VHRKaTlBaDVFWFpMakJ1WWNkclJkdG94UDR3SHJhYUxQTkR1VktSTE5MNXFLTmNzZm1SUzJ30gHPAUFVX3lxTFBJd1dPNWdpZHhBLTFfUENfR1d1X0lrdXdQLUVRWnRfT205cUR0b21WVmlIamNQc1ZyOTdQN0JwLXFVUGxMTHZzaUhFT1R6T2lXbGhxUFBQOE4tRG9kSTlDRDk4bEZUc0FsNHVZb0ZuTnltbTVNalgwWUQxeUpGYjg4T2xEbks1VG1zbzBEU0o0U191bFpiM1NlRDJIcHF3SmU1UVU2SG9fSzlvc2ZYQjRveE1pUU5taGNOM0xqelVoOUZGVGJ6amd3enFvM1dPdw?oc=5",
      "fecha": "2026-02-19T08:00:00Z",
      "medio": "Teledoce.com"
+    },
+    {
+     "titulo": "Setenta y ocho trabajadores del ex Hotel Enjoy de Puerto Varas en difícil situación tras liquidación de la empresa",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOREZvYXNrYWRsbldrM0MzUVhqQV9ISk1pY2dfSkh1ZGl4Um1vZDhGandWVVJfRVMyd1lzTE5yMUJYS3FxN0FEOTI1YTZxMjZjOTBwbzdkZy13SDhZdVhjTzZQZW5vWFp2bDhxQk1RUnBYUDNSajIyYWhKS0hDVGoxTkp2LV9XMWV4UTJtRkFzM1BsQURtLXdCMGhIVTRFWldLRlRmdlNQMWwzak9maDIxWUViN3dkVWZzVGFFNjI0Y0ZMUnlUSFBGRmFKUE9NNXFNSGw2SExNNk91enJZaFJEVdIB5gFBVV95cUxOTmFpTlczQ215MjZXYlRjcVI0dkVWNjFIR1JmSXlZallNM1ZnTkM4RXNhQmxja3poYVhHalhJNmRvLVRRbEstTmZrcUtFZWpRa0tLejRFdmlkbk9YWFJwdmVPY2I2c05ySVBuNHhrX2JkeC1OWFdWMGFDRVUtdFQxa0N5RmpfMzBKZTh2S3ozR0pieXdkRzlFc2J1MXFQeTJicXNPdjZYVTJQb2NyNkV4ejN5eGRydWpmWGstZnNhOGVWNW9XUWx3b19BaHQ4RGx3V3FCZkl4VUdiZVlxMXBHTUZqNmRKZw?oc=5",
+     "fecha": "2025-12-23T08:00:00Z",
+     "medio": "El Heraldo Austral"
+    },
+    {
+     "titulo": "Como informáramos en nuestra edición del pasado 20 de noviembre, el Hotel Enjoy Puerto Varas enfrentó un cierre forzoso tras la liquidación pedida por la empresa inmobiliaria dueña del edificio por el",
+     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84Y2ttVHJMSkJzcW9odHFqNEs5bWQ2ODdqbXpHeXlrc2swaVhPMWtvZlBMZTR3US1jNlpvYnl3RVpKUTM5bzVTM3JvVlFXQUNqV1E?oc=5",
+     "fecha": "2025-12-23T08:00:00Z",
+     "medio": "Instagram"
     }
    ]
   },
@@ -432,6 +432,12 @@
      "medio": "El Observatodo"
     },
     {
+     "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
+     "fecha": "2026-12-21T14:32:22Z",
+     "medio": "ADN Radio"
+    },
+    {
      "titulo": "Ministro Schalper descarta modificar cronograma de la Ley de 40 horas: “Este año son 42 y en abril del 2028 son 40”",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSTROeldoNHktRTRpM2g3bkVpZWRlSzVpQVBSZ3lkaXdpVmFTYzE0d1VGWHl2Q0ZpZ2thMHJfVXEtbUZtU1ltbGJIbFZzcFdJSmNndlB0dEVhV0VuNFVRRmlVRDdjYWFhMndEYVlNbTdNVzJuZ2NxNWREd0VzVHI5ZlVsTE9uZDBvMkZOMFJlZVFYejRiSHd6dkZKODVCQy1OaXdyak1pSG9VMDBQQU93TWVtTjFQY2pVTTZidGl3SmE5RzVvRy00eC0zQVR4ZkNmYWNCdUhKdC1OUGs?oc=5",
      "fecha": "2026-12-21T13:41:48Z",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
      "fecha": "2026-12-16T14:01:44Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Becker propone revertir las 40 horas y dice que Alemania trabajaba hasta 100 horas para reconstruirse",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOXNvU3J3NWxGVFhuQ05Fa3p5RldNLUNSaHFjNlFNWjM0dEl2bjRtcGFHVGtoenFzOEMybmJ3NGM3WGJvT1dwckQzS29xQUtlLXVmZDZwVXNYa3BNbXM0VUhETEhhWS1va1hvenowcW5hQ2p0NVh0VktJT3dkUHZPS2RWYjlOcFJzYU5ocW96cm5IbzVSRGpBX0RsaDVIeGRQTFVrSE43czFMX3JnNXlkQXl4cTU4TkFtdE5PZEswYWFuWTNpMlNwNVBKVUlsRG9DUnlqOXpCVnpwZ2tDeFU4WVhKMHFpUXVZa2NGTW1TRkJ6Q0tVbXdLUXk5RkhWQQ?oc=5",
-     "fecha": "2026-12-15T21:54:15Z",
-     "medio": "BioBioChile"
     }
    ]
   }

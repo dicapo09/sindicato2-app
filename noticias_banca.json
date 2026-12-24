@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:20:38Z",
+ "actualizado": "2026-12-24T00:47:02Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -24,16 +24,58 @@
      "medio": "El Cronista"
     },
     {
+     "titulo": "Santander, BBVA y CaixaBank se blindan ante los riesgos destapados por la IA de Anthropic",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUVhLXFFU1JaM2lfQjV3MUI2Yk05RHRmaWxaX2pBV0R3TmxDQjV3Yy1pVG1tSUNxeEZWeHRUTU1HdUpFa0xUNmhobllBQVcxaTRMdjhtZlBRS2VhMHZzZXBaNURpOTZpVk9vT1BlbnFHYzgzdERsMG9MZ0lOQWtaYUNNUVZKa0l5NWtFQ0RkUG5YdG5iZDBLd29DVXVuQkN4OUF0WlZJYmVRdUtraGdSOE5obXhQODRZSUlZRWJn0gG-AUFVX3lxTE1fN1p2N1JzNS1WSFBMVEx3SGVYZ1lGTG9wZW9GdWlrdU9QVWE3dDFBY3dvbGdHaDQ1c1RhSENvV3FjNWNfMVNZejJNcExqbUE0RjNFR2h2clRCRTVjYjIzX2RpRjItdUVzZ0kzTmtnTnNrR0tweTdHNUVFYW1MdUlzbW9famhOUk15Rzh2cFhmaXA5RXl6RlFFaVZGNGFKQndNLS1DUURZZDRZaUIzdUF2cm1HY2o1NldoZzR4RlE?oc=5",
+     "fecha": "2026-12-09T08:00:00Z",
+     "medio": "Expansión"
+    },
+    {
+     "titulo": "La Bancaria advierte sobre una ola de despidos y reducción de sucursales: preocupación por la situación de los bancos Macro y Santander",
+     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcFpUMnY2VHF0WGZCRWsxNjVZbmFaSGl0V0xlX2Jad28yMWxkVEVLWEVQSDR3NWJDX19jZ0xXMDFGd3lRaUNBT2c0RVI0ckZRQnYwRTNhMVdyQnVsZi05NXB1Z2NzWXp0X3A5a1c4MVZLdTYwOW4wVWpNUUNTS2hHRGVBWERCTm00SnlVX2l3Qng3OW9xRDVEQ1g0VnJHcXN1ZkVraG9qcDVyVjhKWXNvYnN2X0JZc3Q0MXZlal9aYVB0dzlXTnVnZFpOMFVMTFRlQl9SeFFpR3RYZlgxNHg3Q1NVVXN0VlJRUWRYT0YybkZvbl9HSEdz?oc=5",
+     "fecha": "2026-12-04T01:21:00Z",
+     "medio": "https://diariolapluma.com.ar/"
+    },
+    {
+     "titulo": "Preocupación en La Bancaria por los despidos y cierres: los bancos ya eliminaron casi 100 sucursales en todo el país",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3hXalJKNzB0eUVvQzZXZzZ6UFRmNEVlYlNGMEJOUk1BMGpPeUx1Z190VFBDeS00TU50Z1NqRERnMFFob29OMHJDWnEtLXdESm5lM1IzRnZpWVZwdklqMUtMRTgzbllWZnUycnFlNEROTG5wNHVPUGx1Y0hIY1VmbVFTQ1lVTW9PR0NKZ1pybmpoNi12ZUFNMUt6X2tOLWV1aG5RbFBGMA?oc=5",
+     "fecha": "2026-12-03T08:00:00Z",
+     "medio": "Gestión Sindical"
+    },
+    {
+     "titulo": "Paro bancario de 3 horas en el Santander debido a despidos y cierres de sucursales",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVUlVRVhpVGJfNkdwZ3VlVktMMW1qeUZMbEJWUjlWVjRzXzBxZjFBRVA5a3dFblAySkNqRk1hOWdieW1PbzRBNENnZzhNcFdNZVAtZE0xWXpsSlMxUUFNZG9aeW11RWZ2ZlZlaDduV2dhVl9mbC1SbWdNeW5vX1RpZEstWXNpTFgzRWZDU1lZYlBPVEU2VFlBVVZNTmRyMHVaSFpkU2tyOFQxYjBZTndaZHZ4LW1zS3E3eFpRTUxR?oc=5",
+     "fecha": "2026-12-01T08:00:00Z",
+     "medio": "Diario Junio"
+    },
+    {
+     "titulo": "Trabajadores paralizan las sucursales del Banco Santander para frenar una ola de despidos",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONjVMWE1iTkE1N0tqVXp4a3hXeVNGc3QtMHA2b09FQ0VTbDZrTXQzTndGVkdFN2E3R0MtUEhzQUg5M0s3M3JUak9tTW41UlIyVXJ0NGowdEgzV3Y1UHZDREVxSTdYbWd2NHp4cDJWMmhIVFVyTEpMRmlJTWdBYVJBbGFadjE0NmlXdnROcXZhTkViMjgxZDItSTduUmg4WHJ4cE5nUmJOaV90aTg5X2tQWk9DOENyNWp0a3l2aVM3WdIBxAFBVV95cUxOUXJYOExTX0ZvMHVUa2JqTE1YNURmb2UzWWFXRk91VXpiXzI1c1Zkdkdtd2ZnSzB5MkpNZElZTDg1X3JOdzM2dDJXQkJEZDdRamVYR2RTZ0ZNSGVxRTZJOURvSFo2NERWNThEVzdBOWVFQ2VjelA2MTNabi1NQkNfX2VWdEttdkZHMWJ5Q3owbHpkNUhCWlNwTkxlck85TUJURlg1cEMzTklWdmMyekNSNDNxak5nbUFPTFFLV3VvLTYwZ1hj?oc=5",
+     "fecha": "2026-12-01T08:00:00Z",
+     "medio": "0221"
+    },
+    {
      "titulo": "La banca confía en que el nuevo Gobierno ponga fin al impuesto al sector en los próximos meses",
      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdm0xVGF1SENmTGJjbkc1QnRhcFd5M3NEd0NxM2N4NlZKbm1va2cwWjV6UWlGOFdyQ3E3NFZ3c2ZOdjdraVdDbWZKYjNvam1ydEczUHoyeU9iNjV4WHZxeU9SLURHRWlwTTcxQ3RaMXF2MDZEUThaR044aUR5N2o0LUUzTHhERW1kX0tNZzBDWThVc3NzN2lEbFdoejVRZFdWb2RXMFRWM293b1lUdHZoakVQVzQwSDRjamg4ZXdaT3YyaHB6Qy1FYTFhbGgzYW5MOXlCOTNneFdPTUZBMy1YdzR5TdIB9wFBVV95cUxOZHBHMWlvMVFnLWozVWpJS0JrNXcybXVFeEpLYTg4cUV1QkRPaUlWeFdIRHk1NjF2TDFRZ2pRUWNhc2RYalNkdEFLbHNGT2pYcC1XTjhqSXVUWEJXSUxFRlFDOERoWU9iZnhiU3JNNzZZc25LcHVFZ3VrX3MyM05aY0JOZHV3a0QwTFdTbU5aUlJIVkhNTUZHRjZnVEZoaVIxcXhQQUJtYW9nV29KSHRBWUM5WjZEZURaWDZMbnVucHI3UEZsY3RKNTBDUFNsc2tSV1JNRnFtdzgwa2ljNDE0V3VSRHNvd3owOWp4b1NFOVU4TmNSblVr?oc=5",
      "fecha": "2026-11-30T08:00:00Z",
      "medio": "Cinco Días"
     },
     {
-     "titulo": "La banca privada del Santander llevará a la Bolsa de Portfolio su segunda socimi",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdHYyb01QQmpsYVdEWDZGM256WDFGSV91cF8tdFQxaU5kaFF1SXAtbE1UcGlzNlJJNzUydFdpMWx3Rk9wYU94bjZhVzJ1UG5JTFBRS0dCc0IwR3Z4Z2lZVDgzTlJFS25rM2tEVllLWUhqMWpKd0tlSkV1TVVjelVPTm5IazZ0OWRkcEVCQ241UVlxU3NWVWtZRUVkNFZFdTFvQWNoRFhObEEtaGpoTkljUHo5QjhMY2tDUVhhU1d1bjFueXgxY0R5eFRIbjhCUlpF0gHkAUFVX3lxTE1MYmowOXcxZ0VEOFItbFQxNUMtM0l3bDhaMzdfNExIVHV2d3h1TFpCZFBkLUZfT1JlNzh5OXlkMmhFNzV5WTBWOFVhV0pzS2RKbVF1SVpWZjNMZndxd1J3amZxVjZMZXZXTXliVnZMT0tsZTVCTDNyQWhzQ2RkVUdIUGdTZjktWnN5Ulp3cFh6NkE3SnR6WVF6Mjk2bmRxUjU5M01lNGFnT1ExN2N2cDNUTUJyLUZnQi0zemVXQTZmbmtrb1B2ZkkxZjcxRXZnel8yaG1iT2p5WUZ6UXRHVjl1SDNuMw?oc=5",
+     "titulo": "La Asociación Bancaria anunció dos jornadas de protesta en el Santander por despidos y cierre de sucursales",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPME9pNUVTcVI5NVNGcERVMVM4RXJUaEc4aGM1eDNJUFpoZmIxdmpTOXhoN0NtYzFHVHV4bWlKNm0wbllTZDlmdEtqNFBkSi1XSzN6YnZKd1pad3dJODIxQ1QyX28xZnozdm9HZzliQjJtQ2kxSW9LX3cwUDdZaGhwVzMzdnluTlI2bW96V2VKT2EzTmhZazZDUENLa0dyc1Zidm9jT3hxZm1aczRRbjRKZzRxOTMtN29KeTRHNmpYRllFbllVbXVzT1U2NDlpMFYyVjQ0TkdWeDZJbWVnZnhr0gHkAUFVX3lxTE81OGF0LUo4RlZQak5QR1FpX2R6b1JZOWVvcFhKUWRKdTNua0FBX3lWenpXZ2loRXhEMU83TDNPcHFueEF3aFJkZExDWkJ0WjdDZEt2UHFGbFB3SGZuV2pWMGVMdHJTWm1EMmpRdGdoYTZCeF9HcTctREJQeVBzOWlaQ3FFSDFncEdETzk5bjdLcEpBdDdlLUN4M3V0TEZpOWdMOV9zYXBKQkJiYkdsa08xYVVnTlNkRC1TN180SDBhakM3SllvWC1lMFg4NWZ3bEFNaVBldDR6czlTXzBHb1hjY1cwRA?oc=5",
      "fecha": "2026-11-26T08:00:00Z",
-     "medio": "Cinco Días"
+     "medio": "Ambito"
+    },
+    {
+     "titulo": "Santander y BBVA acotan su riesgo como grandes financiadores de la IA",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbERNRWFaU3hnakhMZ2Q1eUp3UUpmRmZlNjlvRW1GZFNHZlc2b3M0bHZONTc2UWlpUGljdnRiT0dOSWhQNTV2LURVRV94dzdkNFRsSzNmT0VqRUtyYkFiUkVjUnBzWU4wZW1XUkpkcGVnMTZrWjhMLU8zazlQNGMzM3FjU2VQVVY0cDd1a0RTb1FjcjlpU0pVRmFXdGdzS1owQ1pmR2ZsU2NHRkYzZEFB0gGvAUFVX3lxTFA3b2xYa0pCcHRMWG1sSkluOG9SQkZmb3B6aHJyOWhyclhTajlCNjByVlplbjY0TlpQdEIzUkNic0dMVE5rTmRZWjVnQzRrTFhzSVFmVFc2Y2RCejBzdjAyUW9mSHhjLW96V0FicHI4N0tCWVM5VXE2Z2tBUi0tczhkbmJ0NHhTU1JhRUZnQXoxaHkwTXdGRzV6ZGxiNm9LMHp1bFdnRndoakpSSm5PMXc?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
+     "medio": "Expansión"
+    },
+    {
+     "titulo": "Del Santander a BBVA: el impuesto a la banca hunde al sector",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGZfQWE0TS1wLU5McklJV05hdl9lS1czV0pPS3B6MlpJc1JRZzhPcE5rajVIS1R6QTRVejc4a2ozRGFHdXk5cXQ4N0xfMnV3aWN2eExnMllYTnVEQjFsVEN6NGh2SlBQWHZfY24tQmVMdVhtUV9JY2hqTnZKZV9kcUZMMUh2aXhxakdvZHVybXNQZjNFRDVsZWlkTm5KRDlFeFpic0FZVmZ3N0JaUjR0RmdjelIwRG8?oc=5",
+     "fecha": "2026-11-25T08:00:00Z",
+     "medio": "XTB.com"
     },
     {
      "titulo": "Santander Chile logra su mejor resultado en la evaluación de sostenibilidad de S&P Global",
@@ -48,52 +90,10 @@
      "medio": "EL PAÍS"
     },
     {
-     "titulo": "Bci se suma al recambio generacional de la banca: Eugenio von Chrismar dejará gerencia general y lo reemplaza Gerardo Spoerer",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN25FdmNETFdnX2hQbGtXS1E0ZldFUW1TVXRIUE0xZllHOTJhT2ZjZVJCTnVLQVBZU1dXR2Q3aTVfWU5Mbk5WSmEyLUdiYUxpVTBzYjM1SmFFZ3FiZzdBZTR0SjIzdDR5WVRHQWVPQVFwYkFEVkJ3Umg0eUliTUpsMUdCR0ZMYkZzbWQ2WWxuQnFsNy01RnZkVHRrUjNWVEU4SW1lZk9RUU1FUThUZWUwc0Y2WkZsNU5xVkJIeXNrYzVjbmRDRHlEd05n?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "La Tercera"
-    },
-    {
-     "titulo": "Corte de Santiago rechaza demanda de Banco de Chile contra cliente víctima de fraude informático",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeEdXeGVBRldfN1VSeEVzbXBkZkdQeG1XWWpmS2RRVmQ0SU1LTVdneEpteXJzaXFiSktJZlJjeHNkaFM4aUczenkxZ2dFd2t1STlFWW5YNzdxN2ltTnhiZHJZLWFONUp0czUtMWRBTUd6eTRiQXViX1ZTUUo5dExyZzYwVl9SSUlZOWE3TEZaWXc5WFVhRjNibTB0ZDJSbFZjNUxwUXhsSl9GZzhBWDNiTkJtQjhzSjRPbHpjdWZIZ2pXY2dCcUNaRDF4akdXRzBOQUdIWWVRbE0?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Diario Constitucional"
-    },
-    {
-     "titulo": "Banco de Chile, Bci y BancoEstado entran en la recta final por la compra de Transbank",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHpxY0JKRTduNDI4RWQ5eEtGZGdfUmsyUDBmQjZJMndLZDdUVWdGamVBR0w4cW1Wcy1TTFFjeDFabG8zYnE5SE50bl9MSlQ1RnV5cGdXU2piaDZFVkkxNEJRWHpKcFp0VWNobDNPZlU5cUVMVWkyRTh0Z3Rha01JU3dVbC1yeVBIdDUyYVNNYVlJMTR0akM0czMxb3dTb0drRzM4NFZMQmU2bjkzTUx4RDRIT3htdw?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "Diario Financiero"
-    },
-    {
-     "titulo": "El Santander lidera la venta de riesgo de crédito en Europa que la banca usa para subir el dividendo y hacer recompras",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMU5Gem4ySks5a25nTlFldWVQR3RCWFZBSnY4SjNYYk1wMTVrdjg4WVdSeVppRTVuWHo5NElyYklBTDlCaUNCcWcxQXBVQ0FrNFhCQVhLZEpIZk9SbkRSaUxmZHFtVFVzdXIybmlmSHoyRk83ckVNMnlSaUVnWW1OSTkyNXZuZmR6elB6MG4wbjFLcVZreDNhU19RY2lYWkQzYzFocDFWZG9SbnprT2UyN3FZRWcxVWtpNkh1a3R3aTU4MGd3M0lnNVRkNlhZYnpCMjFUTFVoZG9ZUjRvNm05QzBoWVdVckFFclhmR2wzRWY4M09tOXpz0gGLAkFVX3lxTE9xV2pheTBJdFVVcUM1dFpQUlkzaW5fS2JhM3dUMHdtYkJKbmRRR2JDMTNlSEVMX0R6TTk5MDVPaXhMNjFhZGRPX2d3MHZWOWRWTkgyZVhiRnRoUFpNY3BwNzB6Y3VJaUg0ODlNZUNScDJmWXRmbnVvV1BqZTFkUEFvbmJzT01pV0NmdGZSbEF1dk1oYVo5NkZyb0pJelFuX1NaaFFVMVltejNmQmdWcU9VTVNtQzBta1BRMFp6dkVVR2RoU21KYnhsaDZUb0hGdHh4dTZZNWoxOUJ6SmU4SnJMOHlhS3NzVmR1dFRPeGs4anQ4OXEta1J6V3lFSmZTalRLak96bTlpNVk0dw?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "Cinco Días"
-    },
-    {
-     "titulo": "Ni Santander ni BBVA: el banco que está presente en el 45% del territorio de España y domina buena parte del mapa bancario",
-     "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcGhHeGR3d2ZqcFByc0ltSlQyZGJyeUNOWW5vVUU0alR2cjlnd2p6RTF0U2txY0lDNWlLUkh1S3doVUh3RXRRNmRoS1plSDlNWjZET3QyV1VGN191eXBrdjItTGEyVmRmN1pGVENCN1NvYTVDaVR3Vk9pcURYZm10RGM5WHRGWl9kSHpBVFNRbEt0aHlrOTRIRnJIb0hBOXFfQWFseWhTLTRvbWpoNUxpb2RaWVRZTC0tSTdtcFAtZU50ckN5RHBVYXcwTVd6TmJHb2cxT3BPNjkyNWdKalBTZkdVNFJtcTJXNTE0aWY0RTZsZ1ZyaTBEYlU2bXRiSUFf0gGbAkFVX3lxTE5CUEpqQW0zYUh0R0E4ZHFPU2ZZUjRzYjZsb2ZwZzlFSFJ3S1cySEVHMENKUjJ2X09pc2pPX2JhRmI0NkFITlJWOThLaG5mVjZNTDBYSkxXcC1QaVNPU19tOUR2STkwRnh1RVJHWG05VkFHNFR0TXFpQnpjMzBoWGpuMXAtN0VqQXBaMlN2V0VMZ1FGa3h3VE5NY2FCWUNlb1liOGc5bW9TV2oyQXMxYTN6Q1h0SGlHTi1GNFJ4OUxmRFJDU1Fxa2lPV3YwdG0zcG5jUnpJVXZscmhmTm5CMHF6TG53U29Hb3ZkSVVTdEJVZFpFWlNURU54ejJGMDcwVzczQkNiUmtheXJRTkYwZWc5cllhN2YtUnpkSms?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "El Cronista"
-    },
-    {
-     "titulo": "El mayor robo en una sucursal bancaria de Chile: cifran en $8.500 millones el monto sustraído a banco en Concepción",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkl0dlJGWEZPTlA0ZW9ycnI4ZENhelJ4OUE4NTFOc2ZWYy1Fal9lV2pZWmthQkVoT2NWREpsR1RMVWEwMkpWdm4zMTRxMlJZSldJR2RpR0V2SGNhejNPREpPOU01Q1JRcnh5SndCbHhWOVhiYTFyam5CamZvaW9EVGdTTDFJbmJDNktwVlFCcXIyWGJGYUJJWExHc1BQS1BHX3lFWXJUMkFNQWJHOU1XUUNpQXlkdEgtbTJyclh3?oc=5",
-     "fecha": "2026-11-11T08:00:00Z",
-     "medio": "Teletrece"
-    },
-    {
-     "titulo": "BancoEstado discrepa con el gremio bancario por duración del Fondo Nacional de Vivienda en debate por reforma al mercado de capitales",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1JVQ0FvR1lZNlhsaWJNRHdjaGVmelExdk9FZS1WTXFfSGtJaExaYlJrblRvYUpZVHpzRVRGSk9xWWY0bGpuQUdfV05uLS1RaTEzaXdJZnJWektmZC00c05LLWpXUXNqQ3FWcHpxSWhULUZZWDhGcmxpZW80UHhvdXlaSVhucmNEUkVIT1E4eFJXc0hzaEdReGRLQk51RHJtM0twcFYxMWFCWTBLU0IxSVBWRnotWWUyQ2hZempGTm1UOF9mT2s4MkxmTERNUnpqUEcwa29CS2thNGY3SmozVXc1clliM3ZUaHhQVGtYZGtmYWNNOGFPTU5xZ0JvbEE?oc=5",
-     "fecha": "2026-11-10T08:00:00Z",
-     "medio": "The Clinic"
-    },
-    {
-     "titulo": "Banco de Chile deberá detener cobros a cliente por operaciones fraudulentas cuya responsabilidad no fue acreditada",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQmljLTRHak9kM2plN09jWjB6cDBySXp1eWw4M29PTnB6RkJTb0JHZDI3cmV5YjdLYVYzUHJxeE16U2JPWkVjWXdudnYxa0c3V3lia01fNWFBOG9HQ3pMQWxid0ZDSUZOZk1JYnVhLU80SHhwdVNrZnVpQnVpRUM0MmdJY19pZzNTdml5N1l0bW5yR25yS0d1T0UxZ3V5WE5JdWszaFNIbG1qMl91WnhrYnBTZHNmWFRvdVZWVnRya0lfZHhMWUlGYUlBMFZhd0dMU2ZPN2w0c29OWUNDSWREVk9GbjEteHk2SGtlc3Jn?oc=5",
-     "fecha": "2026-11-05T08:00:00Z",
-     "medio": "Diario Constitucional"
+     "titulo": "Los bancos pagan hasta un 4% por los depósitos de las grandes fortunas",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcW1hdER0V2t6eHpaelpsSzhONkxOUGJSbUZXRkc2ejhwLXVBVkJ6R3JMVjgzZHd1UUZ3ZGw0Q205T0N4eEJLTFhBdUxZR1BnbGRIOUpIY18wM2dxcUxDRUhjMERkeTlfM0Y5NUI4Y25TVWJRWGJmbWlSc1R3cF9IU1AtR2JkSVpJa082Mm9UNFljVEVnX0lJREFXTVhIRDjSAZ8BQVVfeXFMUEhOSlVkVnJZendsajNIak42QnFma1NRb0hKdExtblFyU0VtcmlhRkpOYkM1ZnkyY19rWi0tNVJQeVoxM21UUnY4YUw2N2lVRGgySWdxUS1MUTlJbTJuMC1GTlB1Njh3dDl3bGE5T25RdDdXRW5RQ3lLb19KRF85cy05clJiWDVXZG5TdkY5a2JYSnNDSm13MWFOMC05TGZ3?oc=5",
+     "fecha": "2026-11-24T08:00:00Z",
+     "medio": "Expansión"
     }
    ]
   },
@@ -102,10 +102,22 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
+     "titulo": "Uruguay eleva la tasa de interés de referencia al 6,25% ante una inflación superior al objetivo",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ2ZUb1lSN0YwRTJZQUktaG9lQkF2QU45N2dkNC10ZVZsaFVtbnZvb3VlZVUwWlpKeWFyeG5uNlJsdFpzUl9pVHFvcFhqb1Nqdk4xUm5sS0ZhYmxaMGw3am5XMjBOaXIwZFVRSlg5Ymc4UzRUM0RvaG1JaVIyQXRSRWstTTh0VnBPRGxXUlVVYnhrS3g5cmg0YWQxVVZMZVpiZVl2SGR3VVlHMFhON0V5WU1IT3Y3UHFfYnJBNmlaNVJ4X0F3ajlIeERraGlYYnRRN3BSSzBnOVVySERtZjQ2SdIB9AFBVV95cUxObzh0WTZiNmlPYWFvb0JpVXo4N0dZcGJBTEJOei1LZUl5dnF2Y1prakVQaFJJZjNQQ0tiWmlpNTBGNFRqVWdUNVhlYmJTVG9SeEdmMllIVHZiVm04UEVwaXhyVVJQX0wwdnM0Rm93TnJKUWpXeVo0WFRKTjBMVWpfV08zTDhmNFBQb3ZiU0ZzSnV3LUUtRktMSVgwbmRBVGpDTkJjNS1pSjloQ1k5TVZiSHhrRWdtdGItdjZIQ2dxdnZPdEdRN2ZTeTlaRVVsMjhHZElGZGgzMkVfTDJQbklqaHliMWNIQU5oX1J6S2kzUjZVS2Rs?oc=5",
+     "fecha": "2026-12-23T23:52:30Z",
+     "medio": "Bloomberg Línea"
+    },
+    {
+     "titulo": "Banco Central resolvió incrementar la tasa de interés a 6,25% para la \"reducción del estímulo monetario\"",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTI3MEdwTm1QUW5UajZwM3k1S0J3TUd2MW90NzVKS2ExT28zQWhSUlc5dF9qUlNEeWl0RXAzOGZCaWlESEhWZ1N3OWMwNlZpY2NEQjRUOGVIV3BPa0VBcE80aTlpa1htcWx5WmNDaWU5OE5EeEs0Rm5CNFcwVzBGaVpoNjJXZGoyaXQ3alhMYWZhSWxlWnNYajlvMldGYWNvUXRTamczTzlkWW9DVUZ6Z0dDc1BGci15dHp2ZVFob0k5SU1HeVJv0gHMAUFVX3lxTFBkS2tRODI3X2tfMVFyc1BueU5nNzRza3hTZFBUbGhXUmNFR2x3LTJUNHpyTkRTR3Y1cFNSaG9XWGJoOWV4Z3NQUUhvaEQ4MldLQ3BqQl9uUEFUemJhN3BHSzZmZ3lLRFhGRHlxeDN4cTRFanhuV1BRcXBpYUcwWWlYYTU0WkpULVBTMGpDbzNkVkhDY2Z3QnlBX2VPenFFbEt2WjdDa2hZZXdKSGMtU0g0VUJldEFxcU5adm1XTTJBS2xvdGFGWHIwaFlhYQ?oc=5",
+     "fecha": "2026-12-23T20:35:00Z",
+     "medio": "subrayado.com.uy"
+    },
+    {
      "titulo": "Último IPoM del año: ¿qué proyecta el Banco Central para la economía chilena en 2027?",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY0lWNmNwalExeFUtX1YtSUphNHE0RmFsODZxZ2FENFFUdjl0d2ZiMW5lUDV1VUEwNkx0Y2ItaTBCV0lhS3Btb2NHZGtIdU0yVGJkUDFQbEUyX0NDb1FYeDQ4bGdHQThfd3l1U0c2VTl1cVVULWRCbGpWdGE4Z05Bak40ZVdSOG9JWm5ud1ZXaWdCcFlhd2hTdmZvOERYdWh6c0RXYUFzQmVEUGhCQTM4X1Q3NA?oc=5",
-     "fecha": "2026-12-23T15:48:18Z",
-     "medio": "El Conquistador FM"
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFZhZFk3WFR0VkpPVllZekVYNkJHQVZnYUJ1RC1RUUNMZVpkeE5nTnJvdE9HbXNxV0dmbllMaGo4cnVDLVVMdTB6di1uaEFYZ3Y2Nk9Od0I0Zjh6RndHeHgzckMtTG5pMEhsSXBhNm4zQVF1ZzVrYXBQdXFmN0JqWlhQTUd3dWRDVFNFZjBtSVptZWhuY0R4UUZ5dnBJQzBHeUQzaGI0N2FHUzdNbTRZay1ZazB4NnVURmxxdk5PdDFVTk120gHmAUFVX3lxTFBrb2toM044NzBKXzVYWDVldDZmU3VPSVY1Z3pmRFdkQXNwVVBnRjlOSWFHUFJBM3BaZnRJaXJKLXYwMG9fUzZrWjJ0WklUWEN6SzdUb3VDcWo2V21CdW5KU2tXbjItdnVObmpKMHdRa2llNkxiSHlzcTVySUVmN1FDT3pDMzROX1pSem9QU3lOMUF1LWE5WTZaRnlYRV9SRG15b2dBem5kOVphWE1EQ2RSQkUxb2NVSEt5Y1Y5X0ZOUnNCMnRRQ1I5VmtXOXhqUWZjbVV4R1RoOEJvVFBwNndpSmNhQmNn?oc=5",
+     "fecha": "2026-12-23T15:47:45Z",
+     "medio": "La Tercera"
     },
     {
      "titulo": "Minuta del Banco Central: Naudon votó por subir la tasa en 50 puntos",
@@ -128,7 +140,7 @@
     {
      "titulo": "Banco central de Tailandia mantiene tasa en 1% en recuperación desigual",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYVRYZm1JV09wVFVzT3pCS3BNUG4tM2dFbDA4engtSVo0cG9NNXNweThlWEhWdEhPNHFsYlRCUklYclc4dlQzUS1aTF9nbEFzUkpyWVFVaU9rcGVmcFV0MjNfX05md25KYk5JR2tJWWc2czllbWpzMjVhQ2hFd3pTX055MWNRdmhmVmNwZFlpMWpILXlkRURJSmdPNFJVdjZJSmtrZmE3bzlhYldOOUxudlRWd3ZRQVFTbGFXUG9CWjV0a0JmeW5sd1VDaw?oc=5",
-     "fecha": "2026-12-23T07:34:12Z",
+     "fecha": "2026-12-23T11:42:57Z",
      "medio": "Investing.com México - Finanzas, Bolsa y Forex"
     },
     {
@@ -178,18 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXNVLUthdzB4eEhYdVNpQ1RtcjVQWHVTVERISm02amM4U050bURxRl9UVlk5cE5rVno2LTNpeGpxdUw4TVVMdU5tQndRNTZXSVZSNWtrV2lYZjI5Q1hqXzBrdTlHczdTVXdFT0NoVHJxd04yQm5XM2tjVGtDXzF4M0llVnU2Qkc3d0g0YW5TbWQyQQ?oc=5",
      "fecha": "2026-12-18T20:23:19Z",
      "medio": "EFE - Agencia de noticias"
-    },
-    {
-     "titulo": "El banco central colombiano eleva la tasa de interés hasta el 12,50 %",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNejRiMnhSb0xxUnhVZW45N2pUUVQzaXdDLUdmaE5kWHdNTmVvTHU5RFhGV0JsVmd4MVZZMC1UMHFWMUZzN05Hemw4djZrdnVuR3g4UEM3YURKbnVPVDNaRkdzd0d5ajBCajRQMUxfVXJhZ25YN210bFdSS1F1R1BGdFJTQTFmRTNfNjVoUG51ZmlvWEVMZ2Y0MWJCT0E0VzdLbHNSeGZKZUZGSFNXU19iUnhrU2VoRGFmMWFz0gHWAUFVX3lxTFBuR0ZPcktuZ3hhQlhDVkVqM3hseTgxLU1HSm9KeFFFRFQwWFR5dFhCUkxFa3Z6ekQ0dHlPQTlRRE9WbE1uNUU2VWxFOEhCcDRRcUlXU01MVzBDN3ZHY1hqNjdycnotajk5SW1RSlppQVpmb2lTTmVON1ZtY3lPaHJzaWlaYmNjaGs1S0dQQk9VLTlicDd4RGlNRkwya21TQ01KU1FqcFBobjBIb3c0bW9GcTVQUHpBclFxMWJWaUltR2o0YmpVTFZWeWdTR25iY044WEZHdFE?oc=5",
-     "fecha": "2026-12-18T18:48:00Z",
-     "medio": "Infobae"
-    },
-    {
-     "titulo": "Banco Central de Colombia incrementa tasa de interés a 12,50%",
-     "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zS3EyMk9wcm9GZ3BENHFtSFFVZ1JWRmFWekJZekhUYVJoMjZQZTlpN29saFBieUF4V0NMOU5ZZHZHbTJJLWppb3h0OUk1Q3pPLVlGcWZ1NGRjcnRJc1VVc2d3OW04SUxfTUlTanpIYVBIYXBLbUxB?oc=5",
-     "fecha": "2026-12-18T18:25:39Z",
-     "medio": "TradingView"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Asueto bancario y enojo del gremio por una decisión de Milei, ¿Hay bancos el 25 y el 1?",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDhwUXAwZXh5aTRCWm5JazJBNkU4TUVITVpmUkdvZy1ILUQyVFV0WkpfVUt6WkV3LVBjSDRaWlJmc0owWTkxS2N4c3VWcEtLOFhPUWxyN3dvU2hGZ3hmazlaRmVvX0tXYmdYT09iM2hkLTlEMXhnUDZTVFUyc3hzRnJlMlpCSVhpdUdyWTZTMzBLSmwtUDhtYkxrM3JwamdEbXR6MnR1UF8wLUpLSDRmaW1vNFExN0duTmR5NmV5NGM?oc=5",
+     "fecha": "2026-12-23T20:02:00Z",
+     "medio": "Los Andes"
+    },
     {
      "titulo": "Los bancos abren el 24 de diciembre, pero el sindicato busca revertirlo",
      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOTI0SFNxdEJuWlhwTl94RGw2SmtmemZKVlRnUGpXbEg0blN4eUdmOEI0RnZ2TVptTjdpSXllamU1RnFUczhHMC1PRVJ2MFRWdDk0ZWNVaWZtNFVhSXJPYjVMN0JjQ25DU2VVVGtxbnJtVlV2Z2Z4cHV4T3Fnc1g1MzJvQXFEcTdEWEhpdGF1aGM2b3NnanViMUR3OWEzdkc1X3o3Y3ZPRFRiUFZxZUVqYVBJYw?oc=5",
@@ -220,12 +226,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMnpTLTU3Y1A2TEhEVE9hNUtyYkVOemJOT1Q5ek5FRVMxTnUyT3E5bTBoMzVCT0pYMVJCUDFqZzZod2VSMHZ4SE1KMnh2MFZwUGZBV2NvRWUtN3Z5UDJfc1pxazg4elpjTGxaSTdjWFBjenVUS0JLUVVtSUVncklmLTR2bw?oc=5",
      "fecha": "2026-12-22T11:07:00Z",
      "medio": "SanCarlosOnline"
-    },
-    {
-     "titulo": "Redelfi firma una financiación de 40 millones EUR con un sindicato bancario",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTDFNZnV4TkwxTEQtY1N4M3IzN003aUVKUlVUcFZqcjZqSGNIUmN3N2RsWEsyWHQ5NE9JNkdKY2JrR1pZbWtsQ241UkdsQS13QWFWdjdGMFVqS2dONUc5N1QwU2l4OFlxS2tteGdfZXEtLTdYOVpMSDBFRFA3clZJaExmOHoxOTR3VzJzUlI5SzVoSGJuUnV2ZEU0MlIzT3VsZFRtWTVxUDhJaGRtX2Y0WEFqVWtiU2lOUENFUkQxY2t2ampHdUJlUTBQdw?oc=5",
-     "fecha": "2026-12-18T15:36:16Z",
-     "medio": "MarketScreener España"
     },
     {
      "titulo": "Los bancos se suman al paro de la CGT el lunes 21: qué servicios afecta y en qué horarios",
@@ -336,6 +336,12 @@
      "medio": "El Observatodo"
     },
     {
+     "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGo5Y1hYd3UxOXdhWHhhRkNXUzVhM0lqSFhqall3VE05VkRtYkpGMmdGSUt1SWRuLUVxcmZQWXVnV0IxbjRRRWE3cjAzZTFoRjhnOWhDR2JGY0R4bjhRdzV4NExTaGRxZnBreHNxcU04ZVYyNHZIdGhvZnY4UUlxdk10OTdTSHY2NWNkbWhpblhULV9DQXpzTzlBMlNjZDc1X1BxYVNubkZjLUhKcEVIdHVab2YxTlFlYkVKUzU3dXNtcEViNUcw0gHbAUFVX3lxTE1ORFg2WmtRLXJIT1NRZlVZNDZMeW81S2czOFNJX1lONHMwMUJyWm9zcWFheEh0UjRqVlZoMnl2eHg1bExVZEVxQWExNGo3dUlrSllBWVQySlp1djhfTk40Z3ExcWl6Q2gzcjFMQUk3Wkt6RkFONnRtWVdNRE40dFBwRTZ3VUNNVnY0N1pDdUNZVnF0Qm1oam5DeFg4V3d1OFluSDYyNG9FQWhVYWFhWUdld1dCSXNGQnFTMzBsaXNySjJZZWFzN3hKcmpCbjlZTnFId0lIOUQ5UXBJbw?oc=5",
+     "fecha": "2026-12-21T14:32:22Z",
+     "medio": "ADN Radio"
+    },
+    {
      "titulo": "Ministro Schalper descarta modificar cronograma de la Ley de 40 horas: “Este año son 42 y en abril del 2028 son 40”",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSTROeldoNHktRTRpM2g3bkVpZWRlSzVpQVBSZ3lkaXdpVmFTYzE0d1VGWHl2Q0ZpZ2thMHJfVXEtbUZtU1ltbGJIbFZzcFdJSmNndlB0dEVhV0VuNFVRRmlVRDdjYWFhMndEYVlNbTdNVzJuZ2NxNWREd0VzVHI5ZlVsTE9uZDBvMkZOMFJlZVFYejRiSHd6dkZKODVCQy1OaXdyak1pSG9VMDBQQU93TWVtTjFQY2pVTTZidGl3SmE5RzVvRy00eC0zQVR4ZkNmYWNCdUhKdC1OUGs?oc=5",
      "fecha": "2026-12-21T13:41:48Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
      "fecha": "2026-12-16T14:01:44Z",
      "medio": "Revista Logistec"
-    },
-    {
-     "titulo": "Becker propone revertir las 40 horas y dice que Alemania trabajaba hasta 100 horas para reconstruirse",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOXNvU3J3NWxGVFhuQ05Fa3p5RldNLUNSaHFjNlFNWjM0dEl2bjRtcGFHVGtoenFzOEMybmJ3NGM3WGJvT1dwckQzS29xQUtlLXVmZDZwVXNYa3BNbXM0VUhETEhhWS1va1hvenowcW5hQ2p0NVh0VktJT3dkUHZPS2RWYjlOcFJzYU5ocW96cm5IbzVSRGpBX0RsaDVIeGRQTFVrSE43czFMX3JnNXlkQXl4cTU4TkFtdE5PZEswYWFuWTNpMlNwNVBKVUlsRG9DUnlqOXpCVnpwZ2tDeFU4WVhKMHFpUXVZa2NGTW1TRkJ6Q0tVbXdLUXk5RkhWQQ?oc=5",
-     "fecha": "2026-12-15T21:54:15Z",
-     "medio": "BioBioChile"
     }
    ]
   }
