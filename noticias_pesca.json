@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-25T06:56:37Z",
+ "actualizado": "2026-12-25T15:59:17Z",
  "fuentes": [
   {
    "clave": "subpesca",
    "nombre": "Sernapesca y Subpesca",
    "items": [
+    {
+     "titulo": "Sernapesca investiga muerte de ballena en Ancud tras segundo varamiento registrado en poco más de un mes",
+     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTlUwdmhTUlVmdE84VUwxcGtjS3dXRFhjUFdaenlRSkNBZDk0dnJUdWZsRVlGZDN6Nm1PMGp2UGM2X3dSajJ2OW1ORkJhM0VZTUdLRG51cG9LM1FOWDlMZTBxY0lPLUYyUTRha09KeW5QZHoweVVhMVU5eDUtWlhQSU5WbUgwRmxaTjIzcXMtWGVoUUZORDk1YWVxY2Z1SUVDSE5oUC1ndURRRzlCdUZYdkN0Zmk3TXlvaU1weXQyX0FHSDZRYnc?oc=5",
+     "fecha": "2026-12-25T11:06:20Z",
+     "medio": "Publimicro"
+    },
     {
      "titulo": "Subpesca autoriza la recolección excepcional de 1.342 toneladas de huiro negro varado en Huasco",
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOFc2S0ZzaGpDaGFzZklFWDZDZ2ZJU3YwQnVyRVdNeG1Vb0oxYm51OTVYZnVyMmg1bXJOTUZCRVVMNndlY1lZLVBJM1Z6cmFCTEg1c1lHQ3g1cVNtMVhLLVFXNkI1VnAyZS02Z3BuT2FEcGYxLXdfZ1ExWjdSWU1GekgyVGZtUmFWeW53ei05M0RkelRIeHV1UjhlcDdQcTMySmh2eXdaMllDU1VyVkp4NzhJVWx6SkNmbkNjenF6NkUxZzg?oc=5",
@@ -78,22 +84,16 @@
      "medio": "Madero CL"
     },
     {
+     "titulo": "Sernapesca destaca alto cumplimiento tras término de veda de la corvina",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNThhYmlYUU1RbWJaT29KcHcxZnZaU0ROQk5QNWVSMjJfeWFZWEtURVRfOGtURU5obndkOU4ybk1zUGZFQkNFMnRCVVV0bVJUUnVSNUJXX3JmOXB0bHVnSTZJY0t6SE1wNXRTMlFsQncyWklQV1M5Zms2QndmWkdEM0ZJb1RqNi1ERXhoc2NMYkZpTDEtZXMwNjZ4Y0c?oc=5",
+     "fecha": "2026-12-22T22:31:12Z",
+     "medio": "pautalosrios.cl"
+    },
+    {
      "titulo": "Sernapesca evalúa varamiento de fauna marina en Toltén",
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnI3aEFLanUwLTB3U1RFSXVWckttUDl2bXlpa2NMd2Z4RnBIYjYtZ2tvZDVvaUFXTGllSVJnU20xX01sNlVRd2l5OFBDanBGM3Nfb0EtcVBOZ09EZkJIcFlqdGtGTm1VWloxVUFORnBscXBORFJWU1J2RmhPY1ZQdXNoazVZeU9QWWRXeDVrdWoybWdE?oc=5",
      "fecha": "2026-12-22T20:12:42Z",
      "medio": "Sernapesca"
-    },
-    {
-     "titulo": "Pescadores artesanales alertan por devastador impacto del “Súper Niño” y acusan a Subpesca de no tener un plan para proteger los recursos marinos",
-     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQjFKTXljWEhmRGRPOXVSMWlqSGNzeUkwUEJSekp1M2g2aVdWODRmcjNybnVsYmV4cDJuSTk1bG9oRms5MWJVNjY2YlNCd2dtMUxTaW5RcThFMEJmUl9mOVQ5RW4zVkpBYVVwaEtDRHE5OVBuR25oUDdGS3hKMXZNdlRKM3RqQV9rUEczT3BucFdvVEpSdUZyUzRPdUpHNEczZXQwRzB1RFI3LTNLbkJlYXlGbmZFNlhYM1o1bV8tRE9FQlQ0Nk5Ed1NZNUt1ZFpCYURFbWphUlNNV1ZWc2V6cG1faWFYU2o4YUthc3c0OU9NSFJEUVBzak5qeGczRWlyZlpB?oc=5",
-     "fecha": "2026-12-22T16:52:19Z",
-     "medio": "David Noticias"
-    },
-    {
-     "titulo": "Sernapesca denuncia descargas de Los Bronces al río San Francisco tras detectar metales",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNHI3TVZINUJDbUV6M1A0SEZBVmZpWDViU0w3Si13eUJIMGl1b1lpR2wtd0ZnYVhCbURwek5kNWtBUXRpSy1PdW9QUHF2WWwxNS1NMXM0Q0c4X2NBajdVdDdpOS00ZXFBSWowVVI4WEhKRkJlNHBfT3pvQ3BqdVFtQWpSV05kdDVDSnhNdW5qRXVRMjBLeDJuSkxJRkVLd2gyQ2QybExmb2l6c2t3UmtiZ1UzaXdYMHdYRDVkNFd1bG8zdFR4MnJWUTRNZEFCc0JaMWVpZ1Rsbmlka01wb1E?oc=5",
-     "fecha": "2026-12-22T15:14:29Z",
-     "medio": "Canal 9 Bío Bío Televisión"
     }
    ]
   },
@@ -103,57 +103,93 @@
    "items": [
     {
      "titulo": "Pescadores Industriales del Biobío fortalecen sostenibilidad con siete ámbitos de trabajo para 2027",
-     "enlace": "https://www.aqua.cl/pescadores-industriales-del-biobio-fortalecen-sostenibilidad-con-siete-ambitos-de-trabajo-para-2027/",
-     "fecha": "2026-12-24T14:00:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Asenav realiza en Valdivia la botadura de su primer remolcador de escolta para SAAM Towage",
-     "enlace": "https://www.aqua.cl/asenav-realiza-en-valdivia-la-botadura-de-su-primer-remolcador-de-escolta-para-saam-towage/",
-     "fecha": "2026-12-24T13:00:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Hernán Rebolledo de Citecma: “La acuicultura constituye uno de los principales motores de la economía”",
-     "enlace": "https://www.aqua.cl/hernan-rebolledo-de-citecma-la-acuicultura-constituye-uno-de-los-principales-motores-de-la-economia/",
-     "fecha": "2026-12-24T09:50:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Mowi obtiene reconocimiento Triple A por su desempeño en clima, bosques y agua",
-     "enlace": "https://www.aqua.cl/mowi-obtiene-reconocimiento-triple-a-por-su-desempeno-en-clima-bosques-y-agua/",
-     "fecha": "2026-12-24T09:49:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Huiro Regenerativo conoce avances en cultivo y procesamiento de algas en California",
-     "enlace": "https://www.aqua.cl/huiro-regenerativo-conoce-avances-en-cultivo-y-procesamiento-de-algas-en-california/",
-     "fecha": "2026-12-24T09:46:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "SalmonChile destaca plataforma educativa para detectar brechas de aprendizaje en Los Lagos",
-     "enlace": "https://www.aqua.cl/salmonchile-destaca-plataforma-educativa-para-detectar-brechas-de-aprendizaje-en-los-lagos/",
-     "fecha": "2026-12-24T09:45:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0U4RV9MSE1nSXpzaGVFcUxjZ2JVbWhQd2dQNkUzNmZtVFdKeUJSVG1HNm52UEtza1Rrd0F3Q01ibFlSeVllbThhbnVadlRCVWhPdlZQcW01SjdDd212OHl5UFdvUEVLNkVhNmllZWlWcFRlU0JmZ0VoM0tPZTQ3aVhuSUhHR3g5ZlQ1OTdVcWxCR01pS3lQYzMtMUt0a053dGNhbXFuWGIwTDVQclZLYkNXRWJ4YkgyX1l5MA?oc=5",
+     "fecha": "2026-12-24T14:05:08Z",
+     "medio": "Revista AQUA"
     },
     {
      "titulo": "Camanchaca recibió a emprendedoras de Chonchi en su tercera feria navideña en Planta Rauco",
-     "enlace": "https://www.aqua.cl/camanchaca-recibio-a-emprendedoras-de-chonchi-en-su-tercera-feria-navidena-en-planta-rauco/",
-     "fecha": "2026-12-24T09:44:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm9tY3Vzd3dQdk95Q1ZOUmVmemItbG9tQlZnVUdJVWtDX1Zuc2hydC0xNVM0UlJ6TC1LcXAyNXk4b2tHN3hvNExKZnc4b0wtaF90T3U2ZV9mNHFBWFRpaGhHOVhKNjB5TG5tYm5OWHVpVllpdU8xeU9RUHNGZjl0QUY5SHZSYlhMYkVhUnFGdS1wT0ZWMGg0SDNxNlVNSVc3ZDVJWTZQYmtQdE5OV1pmNw?oc=5",
+     "fecha": "2026-12-24T13:16:59Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "ASC amplía certificación y proyecta desafíos para acuicultura en 2027",
-     "enlace": "https://www.aqua.cl/asc-amplia-certificacion-y-proyecta-desafios-para-acuicultura-en-2027/",
-     "fecha": "2026-12-24T09:43:00Z",
-     "medio": "Aqua"
+     "titulo": "Asenav realiza en Valdivia la botadura de su primer remolcador de escolta para SAAM Towage",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHRTVkNnZU9nNDZqSDM4WXN4cnkxRnF1NzdsNklhMEkwSER5c2pBU05TQTNYUW04M3VNd0NuSHBKb2tJU1diZktWTHVJSWtsR090Xzh2UEd5SndEOEw3TmNVWl9KU2hJeVN3cWlzUUFRSkRNanJ3TzV6WmRVM2RHcm9RZWtkZy1xdVc1MGZnS0tCQ08wSW9ELWJwZ0k0MlJLazJUOW1tYjVRVDdXblNBNQ?oc=5",
+     "fecha": "2026-12-24T13:05:03Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "Los Lagos proyecta invertir $17.609 millones en un Centro Tecnológico de Economía Circular",
-     "enlace": "https://www.aqua.cl/los-lagos-proyecta-invertir-17-609-millones-en-un-centro-tecnologico-de-economia-circular/",
-     "fecha": "2026-12-23T14:00:00Z",
-     "medio": "Aqua"
+     "titulo": "Hernán Rebolledo de Citecma: “La acuicultura constituye uno de los principales motores de la economía”",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaEFaWDZYTC1fX1JWYmFUb0ZRa1dCMkpDZm5XQ2FZYUZUZks2SXZCTm1IUnRKSWU0TU1GLXFWaWptWV9WUmh6VERHZ2FubldrcnVlTktKYVFyamdvbG04dUlDXzEteEdwbzlhcFNHMVhHSVBaRW9iazFvYjZwcnA3SGxqWXlXaXZZZm9TZU5fekFON2w1Zk9GcWNjMEFZSXM4elZoSW9NTWNta3pGUnlNcnlMbTJMcGxHLWRBVg?oc=5",
+     "fecha": "2026-12-24T10:17:11Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "SalmonChile destaca plataforma educativa para detectar brechas de aprendizaje en Los Lagos",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWtWQk1KQXhvOXBhYjBzYkdySTVmWW9QTk5ReGpwZ0tQRzNVRFhSek15SVhzd3RDSmNGUTFCbE9aSkR4Z2t6emd1d2piLTdzZU1mSm0xR3MzcVhWRmZBQ3oxVGl4V29iT1dISFdVcGc2aFM4SWVMeHFBZGJJU1RaU2xNWTJMWE01elVROGNqV3JkOEg0RWtRRUFtTER1eVhxNjZlcGtQclFPTjROZE8teQ?oc=5",
+     "fecha": "2026-12-24T09:58:38Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "ASC destaca avances y sostenibilidad durante 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmlDeUlpV2FmYndvX2ZqdDkyaDFwUHdaTWp2MUY5R2thZUVtSTRtQ2NnaG4tU2lvYjJOc3Ffd3puVWxWa0ZFX0NnNFZ0V2xXaW9zc090TmxZR2RFeXNmT2U0NkNsUWpFZzF4VlNuRmFJbHd1TTFXWkNfb2N1bWRrWjNvei1VQUVjb080eTRMVE9kWGIy?oc=5",
+     "fecha": "2026-12-24T09:58:38Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Mowi obtiene reconocimiento Triple A por su desempeño en clima, bosques y agua",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFJSHVxX2JIaTNsemxNbWVrM1pLSzE2OXN4UkdKb3FmRlp1Tkh3cUZ2bjF1VDFWM0NGek85MG9FUmxkSGF3VWFNZG0xMnlfUnE0dzJGREZsYWlhM0NCZXhjU2pwLW9uUUowM1k1WDg2ZWZ0RnpnV0JUeEViVG5iaXp6THo3NGhqdVdIY2plR0ktem1qWFdzaE1RdGRzcUE?oc=5",
+     "fecha": "2026-12-24T09:53:44Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Huiro Regenerativo conoce avances en cultivo y procesamiento de algas en California",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzJibWtWZHM2NHNIb2pvcWFVaGJrN1ZBcHNYc2RsbTFORE5DU0pKN05feExfZ3BsYUhRX2g5amFTYzFXb0psai1JOWxJS3F5Y0VrbkJtWTJOSzVNbHZraHdHUklQTFVqbERUY3FQUVhrQ0otUXlucFFRay1RTERsRV9PekUzVUtZUXd1MWw0dl80a21CMTkteURjOThYeDI4Q3cyNnlGOA?oc=5",
+     "fecha": "2026-12-24T09:53:38Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Aqua Nor 2027 confirma realización en Trondheim Spektrum tras incendio",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjdCYmdkRjdhV2FKN09RNHJLNEo4WWRoMFU5WGhqMVV6NmJvSFR1dkkyZ2lJVEttWkhFZFFEUVMzVnZ3ZWludnFoMmttdkgtSk5Oenh0ZTdacE5RVlVtSHBBT1ktREpxcEsyc1BwYndwU1N0X1BvTjdSVTFNNEF2cmhJeHNGb2VkUV9iWTg1amRwR3ByLU5pV0pB?oc=5",
+     "fecha": "2026-12-23T13:01:44Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Analizan la recuperación del jurel y las proyecciones de capturas para 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWElkb2xCeERVSXdqdjNhS1dHSEE5YXF1LXRYRi1STjlqRjVTdjBHdFUxNHM5dVh2SDFKQXBWcW9ZaU9vSGlGNElfLW9TeDFkTHhHRTFHYk5NVV9xWnlKaDJfSnVWTThxUmpScUI1M2hPZXRoLWllZENkNFVNVTBGMkxfQXZITW5RckFjb0ZadXhmQk11aEcxemRENUk?oc=5",
+     "fecha": "2026-12-23T09:54:47Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "[LA + LEÍDA EL MIÉRCOLES] Mario Puchi Acuña, fundador de AquaChile: “El mar va a ser nuestro futuro”",
+     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGhSWklPM3lNTVdzMnFrYjFabUZlTjVZQmVYeHMtN1RQR1QwU1BucE1fcTFqYkl1RzVSNVVPbnVxOVR4UExaclNxQWFhbm9BNElFNXFkMmFLbjFmSWlNM1BjbkgtRklQZlZJYktSOUV1TUZnclR6c0w2OTN3V2Q4UzUwdXh6RDlNemdVY1dBVWVvbFZXa0E?oc=5",
+     "fecha": "2026-12-23T09:54:47Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "WICA ya reúne a más de 250 mujeres y organizará su segundo encuentro anual en Puerto Varas",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRG9YNVk0WFpQOW1ieW1GVGhKQXdJZWU0LXRhdnE2cjRoRmpLbXNQRVItUWJtalhlTXNMOThNcHNNWnlhSGhKVm10azZ5d2JFRjZRVHdfaElGVFJ5Y0NOUWpaQlU5VHlBcUgteU9PT0o0R3NuVXcxdjExeXFHQV9KbHNXa0pwejBad3NUMG8tWmcwRlk0aGpHQ002aFpxamE3ckRNMHJ5X2FsbUluWkRJZw?oc=5",
+     "fecha": "2026-12-23T09:54:47Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Secado industrial de EPP: La solución de Fabrimaq que se consolida en la salmonicultura chilena",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMU9lRWV4R21IbmhlUDJMeUJDRXFUdHRBSXdnZF81Vi1peHR4dXI0WXlRY0Y4UjN6ckxjRjRzSXZNUF9TTXptVTI0ckptMDhiQUhfa1haam9BWlozNlJNMnJzcVE4TUtMU09MbVF4M3JueHpvc1MwM2E2eFhncnNRSGlfcEg2dkJrS0VFSmV0M3F0ZTE2XzdhTWp3Qi1sc0c3NlNMNGJMOHZfUzJGa19UQUJqcF9QZw?oc=5",
+     "fecha": "2026-12-23T09:54:47Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Gobierno declara zona de catástrofe en cinco regiones por El Niño",
+     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVZQbDE1STlVMmNCWG9jUmxvaG5KbzZURkcyblpSRDlXSEpVZWFVLVozNWZkUFBkZUk2dC1meUV0VFRfZ0daWDlpRXdXTnZQZUVSVHZWM3dJR2FUNkN0b2pNRTBNYWxseDVXd293QkE2VkowbzkxZ3RtbHNiRjZBa2dHT19wTE1LZkJCSFZSZkVlM0JvUk9IbUNoX29kU3lUaFVCUVZ3?oc=5",
+     "fecha": "2026-12-22T13:20:15Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Nuevos requisitos de importación en EE. UU. podrían afectar a los productos del mar noruegos",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHlvaW1OUjk1RXRHRnhRcnhFOFctRDNBaHpFNFJEd05iaEpSRnZua0wyWXA2MDE5SkhZZmxreGoxMy14Wi1TQkNvOXFlTGE0aVg2ZkR0Q21hRkZweWhnLU1fNXB2NzdNQVVWUGd2cXc1cnFYY3oxRnBrWHZWbVR4MXpEWi1EVzE4OXpPb0huQVZFR0ZoTTI5eDRIb1R6ZzRDaUpLTTZhcjhQanRCR0dhLQ?oc=5",
+     "fecha": "2026-12-22T10:06:07Z",
+     "medio": "Revista AQUA"
     }
    ]
   },
@@ -189,12 +225,6 @@
      "titulo": "Seminars 2027 logistica",
      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hZmtfdTEzR3RQX2JuazBFRVU5bjBETU15UnZOa1RPOEc4MjVtNUVQRG1DaldEMnVPbzZodEJnRTVQdW02dmxtUWxISDRUQ2tLejVrcHgwYVBpc3pXRjZZN1FjZDljcFo4ek1EUHVRdzdLNURSbHRr?oc=5",
      "fecha": "2026-12-23T20:43:52Z",
-     "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "MSD Salud Animal designa líder de Business Operations para Latinoamérica",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSGZrbkZJN2VZbkxjcjNPTGZGc0hEZW0ya3pIOExlS2JnX2I0ZmdGdXVmZk1sQkJZaUMxLTRaX2hJR2k3YTRBb2FNXy1JdGNEc1lFc21yNWg4U0h2dnJpRExTeHZ0eXI4TFJPSUdnYWs0NzdibXFFcDBiTk91V1FyVVJodVFmcE5DNHhneG02VHVjNEpGUzV0TnMwUDVhZ0FyVWhDelQ3dU4yQzRzMzZPRUprNTlCbmFQUldqc1RQOHUzMDVpTG11NGVNZ3NxSXZKVzl3d0VrZGlueDQ?oc=5",
-     "fecha": "2026-12-23T08:20:00Z",
      "medio": "Salmonexpert"
     },
     {
@@ -249,6 +279,12 @@
      "titulo": "AquaChile suscribe contrato con Blumar para la compra de su filial salmonicultora: los detalles",
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNlJjU2dVUm1xUjFTMDdCNEVFMXVSRVdJNDBhbEowVmFRVW9NcGxZb0tqTmZKOU5KVUd0UkJTb21aWHFraXNXcEVId1I2ZVFZbktQbVpYd2pNeFdDQUtIZDdZejlFZjRYdC1hWlJyT2cwbGJzRWRNMUVCNXpMdXZOaUlseWMtemR0OHg4bUljNUVoZzhsSVF3cjZwaXdPOU16NFd4SkNrUkVJZWN4RjhTLVJYUWtFNVM3eG5CY0tVZmtKd3ZVcU5hdmpzcldLVjVZbnh5Um9JejFVZWxORGlFekRDSGpwaXg2Y3lIS2VoWlQ?oc=5",
      "fecha": "2026-12-15T08:30:00Z",
+     "medio": "Salmonexpert"
+    },
+    {
+     "titulo": "Benchmark Genetics nombra a nuevo director de Servicios de Genéticos",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd040MjVnYWI1RnliMllzU1pZV0lkZWJ5WUhWWlJsZFlNN3kxVmZlZDllemhCRUh0d1RCa2pvbko5dnZ3bEE3VEh2VGlKeFhnVHJweEloeFJEU0ljb2swdTNyRG0tS2FmSE9CbU5iNFNJSzNJbFpoYjliWHg5VEJWT2ZoTGNqaEwxWGItZ0RqVlVMLU9uUTNmNmFTa1Q5dVdzeXp0LWphYmtPVXgtTms4cWRFM2xheDV3cng2Rnp6U0tiSFlxTXR4QmZCMTlSZHByMFBDamEzZHI0dw?oc=5",
+     "fecha": "2026-12-14T11:10:00Z",
      "medio": "Salmonexpert"
     }
    ]
@@ -336,6 +372,12 @@
      "medio": "SoyChile.cl"
     },
     {
+     "titulo": "“Los buzos ya no quieren salir”: alarma en caletas de Antofagasta por reiterados ataques de lobos marinos",
+     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYlBUNklXMnJPMXV0TFBmV0NyMVVkUHQ5b1oyUzBiclNvM0RzcUIwRE9NRDFiQnoxQUFETXpRMTFkekZmZmFtN1JrMlh5WlpRU2MzUU54MldWb0dYNHJjVDh4YWM2U0Y1bVgxYktvRzZmdThKRW9rTFc5Vko5dENmSFhYeEFkOUcxTTN0bzVsa1JFZkptRTNzR2dFNVdkMWNTZmJ5bjRDMGZDdE9pRlYxUjcwS09KRUp5ejhRNGRfMHJmTklxLWozY0FibUVhVmhfaUhNY0JjdXYtVmQ5Y3hWOHlpbllZV28?oc=5",
+     "fecha": "2026-11-11T08:00:00Z",
+     "medio": "Chilevisión"
+    },
+    {
      "titulo": "Pescadores y buzos de Antofagasta solicitan ayuda ante 22 ataques de lobos marinos contra trabajadores durante sus faenas",
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb0Y1aW1PNmFWLXJoYlkxd2t6MzZpbWw3M1ZqTy05M3QyaUpKb3hITk82aVlKZzlPVmh2UFhIeTdfc3pHVGxLbHBHcHpvN3pmb045eGNLRl9uU0pqaUUzWVlpaTdtTlN0MzF5YVdXQnZGR0Y1V2ZoVElpdnBiYWFHckltUVVmVFZsemM2NlhBdTBNclNoWnVRMkE4ZDhTVjFJdGI0SzNEeXpTeC1Sc0hrNUFBSnRPdG1GdWdvSzk1Q0tVYlFxUVFNaXowc1duZkswYXhBMU9iU2F6Q2hvb19uWVd3akhlMzg?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
@@ -378,12 +420,6 @@
      "medio": "Meteored Chile"
     },
     {
-     "titulo": "Gobierno Regional e INDESPA entregan camión que potenciará la producción en caleta Barranquilla",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORVZWNWk0cll6cUxOS1N4YU5rcUpYQ0gyeV9sd1FUbFppYlUxcDZGSmdMWlFmVXRCTDBUeFlJZ0lOMGdEQ19ZNjJYNDY1XzJhaGVNcGVOUXhBN3lUaWlxVlFWaWhJdDBXOFNCZWtoN3FUTVRvaHBqR08wd2hrSWU5YWhLUDJmXzdTeUdWcVFFQk9wVUZxVk1XcFktYTVBSi1uZVRWMjhsODRaQVg4MlFsa2xqamZCWUw0MS1xUjhoMFN5c21QZ1MxYXhTSGpwSjA?oc=5",
-     "fecha": "2026-04-19T07:00:00Z",
-     "medio": "Tierramarillano"
-    },
-    {
      "titulo": "“Vaciante y creciente”: presentan libro que invita a sumergirse en la historia y vivencias del buceo artesanal en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVlRKNTd3QVZVSnNHUDA1QW9qbjRrdlJXeG9mX1dmTkVTV3ZrMkVaZkllMzJ0R3pVRWpIMUppRllFQXdmNnhIX0oxb1p1ZlNFOXVFTTBwQzVKbkRzT0hMQnZWLVFTZ0paRjlucmRKakxXV0tuMW1yVm9vTVhKaElWdGtrUHZ2X1hRbkZKMXFDd1dEOC10ZXBoZkhvY2lDX0h6WmtjS0Z4alVfTW1wVV9WSnBOOW43WkVILTdpY1U5Q1hmS1BqRkZz?oc=5",
      "fecha": "2025-12-29T08:00:00Z",
@@ -408,10 +444,10 @@
      "medio": "Mongabay"
     },
     {
-     "titulo": "Autoridad Marítima finaliza operativo de búsqueda y salvamento por volcamiento de bote “Jesús”",
-     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWt0UHAxMUNFWnRUN0lEb3V3aG1sSVZDSmZBWThES1p6aGxNLWRiLVRnN1BFb25YZnZEeW5hcXAwWFgzVnZGbTJHZkxScUY2YXIxcENqaXg2TjZpaHlrV3JsUHlnM1M4c2dkWURRaFd4bFUtSUpKWWtYUUZwSFFLc1J0UHJfeU12bEUyOFdMd250UQ?oc=5",
-     "fecha": "2025-06-11T07:00:00Z",
-     "medio": "| Armada de Chile"
+     "titulo": "Autoridades y trabajadores de Caldera ratifican rechazo a modificación del gobierno que permite matrícula de buzo a extranjeros",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbE5vWmw3Ry1xYXUya1FCOUNiOXZqVkMtMVZCQXZxYW5vS0ZqbjR5aGZrR0VWY0VTYjRZOXhneThrU2hNc2JGS3hjNkJRS2V2aWUzLVZndk5teW80OGhqRlVsNVJxdzdMaG1fQmxaeXdUd0ROc21YSkJjZk81bGlic2ZtR2F6ZFJic05YaUlPRWRub292OWlDYmMtQjdvcGZ6QldYNVpBQkhwZlg0RHdtTnBCQlR6aURpLTBfbGZidFhKRzNUY0Q0aXpOTUp0TFZSUERRV2d2WGowODBDNUNFSkJEZ0hBeDdqV0taMlJGSHo0R2M?oc=5",
+     "fecha": "2024-08-22T07:00:00Z",
+     "medio": "G5noticias"
     }
    ]
   },
@@ -474,16 +510,10 @@
      "medio": "País Circular"
     },
     {
-     "titulo": "SEREMI DE ECONOMÍA DESTACA AVANCES EN SALMONICULTURA Y TURISMO Y PROYECTA CRECIMIENTO ECONÓMICO PARA MAGALLANES DURANTE 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQkRjSHAyaVZ2SW9obTJZaWpaUUREdnlpUU9fNG02cUMxb19SekpvbUU5N0hNRG90ZWJJMHRoaldKSnFsbTRuVmtMVDI2YVNoV0FPbjNMRkhIdVVjTHFOT2FBS3I2a25ERDlXYTQxbVhITTNkTEk4dTJTQ2FSYjRnS0R3RFlKdHpUaXFFTmV0TjBnMDlsa01ZMERyT1FJUG8yS2ozY3hrRFdVRklRWk80UkthdDdsXzd4Q1VDMUhQQmZ1RTNxOFFV?oc=5",
-     "fecha": "2026-12-17T19:30:00Z",
-     "medio": "Radio Polar"
-    },
-    {
      "titulo": "Multan con más de $5 millones a un armador de Los Lagos por extraer erizos sin permiso en Aysén",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYzVReEpzbkZubkZBNnBpLUpPZ1MzLU54N3JXaWtfcFE5VGxFU1NySVFkZnRFb0pKbFpmcXdhR3lHaDFxV015cF9pbjRJcW5FTG94MEVKR3ZOVWp0ZGRmYkEtaHMwWEQwMlhrTjBLdW9BV3NUbHA3NTM4aE9xRDlCUlE3dWVPLU10aThoelEzdEx5WTJZb2trRW5JMVUyZE9LMUE5TndrNDhQcWRUNWtPYnlHT1kySU5ka2VqZFJVa2lDSVcza2Nj?oc=5",
      "fecha": "2026-12-17T16:39:25Z",
-     "medio": "radio45sur.cl"
+     "medio": "Radio45Sur.cl"
     },
     {
      "titulo": "Sernapesca detecta 11 embarcaciones ilegales extrayendo Luga Roja en Aysén",
@@ -498,16 +528,22 @@
      "medio": "Diario Acuícola"
     },
     {
-     "titulo": "Pescadores artesanales de Los Lagos y Aysén impulsan uso",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPODVxM3A5MVV1ckVxZi1LOEFMOVJKWGVEaDhOQTlTNmw0TjJiMUpyV1BBMm83S3JCNWMtbUVjVzJpMi1pSmZNQzJ5eW9uaFY1YVI4c1l6c2JXeFBkVm5RdjJUVUdlSWIzTFM4MWlVdVJGeVgxczA1Z19qVU4zZDFZakgzN3hpUU15ZXV4NFp6QWVhV25nZFZSbmlwQ2lrQVlmNzY0VHU5aEFsNDc5c0MyaC0yUW9FeXdQbm9LWFdoeDJpUU9uOUJyQ1IyUE4tTkR3QTdBWlNoRQ?oc=5",
-     "fecha": "2026-12-16T08:00:00Z",
-     "medio": "Diario Constitucional"
-    },
-    {
      "titulo": "SMA inicia nueve procedimientos sancionatorios por superación de producción en centros de cultivo de mitílidos en la Región de Los Lagos",
      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNkV1SUpJNzRLNW43ZWhjUFdhRHFLMEctbmtyTEFKT202ZW1mT05VUXpFamxQaUxReHpjV3VuZHBXdktNNHFFQkx1dWtfTFJEZEkzZWg5Wl9DWjc5Nk1STVRnZEt3VXI0R2FBYW1ueDZnNmppd2RvbWNfRUJwZWFQTjRZUEV6M3hQSUdWaDJwOE1TWnhrYmVCSndFQWtUWjdIZGcxbWlobm04M1U1WmxDY0ZqNWNkZXFmakxmUDFBWVFTWUFRTUMtbndZYVBZWkkxSVRnaWs1dHVyaGJKN0FuYndDaUYtSjZLckgtckVVR195R2d4emZ0bUVvaE1OREJ5dGJn?oc=5",
      "fecha": "2026-12-14T19:51:55Z",
      "medio": "Superintendencia Del Medio Ambiente"
+    },
+    {
+     "titulo": "Estudio sitúa a la salmonicultura entre las principales actividades económicas de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS0FlY0ZmcURFNG1nYk0tRmxORkRETWM1a1hkVEpKVmhyMnotNjExMXoySnJPUE94RS1keXJodnNZc0tJbTBsVjZlVzRSM3UwRWUtZzJQMlNJWjVqak5KVzg4QmhEa3J4ODVVU1NlLXp2TmFzNEQySk1zVWNzSEdzbHh4eFZyNWJoMFFiQWJZM1NTUFFsU2w3NEpIcE1raHJ3NE8yM3BiWDF0Mkh6TTBybkY4enNKOUNyNVJjbTN0Y1FrcVI3cEZwMXQ1M0xGYlJoVGhCejBhdjAzbGM?oc=5",
+     "fecha": "2026-12-11T12:31:00Z",
+     "medio": "Diario Acuícola"
+    },
+    {
+     "titulo": "Salmonicultura representa el 11,1% del PIB regional de Magallanes",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1lTQ0tScloteTgtc0Q5bEdISFRjWDAySlhzZHg3aFlReFg2NUZveTVQVDMxRjZhRTdWdEJEdFhMSnFnRW4wQ25oc2lEcGVpVEl2am5SN1hPa282cFJqR05kQmFfaXM0RHdXckxBbTNDT05PQ015bC1TVF8taGhyRDJFRWtxeG1acTROUDRqNUgyY0hZNmc3Q05B?oc=5",
+     "fecha": "2026-12-10T08:00:00Z",
+     "medio": "Diálogo Sur"
     }
    ]
   },
