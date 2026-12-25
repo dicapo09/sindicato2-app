@@ -1,7 +1,7 @@
 {
  "uf": {
-  "valor": 41622.24,
-  "fecha": "2026-12-24T03:00:00.000Z",
+  "valor": 41630.28,
+  "fecha": "2026-12-25T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "dolar": {
@@ -31,12 +31,12 @@
  },
  "oro": {
   "valor": 3636.99,
-  "fecha": "2026-12-25T01:25:11Z",
+  "fecha": "2026-12-25T10:45:11Z",
   "fuente": "gold-api.com"
  },
  "plata": {
   "valor": 42.62,
-  "fecha": "2026-12-25T01:25:10Z",
+  "fecha": "2026-12-25T10:45:11Z",
   "fuente": "gold-api.com"
  },
  "zinc": {
