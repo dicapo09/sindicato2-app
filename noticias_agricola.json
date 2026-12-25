@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:01:16Z",
+ "actualizado": "2026-12-25T21:35:17Z",
  "fuentes": [
   {
    "clave": "agro",
@@ -7,9 +7,15 @@
    "items": [
     {
      "titulo": "Chile: Actualización agrícola y sanitaria respecto al caso del Río Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdVZvUklzMWNzT1FHTENoRlUzczMtd3JuMk5ZM1ZmdnV3RE5yeFdFYzRXdXJzYTc0YlhNMVBjNTdTVlhrWTFISXpCbEk3NUprQXRVeXdObTYwVldYOGE0dzE4aWs3QzktbnY5aTU4emNFaTdIY1NZT1pSaUhfVC1ZRy15clI2TnVHMzYwSTMzSUJ5eVVJN3JHM1cxZHhtSW56cmstdWhETkw1NlFYb19teWprdEI1dmMzNWhia2NJR2xsSnVrRHkyNlRGZDY3ZldybGFxU1VSUjI?oc=5",
-     "fecha": "2026-12-25T14:30:01Z",
-     "medio": "Diario Regional Aysén"
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVE1GRjhZUjFZaU1BaXhUelA0ZnpxdklTZUQ1cUZFQzhCeXl2M2FnYkUzV1laZ0F6TzE2b0ZEbDlGNTd2SGNZLXFyY1UydmpiRG45eTNQcUhEYVlBUE11S0Y0LVJ1c0hYU0JNakUxX1lBTXM5TmVrTk80UGlhTXFHd3NZSDhXMUJ6LVg3Zk9YWEdXQWZlSndqVUFzc1E5czZNaC1pX0tRRkVCRUFhWjV6QjlScHNCeGZKcG9WREdBd0dwWGNSU2RPLUFhd3gwUmhLWkE?oc=5",
+     "fecha": "2026-12-25T21:10:01Z",
+     "medio": "Diario Paillaco"
+    },
+    {
+     "titulo": "Agricultura identifica a 36 productores que deberán eliminar 18 hectáreas de lechugas tras derrame en el Mapocho",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOFJNd3RRTmxXNjhkc1dkNDNnX2ZhOGpZR1NuRUExTkxobmVoSmxybmFWOEFEUERteE9NTzRWeUFCTjlwd0h0aGU4WFVZOUw0cW1MQjIycEpmXzc3MlVMY2JDVWwtSU5PeU9DS0ZfVmZ4VkdlUXAzWlozdXJvT09nSkROWVYtV05tQ0lWLVlUcl9EYXJzcmRaaUlJZnB2a3RZc1hNU21KcWI1QXZITmNnMmdHWkp0N3VaRWwxTlp4RnE2TVJ1aVR1VmhralpveGMyTWhGRDhJT0ZXVHVEa3ZQd3hB?oc=5",
+     "fecha": "2026-12-25T18:45:05Z",
+     "medio": "Universidad de Chile"
     },
     {
      "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
@@ -54,6 +60,12 @@
      "medio": "Portal Agro Chile"
     },
     {
+     "titulo": "Emergencia agrícola del Mapocho: cronología y estado actual",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFVZVd4U0VsdW9KMm1VeHJaWkFHb3JpR2l4aURqcnZoRXY4WmZUdXlVZ2ZLdWhsX2hIOHh4RTNPZzlWYnFhRlNNOWd4ZTdsUUZkMXdUQnQzTHBtNFZEcFNIckt6d3oySUtPdGFjRmxaMjV1cmlMMFFjcEJpemRBdjJ0TU9vRmI1?oc=5",
+     "fecha": "2026-12-24T13:33:52Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
      "titulo": "Agricultores de Arica y Parinacota concluyen gira técnica por O'Higgins con el desafío de replicar experiencias",
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0Z4S3hrcTJxNjdTd19LYmd2ai0yajc3amVLbGttOGZlOGY0aVJkNTd2TW5BczVpWVp4Vld1MVJ4Y0hIQTZLQWJFMFlfMEhKMldldTVmMnRwajlzNkZxWHBBbEpTZE9mdno0akVsVmNnYkNlUUxyTGFOd0xYUE81aVNaVlNQcjV6dHlsamZLMmNlT0lST3JzU0pHRDhMX05Ic21wa24tdXZTaTNDZEtqVTBLUFMtVzkxT29NdGh1NW9BdnV1V1NyMlpKV0JFZGQ1VUduSmk0dG52VkhkV1J0QWh3?oc=5",
      "fecha": "2026-12-24T04:57:32Z",
@@ -78,22 +90,10 @@
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "Producción de huevos de color crece 8,3% en Chile y productor de O’Higgins lleva sus huevos multicolor a Unimarc",
-     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWC1kZ1gxVl9qQXRYRDJKaU5qNE1KeTItR0dUNERqd2xFOVRIeFJtdXdSaXFmTnoyOXp4UFRNcW5BRnA1SEV4T3ZIQVZmMkY4Qm05UlBRRURPdWtwemY2amtxUE14cFNWTUVGNFlwbGRXdFRGLU1YQjRqUHdZNjJHSlRWQlA1SjFUV1kwai1laGdkQXMzeWhHSjJFMlZEZTdvQnZmLUdyNE1RMUUxNExldjVOMWlmUVZOeVhoenJLRlBuZU9tbWNvV1cxNG9ZcXVzbWFkRkM4Q2c1eDJHQzVHQ0pWT3JBbFE?oc=5",
-     "fecha": "2026-12-23T12:46:41Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
      "titulo": "Situación Gravisima : Ministro de agricultura confirma que sí se regaron cultivos con aguas contaminadas",
      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQWZWdWctRUdpVkRtbXhQMnhIYjg1R0JkbFBEeWt2WWpabDJiRVRsZldkRlhhd0h0MkhpVkFxNEZUUndrS1RvREVKYnhEVk4zR25KcFFEMEZhejVEZVdMTmdjR2V3TWhScUhOcWVROXdhbmxhTi1HWFlUM1hfeHNwd3NPSzlfWHhhSWFfaTVkcUtOUjBiN083UmNvVTIyRGNIVWVMUGl0anplb0Ryd3JWZEhjb1JObGlnMXRlTjc3LThqYUVrODF2aWVPaTFYVVA3QmxyVG5QMkV2SXhhdXl6Mw?oc=5",
      "fecha": "2026-12-23T11:29:45Z",
      "medio": "El Informador Chile"
-    },
-    {
-     "titulo": "Plagas y hongos amenazan cosechas en Chile, advierte Summit Agro",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVpSNEJHVEVYaFhKV1ZNbktZaHpvblk0Z1R2VEt2ZFJ2V2R5NWwtc3M2a2J4RElFZU1abDFJbmN2bVlMWERTeHRHQVVJSkpTaFkzQnA0QkN0dVR6ZktOTzZTdFo0SFBaNnhnckQ5RkJ5b1dZYl9IRGhkZWw0VndBLTdnTk5fWDg?oc=5",
-     "fecha": "2026-12-23T11:01:00Z",
-     "medio": "SanCarlosOnline"
     }
    ]
   },
@@ -105,12 +105,6 @@
      "titulo": "CRÍTICAS AL ALCALDE NEIRA POR EL RETIRO DE HORTALICERAS DE LAS CALLES DE TEMUCO",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEJfVU16dlRJVTRaODBDUlJkN08ySW1ZZXd4VGF1Z2ROWklUaDZRRkpRV0hPVTlEd19lMGJKZXFLUGdNZ0RnVDFGWm13WVNfTGVrRWVORzZIMGU1eVl1dEM1bEp4dEF2X0FCTGM5elVSUngzVm5WM0h5dklDVUhacG9tTHE1cmtHMnMteUhhcHVrUUpXZk51b0JoUWxrVHRYU2FBeHl3OFlud051RHdxS0M3RGhuLXF2dEFCNFBPQTBpUQ?oc=5",
      "fecha": "2026-12-24T12:33:53Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "EMPRENDEDORA RURAL DE LONCOCHE INAUGURA SALA DE PROCESOS PARA LLEGAR A NUEVOS MERCADOS",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnZoYUFsN0laRlpaSXprem9LYW80bUtMejRVSEE5dlMza3NDa0lDckZKTGdlNkRXNk16elVzZEZVajJjbEx6djBnSUhyN3djUjM1eDdIUUhlZkljWTVORnBjYlp2QkFmLW9QYkM5bHFlcWZKRm1zWmJxVTFQUGVtN2ZXUG92dENWOU1yU3gyOWV5R1RJai0tOXFPRVBCcGx4M0tYVnVhOXJrRmhqM3F4c3hBTmU0WHpsa3BnS0xpOG5rQ1dEb0pLVFp2SQ?oc=5",
-     "fecha": "2026-12-24T12:05:16Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
@@ -156,12 +150,6 @@
      "medio": "El diario de la Araucanía"
     },
     {
-     "titulo": "Autoridades aseguran mantener despliegue regional y refuerzan ayuda en comunas afectadas por sistema frontal en La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHVsT09VdDVXTE9JUVZuR3FwV1p6Y0VpNTl3d3hadFdYRm02OWVpd0RvdzR0QXg1eWxTMGgtSi1OZFNXUzRSbGhuSmpDZGY2cDN3TVpZTW15dFBHRGlMc25tUElkQ2lZQWcteTZTMVJDdGhweWo5T2JjTHJQSnFnN1doTGZrS2h6eVd4ckpNd0RiMVJoRlFVTGhUakhiZzFzRGFJWjJqVkg3VXR5WUo4RV9PdE9ZNlRvY3BLY0EzejJCQXJlZzJwVnlSS01HUzNzaEhvZ1NHZVdwZGc5QzJqcmdB?oc=5",
-     "fecha": "2026-12-18T18:11:20Z",
-     "medio": "El Periódico"
-    },
-    {
      "titulo": "INDAP Araucanía convoca a reforzar el trabajo en terreno y focalizar el fomento según la realidad de los agricultores",
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2lMQU9iUEc3NkVNbFFBZkVnMi1oN1dyY2xPRURfV2RhdWQ5N3FUc240eWhmeW9SWlR3SjYxdmxka3Jjcl9EemJNMGJHSDZkQWxsclNHWlREc2hJZ2VOUmhiaTJ6cF9td3dpQ2VOR3VkNFowSHRqR2k0MkdXNVpfTlNmM0VTZ01BRHpUOG0wcU5iUUo10gGUAUFVX3lxTE9zaUxBT2JQRzc2RU1sUUFmRWcyLWg3V3JjbE9FRF9XZGF1ZDk3cVRzbjR5aGZ5b1JaVHdKNjF2bGRrcmNyX0R6Yk0wYkdINmRBbGxyU0daVERzaElnZU5SaGJpMnpwX213d2lDZU5HdWQ0WjBIdGpHaTQyR1c1Wl9OU2YzRVNnTUFEelQ4bTBxTmJRSjU?oc=5",
      "fecha": "2026-12-15T02:16:29Z",
@@ -190,6 +178,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OMzM5Z0RkQzk4UGt1ZVNCWU53cmVETEI0d1lMWXhIYnNKeHJ1NTVXSTVJYTRWN2V2Zzg5WDlKVTBqcGRxUVFxNVN5RUdxbE5kLWxjVFF6c1ZjcU5MbENmMktKRWdLVklmXzZKNjNZemJtbmpnZVBmTk9B?oc=5",
      "fecha": "2026-12-13T12:12:45Z",
      "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "En marzo CONAF traspasa todas las áreas protegidas de La Araucanía al Servicio de Biodiversidad y Áreas Protegidas",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNGNvRkpNMDBWd1NhcF92dlQ2Y0VTWGx1YlpVdmJIaENYNVBZMWNuMjNoSE5ka0xlMVdoUWRTd0tMMzZyb2N5bTVDUHFOZm84czRwOVpaOWRRNmRTZUJHbUZCb3ljaGZ5cjlXaGduM1JwUHVLbEk4UTBsUzlZWDRVX015OHV0V1dzQU5XdFVxeXlHMDY1WDN4NmI2Z2gxQTA3NUsxVFBXSVphM2dOaXFoYXRxNGpPcnhuTWs0OHBoUGhZQ0ozY1ktOUVTd2RiQ2NEUy1zUGRVX1JGLWZLX0doQkVyUXc?oc=5",
+     "fecha": "2026-12-12T08:00:00Z",
+     "medio": "TemucoDiario.cl"
+    },
+    {
+     "titulo": "MÁS DE 100 EMPRENDEDORAS CAMPESINAS LLEGAN A VILLARRICA CON LA 7.ª EXPO MUJER RURAL APOYADA POR INDAP",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONFE5LVoyZ0cyc2JGaGlfakpSQ0RBRjhRS1hYSUREMk82aGVvSTU5Z1pQdVpOTzZFbkg2Q0YwZzYxWXBtLUlHYUVNRGhpOEZxeFVlQXBWQ2E3dlJmUGt5OXh1WlhjZ0hmSGlnc002M3hUVXFla1J2aE9oM2Q2LVBidUdsSnVqbmxlVkFrYURFSFJidjVfQ1l6c3d3MVFkcVJVZTdjS0F0S3ZqOE43T2RqVzFqWS1OTHJWTGM2TWgtVnlaT0c0dTNNcHhVVEdNakJ0XzVabEJ2QjJYZ3NzOXA0?oc=5",
+     "fecha": "2026-12-12T01:00:51Z",
+     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -325,9 +325,9 @@
     },
     {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTNSbUUweWE0b0JfdVIweWY3aXEtZlR3OXBjd0hKZ2NSVmYyZUx1X01EeFh3MF80V0VPcDdSZUNKZVBPbzVaU255OFFuZFh0aks4aXVoUjNIT0J1OGxxLUd4R0NKZjhaQ3hyS3Bwc1dhZTY3SWdVMnVpVTJIbG5HaFA0TTQwSy1YclFKdmJveE1FdUdIU1h1ckRWQQ?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Yahoo"
+     "medio": "Infobae"
     },
     {
      "titulo": "La “huelga de la uva” de California: el hito sindical liderado por Dolores Huerta y trabajadores mexicanos",
@@ -346,12 +346,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPVHZ5cTllRHNSSUpoM1prOUdaNzBuUW02VjlTaHhZNEFiejZMeUluUVV2Wk1qSlktcUJDamtSZGhUSXBDZU9YWUJsUXV0d243ZFM0ZVRHalAyWGdsWlFMZDJ0ckRqS0M2WU9XYk5SajhsVXZhT05vb1VFb19fUmJpV285VU1DQjRnbThxMm1NMXprTGVvTGowLVNnWnFyMlB0SVA2Z2JWVFVJLW9zelR6a2Q3T0x5cjd6bWVUTnZXU0x5SG52SXdJN3J2WVpvWGVQSkxKTXVGWGFJV2hPNml5dkVYbDI1UFZfLXFpSjFtaVNoSkFqeUVPRTlOMTdiYUd4MFhLWUNWX3MzRjNoTzU1cUtFWDRIcURVblNKNFdwd3VJNkJx0gG_AkFVX3lxTE1LdV9iS08tVzJSM0txYWJFeWpDT2RuaWQ0N2lvV3ZHeGhXSGt0VElhRUJaRDNFZVVNQ1A5aXc1NlJoblROLXdzcS1zNkZ1WWVyOFpSZXAwVWwzM1IwNFJqWks4bHFQYmhOTTA2Z082YWkyOWp2YWdKUXZVdGVxMU1SLWd5cC10eXhHYTVoblE2TTJ6c015U3J1M252cy1lVUl5WjdlUklBanZlWDlNZHNhYnF4am1hQ3ZPSkV6LVNDdzcyQ1N1S2xUS1I1alVOLVl5QVB2Rms5V09KWFRmY0RweFU3clVCTVFvQkowUEVmQko0cWVlZXRvdmdlZENneTJZU3I4bkFfMnpteW9QdXpfaFhGVGlURW1xUXZWSDRpbzBOUnNwc3d4XzZQRmtPS3BNUVhtR1ZSMU50UDNENVE?oc=5",
      "fecha": "2026-10-29T07:00:00Z",
      "medio": "Infobae"
-    },
-    {
-     "titulo": "“Fue una luchadora”: Dolores Huerta, emblemática activista y dirigente del movimiento de trabajadores agrícolas de EE.UU., fallece a los 96 años",
-     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWY1dHlsbzdCWTRmTE94MGhUTG5Wazdnc3ptV1dwZzd1SlNXa3JxVVlqMm5SWnF4elN0c01qSEZhdTk5dDRUelRwS1Z2ZW5zOWZRR2RHbE5uZVY2bFpwWm5vR211UE9Bd2FzLWlQLWxvaDZtZVB0ZC00OTB2VkVMNVZiNGI?oc=5",
-     "fecha": "2026-10-29T07:00:00Z",
-     "medio": "Democracy Now!"
     },
     {
      "titulo": "Dolores Huerta, líder sindical y defensora de los derechos civiles, ha muerto",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWVGeUtxMG4zaUtka1lhaHI1QnV6OVphTG5jVlZYeVBQeWNXOUZDWDVVSDNqUWI3MHphRFd0eWhpcl9YLWc0WC1CbC13Rllkd3BROEE5UV9CR3hvQ0JPRDFSTmNOWEh5SXpuZHFJdlpJWnNyU1R6bHV2Njl2YXVfZ1FjNGhRQnVpbzdGS21yR2NMbXctVTNCTEhvRWxOc0ZDdktScG0yaw?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
      "medio": "Acento 21"
+    },
+    {
+     "titulo": "Murió Dolores Huerta, pionera del movimiento sindical e ícono de los derechos civiles latinos en Estados Unidos",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXFCX3J3S1pVMHlBMktXRmxIM3pPd1Y5X04xVXRfcWFnSFI0dnY3QnhXLTVyWVBCMkJ1eDQxd2VrN252TjAyNEt0a1JmXzU2UUUyUG56enRhUS11OGdOek4yR3k1LUFMWXl5bzdzS1lfc21RMHVSd2pnR2lONWo4MW41TjNBeXRESV9MZXp1SzlrMUU3Ql9CN1dKLWFTTkptRTg0bk40SVRkMkM0WmxRTzRpamNVTGpIblc1UnZHck91c0gwMEdnVzZta1FnSVJYcDJmT2RaR3pGT1R4MHp0UlJFYUZyRERJV1pNNUtZZXNJWHPSAY4CQVVfeXFMTjZFMXp0TmZRUkNaSEVfVHVMa1h2ODh5Z3RLb1ZqVmxPS0Q4M202cENSZHd0R3NFT0lCcC1VLWgwaWd6TjJ6SldGRHczeUJ6WEZRV1p5cFZnWm1UYkpPXzhiZU1KbUxVWU5nX3RqOWZlTjRaemFFY0lZcjVYLUNSS1JMV0RqYmdrU0J6clFGa0VpeXlDNDdYVk44OTBtTlJjUzUyRXBFb3lZZWNLUHotbzZ4LVhuZzM2b2JCeHNhU2txd1BfWVlYRmVCTmN0S2VpTlRyUHNvNXhJVHpLcnBUa3AzbXNzNHBrS1V5cEw4OTktVU5sU2wtSFJZbXNqNnQ3X05pVnB5MEp6R19mTHJn?oc=5",
+     "fecha": "2026-10-28T07:00:00Z",
+     "medio": "Infobae"
     }
    ]
   },

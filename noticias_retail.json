@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-25T16:00:53Z",
+ "actualizado": "2026-12-25T21:35:08Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Cencosud obtiene primer lugar en gestión de personas con CencoFluye",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekJfa2Vld0NwNkJPOWo2Q1V4bW4zZm9hbE1ZZXhKOXVtZk9CSlB2X0RScjNTTjIxU2pwZlZqZllLc1N6aXZST0swb3ZQSVAxa0ZfS3laWjZiallyY2huOUZTV1V0Rzd4X00wa01PVUxaZW40NE9PeTB2VThrZHdHUTdvaGdKQ0xrcEYyMWxKaWZjVTViOEZRTkdtazY4QkdVOTlSc1JlMlM?oc=5",
+     "fecha": "2026-12-25T19:19:05Z",
+     "medio": "Supermercado Al Día"
+    },
     {
      "titulo": "Campaña cross negocios de Cencosud Media multiplicó por seis la venta incremental de una marca",
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSWw3WnNhTmo5U0lUVUFkbDgwVU9MakZ1T0xXUGFsWTR1bzBPWnBMY20xdllKcXNrZDl1eXJubTNvMU9pZ3dGZ2gyS2NFeVRjdzVqdkJremRtTmhxUUxQXzc4RUViMXZwWEJQanZnRHZ1ampWUk1OY09BUTRGMXYzbG1Mb3d4cXZjY04zVGRPLUw2SV9lV0ljRkJBSHk3RXd5S2JPaFZLaG5TbnZkdE0zOHpPYWJ6OEUxWXZZdnJKLTB4UE5QbGVhYkFPYmM?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU1paY2pkSjlYY2p5U1ByV0FBbFpsRDhmTkU3TkpaNUt3SGlEWlFpbjJLYjhKcERuWFEycnpfQmoxLUFZN0xpM0JKNW1JMXUzXy1XLUpxdnlnMkp5SnhQV0ZGVG00QWV1c296R1dWRGVwclBCN2VRR3lFYmUxb1h5ZTZDa2xjSzVNYnRtcU9WeE4wM2d2T0Jhc2dHUklpM01LRHhOXy05LVB5cDg1bDNsOG94NjJ5RURkRUtUamgzTGNmUE81NU9pcWctT040dlFfN1pMa1pGN0RVWUZP0gHwAUFVX3lxTFAwT0wxRDZYQ2NQTjZfMm9aZll0QnJNd3lDYXFkZFJ1VmhmX2VtT0Z0OEhtdXpGZWNQMkxpLUlvOURTbDhjY25ZclNSSTdoSUxfa2VYbEgxUFdtWXRhSnhlUjRYT3hPa05sOV90SU1IV3AwWkpYMjdtb0w4blVyS2FjY2dZbFRlTTMyUWFnVk9zQVhDU3ZINzhvMURscUhtWkxBYzRZRHB1VFJxVXJnVUNwbXlDZENVQTd2Y3MxWFZLUlA0RVpmR0hFNWxMVno0YlJnUHo4dWlycVJXSS1KQlRTelFVSFU5dUlTZUNlZ20yWg?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "Junto a Copec mostramos en MAS Pitch cómo la colaboración acelera la descarbonización del retail y la logística",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb2ctcFR5OEtCNDc0WTQ3Q0I3dU9FX3VETVNfeVpGWWpRamp2alJpRGVtRmRJSm1UQUh3MHpKc1pTZVNLVDRsaE54b2RJck9TN1M5Q1AyTGVyaHF6cXJZR0JyWjExM09hOVJFam1NWlQySGZsQlZWQmtHTWRIeTNMMi1lSzFRZFo2a0pzTDV4RzdwekZqU3BsWlRPam1wbVBEdzhQbENPVV8xN19JbmtVR2xXS3RlelU4a0tySjVtd3hYLWlpUWVYcjBCY1p4RGt0WmhLbXRIRQ?oc=5",
-     "fecha": "2026-11-26T08:00:00Z",
-     "medio": "Walmart Chile"
     }
    ]
   },
@@ -230,7 +230,7 @@
     {
      "titulo": "Feriado irrenunciable por 25 de diciembre: Revisa aquí las farmacias de turno",
      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGU5V3lPWWlVM1RZLWZZRE04TTZrV3N1YTJ6MkY0ZmZxS19VUXgyaE1tNnRUemwwZDgtUGl2cEp5SXRqb2FPLXBzUGZ0WlgxQk5aTE01TnFoWWQzb0xFckczcEFMbW5zdEJOdS15bkhHdXprV1J6X0E3VEJaLVJ3QWxxRdIBiAFBVV95cUxNMGxEMmpNQWd0Vkh5Umc3dWRQX1VhVVN2Rm1PcGxUc2l6MTZVdFNJaGZHWXhjWmI0V2NsOFltY1BIR19BdFVlcjBZcVVyQUdFV1oxUnJOTWdLTTl2a1NzQjlnNG9lRjEwbklsZ0YxcEUyd05UYUZZRlZPRk5hdDdpR3ltS0xCQXh2?oc=5",
-     "fecha": "2026-12-24T18:04:00Z",
+     "fecha": "2026-12-24T18:09:54Z",
      "medio": "24horas"
     },
     {
