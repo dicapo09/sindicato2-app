@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-24T23:14:44Z",
+ "actualizado": "2026-12-25T06:56:51Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "El Pirineo entra en su temporada alta y dispara el turismo: \"Serán unas buenas navidades y un buen año\"",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSS0tb2lHVkVLeTJqbGNvbUZQdU1XbmxRSjFoNFB0MGJKc2ZESlc3TV9WU190SlZlZWsxSGJxdExyZHRBYkppVFlGQVI3dEY2ZmZnUlIxN1l3N1pfTXhyc1VieU8tVS1mcmdYX0o1bWc0LU1WRjNmZU8zbGpKTk1VUXpiVTVGZXdhc1V2OFdfa2FKWG1OS0gybTlhWTRROGVlcGpJWGZRR1lCYmRkLTB0Z3p3ZnA3Y2NRSnZsd2NuMnlZSkJJSmFRQUI3RElweEVsY0tZM1haa3JQQdIB3wFBVV95cUxPb3Nyb21ZMjk2aGx5VkIxYXhWUlNvZ3Vtbjg5R3B5b0tnVWRrLVpTaHdVQW53NFZVUTVBV3gxOHU2LS1wZ0p2cUs3a0U1QjdYY2ZvZ2VBVXA1SGt4V0NnakFOYWtfbnpfYl9SejFBTXJBZHpubzRVSzA2anhrSHYzZDZvUHhrNU10N0NUbFZ0LVRUWFp3TWdyV3JqT3lVclVkTkpwQnFtb191VWhLMzRDdkVPamVaWWFCUDJaOGlsc1ZJSHYzRjhxNUZaUTZQZ1ZxbjUzdWF0Wm51cXl3Rzl3?oc=5",
+     "fecha": "2026-12-25T05:30:00Z",
+     "medio": "El Español"
+    },
     {
      "titulo": "Sernatur O'Higgins cierra su promoción 2026 con más de 80 reuniones de negocios turísticos en Santiago",
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0pmVDI5R3J0M3pCMER6Y0d6NXFvVEtHMnkzVC1ZRnJOVVdFYjUwbS0yV2ZtUkg2Y1JrQldjSGo3LXV3WEh6LWZJMkNBQUR4VnMtS18tdEZqdkVpelRRZ0thbjF1T3U3WVppaE9ITkp1N1h2TGp1ZW1aTFhEMnNIY3JNRXNKbU5BR0tITlN1RDRwaEFGVGU3ekVuVzhYVWdKVVhWQ0lrOUVJS3ZiNGxxZ3dlNXhlWEtRU1dqYVVEX0Nwbk5KS3VFUUJzaEJHS3g4?oc=5",
@@ -25,8 +31,8 @@
     },
     {
      "titulo": "Aysén lidera el turismo sustentable en Chile con 23 empresas distinguidas con el Sello S",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSjJyWVdkb1VuZ1VZZHc4QW9kSWNrNmp0MnVLTXFOc0E1ZEZzVmRqSXg2YTZNQlNlQUdHMUdfejVyYUFxYmk0OHAya2lOeE5hejNHS2Nqc3RfWHZpUzhlVnNoSW1pMDlvakF1LUtuTkR6ZGhhOHRGem5uNE9BRjdpdHl0MkFibzdyaFg2eUJLTkp3OHdiMUFXVk5HeTFXODkzSFk3R0VpbTNSNUNjVFQwakdKdFE3RFNyby1NR1RNeEZ2ejRJUDl4QklMWGV0bjhGb1pnZmJn?oc=5",
-     "fecha": "2026-12-22T22:38:13Z",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaURYOEQxRjNPZ0NQWVpHMWVzdWZDN1ZVQmlfVEJHRkl4MFZLOXYzX01lcnZoQnBZOGFEYmxFSUR1UzlLVlJrUlIyYkFoV0NXLTYzYWUzeGJ4NW5XVFlWdmVvZDBKcEJ4dVJVQmNxWXgzcVBqblJqLTlCZFpPZmxOUDRkWFJWUzRkMExCdXpGVGtSam5sWFJVTEp5X3RlS1d3ZnItd0dMbU44UzByQlpBTTg1M3djWkthTDNhcldOalBHMWw4RWZVSnRPVGkzZ1FlQWs0cQ?oc=5",
+     "fecha": "2026-12-22T22:23:31Z",
      "medio": "El Divisadero"
     },
     {
@@ -78,22 +84,16 @@
      "medio": "Portal Metropolitano"
     },
     {
+     "titulo": "Sernatur Atacama y Gobierno Regional fortalecen la seguridad de los servicios turísticos y avanzan en la consolidación del destino Pingüino de Humboldt",
+     "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObWpObVQyd09IU18wRW1pRmhld2J5Njk2ay16dXl2NzhPUnRReVlweXJuUnpJZEFPTnVjQ1UxbngySjJLWjVpQ0J3aGNCYnZJaGxQenVRZXFhRDNya3hMZXJhZjJRanRaN0JfRU1BNWRaNDgtTHcycWJnQlNYX3dfTmdKSThtUGZmN2FCZVgtRXotT1JWWUxOVWw3bjMyNDRmcDNKM2QtXzNWRi1YelYyeTgtdllzUGZQVXFyb0VZYkU0U1czSk1HeDkxTjJraUw4ZUYxbFRiSVpxY2Rmd0o1SHBDQ040cXBuNDJpV0NoVnB4clhOWTZuUV9yMDFvc0lySmk5YVZaOTA0UQ?oc=5",
+     "fecha": "2026-12-15T15:33:36Z",
+     "medio": "NOSTÁLGICA cl"
+    },
+    {
      "titulo": "¡Por octava vez! Chile conquista el premio mundial de turismo aventura",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVC1id0ppMy1VSmJsbHg2dHdGQVFSeGp6RktQOWw0ZHB4TnFIRm5wMjlZdmRSMTgwcG0zZ3p1bzhCbnlYcEc2LWRvbERLWVA5elZlZzNLWURyOF85b1h1MUJSQmx6NUF5NzVZOWwwQkwzdS14a1Njb2RZZXA5Z0RGeTZhdkw5aFVnNkc4aVVhaDVUREJYcldtZjZxYlVVSzNMMmMxMU8zei14aFVKMUZF?oc=5",
      "fecha": "2026-12-13T08:00:00Z",
      "medio": "Diario El Centro"
-    },
-    {
-     "titulo": "Los «Óscar del Turismo» vuelven a coronar a Chile en aventura, por segunda vez consecutiva",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGVTbkxYLTBUNWQ4aGhqTGZKU3BSV3RqV2pUWXhMNk1WSVp0bFZVNTlMUjk3Wnk4RTNyWkh6YUhZM1l0TjdTajM3eWZSVmtHNDIxd3BpYnR4Y2ZCY3VTRXh0dzQ3cC1IZTctSVU0d1U3NnZlQTFINTNMb2I5WHk0bDJwaGpWS1VmZGFVU1AzajZkbldaRmVpU0szd19ldWJKOGNvQ3llYmZQY3h6Y0xtS1lfUkVqQjRmMlE0bHQ0X2s1VjQ4cUo1NUd3?oc=5",
-     "fecha": "2026-12-13T08:00:00Z",
-     "medio": "Canal 9 Bío Bío Televisión"
-    },
-    {
-     "titulo": "Gobierno Regional y Sernatur dan inicio a la campaña “Vive la Región de Atacama 2027” para potenciar el turismo y diversificar la economía regional",
-     "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaWFPNVFKOTlNYjRtMEw5Q1FVX1l0eWl6c1dpcy1OdTJ2ZkhFWUVTVEpZTko0NU1uTC01R2FTNW1xZXZfR3RjOGtvd1pCTnQtdi00TlU0MkVzcW1HbS1qMUpreXFMWTYyaElWbUxNdGtoLUYyLVhBX05XY0dURXpac2xjNHpGYlBEVTRIbDdTa1BuOHN6QzI0U1BXZDJtVGlDUE9IdHdBQWY0VktydUQzZ2kyYVZOSU9vb3hoWVM3VDZ5R01qczZFRVRuZjJMd3EyT0lNZFAxQmViTnM2NFEwS1QybEVleTlJY1lmbXRxd2dLdnhLaTUyY05POXJsc19JOEFFbWpTZDdvYUxuaWRKTmtR?oc=5",
-     "fecha": "2026-12-11T08:00:00Z",
-     "medio": "Tierramarillano"
     }
    ]
   },
@@ -135,6 +135,12 @@
      "titulo": "LA PARTICIPACIÓN CIUDADANA MARCA EL INICIO DE LA CONSTRUCCIÓN DE LA MARCA TURÍSTICA DE VILLARRICA",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVFVPZGZiYlNWcC1YdXd2Y25wYzA1eFhMMFVCYm5CUzBmdG5FSFVoU1VxTmZMc1BrOXVjeHgtZXd3ell6T055ZmQwcDIySlIwTExXVGJIYm96SThLQWgySnBYc1ZQV3dNVnZ6TmdDUkE3VVo4blFNZDJPZFExaFR6SnBpSkIxX0VCekdneUZOMGNMZ291ZUpPQ0F5bGk2VkZlelR1TDg3OXczX3g5N0JSQ1JfT3BfMmVWVEZRbVdoREROWWFaYzhSU1FROXJDYUdkVGtJbEJXRDNvQQ?oc=5",
      "fecha": "2026-11-04T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "MUNICIPALIDAD DE VILLARRICA AVANZA EN LOS ÚLTIMOS DETALLES DEL PLAN DE DESARROLLO TURÍSTICO 2026-2031",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWWJ2eTc4dW13bV93alBVajRHVTVsVmdBLVdBb3dqTEhtVS0xRkcyeXNMY21iaEFNNkxQRGVNQnF6dldOUlFlWE9LSGNrLVVTT2xQR00xOVFHZ0FMWjlFNW5xTDg5aGw3ZG00WDJ6cXZxV2VweHNIbk9KQUQ3aURtdG5MekJNT2xOenBKeHRzOW9VeEZyQ1NLc2NheHJSMHFDVEZfQTJEVkdUeGdLNUVXaUE5STRXb1pvbkxINDI0aVpOZFFmZTJOSFRiZlhLZ1RPNEJPUE55LXBhbnF2QjVr?oc=5",
+     "fecha": "2026-10-23T07:00:00Z",
      "medio": "Araucanía Noticias Temuco"
     },
     {
@@ -184,12 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVGNzQkVhc0NxcFFxTDZscDJma1pheDVXYTZVajl3aHZUMmg1TmRzR0NUdkItU05nejhkYnUzMWYtLXJwQXlOMlVxbmR3WTMxdzEwOGZ5OGE3TFlNM2NKM3dtWndfczUwNVdVbFVWUko3LU95NjZ0VHdVN3dic25QQXJGcnNwZW5LeWp3UGFWeFZPUW1ZSElXcU4zdS1HUjNFbDF4RktB?oc=5",
      "fecha": "2026-01-07T08:00:00Z",
      "medio": "SoyChile.cl"
-    },
-    {
-     "titulo": "Los guardianes del Lago Calafquén: Comunidad educativa de Lican Ray lidera acciones permanentes en conciencia medioambiental",
-     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQb2tiVnY0X1pQOHZlQVJrbTI1MnZZMGFzQW5qVGlORjY0YmtRblg0aE9pQkdqREZUbUplTFVpYTk1Z3pydVhCZ29SR2cteU9hbFZwbi1KWXVnMzVRWGgwRzlkS21yaklQeC1pWC1JUkVqY1BkMDFtN1FuRkFvZTIwRHBaTHhZUjJlaHUwQ2lUZUhaeUJqR0pPaUxKd0M4TUVRYlJpQ0tYN0FMVlRZYUh6aFhVZ2l1cW9DeHlJMThBT3N0ekF6REZwMlBFYk5EbmhnbFBXVGo0dmh6anhCUURLbzUzOGN6YkdheklVdFkya25pQUltOExZWWl0OA?oc=5",
-     "fecha": "2025-12-31T08:00:00Z",
-     "medio": "araucanianoticias.cl"
     }
    ]
   },
@@ -246,12 +246,6 @@
      "medio": "Meganoticias"
     },
     {
-     "titulo": "Con sueldos de hasta $1,2 millones: ofrecen más de 3.700 vacantes de trabajo en Chile (y así se postula)",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSmloSnY4eGJSSTVXNzBoMXc0aVA2Ry1ra21YbkJDV0tnOUZ5NGNmWU1BdnNhbEtuWE5fYmEyNVY0NDFOcmFTeGEzSlhNbG1adUhweDFfRlNReVdwZ1VHcVFjWkU1N2hsMXpNX2VHWWxPSjlqZmtiQXN4NWVKaU1vV3lZc0xtVXJ6dkk5NWJ3Zll1bnBjSm5iMmxtYUZ2d2RDU1RHS3FOTXhJdDFwNEdPc0hFU2FPM3draU9idWVYZHIxa3g0VGxyem15SWs1WFnSAeMBQVVfeXFMTmhRX1pKT25HbFYya0FUOGxsX0E2S1k4OXJqeWxoaVo5LU1xRDFLUVVEVGdtUzEycngtUjJKelZBejBaZ2lmYkZqUDZucFNCVVBlRDdTazNtZFliZHZOSk5IRFFaVE1ud3ZqUWV6Sl9LbF9BLURVS1E5WUpVTjZsMlpFbVZJbHZYN3NjQnNJcmN4Yi1CWjhqQjlabWtLNXFpNVdQcUJIMElRbktqYlFZNlFaTFo3Ull1V0REU1p5Q3pjZGs0VC1wbllLZlpRSDB0TDNYcnRCMGd5djBOWTZVQVgwR00?oc=5",
-     "fecha": "2026-07-09T07:00:00Z",
-     "medio": "ADN Radio"
-    },
-    {
      "titulo": "Sodexo busca trabajadores para minería: hay vacantes en Coquimbo y otras regiones",
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEttSExtZDRDV1UydWlvZ0h6d284TWNKYjh5TUNfbU9aNFpxZ0NnYmhfOWItZ04wZG9QY0cxV1VnaGxhem4yeVhSUHlQN29KV1F1c3pCOFp5RW92czJfajJXZXhUaFowdnY1ZVBIRTdhYXYwSFRFNGFXSXg4RWNyM0VMUFF2UmN1azl5WndOM2lZNlZNS2F4UjRsNjdpa0c5VHo1TVA3RWxRU29iUGFtV3UzbFV5R1QwV0pWbVdsZktwZkFT?oc=5",
      "fecha": "2026-07-07T07:00:00Z",
@@ -279,13 +273,19 @@
      "titulo": "Aramark inicia reclutamiento laboral urgente en 5 regiones de Chile: Revisa los cargos disponibles",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1g5dUc0UUJ2Y2F5UEFldFhzSVVqTUN3R0s0cUlpM1R6MkpLb2VVeHZQWkVVYkpaS296Um1NLTA3ekNtVUNrbHoxRXZOVTNFSVF2WU0zalYyQ09hbU5HR1BPWVJmU1FQa2V0c0NLRzhJM0VtcW1RQkwwdU1ZVHJMYlU5TmktMVZxZnNsUVVaRFdhU0UwLVZablpSaE9jZ1pWS3BwUFlnNk14RTJjVkN5aGYzeklPWFhZdUFtU0NaM1lmaW9IRHVZ?oc=5",
      "fecha": "2026-02-15T08:00:00Z",
-     "medio": "elrancahuaso.cl"
+     "medio": "El Rancahuaso"
     },
     {
      "titulo": "Marina del Sol Chillán firma un convenio colectivo con sus empleados por tres años",
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2pwcWU5VEFNdW5UVG1wN3JmYlFSWURfcDNiaEItWlVERnhieXZieXpybEZIU2F5VmpSS3BhOVl3Wl9TNktoNDVoU0RKR2NrRWFyaXlkblM3NXZEMmtPSWZ1a0FYRDNBNWppQzhfNXNuOGp3UlRyWFNFSExGVlVwemFuaFFBdDgyQzBmRFpUeWViZw?oc=5",
      "fecha": "2025-04-14T07:00:00Z",
      "medio": "gamingintelligence.com"
+    },
+    {
+     "titulo": "LEY KARIN Y SU IMPACTO EN LOS RESTAURANTES: UNA OPORTUNIDAD PARA MEJORAR EL CLIMA LABORAL",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWZnM2xPNHhrTUlYZ3ZNcFJobTl2OWp6WVBSN3EzWUdUYl80cENRM2pwV1ptU3JCZHdVMjZ2bHEtajdlZVRDTEFzVmJWckJDLVZrOGhBVW9jQ2txMDlOUjNRdS04RVROTjRvc2lyNUFTWGNYSDNNOU03YTBCRjd5dWZhR0NQdVlPWGVPZjZkQWZoSWpsS2paLWx6Z3hrYmFVdGdaSWg0YlJSM0U3V3BRN0dFS05nRG9XZUFEcU1KRQ?oc=5",
+     "fecha": "2025-02-07T08:00:00Z",
+     "medio": "Achiga | Asociación Chilena de Gastronomía"
     }
    ]
   },
@@ -293,6 +293,12 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
+    {
+     "titulo": "Corte confirma multa por sueldos bajo contrato en gastronomía",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOHRSQk44Ul81TDNUakEwM0t6emRiOWZtaFJiNHBVX2g4MTE1Mno1MzB2RllRQV9yNVBUQkJXb0dTQUFIWEpuYzl2RlNSNjJIX2NQaUpwbU9GMjJRUUdyVVZEcENGOEc3bG9STVFtcjk0ZmNiNEd4SlVWWDF1UGpaTEpaczR2bmJ5eElWM2NRWGM1UmZSMFpPa1k0QVFwMHN0VXRxcVg4RThmY0cwUE9HdlM1R0VRME9vbXdpSEYwcFUyMHptM2dSelJQZ0tkaUZiRmpERXAwd2IxdGF5?oc=5",
+     "fecha": "2026-12-21T14:00:59Z",
+     "medio": "Diario Constitucional"
+    },
     {
      "titulo": "Equipo Sifup inicia su preparación en la Casa del Futbolista Panini con 40 jugadores libres",
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbmFLS0xZSVBQYXFiRVlPaklFaXpaaGNJbFg2X3JyWHR0MHJzREsxODNYa2U4VVEtcGxnalZyd2tMQm9Gc2tHOE1CWUNsODIwNlhVMzBDcVlNcGVpMHg1VThyckpvSi0xR291V1RMcDBqc0J0M0xMN21WYkxmaWpZS0FVTUF4Y3hwekV1OFRsempFSXNfbFVXVXhkNXlRbm4wVUE5dDlpOW9wZkhpWVI0bFk3OW1aMDFyekM3V1dQcHVlTkE?oc=5",
@@ -358,12 +364,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnlHRVV2eDlDWDNsQTZiQmt0WlgwOGh6VlNwNmVIdVVSc2k0VFRoREs4NnZuVm9IRHpBRXZCdGVnLXpSams0WDNSUGl4VkJ5dGxkRFB1Z3ZtU1RqT1BCRlFnSVYtMnNCQlI3NHFfeXgxMFAtTWpDY2hrMUNZblZYc2thTFZfS0pxSHFtVEt6UlJMUUF3VHRKaTlBaDVFWFpMakJ1WWNkclJkdG94UDR3SHJhYUxQTkR1VktSTE5MNXFLTmNzZm1SUzJ30gHPAUFVX3lxTFBJd1dPNWdpZHhBLTFfUENfR1d1X0lrdXdQLUVRWnRfT205cUR0b21WVmlIamNQc1ZyOTdQN0JwLXFVUGxMTHZzaUhFT1R6T2lXbGhxUFBQOE4tRG9kSTlDRDk4bEZUc0FsNHVZb0ZuTnltbTVNalgwWUQxeUpGYjg4T2xEbks1VG1zbzBEU0o0U191bFpiM1NlRDJIcHF3SmU1UVU2SG9fSzlvc2ZYQjRveE1pUU5taGNOM0xqelVoOUZGVGJ6amd3enFvM1dPdw?oc=5",
      "fecha": "2026-02-19T08:00:00Z",
      "medio": "Teledoce.com"
-    },
-    {
-     "titulo": "Setenta y ocho trabajadores del ex Hotel Enjoy de Puerto Varas en difícil situación tras liquidación de la empresa",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOREZvYXNrYWRsbldrM0MzUVhqQV9ISk1pY2dfSkh1ZGl4Um1vZDhGandWVVJfRVMyd1lzTE5yMUJYS3FxN0FEOTI1YTZxMjZjOTBwbzdkZy13SDhZdVhjTzZQZW5vWFp2bDhxQk1RUnBYUDNSajIyYWhKS0hDVGoxTkp2LV9XMWV4UTJtRkFzM1BsQURtLXdCMGhIVTRFWldLRlRmdlNQMWwzak9maDIxWUViN3dkVWZzVGFFNjI0Y0ZMUnlUSFBGRmFKUE9NNXFNSGw2SExNNk91enJZaFJEVdIB5gFBVV95cUxOTmFpTlczQ215MjZXYlRjcVI0dkVWNjFIR1JmSXlZallNM1ZnTkM4RXNhQmxja3poYVhHalhJNmRvLVRRbEstTmZrcUtFZWpRa0tLejRFdmlkbk9YWFJwdmVPY2I2c05ySVBuNHhrX2JkeC1OWFdWMGFDRVUtdFQxa0N5RmpfMzBKZTh2S3ozR0pieXdkRzlFc2J1MXFQeTJicXNPdjZYVTJQb2NyNkV4ejN5eGRydWpmWGstZnNhOGVWNW9XUWx3b19BaHQ4RGx3V3FCZkl4VUdiZVlxMXBHTUZqNmRKZw?oc=5",
-     "fecha": "2025-12-23T08:00:00Z",
-     "medio": "El Heraldo Austral"
     },
     {
      "titulo": "Como informáramos en nuestra edición del pasado 20 de noviembre, el Hotel Enjoy Puerto Varas enfrentó un cierre forzoso tras la liquidación pedida por la empresa inmobiliaria dueña del edificio por el",

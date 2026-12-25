@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T23:14:42Z",
+ "actualizado": "2026-12-25T06:56:49Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -102,6 +102,18 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
+     "titulo": "ANEF Valparaíso acompaña a dirigentes de la Delegación Provincial Marga Marga por despidos injustificados",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVExUX2pTSl9WbEZQeW5nWUc1UWlVNXBielJBMnI0VHpMQzZPRDlSb1NoLWRDTXRydzlGZzZfYkJYQ2tROVdxYUJFa1pnZWZDb1NhNVA0elpoZ09qeHNsdzlxYTZCQ3N1TnI0dkotUnY0RGV0ZEFhNE1KR0EyWFhTcTV5eGt2OTNwTW5Qc1E3QUptU3plOU43ZGlTVy10ODVaZHNDQThKUE85UFlPczF6MzhpVWhIbDB4YkQ3YjVR?oc=5",
+     "fecha": "2026-12-25T00:15:34Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "ANEF Valparaíso solidariza y exige reposición de Descanso de Verano de los Jardines Infantiles",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenE0ZktPX0o3Q3p1RWV5eXA5UVRyakZUXzBvVnlzUEozcTREQ19oQXM4T1lmeFl5bDgxcmtCeFlJd3FqaWxIVTF6T3pRZmFSNWVDemRVdUJoek9RckNIb3JuVmFlM0VEY1VjWWhhV3dOcmIzZ1dkNjVkLVgwazE2MERtX2EwRzQ2d3JTY2d2alowQV92MGNnSWMyRGhhMFFJcmVnYno2Rk5fcS11bkVZUg?oc=5",
+     "fecha": "2026-12-24T23:11:07Z",
+     "medio": "anef chile"
+    },
+    {
      "titulo": "Presidente de ANEF Los Ríos participa en la constitución del Consejo Ciudadano Los Ríos 2037",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTN5QTRDNkFGM0JZMkswUGx6UHBYdTZGdU1BVXc0aVVzSTJmVFFZWGpjWnF6bGtGV1NMYVRjcVQwb3kyakpxcXZQMXBZVVFQcEpHX3lqWVp2UmNvWlh5cGFoYndMR3Z3aXpxQUFHXzl3dHJsM29LRlpLbGRBWUVRN2VvOVMydkp6Vng4WVlqdXpheVNXcUlpeXdFM0Z1eDBiQWJXbDVEUEY4cko1b3c?oc=5",
      "fecha": "2026-12-24T15:13:12Z",
@@ -178,18 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNXZiYjViUkxMaU1jZE5wYnUxX2V6YThFYkpTS1ZyQTVmSTlYTWFRcU11T0QxVmlCNjAxbjZtbFM0bVNFdWV2d0tzaVVFQUhxRVlTb0FoOXN5cEJNbFd5UGJtVC01bnVWMkFnT2VBVEhNdDFNaGpZLVVMTFdlMEpiVTg3XzBRLTNET0R6dlFycjRSMHNOVGxPdkZWYzJZaml0bkgxUEVPOWNjeGprZUJBQUVISm1OeFVkMTdrd0ZEWHR1X0xSdjVWT2NvN3RFUTdaS0duZGpzVF9EY3FpSzBOUm01amNDX2M?oc=5",
      "fecha": "2026-12-20T03:51:30Z",
      "medio": "OvejeroNoticias"
-    },
-    {
-     "titulo": "Profesores en alerta: Despidos y recortes de horas docentes marcan el inicio del año escolar 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMEZGS3pFaXdzR2Z3NExkckFHWUZJcm9SVVBCRENZcldub2poS2NRbGlCNHdTa1RSMlhZVTdHNTJKS2xJdUJxNWFaMjVCd1hMM3FjcTRjWUVMa2ozM0FWd1k3U2pfTXBxY2oyTmZVcEpQQXZ5UVBMeFhBbDVhRHBqVUJxSWZPUGFRYkhVWEhJdC1vZUczQXZobTBjX1BEa0JoUm41WVBLdlZkWkFRTm9yV2Vvd2lIQmpPd19yT0h5V2JPVkU?oc=5",
-     "fecha": "2026-12-19T21:51:28Z",
-     "medio": "El Nortero"
-    },
-    {
-     "titulo": "Chile: ANEF y organizaciones del sector público logran frenar iniciativa que amenazaba la libertad sindical",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmNwSFBTWUhua1c4THF4R1ZtXzA0OWdBaDBRekRvUUNRbUJwa29XMGkxVTZaRy12UFBLY0g3Yjc5WDFMLXNhS01qMi1QS3hreEV3eHJiTTBsMVZBMEV0NFEyd3lmWXBlQXZ2YWlCQVpGN3IzX0xWZ25hMFVsNnBZV3RpeHVOYW1lZjdMR3pRMVNfeVBIbHFUWXRwMG5adlhTbUVJN1RqM3QyaklyLW1fX0ZRbENDcW50UHBNSThUM0FaSENtUGlFV2NUMVZRRnJQMHJTVktpaUplWXZVaWpmcDdvcGZ5c2V3U3pmQ3M3MGp6akJCbU1xakZHYjFOTXZYNzl0bTBR?oc=5",
-     "fecha": "2026-12-18T18:34:52Z",
-     "medio": "Public Services International"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "Licencias médicas: servicios públicos deben informar sumarios",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0gxU2hOODhzOFBHS00zWmZEb3RkN2NqdjB3VzYteXVFTXlPUW9yQ2ZVakVhX0NMTl96VDlRTWlGRGFlSGZad1k4NFNqenlOSUJ0VFcwMVpobjZRbHl6TGtPcGdrcDhnTFJuYkJkSGN3ZFpXc0ZyMEg2dGtkYzBPYmJIaUxvX1VQZWNKUG5rcWNYTWFHZDFYNWI5Q1pCM1BjbWRINFNSYkRZMEtQT25jUTRR?oc=5",
+     "fecha": "2026-12-24T15:08:00Z",
+     "medio": "Radio Paulina"
+    },
     {
      "titulo": "Congreso aprueba reajuste del sector público de 4,6% y MSP mantiene demanda por estabilidad laboral",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVHJXTC1SV0doZXRuUnBXVHQ1NmJhNFl1ZjczUTZMa1FSTHhwR0NsMDhGQzdkdHFYTEFGR3JmSFpFWnVWVjMtTEVWTWxEeUVodmV5RmhPYzB4TEY3U2ZiWi1LU2ZzMWM1cXlJQ2ttZnZOSEdIQnZ2S0JmSlZtY2VlNkNpMkdDX1JLSzFSb01xeFQxT3NESThqc2M5SXZPN1Z6bHhjU0pXcVhEVkFmMUl1WTVhMjZNb3VD?oc=5",
@@ -232,6 +238,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWhqVWFRRVR1dndDUUNITlBXeEkzZUNIU3pjSWdhR2EwMDNaYlJaVlExY2tBRHNrcURfdmIyUFBKOG0zemlzUnU1eThnUEtnODA2aFBBbVQwZENlZjBVNi1OMXduTjRVTWxMTFZaQkN2WUNpZ1VydEF1MlJVdWNkRllCb2ZzaVRldG40a3hGdmluc2Z4LWsxNG80R3RvTWNyRjhkNTNsVUYyQ2pm?oc=5",
      "fecha": "2026-12-22T23:23:00Z",
      "medio": "Nuevo Poder"
+    },
+    {
+     "titulo": "Gobierno logra acuerdo en comisión mixta por inyección de US$12 millones a TVN tras ceder a exigencias del oficialismo",
+     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjhmRjZEZm95MG5Zd1FTTkFrT2Z6OUZRTXRMSUZ6UldmNzdPTl9tWkkyUGc3eTBjQ0JYSEk3ZVBtUkdpUVdabHNjSjBwb0VuM1JyUEVmby1yOVRZMU9XVXNySmZXU3J6blV1UUpJRE01NDkxQkxNVWhjSUxPSFowZFFMZGdWTjFNZDEyU0dGT2xyVVVwSmR0MGJZT0tVNW1Hb1cwclpFSEMteExwWjJzU3UzZ3g1RkthLWVuZmYzZTFCZ2l3OWVHazg0dWp1RzhGbE40QzNqN01CbUVLU1g4TDJuTGxnV3hE0gH8AUFVX3lxTE1Bbkc3Xy05QnNSSUxYdXZjRmJNajNqZVVyRzJDX0k2MjctcUVoOUgyeDUtZm5Gb1JIb2pMNmpIUDZaeWFCdGY3aHNvT2c2RDRmMlZ1SnRZbWpzeGJaOW5Ga1pwY1hzV25scV9tWDhQa1B6RENPemZNQzdaRWVMSFUtRkZYSEFwa2t1VlZRZExFc2d3cGhMUEp6NjZQYUZ6WGFKSFhiN3ZQajdTWFk0S0tyZGdldDFXR0VVWXpqR1p0RjhlS0V6cDBfQXJUNmpSQVVSZnU0T2FiM0UzV3pXa0kxLUt5XzZrTHhCNmlIYmNxU3BOOEhDVldVdEdrRg?oc=5",
+     "fecha": "2026-12-22T21:37:37Z",
+     "medio": "ADN Radio"
     },
     {
      "titulo": "Por 133 votos a favor: Cámara aprueba informe de Comisión Mixta del reajuste del sector público",
@@ -274,18 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREkxLWJoTUxReTh5MWkxNnh1d0Q5TXlCcXJHR1pSbUZHSjVuY2FSVC1NV1l4UGo0R05fbWVmS2Y2cUQ0QXNYcUdYWUVUZDFwUHExZ1Q2REFMdGpBeDVUcnVlcUF3Z2JsaFpLTmdVZFlLdlJ0MGk4R1NtTlJFcm5XWjdZNHVyZEtsZXpiWHMtREsyYXNUWVdPOEZZby0ydVhaTDFLcjhPbmtCVnZ0VmVj?oc=5",
      "fecha": "2026-12-22T01:19:40Z",
      "medio": "CNN Chile"
-    },
-    {
-     "titulo": "Reajuste del sector público: Cámara rechaza eliminación del IFE para cesantes y pasa a Mixta",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ0VfRGFCYkhNRUJpbktqTDMtYkF6Q2UyNFc1N0NpZ2ZYTmxWY25sbUxpV2NJM25sVGlNU1BvMll1SHlYd3l4d21jeEFkc3JpQVNwUVNkQVJvWUR4WVBIeGd3ZG1yNWFjNk9aMUFyakxXRWlTVUJwTlExeGJzYUo3a2xKeDdqbC1IR25FTDFSTUExMko3dGtua3dsazhFZEZnZ1hDYXFtUDF4d9IBrwFBVV95cUxQZkhvT20yeDhFZUZhUHhsOHg4aHhDRDA3a3kzaDhuRDIxWnJoX3VqeHNKNkVoV2VKTUN2XzRNMEx4SmtZRUZBR0RMRVRscE53MFZMT2dXNXNmTGk2OUhuUnROanZuMXBoYlJSSVFON0k1enFJYjhYZEVzaTNEd3BEMkFHaTdkckc1ZnMxUVYyZW5lQWRfRkY2ejFQS1A1TDFhQ1JwbEVhaktMZHVnNV9F?oc=5",
-     "fecha": "2026-12-22T01:14:00Z",
-     "medio": "24horas"
-    },
-    {
-     "titulo": "Reajuste del sector público: Cámara repone el IFE para cesantes y envía la discusión a Comisión Mixta",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYTR2NE9YOHl6c0g2ckxQS2F6SHRBZWY2TlJWVEtidkRxTVU4N29JSVprOXpIaFZhOU5jQldRczZvRFRMNDFwN1ljbi1aeW5JNzlTVVNpVGtVVGhJdklSUmN3a3ZPS1UzUU1IQ1pialE2U3BURVAtZkNqUlkzT25yZ1EzWkx5d1VuRFkxaDR5MmZoMElucHExbElVVGRLSnhadUItcV90VDE3R3dNU2c?oc=5",
-     "fecha": "2026-12-22T00:09:00Z",
-     "medio": "Puranoticia.cl"
     }
    ]
   },
