@@ -1,15 +1,21 @@
 {
- "actualizado": "2026-12-26T02:37:56Z",
+ "actualizado": "2026-12-26T09:03:32Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
     {
+     "titulo": "Identificados 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2o3Q3lpT2tYUXRmR21TWTF5aHhqb2FDQW5KeXFjbk9uVC1LWmNlN0hfWTlRMUowTzh6aWxtck5LbGRsUFB5amxFZHBVSVFMVEowMXZrOU9jQjhHR1NxRkNyaWNoOWlmMjM1amRBNVJtYUhJbGFnNXlsS3hwZ2FDTjlxeGVjUWJVRXdES3lEZkYzYzRsaV9rbUxoaXplUVpXdzd2RDNTaDVzNDVz?oc=5",
+     "fecha": "2026-12-25T23:47:50Z",
+     "medio": "https://estapasando.cl/"
+    },
+    {
      "titulo": "Chile: Actualización agrícola y sanitaria respecto al caso del Río Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc21ycVZoMkZBQS1rdFhWR2Jla2RKamF4VzJ2RDVZaldmc3F4ei1LN1V4cU12UkxXYTN2ekF0MXJ1VUttaDBLcExuN0tlY2poNlZpTFVCRkFJZzBfRE55VlV1T3h1cGZIQmNfMm9sMUU5TmR3R2hZZjhYeFJHYkREU1ZpTllxc0ZTd0tFQkxrU3FHT083S0ZxYWQwdk9ReUhOc2FJc0E0TjlHYUFTTEVEQ2lBSmxwc3I4UnU0S2hSVW96emlGT0ZpTk5wTmwyYTB1?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeTYxUVI5d01pYUtQUHQycWNoQ1gwZmM1YVpMLVdSSGpUN1ZxS1JkZHZhekJZTG9BMy1tY3ZwU2NHam8tMzdEQ3NpaGlqTy1USk9hTnh3dDdGUlZoSFNmUHl1NmluR0R5U0ZZbXZWS1RGZFN0Y0Z3LU1EVUpCdHM1c1BjdXhLdmJwSW4wLUxRamc4aWRiN0dpUXVYX3pYb1ZmOTVyVEh3eTZDYzV6YmVjTjg5RDgwZTBLS1pjSHBDZWZsbFFpYW9QYlc0bjN0TW5u?oc=5",
      "fecha": "2026-12-25T21:10:01Z",
-     "medio": "Diario Laguino"
+     "medio": "Diario Futrono"
     },
     {
      "titulo": "Agricultura identifica a 36 productores que deberán eliminar 18 hectáreas de lechugas tras derrame en el Mapocho",
@@ -72,12 +78,6 @@
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "Agricultores de Arica y Parinacota concluyen gira técnica por O'Higgins con el desafío de replicar experiencias",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0Z4S3hrcTJxNjdTd19LYmd2ai0yajc3amVLbGttOGZlOGY0aVJkNTd2TW5BczVpWVp4Vld1MVJ4Y0hIQTZLQWJFMFlfMEhKMldldTVmMnRwajlzNkZxWHBBbEpTZE9mdno0akVsVmNnYkNlUUxyTGFOd0xYUE81aVNaVlNQcjV6dHlsamZLMmNlT0lST3JzU0pHRDhMX05Ic21wa24tdXZTaTNDZEtqVTBLUFMtVzkxT29NdGh1NW9BdnV1V1NyMlpKV0JFZGQ1VUduSmk0dG52VkhkV1J0QWh3?oc=5",
-     "fecha": "2026-12-24T04:57:32Z",
-     "medio": "hora de noticias"
-    },
-    {
      "titulo": "SAG y PDI indagan muerte de aves y peces en Club de Golf Los Leones tras crisis en el Mapocho",
      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmZka2ZuMF9CT1ppOHJweEZaNldTc2hjdlZFdmFrU3VqTlN0SHIxdVJUbjYtR2xXVDlRRGwzdVFlQnNXWGl5R2lzWTNkc29iMUkyOFhKVWtmWm1ycTdxZnlmdGpfc1JqOFFtQnQ4RllIZTZ5YXJ6YWYzSGdCSzZ1a3JCX2E2cFlDVXhFZQ?oc=5",
      "fecha": "2026-12-23T17:29:58Z",
@@ -90,10 +90,10 @@
      "medio": "Portal Agro Chile"
     },
     {
-     "titulo": "Situación Gravisima : Ministro de agricultura confirma que sí se regaron cultivos con aguas contaminadas",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQWZWdWctRUdpVkRtbXhQMnhIYjg1R0JkbFBEeWt2WWpabDJiRVRsZldkRlhhd0h0MkhpVkFxNEZUUndrS1RvREVKYnhEVk4zR25KcFFEMEZhejVEZVdMTmdjR2V3TWhScUhOcWVROXdhbmxhTi1HWFlUM1hfeHNwd3NPSzlfWHhhSWFfaTVkcUtOUjBiN083UmNvVTIyRGNIVWVMUGl0anplb0Ryd3JWZEhjb1JObGlnMXRlTjc3LThqYUVrODF2aWVPaTFYVVA3QmxyVG5QMkV2SXhhdXl6Mw?oc=5",
-     "fecha": "2026-12-23T11:29:45Z",
-     "medio": "El Informador Chile"
+     "titulo": "Chile busca exportar hasta 70 millones de cajas de uva con menos hectáreas",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNlVaTkZoZUstRk0xeXRHVWkxYzZMcHFPeUVHNVU3bS1TNVlHSS1haEtHOElEVW5IX0NOcERjamhQNW1ZV1g2QWhzN0lSQloxTk16WTB2Mm9GQ0RSTnB3X0szcHZxaVZ0eU9xRnU5RWt4dDhNMlF0a1ZYYXJvQ2kxUWFqT3lwWnBySGFYTGF2R3B0LVdTaEE1NnFRMWRuVTR4UmZKUmVvMEJwX2ptSHRWQmdTYWM5RUttVENDa3JiaXJJa2c?oc=5",
+     "fecha": "2026-12-23T11:45:29Z",
+     "medio": "AgroLatam"
     }
    ]
   },
@@ -144,16 +144,10 @@
      "medio": "Diario Tiempo21"
     },
     {
-     "titulo": "PRODUCTORES DE AVELLANO EUROPEO ADVIERTEN CRISIS AGRÍCOLA POR EXIGENCIAS DE AGRICHILE",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmQzbUpuZERQQkF0MGhvakw0ekxjNFFCMnlYVjNVUk83VzZzanJXMEk4cGdsNjA3V0NudVdnMG9zQ3FFN0dmaThZOTBheHFfbHZUQ1FRYi1BNDVWaTVueko4LU05SHNFRExkVkdEOWFaYW1NM1lEOUh0V3ZGMFRhLWNNMEUzSUc1dU5aWFBaNTBjOXhUdndSZGctUDRfTE1SaFByNzdIRjNud3FCSm1ySXlpS0U5YUtMeS1rZE5wQ2hRWWNvR251dk5R?oc=5",
-     "fecha": "2026-12-18T23:01:36Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "Productores de avellano europeo acusan a Agrichile de cambiar unilateralmente las reglas de compra antes de la nueva cosecha",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlRIeDZmbmVNU2V6WHpZbEc1NUNwWnJ3ZmJHSlRBQXdoY2pGc1RrbFBzYTRlaklVVUZjWkY3ZTViMHpfRUdmdkJONGI1S3lEOW5mcXpyUGZJS25FLWNhTzhHTkF4NnhyOTZoUWNxS1Z5dGI3YWxLSDBLV1NwYUNGRzZUQzhmQXlDTE9zLTJSMWhmc1hhLWtWZ01IMFg?oc=5",
-     "fecha": "2026-12-18T19:48:39Z",
-     "medio": "El diario de la Araucanía"
+     "titulo": "Autoridades aseguran mantener despliegue regional y refuerzan ayuda en comunas afectadas por sistema frontal en La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHVsT09VdDVXTE9JUVZuR3FwV1p6Y0VpNTl3d3hadFdYRm02OWVpd0RvdzR0QXg1eWxTMGgtSi1OZFNXUzRSbGhuSmpDZGY2cDN3TVpZTW15dFBHRGlMc25tUElkQ2lZQWcteTZTMVJDdGhweWo5T2JjTHJQSnFnN1doTGZrS2h6eVd4ckpNd0RiMVJoRlFVTGhUakhiZzFzRGFJWjJqVkg3VXR5WUo4RV9PdE9ZNlRvY3BLY0EzejJCQXJlZzJwVnlSS01HUzNzaEhvZ1NHZVdwZGc5QzJqcmdB?oc=5",
+     "fecha": "2026-12-18T18:11:20Z",
+     "medio": "El Periódico"
     },
     {
      "titulo": "INDAP Araucanía convoca a reforzar el trabajo en terreno y focalizar el fomento según la realidad de los agricultores",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNGNvRkpNMDBWd1NhcF92dlQ2Y0VTWGx1YlpVdmJIaENYNVBZMWNuMjNoSE5ka0xlMVdoUWRTd0tMMzZyb2N5bTVDUHFOZm84czRwOVpaOWRRNmRTZUJHbUZCb3ljaGZ5cjlXaGduM1JwUHVLbEk4UTBsUzlZWDRVX015OHV0V1dzQU5XdFVxeXlHMDY1WDN4NmI2Z2gxQTA3NUsxVFBXSVphM2dOaXFoYXRxNGpPcnhuTWs0OHBoUGhZQ0ozY1ktOUVTd2RiQ2NEUy1zUGRVX1JGLWZLX0doQkVyUXc?oc=5",
      "fecha": "2026-12-12T08:00:00Z",
      "medio": "TemucoDiario.cl"
+    },
+    {
+     "titulo": "Subsecretario de agricultura destaca asociatividad y transferencia tecnológica en La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHFHQlEwNHd1eC0yTC1mcGdPdElEakhQb3BGRjk0MUdNbDBBdW1zTnJoY0JUdkRlSm03eXE0ODdHdlN5RF9OYWF5R1lSemhSN2NDQnFsRmRhSTdoeTdwRU1LMWczZm9pTTA4ek40Z3lxRDU3d1ZQamUxSl9ydHJWNnktSTV6Y0lJZjBCcFl3Q3FmSndNTTRkMjU5b2VPTkJJaFBsU0tZYWY0UWh4WFJfV2Y0eTc?oc=5",
+     "fecha": "2026-12-11T15:52:00Z",
+     "medio": "reporteagricola.cl"
     }
    ]
   },
@@ -372,16 +372,16 @@
      "medio": "El Nuevo Día"
     },
     {
-     "titulo": "Murió Dolores Huerta, pionera del movimiento sindical e ícono de los derechos civiles latinos en Estados Unidos",
-     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXFCX3J3S1pVMHlBMktXRmxIM3pPd1Y5X04xVXRfcWFnSFI0dnY3QnhXLTVyWVBCMkJ1eDQxd2VrN252TjAyNEt0a1JmXzU2UUUyUG56enRhUS11OGdOek4yR3k1LUFMWXl5bzdzS1lfc21RMHVSd2pnR2lONWo4MW41TjNBeXRESV9MZXp1SzlrMUU3Ql9CN1dKLWFTTkptRTg0bk40SVRkMkM0WmxRTzRpamNVTGpIblc1UnZHck91c0gwMEdnVzZta1FnSVJYcDJmT2RaR3pGT1R4MHp0UlJFYUZyRERJV1pNNUtZZXNJWHPSAY4CQVVfeXFMTjZFMXp0TmZRUkNaSEVfVHVMa1h2ODh5Z3RLb1ZqVmxPS0Q4M202cENSZHd0R3NFT0lCcC1VLWgwaWd6TjJ6SldGRHczeUJ6WEZRV1p5cFZnWm1UYkpPXzhiZU1KbUxVWU5nX3RqOWZlTjRaemFFY0lZcjVYLUNSS1JMV0RqYmdrU0J6clFGa0VpeXlDNDdYVk44OTBtTlJjUzUyRXBFb3lZZWNLUHotbzZ4LVhuZzM2b2JCeHNhU2txd1BfWVlYRmVCTmN0S2VpTlRyUHNvNXhJVHpLcnBUa3AzbXNzNHBrS1V5cEw4OTktVU5sU2wtSFJZbXNqNnQ3X05pVnB5MEp6R19mTHJn?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "Muere Dolores Huerta, líder que denunció abusos de César Chávez",
      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWVGeUtxMG4zaUtka1lhaHI1QnV6OVphTG5jVlZYeVBQeWNXOUZDWDVVSDNqUWI3MHphRFd0eWhpcl9YLWc0WC1CbC13Rllkd3BROEE5UV9CR3hvQ0JPRDFSTmNOWEh5SXpuZHFJdlpJWnNyU1R6bHV2Njl2YXVfZ1FjNGhRQnVpbzdGS21yR2NMbXctVTNCTEhvRWxOc0ZDdktScG0yaw?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
      "medio": "Acento 21"
+    },
+    {
+     "titulo": "Murió Dolores Huerta, pionera del movimiento sindical e ícono de los derechos civiles latinos en Estados Unidos",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXFCX3J3S1pVMHlBMktXRmxIM3pPd1Y5X04xVXRfcWFnSFI0dnY3QnhXLTVyWVBCMkJ1eDQxd2VrN252TjAyNEt0a1JmXzU2UUUyUG56enRhUS11OGdOek4yR3k1LUFMWXl5bzdzS1lfc21RMHVSd2pnR2lONWo4MW41TjNBeXRESV9MZXp1SzlrMUU3Ql9CN1dKLWFTTkptRTg0bk40SVRkMkM0WmxRTzRpamNVTGpIblc1UnZHck91c0gwMEdnVzZta1FnSVJYcDJmT2RaR3pGT1R4MHp0UlJFYUZyRERJV1pNNUtZZXNJWHPSAY4CQVVfeXFMTjZFMXp0TmZRUkNaSEVfVHVMa1h2ODh5Z3RLb1ZqVmxPS0Q4M202cENSZHd0R3NFT0lCcC1VLWgwaWd6TjJ6SldGRHczeUJ6WEZRV1p5cFZnWm1UYkpPXzhiZU1KbUxVWU5nX3RqOWZlTjRaemFFY0lZcjVYLUNSS1JMV0RqYmdrU0J6clFGa0VpeXlDNDdYVk44OTBtTlJjUzUyRXBFb3lZZWNLUHotbzZ4LVhuZzM2b2JCeHNhU2txd1BfWVlYRmVCTmN0S2VpTlRyUHNvNXhJVHpLcnBUa3AzbXNzNHBrS1V5cEw4OTktVU5sU2wtSFJZbXNqNnQ3X05pVnB5MEp6R19mTHJn?oc=5",
+     "fecha": "2026-10-28T07:00:00Z",
+     "medio": "Infobae"
     }
    ]
   },
@@ -406,6 +406,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
      "fecha": "2026-12-22T14:40:26Z",
      "medio": "CNN Chile"
+    },
+    {
+     "titulo": "“Ellos son un Gobierno clasista, de la clase más rica... Les encantaría que no hubiera 40 horas”",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHhpYk96VF9rOWJSbWdzVlFWajZzOWFDYTl4N2FaNnJWeFV3cXZpZl9KSjI4SkJxc1hneWw4SmJGUTZNTnIzd1J2X0xFeXdfVW1JZ1JzRmJZaFBGZjVNVkMwc2hfcEVZV1dhSURHU1c5RTF3TE1XWlh6dWI1UE5mbmE5d01fcVREbkpPRE9LcnJmQWs0NjNCTGg4WTRHOTFWdDBoSkpPWWR2dlA5YmxlakdnQnBqZU55UElLMWdlVGY3cXN0WTliZl9MemFsZ9IB4gFBVV95cUxNdmRsOTRTOGc5T3RZRmE2UzZqdTdTcW02QU5fbWNDY01ZN2xkeWlGWnk3QUZfeVFVRnZuWGp4MmNGcjdVTlFfSjBuNEtsVk5tYmtrTTFVT3Y4NWwydnpXNmJmOHZHRUxrc2tTckM1dlgyVDlNMVQ2ZjJpc083OG5Bc0ZwQ2xzLWhDRFNNSUo0WVozWldCZG5UbG9PRVoyVmJ2VGo2WDVkekNKa1RHWTYwTjRITzdjZE56Y1pXYXIzaS1fQ2lMMGVsZVFLRmItVUdQV0ZOSFNTTFlEcU1vMUh0dXl3?oc=5",
+     "fecha": "2026-12-22T14:36:20Z",
+     "medio": "AS Chile"
     },
     {
      "titulo": "Jeannette Jara defiende la Ley de 40 Horas y critica a la ultraderecha chilena",
@@ -462,22 +468,16 @@
      "medio": "EL PAÍS"
     },
     {
+     "titulo": "Iván Valenzuela le pregunta al ministro Schalper qué pasará con las 40 horas: ojo a lo que hace el periodista",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWUtpenFOVXlaUkFVdmx5ekJGUktrdVZBVXBhdkJuaVRpblA1U0Jsa1VIUXN1dzVpV3hQWFg1NjNhT2ZDbEM4NEJiTHlGdUU0Qk5sNE1PaC1ucGFfc2RlWmVIWUprTmFzcU5yV1JTTHV1WjZIbXh6U2tZU1owdHBOZmlYSnJXV1ZQY1R6aVNwcElsUGIwX005NXppQ2xwVVNucG0xTTZzaVpfN0JZRjBJZ3FJUWFBRnpaZ1NydmhBRFcyUFZDS0F4amoyV1lBNVRQaG9LSnhEZDFLSlJ5V3Q1X9IB9AFBVV95cUxPM2RJSldKRl95SzN0LU1QYTI5TXBfbmlqa0xwcGRoUHgzLVFiLWxUWUZUU0ZXVXhLTTBzcHpLSWtNcXE2WnpDTFY1XzBfVkJLY0ItUnZsa0JLR25GOXdpQjJSUnNvTUxmUFZOZnc0YndZQTFlV1JudldTMG5FaHN6akxoLTV2djEzU1Z6SkYtWENVdW1qeTB2cE9HaXRITnVNSG5JYmhxWHpodlduUzZER1hSNFA3UzJRNDJsTkR2cWpBb3piYm1yTTlpVUpQdUpja2FLLUxKbHIybXN5UE1RdW16SURZUlBmQzRWRk1PS2x5SmtM?oc=5",
+     "fecha": "2026-12-20T17:44:08Z",
+     "medio": "AS Chile"
+    },
+    {
      "titulo": "Ministro Schalper abre debate sobre eventuales cambios a la Ley de 40 Horas: “Yo no estoy cerrado a priori a nada”",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWpMcEdsZ3AtNmdORzMwR3NiYWVRRDhITTd4bmVPM3NoWWctS0pYSVZQOGgzVXJqOEZ4d2lHUDhzaDdXbm91S1pVUFNrejZ3a1ZHSHEyLWlsMGxsQUlmQkd6STh4ZFYydmFGSEtOaUJPOG85czc0Wm05SmtGMGVJRmJ1WnB3QjFDMDVrOFNsS2REa0gxRjFtbzlORDRsVEdSOVVWX2NQUUV1NVA2VUtaTGg0enFRbkhCYldoSHczRzVSbWNlMUg5SnhEd2lyTVZOa1FJN1ZQOXVpZw?oc=5",
      "fecha": "2026-12-20T15:42:16Z",
      "medio": "CNN Chile"
-    },
-    {
-     "titulo": "Ministro del Trabajo Diego Schalper plantea revisar la Ley de 40 Horas en medio de la crisis de desempleo en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNmVpeHFDWE55bktGa2k2dWV4TmlsaWdqOTFNcnpZSzJfbUo4emhMRTVZYUxvMGlJTGtpMVVFekFYNmJ2VER3Q1hCc1BvZjd0SmZ2Ni16STBHWU1ZY3FHVmc3MEkwQjJvTkFiTnlrbk5Wek1jLVN4VU5IT2FZRERvOHpwUVVQSmJTVUVfSUFjMDEyQzlMNng1LTJ0dGZwekJzbnpSNGxlRFRyM3ZTbHZ4aWhFS3NRQm5zMlVmTXktZ3NCWWY4MzRFb1FqY1Z0dWhrNnQ5dXU1cUlKcnMtcmVMOXVSeV82dw?oc=5",
-     "fecha": "2026-12-20T13:49:17Z",
-     "medio": "Radio Contacto 90.7 FM"
-    },
-    {
-     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
-     "fecha": "2026-12-16T14:01:44Z",
-     "medio": "Revista Logistec"
     }
    ]
   }
