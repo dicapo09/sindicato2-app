@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-26T09:03:32Z",
+ "actualizado": "2026-12-26T16:38:53Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Columna de opinión | ¿Y la agricultura qué?",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHZHZjYzNHhGTXdTNXlfWXA2NHhOZ2NDaldXNnZrcmsyR0VuOUw3OXp3anlwMmhUeDhnY3lJWEJVdGFNX2M2UGE3NFpZRk9teHhjRmZjanBsQ204Vk85UnppSWI3c0VzRmhhQzZRUFR1ZjQwUDFxaF9MWXV2LUVCczFqVUFfQkcwb1E?oc=5",
+     "fecha": "2026-12-26T14:13:42Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Subsecretario de Agricultura afirma que hortalizas cultivadas en la Región Metropolitana son “saludables”",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlFZbm5vTUhFX2JRQ1JlbUw1Z2ZhcmFVT3BkSVNPRG51czVSX1hyRGZCMFRwNFVxcUMyTEZBbjNOQTBIVjVFdTNKMzcyRGE1elNleHdMWm5uYlBjUzhQdHZBZzVKN283ZXFOLXdRcE5lcHBTWFAwdmZTOUstWjdKek1tQjAweVN6cE83Mjh4M0hsUjNQeWR1eW9RX1dGQVJKYnpueGFqZ0NGazl5YlBjalVUanJtWnZvWEFZSXF6QlhjYUZCUllRb1NDdU8xRHVJNDdMcjA4c0xTYkxFdGxMSER3?oc=5",
+     "fecha": "2026-12-26T11:43:15Z",
+     "medio": "El Informador Chile"
+    },
     {
      "titulo": "Identificados 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2o3Q3lpT2tYUXRmR21TWTF5aHhqb2FDQW5KeXFjbk9uVC1LWmNlN0hfWTlRMUowTzh6aWxtck5LbGRsUFB5amxFZHBVSVFMVEowMXZrOU9jQjhHR1NxRkNyaWNoOWlmMjM1amRBNVJtYUhJbGFnNXlsS3hwZ2FDTjlxeGVjUWJVRXdES3lEZkYzYzRsaV9rbUxoaXplUVpXdzd2RDNTaDVzNDVz?oc=5",
@@ -13,9 +25,15 @@
     },
     {
      "titulo": "Chile: Actualización agrícola y sanitaria respecto al caso del Río Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeTYxUVI5d01pYUtQUHQycWNoQ1gwZmM1YVpMLVdSSGpUN1ZxS1JkZHZhekJZTG9BMy1tY3ZwU2NHam8tMzdEQ3NpaGlqTy1USk9hTnh3dDdGUlZoSFNmUHl1NmluR0R5U0ZZbXZWS1RGZFN0Y0Z3LU1EVUpCdHM1c1BjdXhLdmJwSW4wLUxRamc4aWRiN0dpUXVYX3pYb1ZmOTVyVEh3eTZDYzV6YmVjTjg5RDgwZTBLS1pjSHBDZWZsbFFpYW9QYlc0bjN0TW5u?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc21ycVZoMkZBQS1rdFhWR2Jla2RKamF4VzJ2RDVZaldmc3F4ei1LN1V4cU12UkxXYTN2ekF0MXJ1VUttaDBLcExuN0tlY2poNlZpTFVCRkFJZzBfRE55VlV1T3h1cGZIQmNfMm9sMUU5TmR3R2hZZjhYeFJHYkREU1ZpTllxc0ZTd0tFQkxrU3FHT083S0ZxYWQwdk9ReUhOc2FJc0E0TjlHYUFTTEVEQ2lBSmxwc3I4UnU0S2hSVW96emlGT0ZpTk5wTmwyYTB1?oc=5",
      "fecha": "2026-12-25T21:10:01Z",
-     "medio": "Diario Futrono"
+     "medio": "Diario Laguino"
+    },
+    {
+     "titulo": "Bocatoma del canal Mallarauco reabre; 36 eliminan lechugas",
+     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkh2cFZKejBtR3dUOUhzTm1kbFRLc0o4QnFTaWtsT29HdTlIMFlBVTVoWlF3dDh1UUNXaHNkaVBMM2hXUXBDMzNxTDY1MEkydXNRT21ZT3l5T3ctNkdxY1lDTWxHajlIYWVIVDdWVV9ISGNlb191Tmdrd2YzSWVndy1kMTVuMjJEbFFQbg?oc=5",
+     "fecha": "2026-12-25T19:51:04Z",
+     "medio": "Portal Agro Chile"
     },
     {
      "titulo": "Agricultura identifica a 36 productores que deberán eliminar 18 hectáreas de lechugas tras derrame en el Mapocho",
@@ -76,24 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFVZVd4U0VsdW9KMm1VeHJaWkFHb3JpR2l4aURqcnZoRXY4WmZUdXlVZ2ZLdWhsX2hIOHh4RTNPZzlWYnFhRlNNOWd4ZTdsUUZkMXdUQnQzTHBtNFZEcFNIckt6d3oySUtPdGFjRmxaMjV1cmlMMFFjcEJpemRBdjJ0TU9vRmI1?oc=5",
      "fecha": "2026-12-24T13:33:52Z",
      "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "SAG y PDI indagan muerte de aves y peces en Club de Golf Los Leones tras crisis en el Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbmZka2ZuMF9CT1ppOHJweEZaNldTc2hjdlZFdmFrU3VqTlN0SHIxdVJUbjYtR2xXVDlRRGwzdVFlQnNXWGl5R2lzWTNkc29iMUkyOFhKVWtmWm1ycTdxZnlmdGpfc1JqOFFtQnQ4RllIZTZ5YXJ6YWYzSGdCSzZ1a3JCX2E2cFlDVXhFZQ?oc=5",
-     "fecha": "2026-12-23T17:29:58Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Agricultura de precisión: investigación de UDLA identifica desafíos para los pequeños productores chilenos",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTUswc0xYU0FVMmdrYnNXeHlKTFI5WjRYeEFzN2Z1RU4xWUdtTktHQlNfa29kRk43UFhXMGJWM2xyUVNTYmtDeUY2azZqX0o0bzF3N1cyZU42Z1ZJSWhNNG91cEkzNzVVZ3VoUmRTTlB6ZGVrV1J3cXl2TjFyY3ZVSWRSVWhZekJOX1NzZlFtZi12TTRPTzBKWHl2QVc4OXR3WldMamdWOXZVZnlhbDJBbXlQNkwzU1UtX2xCOGh0OHhnRUxCdGJfWHgzaW9RWkxTZGczMENUNFROZ2ZYYkp0LTB3?oc=5",
-     "fecha": "2026-12-23T12:50:07Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Chile busca exportar hasta 70 millones de cajas de uva con menos hectáreas",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNlVaTkZoZUstRk0xeXRHVWkxYzZMcHFPeUVHNVU3bS1TNVlHSS1haEtHOElEVW5IX0NOcERjamhQNW1ZV1g2QWhzN0lSQloxTk16WTB2Mm9GQ0RSTnB3X0szcHZxaVZ0eU9xRnU5RWt4dDhNMlF0a1ZYYXJvQ2kxUWFqT3lwWnBySGFYTGF2R3B0LVdTaEE1NnFRMWRuVTR4UmZKUmVvMEJwX2ptSHRWQmdTYWM5RUttVENDa3JiaXJJa2c?oc=5",
-     "fecha": "2026-12-23T11:45:29Z",
-     "medio": "AgroLatam"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "araucania",
    "nombre": "Agro en La Araucanía",
    "items": [
+    {
+     "titulo": "Emprendedora rural de Loncoche inaugura sala de procesos y obtiene resolución sanitaria",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0dKdjBkOWkxRFNoNW8zc3o3YklCSGExUlRhc090bUZFYUJtNEVWX1dJZ25FVEJVWXoybmV5dk9OaEZsN3hET2ppUkhwSTZPOTc4NFRXVlY2cS0wTmk5RjBfMmhObjctN3BVYjhyWkxMdEtVQmJSQTVrU011MlQzc3FjZ05uUi1oNFhydXJ0TlE0aE92ZUpLQQ?oc=5",
+     "fecha": "2026-12-26T12:29:37Z",
+     "medio": "El diario de la Araucanía"
+    },
     {
      "titulo": "CRÍTICAS AL ALCALDE NEIRA POR EL RETIRO DE HORTALICERAS DE LAS CALLES DE TEMUCO",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEJfVU16dlRJVTRaODBDUlJkN08ySW1ZZXd4VGF1Z2ROWklUaDZRRkpRV0hPVTlEd19lMGJKZXFLUGdNZ0RnVDFGWm13WVNfTGVrRWVORzZIMGU1eVl1dEM1bEp4dEF2X0FCTGM5elVSUngzVm5WM0h5dklDVUhacG9tTHE1cmtHMnMteUhhcHVrUUpXZk51b0JoUWxrVHRYU2FBeHl3OFlud051RHdxS0M3RGhuLXF2dEFCNFBPQTBpUQ?oc=5",
@@ -142,12 +148,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmdYZEVuNUU5WHVJbkJyd2JqWGU3eE1OV1dGdG8ySGRNRXVJeVJJMFh2VnJKcEFUakJXRTNEczZTSTNfR3B0N2VsdXpHRzJobDFaQWlfdlo4VW93VUlEdkU1NHBKdWpDTUY5S3ZqbWwzVkY0ZnVwdEpoSmZiUmtSMVJfTTh1YWNYS01CXzkzd1FfV2kxT2h6bDJkZW8zeTJFSEhHSXc5MjlPZVRuUG1Id2FOSnhfcWxkX01Tay1qcw?oc=5",
      "fecha": "2026-12-20T23:59:12Z",
      "medio": "Diario Tiempo21"
-    },
-    {
-     "titulo": "Autoridades aseguran mantener despliegue regional y refuerzan ayuda en comunas afectadas por sistema frontal en La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHVsT09VdDVXTE9JUVZuR3FwV1p6Y0VpNTl3d3hadFdYRm02OWVpd0RvdzR0QXg1eWxTMGgtSi1OZFNXUzRSbGhuSmpDZGY2cDN3TVpZTW15dFBHRGlMc25tUElkQ2lZQWcteTZTMVJDdGhweWo5T2JjTHJQSnFnN1doTGZrS2h6eVd4ckpNd0RiMVJoRlFVTGhUakhiZzFzRGFJWjJqVkg3VXR5WUo4RV9PdE9ZNlRvY3BLY0EzejJCQXJlZzJwVnlSS01HUzNzaEhvZ1NHZVdwZGc5QzJqcmdB?oc=5",
-     "fecha": "2026-12-18T18:11:20Z",
-     "medio": "El Periódico"
     },
     {
      "titulo": "INDAP Araucanía convoca a reforzar el trabajo en terreno y focalizar el fomento según la realidad de los agricultores",
@@ -372,16 +372,16 @@
      "medio": "El Nuevo Día"
     },
     {
-     "titulo": "Muere Dolores Huerta, líder que denunció abusos de César Chávez",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWVGeUtxMG4zaUtka1lhaHI1QnV6OVphTG5jVlZYeVBQeWNXOUZDWDVVSDNqUWI3MHphRFd0eWhpcl9YLWc0WC1CbC13Rllkd3BROEE5UV9CR3hvQ0JPRDFSTmNOWEh5SXpuZHFJdlpJWnNyU1R6bHV2Njl2YXVfZ1FjNGhRQnVpbzdGS21yR2NMbXctVTNCTEhvRWxOc0ZDdktScG0yaw?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
-     "medio": "Acento 21"
-    },
-    {
      "titulo": "Murió Dolores Huerta, pionera del movimiento sindical e ícono de los derechos civiles latinos en Estados Unidos",
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXFCX3J3S1pVMHlBMktXRmxIM3pPd1Y5X04xVXRfcWFnSFI0dnY3QnhXLTVyWVBCMkJ1eDQxd2VrN252TjAyNEt0a1JmXzU2UUUyUG56enRhUS11OGdOek4yR3k1LUFMWXl5bzdzS1lfc21RMHVSd2pnR2lONWo4MW41TjNBeXRESV9MZXp1SzlrMUU3Ql9CN1dKLWFTTkptRTg0bk40SVRkMkM0WmxRTzRpamNVTGpIblc1UnZHck91c0gwMEdnVzZta1FnSVJYcDJmT2RaR3pGT1R4MHp0UlJFYUZyRERJV1pNNUtZZXNJWHPSAY4CQVVfeXFMTjZFMXp0TmZRUkNaSEVfVHVMa1h2ODh5Z3RLb1ZqVmxPS0Q4M202cENSZHd0R3NFT0lCcC1VLWgwaWd6TjJ6SldGRHczeUJ6WEZRV1p5cFZnWm1UYkpPXzhiZU1KbUxVWU5nX3RqOWZlTjRaemFFY0lZcjVYLUNSS1JMV0RqYmdrU0J6clFGa0VpeXlDNDdYVk44OTBtTlJjUzUyRXBFb3lZZWNLUHotbzZ4LVhuZzM2b2JCeHNhU2txd1BfWVlYRmVCTmN0S2VpTlRyUHNvNXhJVHpLcnBUa3AzbXNzNHBrS1V5cEw4OTktVU5sU2wtSFJZbXNqNnQ3X05pVnB5MEp6R19mTHJn?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
      "medio": "Infobae"
+    },
+    {
+     "titulo": "Muere Dolores Huerta, líder que denunció abusos de César Chávez",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWVGeUtxMG4zaUtka1lhaHI1QnV6OVphTG5jVlZYeVBQeWNXOUZDWDVVSDNqUWI3MHphRFd0eWhpcl9YLWc0WC1CbC13Rllkd3BROEE5UV9CR3hvQ0JPRDFSTmNOWEh5SXpuZHFJdlpJWnNyU1R6bHV2Njl2YXVfZ1FjNGhRQnVpbzdGS21yR2NMbXctVTNCTEhvRWxOc0ZDdktScG0yaw?oc=5",
+     "fecha": "2026-10-28T07:00:00Z",
+     "medio": "Acento 21"
     }
    ]
   },

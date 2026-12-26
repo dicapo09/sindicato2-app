@@ -1,27 +1,15 @@
 {
- "actualizado": "2026-12-26T09:03:24Z",
+ "actualizado": "2026-12-26T16:38:44Z",
  "fuentes": [
   {
    "clave": "forestal",
    "nombre": "Sector forestal",
    "items": [
     {
-     "titulo": "Bomberos trabajó en incendio estructural que afectó a una vivienda en el sector de Forestal en Viña del Mar",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ2g2ZXR3azNTdnMzOXNzRU5iY3R0NDY3VWF0NGRMVXJlZ0NmMkZDNG9DWFpWOGJvZklueGJKT3phTGdQbTlPeWNScWFmUzNtd2gtT1JYODk1akVOdnFzckRkU0E2VS1YM3Vzck5yNEhYLTgyUDFoOVo5ellVRTJGLXpQc1Z4MkVLX0t6cEEwOVJ1NTRzSnA4WXRERTdhRk1xSjRrVmZlQjRDYThQTzRqVDlwclViZjVlbVZ6X2dtMUhmSXo4RF85a2RDcWI0ZTFXYW40WE5Ma190X0FLT1d3Z25KZ0U?oc=5",
-     "fecha": "2026-12-13T18:34:49Z",
-     "medio": "Epicentro Chile"
-    },
-    {
      "titulo": "De los eucaliptos a cultivar paltas: forestal Arauco alista un proyecto agrícola en la región de Maule",
      "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcV9mLWY4UDgydlE4SnZRY0RvRFdfajRvQWIza3pGTGRuenFfRFhKemlKcGhERHAzTGtjVmFBaEU4SmluMmhrQWU3cGtPSUh6bnJqMmJqV0l5MHdJRlg2TVNIZmJrbi1LaTNWYjJzTzdBcVE3RDFFeU9rQkJxMWp3b1pKWkw5ZC1VaDBGaDZNMzk3U2pTV3A5d1JfdG5YeWJNcW84VnFfS3MyTVdLRHE3bXF3cXpZSUo2MDJDVk1zRks0c1l6aGxfSm5vMkFqSFoxWjE3Y1ZDSWpYcHNpSGJ1RXRUR0w3OWdlVVpFNTFOcHNXWXZRUG9MTDZ0ZnVJTWMzMG41aG5HdUxtWVphZFp1Sw?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "La \"Casa de Cristal\" de Gran Hermano Chile se instalará en Mall Arauco Maipú",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSE95U3Y0TS1Rb2lxa25ndThjVHdxVl9GdXlPRGVGUG9QY3A5ak1pTU1CSFFINVZZNDItc2o5MnZDbXo3LWhldmFQcGNvelVTVnR6cWN0bmItaEYxZWFWZDNBQWFXdW5HOXJuTGNWRl82d2tmYmJmYkdGczJOakZTTjdtV0E4cldJeUpFSlFqMTNpdTQ?oc=5",
-     "fecha": "2026-12-09T08:00:00Z",
-     "medio": "La Voz de Maipú"
     },
     {
      "titulo": "Francisco Ruiz-Tagle, gerente general de CMPC: “Que Chile no tenga una ley de fomento forestal es un error que la Región del Biobío está sufriendo”",
@@ -94,6 +82,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmhPRmhEYVd2QlItc3ZjYWpnVFFJYmxVVWp6aFRUMEJqVmtTdndNazBoMGgwUlFGaFJEbWRkRVlWZ0E2RFBrYm9FYjdtcXFBNXAxN3Y5OE9MVVotMDY2cFFzT1VJdTdaVUtvanYtUmJwSHhIalNta3hCN2xuMUM2OU9qMjJGUXkwZ0pRNjIyVWhZX2FLdEd1c3JEeXFlZWRiYkNTWWpyZnpvZ09YaFRzOFJaNDhYeTg1aGM2NDhqLU54Qi0zVGVOb28zLVZSUHRXQVp4Q2xKV05hUWhHYjZN?oc=5",
      "fecha": "2026-10-30T07:00:00Z",
      "medio": "El Desconcierto"
+    },
+    {
+     "titulo": "Comité de Capital Natural de Chile y la Universidad de Stanford se reúne con sector forestal y de desalación para avanzar en el enfoque de Capital Natural",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR2xqSVhhNk5ZV3QyUkIwZzlVSXNJRHZKdGxzSGx2M0VKTFFfV0U4M1JMSlE4a2VKX3pUVUlQSkZXakhpMHd2S0J0UU1ESXFLbThaSUdRVE82Q0I0dmxZeUtHRU9ubXVkTlBnLU5iaTlzMHJxWDRydnd2dnV4ZzFGRGNmampUREc2NnVrVjJLT0k5a3FNWmMyLUtpeGphQ1NFLXpLYTBYS1luX0NJT0lKOXhkTQ?oc=5",
+     "fecha": "2026-10-23T07:00:00Z",
+     "medio": "Forestal UChile"
+    },
+    {
+     "titulo": "Inversiones por US$10.000 millones de gigantes chilenas de celulosa dinamizarán sector de infraestructura en Brasil",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdm1LM053S0VCVFVQbk02U1RkZ0g2cF9OYWcxaUxISm16cWxkNGZ4T2xkM1E5M2pNLU9XWVZnYkdaaDdDNV93eEhpSDFtWnJPVV81bWhfLVgxeTExS3pDWFRfZ2RhemNDS2dzRkVrWkdCUmkyanN2cjBtUERGUl9NbFBVSE9pZVNHbE1abElPU05DZlN6ZmU2dC1UT29OOV9GN1hMOGVUOGFHdEtCOFEzNVdPVGJpWnR4Rm9FRWRLbDU2VEJiLWhuREFMSjY1VlJGVGczaXZNbHVZM1k?oc=5",
+     "fecha": "2026-10-23T07:00:00Z",
+     "medio": "BNamericas"
     }
    ]
   },
@@ -210,22 +210,10 @@
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "La Araucanía acelera preparación contra incendios forestales: cortafuegos alcanzan 96% de avance",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWThGcjNTZDh4UzV4WjlTRmJsM3FOWmVkUnNRQTlzTk9FblhjRUpLUlQ4cWFqV3ladVdGc0d2OWFORC0xbW5vRDZHVDdGVzdLSUMwOTdqSUZEaFF1VlJWNVFTcGdUYnFQVlJ2QlRLWXlnbzJva25lUU50WDJaSm1xY2RZWlNzZkptNHRoY0tlTHRWdWNVcnRTdTNaeU11bkZxcHBBVzhqNHNwTUZpZjdBRnZPejk2ejJreFA4?oc=5",
-     "fecha": "2026-12-20T12:51:31Z",
-     "medio": "Diario Tiempo21"
-    },
-    {
      "titulo": "La Araucanía refuerza preparación ante incendios forestales: cortafuegos alcanzan un 96% de avance",
      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2hfVlVPRy1DVm5Dd2JPRWdpY1I5VGN6RF9PLVZRdmVLUnRLOXllaldPQkRVZ2JzdTMtb2hqeFk0Z0dyYlpYcTM0UWhNakwtdW91RXMxNmlGVzVGTUVhTkFialBRaGQyZ2ZidEF3RUYzS0RxOEEwM2Q5NzFOQk15RExVbGgyajhXd0lnaW1QZXN0aEhkTTJUWm4zcw?oc=5",
      "fecha": "2026-12-18T02:09:01Z",
      "medio": "El diario de la Araucanía"
-    },
-    {
-     "titulo": "GOBIERNO REGIONAL LANZA ARAUCANÍA ALERTA PARA REFORZAR LA RESPUESTA ANTE INCENDIOS FORESTALES CON NUEVA TECNOLOGÍA",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGFCeVlLNWVfY2pVOWJWQTg5dGlwNjJ1d3Z0S3NxZGtIWVByb1VIMWVXS21IckN4N3R0bTBYTjlNYkd0ZU8zLXNPQ1hjNnR6SHd6UWdReDc3bW44OEUwNi1DV25iUmF1TUxLRExXd29VNjRId3cyazVJZWQ2OV9qUE1qLXdGamZ3UTUwQnBDODRTbS1vTHdSQWVsazBNZTZzX1VnUlA4cFdWeUxxV1BkaDRZNTdvS3VhYlU0VlgxOG9mWS1sclJjM0tBaGJtTkNVWVhMQXoyS3ZRLWQzUjlxVV9QNTI0ZFRCbTBaWW1PQjk?oc=5",
-     "fecha": "2026-12-11T00:34:10Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "La Araucanía lleva un 56% de avance en cortafuegos de cara a temporada alta de incendios forestales",
@@ -238,6 +226,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVFRvbEprLW0tVUxrOUhTRzFpV3ZIT2tNYm90c0tkTlJ5Y05OWTBRWFRDM2VQNjZjWVJqTVcxRjR5U1EzRkVxT2ZqXzFCRmF2QkdtOEVDbEFCc3BaU0U1V1dQQ0VKMG9VQUdhUXhUWnN3V29xTUtQbDI3d3NVenZGYURCVXZPQUpYekpjY2pIeEhGc05hREp0cl9PUWJ2d0ZzbzJXQkFzT1BCVzFkdURDNGM3WVdfYkdfQmJwSV9WU1NkZDJscVdCdWpXY1c2dU9SZ0xlbFRmN3VFM2dPbVBIc1ZqOUh1UmhjSDN2bdIBjAFBVV95cUxQSzhEWkNESzFyTll6ZXd2Z0VacTZtVmRIR1NaNjBvLW1WSXoyN1RZUTFsbGEtMGhaR1Y5MGljYVd2ay1CcnM1RnJCVGtqSW05b1B6OVBMc2daUFQwWmFqS2ZjaUdTdDZNazJKUm1Pd2RRUkQ0azRqX21HOUlUQ0pDWkxEWUJhUjMxTm1rSA?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
      "medio": "Cooperativa"
+    },
+    {
+     "titulo": "GOBIERNO REGIONAL LANZA ARAUCANÍA ALERTA PARA REFORZAR LA RESPUESTA ANTE INCENDIOS FORESTALES CON NUEVA TECNOLOGÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGFCeVlLNWVfY2pVOWJWQTg5dGlwNjJ1d3Z0S3NxZGtIWVByb1VIMWVXS21IckN4N3R0bTBYTjlNYkd0ZU8zLXNPQ1hjNnR6SHd6UWdReDc3bW44OEUwNi1DV25iUmF1TUxLRExXd29VNjRId3cyazVJZWQ2OV9qUE1qLXdGamZ3UTUwQnBDODRTbS1vTHdSQWVsazBNZTZzX1VnUlA4cFdWeUxxV1BkaDRZNTdvS3VhYlU0VlgxOG9mWS1sclJjM0tBaGJtTkNVWVhMQXoyS3ZRLWQzUjlxVV9QNTI0ZFRCbTBaWW1PQjk?oc=5",
+     "fecha": "2026-12-10T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "La Araucanía refuerza la protección de sus comunidades educativas ante incendios forestales con programa Escuelas Preparadas",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYmJDRlNJTGpWOTVTcGVROUdJM0Q4TER1MFBzYzBENXIyX3BuYzJJcXpDa25oR1lrV09RajhaMGxheTdzay05d3dzeEJaamt6NUVqc1dFQ0pNZzBuVlhxVU1OSGtnU3ctb2RReFl3N003SC1kOWlsaEVDZGctc0lUZW1UWERLa2ZIV0l1UVY2eHV1bk1SU1R0UUpvTmRYM0JsclpoMEJRU1Azdml2NElnTnduT1NNTk5HVVdFekRwZlRvaXJpQjg0QnJGYlBBZno5ZXZVZDBGRHhaZTJ4M2VXNHRXZ2MtUlhzUm5mR3ZkUQ?oc=5",
      "fecha": "2026-12-01T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "Decretan alerta temprana preventiva por riesgo de incendios forestales en La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdnJOa1RVdWp4b1VTRmtwbWg0QTloaG9LT3p1cmh1Q3l5N0pfWXM5YlJKb2x6b0dnRTdOQjZrNUt0QnN4c2tIMmI2WlVKZ21zSW5pLVZhTWFzQU5ibGI4LUdlMks0WFZRVGxpcm1RaXdYakpGZFpjNDF3cFNxcndoU0Q3VkZna0tkaHlia0tyazFSQWtOLVAtc3VaY1lubVdIak1ucldBZDA?oc=5",
+     "fecha": "2026-12-01T08:00:00Z",
+     "medio": "SoyChile.cl"
     }
    ]
   },
@@ -348,6 +348,12 @@
      "medio": "Madrid Norte 24 horas"
     },
     {
+     "titulo": "UGT-CAF alerta de que trasladar la sede forestal de Soto del Real alejaría a los agentes del territorio",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU1ZtLWRvY25XWV9sSTRwV1dLZlFwZWlTRS12bGNLUUxMUnFjWVE4WS05WkZ6N2dockNyYmo5b0oxZnNDRXh3bEVlaFNQeC05ZDJiMDMtaVNibW9XOXFETDN3LUtXSGEycUJZYW1RaHFKdDFyYU1STWttTHI0ajQ5dTljVWJwTkVCSkhMM0x4LWozcFJLYk1ZSmJ1NmF5YUt1dUFxWkJjWXRRUkRtUGc3Q3JOUEZHV3pLajlBNmM4RUF0X3B6ZXVZTA?oc=5",
+     "fecha": "2026-08-27T07:00:00Z",
+     "medio": "Diario Sabemos"
+    },
+    {
      "titulo": "Muere un trabajador forestal de 44 años tras ser alcanzado por un árbol en Azkoitia",
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUzN2SlZJd1V4aDBhdGR0VHg4RW9RN1pBc2hfcmlmdVNOUHhiU0NKOXRRLWR1eU50WllkUXd3UkpaMTFCN3lXMmxQRmVESDdrOEU2amItakkydGJxd1F4REdIVDF5WWJLQkgzV19DMlY4V2J4T1ZtaktJY3ZFa3MzM0R4QmV0bkp0b0puWG1MSEwxa3pOekhLa1J0c3ZYNlFhTHdVM1dFdVZmNVdNX1RDSW5nQTBQZlNuX2dMNkI1cUkxMlB3akJpTWg0bW9xdHFqRWpERG91ZkJPdVdQNFFMOFdiZEQ4QXpiNlHSAf4BQVVfeXFMTzNKUjctSkU5UG5FYkY1Uk5WVGdsUzEtblVRZXR4V194TC1WcFpVTUN6eVFSYkhyOGdOZHJPTnYzVTY5SDNHRGZXM3p5Z2VnWEVpOU5PWEE2V1haVHBkMWdtWFFMaFpSc0pKVVVTblBDNEowUjdjSGJiUTh0RjRWQUljMFU1Z3hELXFLcmtpRzRHQ1dqOGZPLTRYUGJGUzV3MWhFY18xUllHZ1BST0hUeVBSemdaTjlsU09VWVhqcEc0V1JLQXZETVpVWlJGTFF2TEQtWTU1a2hoX0FrSC11QXdTend2a25HWG9HT3JlUy1VbHVRVTd4dHp6Vmx0V1E?oc=5",
      "fecha": "2026-08-06T07:00:00Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVk9obHVYQ0hUcTJZeHZabW91SDBwcGhPb1RjU0dKVTNFUF9RbmU4NDI2VVJNVWdHOWotMkZvemRaclFHYWVwNEZORzdJNGtxXzhoVUQzUjNnQU92NlFpeXhLMmdIMlNTVWFOS3p6ZzRhWUtkTVpOdXJHc3o0ejhFM2F3QXJIUXlZZnJtWm5SdW1lUQ?oc=5",
      "fecha": "2026-06-30T07:00:00Z",
      "medio": "elciudadano.com"
-    },
-    {
-     "titulo": "Chile. Trabajadores denuncian masivo despido y persecución sindical en Forestal Arauco de grupo Angelini",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX3prMm9BRFJXNThvNGw4N2NtYWZmMVRrZnUzMDdxekc1dkUyazA2NFNITnJScTRGZi0tbnNEWTNTS2FCQmpKNTI4d1FvWUE4WlNWUzM3MUZRNTJlNFBwcUR0RVJnX2d3dmVWLWlfT3JNcHBtUWlzckZucWpBakh4MW9wR3dDNGxmT1JCdEZWYkk5OHNvMXRDVllZTE5fdkNmaDdORUItRE9uTXo5bWpXbHRMNUF5ZGJFUXdFYkNsOENFUTJwQUU5WENkaTZQOGNyMU9QcXlEQQ?oc=5",
-     "fecha": "2026-06-27T07:00:00Z",
-     "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
     }
    ]
   },
