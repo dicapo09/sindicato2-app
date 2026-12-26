@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T16:38:36Z",
+ "actualizado": "2026-12-26T20:27:57Z",
  "fuentes": [
   {
    "clave": "subpesca",
@@ -60,6 +60,12 @@
      "medio": "CLG Medios"
     },
     {
+     "titulo": "Encuentran ballena sei sin vida en Ancud",
+     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVo5QlBCaWNOaFpuS2tTbUp1ZGV4VnNtQXBvMmswcURqZGJicFpWdmZiOGhURU1Jc2h3LWlfNjRuZlBZU190OU01eVFINzMyOWU0bVpfU0drR2dEMUs0WlFBcElqR2s3TENiYzVNNGpmYm94WE5ZekhtamM1dzJqZ0JR?oc=5",
+     "fecha": "2026-12-23T21:48:00Z",
+     "medio": "Diario Digital El Calbucano"
+    },
+    {
      "titulo": "Director de Sernapesca de Atacama: falta de oxígeno habría generado varazón de 150 mil machas en Puerto Viejo en dos días",
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOWRuMDVwOVltbUJrNUhxbDhkNlN5T0ZBR3Y1V3BocEp1Z3NiRGJTYXRJeEtnS19CdnEtQnRqN2RxRWNsYmp3VkFEWWJ6aDRQVWJQMWFjcTVWVXNQc0lmRXNFUHNxSTJkVzlRZ1hacmRwSTNaVTdXZG5feHZmcmUtcUxObEM4aVRKZXNSY3VNN0FTc1c0U0JYTTdGd3FxMHJTUmgtMXY4REJ5WVdhM0VIendxb09rUGpZajlEZC1hT2VBNkNiMk1JOWln?oc=5",
      "fecha": "2026-12-23T19:51:57Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUkNROFhYNFBqYnQxMHdMbll2bXNYWVFEUHJjWEwwWGlhMFpRSXRzSmYyRWxPbnN4M2cwUzZjeVRQSFRwQzZEU1pXWVRNd1VBQk9sWDhxaUtYS1VqVGp6Z3BqUVEtLWUzVncwSThFbHFCNGo0OTRpMUpTVjBWeWhiSXJObEZ3bmtJdDNwQXRaRE5tNTJ4aGVfNnhlVU9YR2s4V1JSRFhjTTRpcmh2QnVwVFRjVWJqNTVsdHJ2XzMwVWNORklfTGU0d1JQOEZIZVBUd0Y3OVM0M1NmdjRUbkRITVlnWlk3MFp3ek1ibURjRUZCeUIxSndvUm5wT1JlZHFGSWFqUzFMQjFWbmtvWWlaR0Yxaw?oc=5",
      "fecha": "2026-12-22T15:05:34Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Dron permite detectar campamento de pesca ilegal en el río Bueno y detener a una persona",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPanpCR1Y5UWMzVGtNYVIyLTZ1dnhxTmhGbGdRcXRaMlpyUG9qYk0wVnZIUjIyanFyNjd4RlBvSWJKR1J5Z3htZW56UUQwZnhTeTVQdlNycmRVTnNKdHZPMUdmakF1ckFfNXFiLVZiV21XYklnMTllU29VLVRKVnYweUh1aXcxUlNSS3NXWnJ0b194RlNYNXU3R2JDblczTVhQNGhsd1NVSTFuU1RaSzc1bWd0eGZER29nSXQ3ZTlwQkpNbnRlbm9adFhNWQ?oc=5",
-     "fecha": "2026-12-22T13:59:58Z",
-     "medio": "noticiaslosrios.cl"
     }
    ]
   },
@@ -103,57 +103,93 @@
    "items": [
     {
      "titulo": "Pescadores Industriales del Biobío fortalecen sostenibilidad con siete ámbitos de trabajo para 2027",
-     "enlace": "https://www.aqua.cl/pescadores-industriales-del-biobio-fortalecen-sostenibilidad-con-siete-ambitos-de-trabajo-para-2027/",
-     "fecha": "2026-12-24T14:00:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0U4RV9MSE1nSXpzaGVFcUxjZ2JVbWhQd2dQNkUzNmZtVFdKeUJSVG1HNm52UEtza1Rrd0F3Q01ibFlSeVllbThhbnVadlRCVWhPdlZQcW01SjdDd212OHl5UFdvUEVLNkVhNmllZWlWcFRlU0JmZ0VoM0tPZTQ3aVhuSUhHR3g5ZlQ1OTdVcWxCR01pS3lQYzMtMUt0a053dGNhbXFuWGIwTDVQclZLYkNXRWJ4YkgyX1l5MA?oc=5",
+     "fecha": "2026-12-24T14:05:08Z",
+     "medio": "Revista AQUA"
     },
     {
      "titulo": "Asenav realiza en Valdivia la botadura de su primer remolcador de escolta para SAAM Towage",
-     "enlace": "https://www.aqua.cl/asenav-realiza-en-valdivia-la-botadura-de-su-primer-remolcador-de-escolta-para-saam-towage/",
-     "fecha": "2026-12-24T13:00:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHRTVkNnZU9nNDZqSDM4WXN4cnkxRnF1NzdsNklhMEkwSER5c2pBU05TQTNYUW04M3VNd0NuSHBKb2tJU1diZktWTHVJSWtsR090Xzh2UEd5SndEOEw3TmNVWl9KU2hJeVN3cWlzUUFRSkRNanJ3TzV6WmRVM2RHcm9RZWtkZy1xdVc1MGZnS0tCQ08wSW9ELWJwZ0k0MlJLazJUOW1tYjVRVDdXblNBNQ?oc=5",
+     "fecha": "2026-12-24T13:05:03Z",
+     "medio": "Revista AQUA"
     },
     {
      "titulo": "Hernán Rebolledo de Citecma: “La acuicultura constituye uno de los principales motores de la economía”",
-     "enlace": "https://www.aqua.cl/hernan-rebolledo-de-citecma-la-acuicultura-constituye-uno-de-los-principales-motores-de-la-economia/",
-     "fecha": "2026-12-24T09:50:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Mowi obtiene reconocimiento Triple A por su desempeño en clima, bosques y agua",
-     "enlace": "https://www.aqua.cl/mowi-obtiene-reconocimiento-triple-a-por-su-desempeno-en-clima-bosques-y-agua/",
-     "fecha": "2026-12-24T09:49:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Huiro Regenerativo conoce avances en cultivo y procesamiento de algas en California",
-     "enlace": "https://www.aqua.cl/huiro-regenerativo-conoce-avances-en-cultivo-y-procesamiento-de-algas-en-california/",
-     "fecha": "2026-12-24T09:46:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaEFaWDZYTC1fX1JWYmFUb0ZRa1dCMkpDZm5XQ2FZYUZUZks2SXZCTm1IUnRKSWU0TU1GLXFWaWptWV9WUmh6VERHZ2FubldrcnVlTktKYVFyamdvbG04dUlDXzEteEdwbzlhcFNHMVhHSVBaRW9iazFvYjZwcnA3SGxqWXlXaXZZZm9TZU5fekFON2w1Zk9GcWNjMEFZSXM4elZoSW9NTWNta3pGUnlNcnlMbTJMcGxHLWRBVg?oc=5",
+     "fecha": "2026-12-24T10:17:11Z",
+     "medio": "Revista AQUA"
     },
     {
      "titulo": "SalmonChile destaca plataforma educativa para detectar brechas de aprendizaje en Los Lagos",
-     "enlace": "https://www.aqua.cl/salmonchile-destaca-plataforma-educativa-para-detectar-brechas-de-aprendizaje-en-los-lagos/",
-     "fecha": "2026-12-24T09:45:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWtWQk1KQXhvOXBhYjBzYkdySTVmWW9QTk5ReGpwZ0tQRzNVRFhSek15SVhzd3RDSmNGUTFCbE9aSkR4Z2t6emd1d2piLTdzZU1mSm0xR3MzcVhWRmZBQ3oxVGl4V29iT1dISFdVcGc2aFM4SWVMeHFBZGJJU1RaU2xNWTJMWE01elVROGNqV3JkOEg0RWtRRUFtTER1eVhxNjZlcGtQclFPTjROZE8teQ?oc=5",
+     "fecha": "2026-12-24T09:58:38Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "Camanchaca recibió a emprendedoras de Chonchi en su tercera feria navideña en Planta Rauco",
-     "enlace": "https://www.aqua.cl/camanchaca-recibio-a-emprendedoras-de-chonchi-en-su-tercera-feria-navidena-en-planta-rauco/",
-     "fecha": "2026-12-24T09:44:00Z",
-     "medio": "Aqua"
+     "titulo": "Mowi obtiene reconocimiento Triple A por su desempeño en clima, bosques y agua",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFJSHVxX2JIaTNsemxNbWVrM1pLSzE2OXN4UkdKb3FmRlp1Tkh3cUZ2bjF1VDFWM0NGek85MG9FUmxkSGF3VWFNZG0xMnlfUnE0dzJGREZsYWlhM0NCZXhjU2pwLW9uUUowM1k1WDg2ZWZ0RnpnV0JUeEViVG5iaXp6THo3NGhqdVdIY2plR0ktem1qWFdzaE1RdGRzcUE?oc=5",
+     "fecha": "2026-12-24T09:53:44Z",
+     "medio": "Revista AQUA"
     },
     {
-     "titulo": "ASC amplía certificación y proyecta desafíos para acuicultura en 2027",
-     "enlace": "https://www.aqua.cl/asc-amplia-certificacion-y-proyecta-desafios-para-acuicultura-en-2027/",
-     "fecha": "2026-12-24T09:43:00Z",
-     "medio": "Aqua"
+     "titulo": "Huiro Regenerativo conoce avances en cultivo y procesamiento de algas en California",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzJibWtWZHM2NHNIb2pvcWFVaGJrN1ZBcHNYc2RsbTFORE5DU0pKN05feExfZ3BsYUhRX2g5amFTYzFXb0psai1JOWxJS3F5Y0VrbkJtWTJOSzVNbHZraHdHUklQTFVqbERUY3FQUVhrQ0otUXlucFFRay1RTERsRV9PekUzVUtZUXd1MWw0dl80a21CMTkteURjOThYeDI4Q3cyNnlGOA?oc=5",
+     "fecha": "2026-12-24T09:53:38Z",
+     "medio": "Revista AQUA"
     },
     {
      "titulo": "Los Lagos proyecta invertir $17.609 millones en un Centro Tecnológico de Economía Circular",
-     "enlace": "https://www.aqua.cl/los-lagos-proyecta-invertir-17-609-millones-en-un-centro-tecnologico-de-economia-circular/",
-     "fecha": "2026-12-23T14:00:00Z",
-     "medio": "Aqua"
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjJCUEtBTlgtYTRReGZqbERlbUJTS25aMHozeFNZb3NEMnRpalM4dHhJRzRzMEN0R1Ywei0zNlJObC1vZDdRbzRST0hVM045VXd0X1BjUUVBWFBGWFVjaVRqQWh1NDdpUGNjMXg5VFBTZXdRZFpJX3B5N3JCMG9mRjFFVUczV1QtVmlCcDVxQXFkTnRBX3JUdU85ZTd4UTVQcnBkM09rYmdleFF3X2pr?oc=5",
+     "fecha": "2026-12-23T14:01:46Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Aqua Nor 2027 confirma realización en Trondheim Spektrum tras incendio",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjdCYmdkRjdhV2FKN09RNHJLNEo4WWRoMFU5WGhqMVV6NmJvSFR1dkkyZ2lJVEttWkhFZFFEUVMzVnZ3ZWludnFoMmttdkgtSk5Oenh0ZTdacE5RVlVtSHBBT1ktREpxcEsyc1BwYndwU1N0X1BvTjdSVTFNNEF2cmhJeHNGb2VkUV9iWTg1amRwR3ByLU5pV0pB?oc=5",
+     "fecha": "2026-12-23T13:01:44Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "[LA + LEÍDA EL MIÉRCOLES] Mario Puchi Acuña, fundador de AquaChile: “El mar va a ser nuestro futuro”",
+     "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdGhSWklPM3lNTVdzMnFrYjFabUZlTjVZQmVYeHMtN1RQR1QwU1BucE1fcTFqYkl1RzVSNVVPbnVxOVR4UExaclNxQWFhbm9BNElFNXFkMmFLbjFmSWlNM1BjbkgtRklQZlZJYktSOUV1TUZnclR6c0w2OTN3V2Q4UzUwdXh6RDlNemdVY1dBVWVvbFZXa0E?oc=5",
+     "fecha": "2026-12-23T09:54:47Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Agencia Nacional de Investigación y Desarrollo Archives - Página 2 de 2",
+     "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRTllWGdUbzJ3aEJNVk9JeEpCRXVzQnhoR1lvMEtFeWMtdTNyNjI2LU5wM3lVNVFrZnJuY3JIRVFCU190MG5TX09YOWZLY1J6a2RjYmxvQjFlZ1RWM3pUZ2lyS3Y5U0lmb092ZzlLMVhsZnZPa3RWN0hPTExlOTllX3NZQnQ?oc=5",
+     "fecha": "2026-12-17T06:27:10Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Subpesca facilita la realización de sus trámites más solicitados",
+     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTB6WkZjbzhDVXA0em1wX0Fma1p2REJ3Z0hOcXNiajFBSEtnMU9EdkxxbTl0OG1kZUFqSk1SdmF2cFZzOXBvNllNeFd1Z3E2eE1DU0wwdEVDY0UyYlpKUjlScEFfSE01aGRud1dDbXZpeVlrQVBuS1FPT2U5U2NDWW5HVm9MbGRPb2VlbnN3?oc=5",
+     "fecha": "2026-12-16T15:31:02Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Incar² cumple 14 años y consolida su innovación acuícola",
+     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQzR1eUtWaGFVNWRCVTkwUzFhNzU4MVA0V2NlSTYwc1VqaEx2SUhhVTI4QThjN3E5emY0RFotT2FjQnZnZmxOTE55RXFyRWpSM3pPVEhPTldmU3pOY1lpVldhcWNGc28zSVdRWDVtbjA2NjU2N2NFS001YmVRdm1lTzVxZ2dGRUt6b1E?oc=5",
+     "fecha": "2026-12-15T16:02:39Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Piscirickettsiosis sigue marcando el uso de antimicrobianos en la salmonicultura",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRlU5a0pheHRiWXF4bnZmQlkxZHpBTnFlZS1GNDZfRjVGMURPbzVaaExQSlo1RFVWS1NMOTZWcUpQbnlrcVBreUNRdWNfM25Cd0s5Y0VPc1dLWThGaVFqLTc1NzlzVmF3RWtHMXNjQk5aMnVTLVd2UThDQ2tGTktWU3c5NWVDUjZXTlM5cENJRmFDUlV3bTJPMVAyVlM1c0FGak1V?oc=5",
+     "fecha": "2026-12-11T09:52:24Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Nuevas vacantes laborales en el sur de Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzdhRE9wYi1hUDRfWDJodW9lc1dXV05jZjc0aEhfdm8yZjdjcTlBc3RXQlE2MmxDMjI3RmhyMHJlaWd6eUNpQnhIeHZfMUpzQ0FjUnF0bndpalNONFlUR3VXV3hmUnp1TGY2SWJsZDUxdlBUX3RCblJxWDdJU0p2SUFRa21abWFWUlpuV092bEJpNWxaWVg3VzVMNWNWZ2RlRkc4?oc=5",
+     "fecha": "2026-12-07T08:00:00Z",
+     "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Presentan herramientas para orientar la fiscalización pesquera",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2ppQlBpTUlyV3FJSlBqVE5RMFFvdHJ5aWlxZnZIOTRoTXFKQlQzVVJOUlhvT2hMdWRHc09aNV9JNEgwTmZJcjhzM2lPMzRhSXdnZEEtb2pUa3ZrazJuM3J6UkVwRUU4LUU1akdJSU5UYVYzbjF0blpBOUZjMDhxZTBzV0o1Z3VxTDQw?oc=5",
+     "fecha": "2026-12-02T13:04:13Z",
+     "medio": "Revista AQUA"
     }
    ]
   },
@@ -236,7 +272,7 @@
     {
      "titulo": "Biocontrol en salmón: identifican microorganismos para enfrentar la Flavobacteriosis",
      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUTYzZGNkakt4NUg3c2FBNGp1d2tBV2hfcEw5UXNLX0tOTEFfT3lLR1ZyWURWSnJKeTFtM0RPNXA3UHd5TFlqbFZ0U0Z3SkFsR2RFVDlTMi1icFhhREhZMjh6QV9mR3JkQUlQSTg5NTdWX1oxSDdJODQ3dkRxalA1ZzRNNEt3Ty1kblNHSk56aDBicUhpUlNpc2F6dDBjQUJwdS1HUnhaQlR1Y2xFN2tqWnh6UzZqcF9uZXp2YVRIdlROZHNGUVJoX0RjODBYTllWb2RiN1Vpbkhjc2dCWE5GUG03NkF5dw?oc=5",
-     "fecha": "2026-12-11T08:20:00Z",
+     "fecha": "2026-12-11T08:00:00Z",
      "medio": "Salmonexpert"
     },
     {
@@ -324,12 +360,6 @@
    "nombre": "Pesca artesanal",
    "items": [
     {
-     "titulo": "[Ladera Sur] Pescadores artesanales de Chepu inauguran Refugio Marino en Chiloé",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQREtXUXB1QURidG5hYWFTRF9MV3ZHcVg5OWZ1dkhoRGo4MXZ2X3IyUTljQkhmdHhLc1U5TGRfa1RSNWFqWjhvM2ZFclVIdjEtSmdWQzA5YVFLTlBxYy10UWhJU3JsUE52bEtxVllOWnFEbk9lLVhPaVZlQW0zb2t6MENhWndxM3ZYdm9US08zNXNpSmUyRWhlYzFSdmlZa3ZMR2c?oc=5",
-     "fecha": "2026-12-17T13:23:37Z",
-     "medio": "Fundación Terram"
-    },
-    {
      "titulo": "¿Que hay detrás de los ataques de lobos marinos a buzos en Antofagasta? Estas son las posibles causas",
      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk54bm9ILUlwUmpGUGtNM3NjT2s4NTNFNlFxWlNJaFVQdU9paEZRVWFEU21HYlBaSlJkTjU5ZFBOVDdSVW4zVDNzNjNtNTlqQ0VOU08xeUN5b2htdmgtSE9GQVhhcVZKSGZZWXBLRUdzckZCbXJlbkw1S25DRUptV2dobGlGSlZzR2VJQzNjX2p4V1RmWnc?oc=5",
      "fecha": "2026-11-11T08:00:00Z",
@@ -408,6 +438,12 @@
      "medio": "Mongabay"
     },
     {
+     "titulo": "Autoridad Marítima finaliza operativo de búsqueda y salvamento por volcamiento de bote “Jesús”",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWt0UHAxMUNFWnRUN0lEb3V3aG1sSVZDSmZBWThES1p6aGxNLWRiLVRnN1BFb25YZnZEeW5hcXAwWFgzVnZGbTJHZkxScUY2YXIxcENqaXg2TjZpaHlrV3JsUHlnM1M4c2dkWURRaFd4bFUtSUpKWWtYUUZwSFFLc1J0UHJfeU12bEUyOFdMd250UQ?oc=5",
+     "fecha": "2025-06-11T07:00:00Z",
+     "medio": "| Armada de Chile"
+    },
+    {
      "titulo": "Autoridades y trabajadores de Caldera ratifican rechazo a modificación del gobierno que permite matrícula de buzo a extranjeros",
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbE5vWmw3Ry1xYXUya1FCOUNiOXZqVkMtMVZCQXZxYW5vS0ZqbjR5aGZrR0VWY0VTYjRZOXhneThrU2hNc2JGS3hjNkJRS2V2aWUzLVZndk5teW80OGhqRlVsNVJxdzdMaG1fQmxaeXdUd0ROc21YSkJjZk81bGlic2ZtR2F6ZFJic05YaUlPRWRub292OWlDYmMtQjdvcGZ6QldYNVpBQkhwZlg0RHdtTnBCQlR6aURpLTBfbGZidFhKRzNUY0Q0aXpOTUp0TFZSUERRV2d2WGowODBDNUNFSkJEZ0hBeDdqV0taMlJGSHo0R2M?oc=5",
      "fecha": "2024-08-22T07:00:00Z",
@@ -474,6 +510,12 @@
      "medio": "País Circular"
     },
     {
+     "titulo": "Pescadores de Ventanas y Maitencillo visitan Chiloé y conocen experiencias sobre acuicultura de pequeña escala, turismo y vigilancia de refugios marinos",
+     "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZGNOaFhsNWpxRkJ4Umd6ZGlGN3gyb3NBT1ZUTEM5dmVUcWZnMmNwSlRCTkYwM3FTOFZVeUdBYlBneUF4bzNqR1FkUVNmX3dic3JmWUR3WVhCNzhOaXA4dWR2Nkg0czZxVnphT09FdGlHLW1jbi15UUwwcmZENUtuTjdxRmFoRWszUWlxYVpodXgxbVk5TEpOS0VVRGZyd0U2UWJKVGpYSGJIWDZoM3ZMVG1PM1BOeWlPakk4N3AyOThmN2ttN05RWTEtOEh6Mm1hb1pZNXk1QkZ4bUlxUDZsTnVLZ2ZCQVp5YkpQTXdHbU1GZGtsMzNHNWRJMEdoWWM5N1E5T1pUNUhubUFuczB0dlNRdw?oc=5",
+     "fecha": "2026-12-17T18:38:30Z",
+     "medio": "G5noticias"
+    },
+    {
      "titulo": "Sernapesca detecta 11 embarcaciones ilegales extrayendo Luga Roja en Aysén",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMko4cWd6X1E3bVhoSVc4Zml6elpIemUxa0o2dVlXU3ZyenVwbjk1cXhQUFJrdFBTNTQ4bUtlM0gyZHZiT0I0SXRjcm9XeU1GQ2ZzMlVKUXRqeEp4bTdQVG9LWmFzb3ZDYkFIUHJzWVg1MUN1bXZRMU9pZVplSW0xMElocTNPZFVsMFNabTFwOTdRS2pJVlRUN3VZaW54QVNlSXk5U05XckRVY2xMbHdFci1rYjA1SEI0MXgwaWVjUGxQZ3duZ2VpR2lwaw?oc=5",
      "fecha": "2026-12-17T12:33:00Z",
@@ -502,12 +544,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQS0FlY0ZmcURFNG1nYk0tRmxORkRETWM1a1hkVEpKVmhyMnotNjExMXoySnJPUE94RS1keXJodnNZc0tJbTBsVjZlVzRSM3UwRWUtZzJQMlNJWjVqak5KVzg4QmhEa3J4ODVVU1NlLXp2TmFzNEQySk1zVWNzSEdzbHh4eFZyNWJoMFFiQWJZM1NTUFFsU2w3NEpIcE1raHJ3NE8yM3BiWDF0Mkh6TTBybkY4enNKOUNyNVJjbTN0Y1FrcVI3cEZwMXQ1M0xGYlJoVGhCejBhdjAzbGM?oc=5",
      "fecha": "2026-12-11T12:31:00Z",
      "medio": "Diario Acuícola"
-    },
-    {
-     "titulo": "Salmonicultura representa el 11,1% del PIB regional de Magallanes",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1lTQ0tScloteTgtc0Q5bEdISFRjWDAySlhzZHg3aFlReFg2NUZveTVQVDMxRjZhRTdWdEJEdFhMSnFnRW4wQ25oc2lEcGVpVEl2am5SN1hPa282cFJqR05kQmFfaXM0RHdXckxBbTNDT05PQ015bC1TVF8taGhyRDJFRWtxeG1acTROUDRqNUgyY0hZNmc3Q05B?oc=5",
-     "fecha": "2026-12-10T08:00:00Z",
-     "medio": "Diálogo Sur"
     }
    ]
   },
@@ -552,12 +588,6 @@
      "medio": "Salmonexpert"
     },
     {
-     "titulo": "Subpesca aborda en Atacama desafíos de la pesca artesanal y oportunidades acuícolas",
-     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQazJlQzFscVhVenFEaUtFd1NkMmNjM09FYTJSS2JLVEtDWkVENUV4Y0xDLTduVy1CLWsya0MxSUV6V1N0VzlyYVN5VVlRZzR6VEdQYlhIYXgwU1VLOWlWYlFVRDFiT2dNZF9WYmdTbTE0TTlZTDJNaXhlVnpBSTBWVTF5MmxfbzlhR3JpOTJkd0p4ai05eW5sd3F0dHhlVHNpajN6YXYxVQ?oc=5",
-     "fecha": "2026-08-26T07:00:00Z",
-     "medio": "Revista AQUA"
-    },
-    {
      "titulo": "Pescadores artesanales chilenos piden cuota de carnada para hacer frente a la campaña de la raya",
      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93cU9nWDI2anhfdkhqUjVVaFBCZGY4Vm1kTG44U0NxVWUySXJ1NURhLTA4bkg1SGZ0RTRGUmFFcDJndHZUaGFOdVdZeHlDdGRwbVJzQXFGTGJER05TSkdnT0o3VWtjR2QyY0RZVk9KTTN5MlhGQmU0d053?oc=5",
      "fecha": "2025-11-10T20:58:46Z",
@@ -574,12 +604,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOempocE9kd1BSZVRoM2g2VGpYNlF1a05ITFBmZkxIcW9kVENxZjVmQlNMQkt3N1l6VkN0WXpEVVhDUHdJWG51dnV1SVJvTm9abk5uOE51cDNuWERuS0k0dTExODAwdlBpMFA1cXNuTGVNNmE5NkMxNS1zUGFfWjRtWDRRNmhjODVOb3YtUlYzakh6d1pvTWUySnNLX1hoSXVZSEFTeUY5bjhxZTZ4NDNOOTNLRDdNdXY0WElnTDlwdkJQbkJTNEdzXzJyMDFoaDdBc3h1Y3V6ZXJneHNFbDluNjZFT0x5UTFPSE9Wbg?oc=5",
      "fecha": "2025-08-21T07:00:00Z",
      "medio": "EL PAÍS Uruguay"
-    },
-    {
-     "titulo": "\"Provocaron este desastre\": cámaras pesqueras rechazaron reunión tripartita con el sindicato y el Ministerio de Trabajo para saldar el conflicto",
-     "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOHQ3RHJlUGlpeUFXd2FhMnU5RUdCVDlSeHBhVWp2b1RZY0ZSeklZLTN1cXZDSDJsY2NYNHJJQjFwUVgwUGZ3SjE0OUFGR2h4dDRWREVhNzNjSndQd0pFVFJvbHRUdUgydnZGTzdVSVRSeWZ5amZJVlltbVA2emIxYjAzYTlwWGtlOVJvS3V1di1IRTZzU2c0NHRldGpxVXhNUFVqak40UW1sLU85TUthLXlUQlJ4S0oyUUhyeUFtZmpMWVNmQzA3WWNTSWRGSGFDbVQtTHo0S19yOVFJc2RSbzRjNzJEZ3FDX3hoSGY0RTVyZWpHR2M5ZERsbWNNWlJCQndzZm5saURjNknSAZACQVVfeXFMTW5VWHdGR1FHTUI0c20ycWEzc0d4LTBJaEhYNjd1Zlg2N2locWotclp6RElWTGt2d0ZaT1c3Rm00MHdLX0prT1NRcWNYZ0pZZmQ0ZlNITm1LenpyV2t2c3l3WEI3U2ZPLWxuQlk4cVFoOUkwNGFpM0tDQ2l6WmRUZUd0VkJrZzByRDNhMldYWUdwQ3BoWHRKTU80MWxfdGVNZTFVOFM4UnBVb0JON1dvQ3hMYlZ4VFBVVXdQQzFKZ3Q3dHNtMGJsT19fNE9aMHJSTUg0b21lSWRjc2RuU1RrZzNJZllsenBUb2NMbTV6bHlGOFhTZFpuYS1McWpUaHJ1R1BrTG5NdFBaWm8zbTFDRUc?oc=5",
-     "fecha": "2025-08-19T07:00:00Z",
-     "medio": "El Observador"
     },
     {
      "titulo": "Empresas pesqueras citan a conciliación al gremio: exigen US$ 27 millones por pérdidas sufridas por conflicto",
@@ -604,6 +628,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSXJ5SFlFWkh5NUtkUHdKOVpfQVhGNFNiQkJPZjZCWGdnSGFuaVEyNE5xbHFKOHpPN3d2SFZ4Z2Y0ZUdGNFJubE42Z3Y4WHVEY3FWTjFsXzB1WUEzcmJEMVBXejk4Z1hnS1ZzNG5yTG9QTmJ6VV9YTlpYbjR6b183Q21ZeWtJYjdCOGxoOXdTZDQ3Zm91Yld2cDdoMWtPVzVuX3R5STFFU1ZVeEVLeE0wMjhoaUJuUkRSakpkNzJNa0NBNGRaTkdUcTF0OXpBZmI5d1ExSGVqQdIB3AFBVV95cUxPazBnQV9oNjdvN3dkZ28xVHpuYXkxMnJnVG91YW5reXY5bHlrSHliRTNjQndLRUp5Y1FTa2FGaVJnbWp0WDlfNTJhZDdRclNtX1lheXVJTDBHeWxSbkR0VmpyblAza2ZfTUFBeWhLXzR0emRDWWVLWGcxYW45YXVRRk85N3BjSkZVZjZoRXh1amhZc241VFRBSWoyY1B2dGVTVUt3VUJBc09Wc1Uxczl1Tm11UW56Xy05NWUyWl9hM0wyT2kwUXBCWWRtbnFNZVVfRTdLTXZkaEhSZVVQ?oc=5",
      "fecha": "2025-08-15T07:00:00Z",
      "medio": "Telenoche"
+    },
+    {
+     "titulo": "Sindicato pesquero resolvió aprobar la última propuesta del Poder Ejecutivo para buscar una salida al conflicto",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMDVyb3JtR3NoQXpSeXBTVUZUb0xjOG11a25nYU1UamJpS1FzTWZ1azhLYkxUTDZjSVVKbkYzRVBRMDU2S0Q4OXgyNjVfUXdPUFVqdnJZYUtpZ3E5SElsR0ZjdWNKWkFzS3JKcHdHYjdSZmFKb2Z2UDFXSGZJczNPVGtJd2VoUzYtY1M0dzAtVkRnbkV2ajFkdDdfS2F1OVp4ZUEzRXNhYzBxdUZHLWxhb29QTG9HWUZMYnNuQ2Rua003RmtFcVRpS0RiMVpMODAxd09oeTlnNkpRR1XSAeABQVVfeXFMTzZ3VDFPSlllM2tCNTBSMldrZldFMlpCV3RyejlfMDlwOTFCbnlkR2Z1RUdfV1VwZVIxczJtLWtmYzZaN1JiQ2puWFY3bHpuenQ4NUo1Qi1NN18yX0FIYmFUMWJ4eGM5a09KSkFCMkt3QjdOVnpCdnlQdU1MeVhzaDhSalkxMDM1d2RmTlNPbWlFMlQ1ckZJQVdaajQ3X3VYRGtFSjZOQmhKeXkwTDdsd0tmeUgzR29UV19CdVpDU3hIYUFobVB1WWEwaXdzUW5DeVd0VTU1RWR2ZGpDVG13em8?oc=5",
+     "fecha": "2025-08-14T07:00:00Z",
+     "medio": "subrayado.com.uy"
+    },
+    {
+     "titulo": "Sindicato pesquero aceptó propuesta del Ministerio de Trabajo y espera respuesta de los empresarios para levantar el conflicto",
+     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZHdaVVNBT0pIbTlSWkRmcjBXbU1fWVVvTUF5X19kZ3p4TzJJQ1o5SkxJVUl2eV9qaDk0RS10TkJTc2liTTBMd3lnX2tKSUVyaUpmUUJwckEyZVJXT1hiWG9hUGlleFY4bmlKUjIzSVJuYmN2ejViWVQtcjNwZHpUdllPdWRvMnVQNVBPRnFZOWt3T0lZeWxYV2x6dFlWY3ZmMzd4MlJSRGstXzhKQ3ZTVnloVXNJN1ozelhMV3ZLMW5Gb2JCS2ZWUnNweWxGbDJXc0RLdWdRclFEMVBaa2dEMFdUbzdMZTluMTQ0WE9sOEZlczAyNUVfTtIB_gFBVV95cUxPd194UXU0eDlKRkxCVXpma2dSUDdXS2dkNnhxTHlfRS1CMmQtSVVaTFZrTVFMa0otY2ZMZGhDeGZaRWZGMVdRR2x2MXlWQW10LVUyTWxmYjIwUERPRkhqUGhaOTJ6YWtqVVNZTmxIOWc5eDZfQnlZaWlINEQxVG9rUUF5dzJmTFJaX2tzdDZFbjA2ZmJyblJNQjNwR0hubG1kZWZmSlhSd1hWZ3drRkVZeU0xUmRmUndiTDhhbHRwVTFfWVU5OUZkQWhUUkxuVUFHbUF0MEwtU0I5cHNpNUtxOFROWFVXRWI4ZTVtRHZMc2RYYV9oU1plc09JZ0RjZw?oc=5",
+     "fecha": "2025-08-14T07:00:00Z",
+     "medio": "El Observador"
     }
    ]
   }

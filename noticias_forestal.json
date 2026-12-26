@@ -1,15 +1,27 @@
 {
- "actualizado": "2026-12-26T16:38:44Z",
+ "actualizado": "2026-12-26T20:28:05Z",
  "fuentes": [
   {
    "clave": "forestal",
    "nombre": "Sector forestal",
    "items": [
     {
+     "titulo": "Incendio forestal en Quilpué moviliza a Bomberos y Conaf en el sector El Retiro",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNE5YZVZtQUwxV0VlU2RKRG03UU1sQU5jRTJOYWs0TFlITE5YVmxUeHd1ajRYN3Z1OXFkQS0tTmhoZlB3SDNYaGdVREw4TWxYR3czWFdzNS1JQV9MNHJ4MGlHUGRUbEQxVEFLX2MxSE0xYlJkUl9EWGZXZV9TeDFFMi1uVlJBYTY5ZWhmYlBsZ2hxVFZwMjBqZDYwRTNFSmNDNnFkLW9nYlY5RXNQNFgwMXBmUzdiZjF6anhMcG1GWQ?oc=5",
+     "fecha": "2026-12-26T17:28:25Z",
+     "medio": "Epicentro Chile"
+    },
+    {
      "titulo": "De los eucaliptos a cultivar paltas: forestal Arauco alista un proyecto agrícola en la región de Maule",
      "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcV9mLWY4UDgydlE4SnZRY0RvRFdfajRvQWIza3pGTGRuenFfRFhKemlKcGhERHAzTGtjVmFBaEU4SmluMmhrQWU3cGtPSUh6bnJqMmJqV0l5MHdJRlg2TVNIZmJrbi1LaTNWYjJzTzdBcVE3RDFFeU9rQkJxMWp3b1pKWkw5ZC1VaDBGaDZNMzk3U2pTV3A5d1JfdG5YeWJNcW84VnFfS3MyTVdLRHE3bXF3cXpZSUo2MDJDVk1zRks0c1l6aGxfSm5vMkFqSFoxWjE3Y1ZDSWpYcHNpSGJ1RXRUR0w3OWdlVVpFNTFOcHNXWXZRUG9MTDZ0ZnVJTWMzMG41aG5HdUxtWVphZFp1Sw?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
      "medio": "BioBioChile"
+    },
+    {
+     "titulo": "La \"Casa de Cristal\" de Gran Hermano Chile se instalará en Mall Arauco Maipú",
+     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSE95U3Y0TS1Rb2lxa25ndThjVHdxVl9GdXlPRGVGUG9QY3A5ak1pTU1CSFFINVZZNDItc2o5MnZDbXo3LWhldmFQcGNvelVTVnR6cWN0bmItaEYxZWFWZDNBQWFXdW5HOXJuTGNWRl82d2tmYmJmYkdGczJOakZTTjdtV0E4cldJeUpFSlFqMTNpdTQ?oc=5",
+     "fecha": "2026-12-09T08:00:00Z",
+     "medio": "La Voz de Maipú"
     },
     {
      "titulo": "Francisco Ruiz-Tagle, gerente general de CMPC: “Que Chile no tenga una ley de fomento forestal es un error que la Región del Biobío está sufriendo”",
@@ -40,12 +52,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjVCY3N4NTE4bVRkWjV1NTZ2NDBUeWE3YWJUajJMYXFsTnRmTXU2M0hIVjE5NFBkWEtHRFRIXzJXU0o4TlBmTzZodldveVVlVkFKUEQ3WS1kN1FZZm9hclNTWmFrMkxqZXZ3emx1d3JzejlJNkdjdmtxc3ZzNFpwelZudzV0UTc4djJubTVDQkl2cV9ESHg4QjZ3aEhkLXBVYmFwYm1jOVBDVU0tSjhqc1p0Q0V4Vm05bWRseEZfOThwdlF5LUwyUTA0b2w2dWFWaVppVkdqcVE4dw?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
      "medio": "Canal 9 Bío Bío Televisión"
-    },
-    {
-     "titulo": "cachaiLC · La FNE cierra su investigación sobre el sector forestal",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOW5wTlY1c1piTVo1TTYtbURUN1hHb0gxcjZuVnRaMnc3MXBFaGl0NTFlZXAxLUNJWWNVdFRrVlJoM2ViZHpvN0U5THJhLWlMcU5YVHNLdDdQalVVSTRvaF9oTTZDb0lrdzdwTFZvbWZyYU8wb19SY1hPWUV6VmZIZWdBWjR2X0ppQUJUcklaVW53SzA?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Buttondown"
     },
     {
      "titulo": "En medio de complejo momento para sector forestal se realizará la versión 2026 de la Expocorma",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR2xqSVhhNk5ZV3QyUkIwZzlVSXNJRHZKdGxzSGx2M0VKTFFfV0U4M1JMSlE4a2VKX3pUVUlQSkZXakhpMHd2S0J0UU1ESXFLbThaSUdRVE82Q0I0dmxZeUtHRU9ubXVkTlBnLU5iaTlzMHJxWDRydnd2dnV4ZzFGRGNmampUREc2NnVrVjJLT0k5a3FNWmMyLUtpeGphQ1NFLXpLYTBYS1luX0NJT0lKOXhkTQ?oc=5",
      "fecha": "2026-10-23T07:00:00Z",
      "medio": "Forestal UChile"
-    },
-    {
-     "titulo": "Inversiones por US$10.000 millones de gigantes chilenas de celulosa dinamizarán sector de infraestructura en Brasil",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdm1LM053S0VCVFVQbk02U1RkZ0g2cF9OYWcxaUxISm16cWxkNGZ4T2xkM1E5M2pNLU9XWVZnYkdaaDdDNV93eEhpSDFtWnJPVV81bWhfLVgxeTExS3pDWFRfZ2RhemNDS2dzRkVrWkdCUmkyanN2cjBtUERGUl9NbFBVSE9pZVNHbE1abElPU05DZlN6ZmU2dC1UT29OOV9GN1hMOGVUOGFHdEtCOFEzNVdPVGJpWnR4Rm9FRWRLbDU2VEJiLWhuREFMSjY1VlJGVGczaXZNbHVZM1k?oc=5",
-     "fecha": "2026-10-23T07:00:00Z",
-     "medio": "BNamericas"
     }
    ]
   },
@@ -402,12 +402,6 @@
      "medio": "Ciudadano News"
     },
     {
-     "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
-     "fecha": "2026-12-22T14:40:26Z",
-     "medio": "CNN Chile"
-    },
-    {
      "titulo": "“Ellos son un Gobierno clasista, de la clase más rica... Les encantaría que no hubiera 40 horas”",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHhpYk96VF9rOWJSbWdzVlFWajZzOWFDYTl4N2FaNnJWeFV3cXZpZl9KSjI4SkJxc1hneWw4SmJGUTZNTnIzd1J2X0xFeXdfVW1JZ1JzRmJZaFBGZjVNVkMwc2hfcEVZV1dhSURHU1c5RTF3TE1XWlh6dWI1UE5mbmE5d01fcVREbkpPRE9LcnJmQWs0NjNCTGg4WTRHOTFWdDBoSkpPWWR2dlA5YmxlakdnQnBqZU55UElLMWdlVGY3cXN0WTliZl9MemFsZ9IB4gFBVV95cUxNdmRsOTRTOGc5T3RZRmE2UzZqdTdTcW02QU5fbWNDY01ZN2xkeWlGWnk3QUZfeVFVRnZuWGp4MmNGcjdVTlFfSjBuNEtsVk5tYmtrTTFVT3Y4NWwydnpXNmJmOHZHRUxrc2tTckM1dlgyVDlNMVQ2ZjJpc083OG5Bc0ZwQ2xzLWhDRFNNSUo0WVozWldCZG5UbG9PRVoyVmJ2VGo2WDVkekNKa1RHWTYwTjRITzdjZE56Y1pXYXIzaS1fQ2lMMGVsZVFLRmItVUdQV0ZOSFNTTFlEcU1vMUh0dXl3?oc=5",
      "fecha": "2026-12-22T14:36:20Z",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWpMcEdsZ3AtNmdORzMwR3NiYWVRRDhITTd4bmVPM3NoWWctS0pYSVZQOGgzVXJqOEZ4d2lHUDhzaDdXbm91S1pVUFNrejZ3a1ZHSHEyLWlsMGxsQUlmQkd6STh4ZFYydmFGSEtOaUJPOG85czc0Wm05SmtGMGVJRmJ1WnB3QjFDMDVrOFNsS2REa0gxRjFtbzlORDRsVEdSOVVWX2NQUUV1NVA2VUtaTGg0enFRbkhCYldoSHczRzVSbWNlMUg5SnhEd2lyTVZOa1FJN1ZQOXVpZw?oc=5",
      "fecha": "2026-12-20T15:42:16Z",
      "medio": "CNN Chile"
+    },
+    {
+     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
+     "fecha": "2026-12-16T14:01:44Z",
+     "medio": "Revista Logistec"
     }
    ]
   }

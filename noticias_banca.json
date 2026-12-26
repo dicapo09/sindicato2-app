@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T16:38:46Z",
+ "actualizado": "2026-12-26T20:28:07Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -180,16 +180,16 @@
      "medio": "El Reportero de Iquique"
     },
     {
-     "titulo": "El Banco Central acertó al subir la tasa",
-     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXRPWVRYaEplWTlsNFpCRVp0Y1Yxdmw1b3ZvN1RMV1Y1SkwxT012c3lsLXNELW41WE9scUxwXzJPcFFxdjhqdmhZVjZzcnRZSTFfeGVzWWVTT01vb0w2SkoxUWtpUkpwdExoSzRMa3R3alpERnAwYUV1cEp0Sk1rOWx1b013TTRvcUtJ0gGsAUFVX3lxTFB6amlZNC1iTk54aUZKYUtrV25VS1gzNWVucnlOTTJDenAzWU41Q1lDVzZfMDQ3ejExTWV3eGNOSkFMbklHcHBtcVF3YllfN0p1SXpKTHNRRjZlTUU4Zk8tdV9lS3h4QXNNZXprMUNEeEhQTVl6WmpDMmU5TEREWWFHRkJyeXJIQVB6cDhna1A5ZDhVd2tMOUVKN19sd1k3dElRRHhlLXp1Vm5GWlc?oc=5",
-     "fecha": "2026-12-18T21:56:00Z",
-     "medio": "La Tercera"
-    },
-    {
      "titulo": "Axel Christensen por el alza de la tasa de interés y las expectativas del Banco Central para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbm9BRnVMeE1mQjFnTGI2czcxNUtvWUNwazdpa2ZWUkF0WEJxUVN0ZGpENFdFWWNRdnlqclpydmJZTUdYX2ptUW1pRUswWU4wcXdYLXdTVTRzUmVNWjNzOUIxbUttUEpYdWR4UWlETFFudXhVWFJLYU9OX2RaUVA3THN1RXVvZWcta0VzOEtydThXTFhSblhNbWVETFJ3RFFYbkxsdERKN3kxcE9CSXAyUkVNODBOWi1zTkVrS0M2b211ZVBWcXNZ?oc=5",
      "fecha": "2026-12-18T18:18:51Z",
      "medio": "Tele13 Radio"
+    },
+    {
+     "titulo": "Rodrigo Vergara dice que el bencinazo generó “caída brutal” de las expectativas y que el Banco Central “hizo lo correcto” al subir la tasa",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNem1zck1Bd2QzWDJlT1pQWjJ0Z2ZwMVN5M2g4Mk1nc3VZTkdYeDRMUlVPVGpVZVkyRkVxc0FibG1NU1lZUU9iMVBtMTYzT25oSk1zb3pfeGNYaVUzeE9DT09CMTJvUVRhMGs3VFg4aXVSS3dFNnpYU1VSbk5PWXk2Q2UtMHp2YlNlbTNnbzJzTHRMM21fT0pYUjZDMjl3MGYtUVZDVHl6M0hYWUIwYllNbkNCUlpXVHZ2eHF6eEFXY1FndW05MHFTdlZLRlEtaG1UWnBv?oc=5",
+     "fecha": "2026-12-18T15:17:00Z",
+     "medio": "La Tercera"
     }
    ]
   },
@@ -306,12 +306,6 @@
      "medio": "Ciudadano News"
     },
     {
-     "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
-     "fecha": "2026-12-22T14:40:26Z",
-     "medio": "CNN Chile"
-    },
-    {
      "titulo": "“Ellos son un Gobierno clasista, de la clase más rica... Les encantaría que no hubiera 40 horas”",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHhpYk96VF9rOWJSbWdzVlFWajZzOWFDYTl4N2FaNnJWeFV3cXZpZl9KSjI4SkJxc1hneWw4SmJGUTZNTnIzd1J2X0xFeXdfVW1JZ1JzRmJZaFBGZjVNVkMwc2hfcEVZV1dhSURHU1c5RTF3TE1XWlh6dWI1UE5mbmE5d01fcVREbkpPRE9LcnJmQWs0NjNCTGg4WTRHOTFWdDBoSkpPWWR2dlA5YmxlakdnQnBqZU55UElLMWdlVGY3cXN0WTliZl9MemFsZ9IB4gFBVV95cUxNdmRsOTRTOGc5T3RZRmE2UzZqdTdTcW02QU5fbWNDY01ZN2xkeWlGWnk3QUZfeVFVRnZuWGp4MmNGcjdVTlFfSjBuNEtsVk5tYmtrTTFVT3Y4NWwydnpXNmJmOHZHRUxrc2tTckM1dlgyVDlNMVQ2ZjJpc083OG5Bc0ZwQ2xzLWhDRFNNSUo0WVozWldCZG5UbG9PRVoyVmJ2VGo2WDVkekNKa1RHWTYwTjRITzdjZE56Y1pXYXIzaS1fQ2lMMGVsZVFLRmItVUdQV0ZOSFNTTFlEcU1vMUh0dXl3?oc=5",
      "fecha": "2026-12-22T14:36:20Z",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWpMcEdsZ3AtNmdORzMwR3NiYWVRRDhITTd4bmVPM3NoWWctS0pYSVZQOGgzVXJqOEZ4d2lHUDhzaDdXbm91S1pVUFNrejZ3a1ZHSHEyLWlsMGxsQUlmQkd6STh4ZFYydmFGSEtOaUJPOG85czc0Wm05SmtGMGVJRmJ1WnB3QjFDMDVrOFNsS2REa0gxRjFtbzlORDRsVEdSOVVWX2NQUUV1NVA2VUtaTGg0enFRbkhCYldoSHczRzVSbWNlMUg5SnhEd2lyTVZOa1FJN1ZQOXVpZw?oc=5",
      "fecha": "2026-12-20T15:42:16Z",
      "medio": "CNN Chile"
+    },
+    {
+     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
+     "fecha": "2026-12-16T14:01:44Z",
+     "medio": "Revista Logistec"
     }
    ]
   }

@@ -1,15 +1,27 @@
 {
- "actualizado": "2026-12-26T16:38:53Z",
+ "actualizado": "2026-12-26T20:28:12Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
     {
+     "titulo": "Ministro de Agricultura responde a cuestionamientos por orden de eliminar lechugas",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTRIQW1ZTFBFVGpyT3psdl9sa0ZsZThGM19GOGxubllVb0lTaEw2Tnc5V2R5QVloMkJTdUVQU2RjNlZqTTctR3RQRFQ2NWV2SWRpYnhGN1JNMGJYVHgtNlhnM1VDVGNHc19qaDlXbTcyLWhBTXFCTFJKN0RUV0t2RmFGZjNOanl2Z1NOZFdzT0RTSTZpVmZtcllWLVNHdXFDZFAyWTlaTU1BeFJObHlkaWxmSE96X0Z0clNZYThuUHctLXMy?oc=5",
+     "fecha": "2026-12-26T17:56:02Z",
+     "medio": "Teletrece"
+    },
+    {
      "titulo": "Columna de opinión | ¿Y la agricultura qué?",
      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHZHZjYzNHhGTXdTNXlfWXA2NHhOZ2NDaldXNnZrcmsyR0VuOUw3OXp3anlwMmhUeDhnY3lJWEJVdGFNX2M2UGE3NFpZRk9teHhjRmZjanBsQ204Vk85UnppSWI3c0VzRmhhQzZRUFR1ZjQwUDFxaF9MWXV2LUVCczFqVUFfQkcwb1E?oc=5",
      "fecha": "2026-12-26T14:13:42Z",
      "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Autoridades de salud y agricultura en la mira por cierre tardío de bocatomas de riego",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlljTENFMjIzWFpvejh5Y3cxTzhoVGJtT29NdThsZk9ObU9kNE4wbUgwZmRJckdmNWhpaGtOWUxyT1dpeHFsSmM4eWlhVm1WakUyY1lncldONmN2Uk1yZmtVRFJ6bkVEWE5PSjVsMTRyV2owR2tZVmd2MjlzbUlFdXBGS2V5aTZwUnFHLXZmQ3JMYzQ2OHdxeXFhM2tjNkFzZF9LRFAwbFRWRE5GbXFPamV5dHY4Z0hSUjl3allR?oc=5",
+     "fecha": "2026-12-26T14:13:33Z",
+     "medio": "El Clarin de Chile"
     },
     {
      "titulo": "Subsecretario de Agricultura afirma que hortalizas cultivadas en la Región Metropolitana son “saludables”",
@@ -82,18 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbERsUUhTTFhsYUVBOHBNQVZ0RWpvMExYQVhxNkRpa19RUEVWR2xRWlRtN3kyMnFwOTBPdUNvMlFkVkNNSS1HeTJfT1NuTm9iRlAzRVB0X0w3UlJGZDVlaGhZbGw4TU4wT2hKSjdRVXdJRzEwTWljeFBLQk1nT1lPZ0ZFNFdSbjAyUURuLTJCaXpvLVFTY2E2cDdOY2NyakpXbnJN0gGoAUFVX3lxTFBwd0RfUXJZNnJlZER2RFVfN1AxamJkYWlwMkJhcF9zcmlGekpSWC1QQXBTZFFHVWRQcGxZOWdoTDVCSjVCWGlCMnZWbjh1bHNTaEZOUnptYWRTakNwa1FBaTZjbUxfMWJ4bTlTdDNyeGMzMmNzck04bEtsMEdabklmQm5uN0tka01DY2hMY2JBMzd2OHJSeVlFMWkxeVZIWVpMUDlRZTBjRw?oc=5",
      "fecha": "2026-12-24T14:38:00Z",
      "medio": "24horas"
-    },
-    {
-     "titulo": "Fenómeno de El Niño rompe récords históricos en 2026 y plantea desafíos para la agricultura chilena",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY1UwSnJNUXNyT2JsWTVRcjhJWGNCV3FvSVkxLWJwYi1yNTFpUWh2SDVSOVQ2SjZPeEx4OTlKaTkzQmRYWWhTS21BMlIzSU5OeG5sUUdZVDcweTdMaV9CX3kzSURaRE9YSlVBaldTQXE2bkN6MVJEVlJBUTE1VmlEY1N5Q0hKd0hjTUkwbkx4QUZ3NnNWRFlrNV9meXlMeEtraS1IdURyUldlTzZzZG9VTzdpZDBSNkF2SGZKS0pyXzdFMVpBTWgzN2tLVTh5UWs2RGxFNURLTk5adw?oc=5",
-     "fecha": "2026-12-24T14:19:10Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Emergencia agrícola del Mapocho: cronología y estado actual",
-     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFVZVd4U0VsdW9KMm1VeHJaWkFHb3JpR2l4aURqcnZoRXY4WmZUdXlVZ2ZLdWhsX2hIOHh4RTNPZzlWYnFhRlNNOWd4ZTdsUUZkMXdUQnQzTHBtNFZEcFNIckt6d3oySUtPdGFjRmxaMjV1cmlMMFFjcEJpemRBdjJ0TU9vRmI1?oc=5",
-     "fecha": "2026-12-24T13:33:52Z",
-     "medio": "Portal Agro Chile"
     }
    ]
   },
@@ -104,7 +104,7 @@
     {
      "titulo": "Emprendedora rural de Loncoche inaugura sala de procesos y obtiene resolución sanitaria",
      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0dKdjBkOWkxRFNoNW8zc3o3YklCSGExUlRhc090bUZFYUJtNEVWX1dJZ25FVEJVWXoybmV5dk9OaEZsN3hET2ppUkhwSTZPOTc4NFRXVlY2cS0wTmk5RjBfMmhObjctN3BVYjhyWkxMdEtVQmJSQTVrU011MlQzc3FjZ05uUi1oNFhydXJ0TlE0aE92ZUpLQQ?oc=5",
-     "fecha": "2026-12-26T12:29:37Z",
+     "fecha": "2026-12-26T12:30:18Z",
      "medio": "El diario de la Araucanía"
     },
     {
@@ -124,12 +124,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnk0NjZnNTJwQnZKeGtEajNrWTEyZmQ0ZVA5VDNfeTluRHZmY1kyaDJlaVRGZ21peVlPYk5NaW9nM3hsMktXemNrdFVKSjJiMmNOTEtHa0dWeU1DVWNCa2V5THlkd0gzOFk5eWF0NGdTNVcwR3BSSm1xN3Z2Nzk5RHVjREVRWjNzbjhDZXM2S2tOT3I2S0pva3pVcy1xZ0tKVHhKY09YbWdjVHphWnlJbmhCcUtHaC16RjhNdHZONTZkTVNZQklr?oc=5",
      "fecha": "2026-12-22T21:34:07Z",
      "medio": "araucanianoticias.cl"
-    },
-    {
-     "titulo": "DELEGACIÓN PRESIDENCIAL ARAUCANÍA DISPUSO DE UNA BALSA PARA PEATONES POR INTERRUPCIÓN DEL SERVICIO DE TRANSPORTE EN SECTOR LOS PINOS DE QUEULE",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQM1hqTnVGUFdGaXZZVWhrdi1sVTV3bXlLQ0RWZTlUNFBJY2xuRlVjOTcyY0Z1alFUYTN0MzFQc0l1dmtMOC1mSm42MDd0bm9EUnM1MHJBb2NWclZwUk1QcTh5ckk1ZTVDcG1kVkdlZEpDaTVGSlFWaS1VWVQ5d3ZQRHBPOVZURWptbDN4Zm56d3dhazVMZDhPNnhLcm90YjJZT2FEeTlNbFQtekZxdzduTWdKcHdMWEI0Ylpnb19zM0tVdERIRWtmTldYTnJDZG84aXpDWmFabkprSE93Rk1uendTT0Q0a3UybFlSMGQzdWFtUEhTUzhDZ3FzRGVWd0tsVkNuLUFB?oc=5",
-     "fecha": "2026-12-22T18:04:50Z",
-     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "Más de 226 hectáreas de tierras mapuche se integran al circuito productivo de La Araucanía gracias a programa de Riego de CONADI - Corporación Nacional de Desarrollo Indígena",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHFHQlEwNHd1eC0yTC1mcGdPdElEakhQb3BGRjk0MUdNbDBBdW1zTnJoY0JUdkRlSm03eXE0ODdHdlN5RF9OYWF5R1lSemhSN2NDQnFsRmRhSTdoeTdwRU1LMWczZm9pTTA4ek40Z3lxRDU3d1ZQamUxSl9ydHJWNnktSTV6Y0lJZjBCcFl3Q3FmSndNTTRkMjU5b2VPTkJJaFBsU0tZYWY0UWh4WFJfV2Y0eTc?oc=5",
      "fecha": "2026-12-11T15:52:00Z",
      "medio": "reporteagricola.cl"
+    },
+    {
+     "titulo": "MÁS DE 100 EMPRENDEDORAS CAMPESINAS LLEGAN A VILLARRICA CON LA 7.ª EXPO MUJER RURAL APOYADA POR INDAP",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONFE5LVoyZ0cyc2JGaGlfakpSQ0RBRjhRS1hYSUREMk82aGVvSTU5Z1pQdVpOTzZFbkg2Q0YwZzYxWXBtLUlHYUVNRGhpOEZxeFVlQXBWQ2E3dlJmUGt5OXh1WlhjZ0hmSGlnc002M3hUVXFla1J2aE9oM2Q2LVBidUdsSnVqbmxlVkFrYURFSFJidjVfQ1l6c3d3MVFkcVJVZTdjS0F0S3ZqOE43T2RqVzFqWS1OTHJWTGM2TWgtVnlaT0c0dTNNcHhVVEdNakJ0XzVabEJ2QjJYZ3NzOXA0?oc=5",
+     "fecha": "2026-12-11T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -265,9 +265,9 @@
     },
     {
      "titulo": "Temporeros extranjeros: extender el permiso no basta",
-     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNk9vV18ySzlrYkUzVU5WbjhhOE12REVCMjBfRHlHUHZqUUh0SjBuMXNiT3lXQjVHU2U0dUNCbHlScGZoQzhkamN5YXJzTlpVc0RnbEw3WU03SjhGbmNSVktRY1dqaGx6aFEybWtTZjctTVhlbzQ1Y1Z2VndzN2NVN2ZReWFVLUVmQjFuNk1aRzE3ejF6RTZHU0lvMUJiTG84V1hpMUFKcUVvaU1pcjcwR2NiU0h0bnM?oc=5",
-     "fecha": "2026-07-16T07:00:00Z",
-     "medio": "El Mostrador"
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYU5TUU9JOUxXOHNZTVBnUUt1VXY2ZUsxdjR2OW5lVzNUcWdxa0V0TnlPVGFaT3o2VlJpQXZzVWRsdGJMenU5YUx6QVdBVDlUVzN4ckpmbUtEWVVRVUNLdWxJb1k2S2xCZTg5dVZhVXBSNXo1cWNfdnl2Q0wxRnBrNFVZNmtyd28tMkMzOXppUUNzUHY1TnZuc2lZLUsxcmZYYUhneDFJX25va3VLdjZJSmpEeTlheVozOVhj?oc=5",
+     "fecha": "2026-07-14T07:00:00Z",
+     "medio": "BioBioChile"
     },
     {
      "titulo": "SERMIG y Agricultura buscan facilidades en visas para temporeros",
@@ -325,9 +325,9 @@
     },
     {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTNSbUUweWE0b0JfdVIweWY3aXEtZlR3OXBjd0hKZ2NSVmYyZUx1X01EeFh3MF80V0VPcDdSZUNKZVBPbzVaU255OFFuZFh0aks4aXVoUjNIT0J1OGxxLUd4R0NKZjhaQ3hyS3Bwc1dhZTY3SWdVMnVpVTJIbG5HaFA0TTQwSy1YclFKdmJveE1FdUdIU1h1ckRWQQ?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Yahoo"
+     "medio": "Infobae"
     },
     {
      "titulo": "La “huelga de la uva” de California: el hito sindical liderado por Dolores Huerta y trabajadores mexicanos",
@@ -402,12 +402,6 @@
      "medio": "Ciudadano News"
     },
     {
-     "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
-     "fecha": "2026-12-22T14:40:26Z",
-     "medio": "CNN Chile"
-    },
-    {
      "titulo": "“Ellos son un Gobierno clasista, de la clase más rica... Les encantaría que no hubiera 40 horas”",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHhpYk96VF9rOWJSbWdzVlFWajZzOWFDYTl4N2FaNnJWeFV3cXZpZl9KSjI4SkJxc1hneWw4SmJGUTZNTnIzd1J2X0xFeXdfVW1JZ1JzRmJZaFBGZjVNVkMwc2hfcEVZV1dhSURHU1c5RTF3TE1XWlh6dWI1UE5mbmE5d01fcVREbkpPRE9LcnJmQWs0NjNCTGg4WTRHOTFWdDBoSkpPWWR2dlA5YmxlakdnQnBqZU55UElLMWdlVGY3cXN0WTliZl9MemFsZ9IB4gFBVV95cUxNdmRsOTRTOGc5T3RZRmE2UzZqdTdTcW02QU5fbWNDY01ZN2xkeWlGWnk3QUZfeVFVRnZuWGp4MmNGcjdVTlFfSjBuNEtsVk5tYmtrTTFVT3Y4NWwydnpXNmJmOHZHRUxrc2tTckM1dlgyVDlNMVQ2ZjJpc083OG5Bc0ZwQ2xzLWhDRFNNSUo0WVozWldCZG5UbG9PRVoyVmJ2VGo2WDVkekNKa1RHWTYwTjRITzdjZE56Y1pXYXIzaS1fQ2lMMGVsZVFLRmItVUdQV0ZOSFNTTFlEcU1vMUh0dXl3?oc=5",
      "fecha": "2026-12-22T14:36:20Z",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWpMcEdsZ3AtNmdORzMwR3NiYWVRRDhITTd4bmVPM3NoWWctS0pYSVZQOGgzVXJqOEZ4d2lHUDhzaDdXbm91S1pVUFNrejZ3a1ZHSHEyLWlsMGxsQUlmQkd6STh4ZFYydmFGSEtOaUJPOG85czc0Wm05SmtGMGVJRmJ1WnB3QjFDMDVrOFNsS2REa0gxRjFtbzlORDRsVEdSOVVWX2NQUUV1NVA2VUtaTGg0enFRbkhCYldoSHczRzVSbWNlMUg5SnhEd2lyTVZOa1FJN1ZQOXVpZw?oc=5",
      "fecha": "2026-12-20T15:42:16Z",
      "medio": "CNN Chile"
+    },
+    {
+     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
+     "fecha": "2026-12-16T14:01:44Z",
+     "medio": "Revista Logistec"
     }
    ]
   }

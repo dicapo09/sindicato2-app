@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T16:38:51Z",
+ "actualizado": "2026-12-26T20:28:10Z",
  "fuentes": [
   {
    "clave": "turismo",
@@ -330,6 +330,12 @@
      "medio": "G5noticias"
     },
     {
+     "titulo": "Investigan una presunta defraudación millonaria en el hotel de Camioneros y reclaman documentación al sindicato",
+     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMnl3Qm5aTVJrdllnWC01RHp3b2ExcFBVUy0wR0lMOWZ3T1JaVm9PQmtWRHN4Z0E4RURuNi1UWkpKT3pmTG1ZY2RON0RqSFpuT1VBX2hwM0lIZklaWm9KNXhIbGtVTGZGUmhDSG5HRlZaQm9oeWVSWk1BTklkZzNEN1ZuUmt6MzdrTnVoZm0xdUJicU5VUi1DcjRiVzVURlFLN3lTUzZJYnlBY3ZFTUotOEp1QV9ZTlVyVTBqQ3duMVVsX2xfaTNPVF96NEhaTDVMNDM5TkQ0aFJ4dGJDQ3VyRldMelBYMnNRdWdYWVgyQkExZG11S0dOQ1J3?oc=5",
+     "fecha": "2026-08-02T07:00:00Z",
+     "medio": "Identidad Correntina"
+    },
+    {
      "titulo": "Se abrió una negociación entre el hotel de Salta que debe pagar $100 millones por juicios y sus ex empleados",
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcnBhWG1ZdGxEeEZ2ZHBnTG1YcXVFWHJvUEo2TTdYN1RkRkFaSkJBQXJEcWFQa3dJdy1OX3hOd1dCTVpqWmpZbzhRRWNfQlRyZnRsWVo3REhDcnE2dnJPWmNvQTlRTlloZkVuREpIcTZQU1d4NzBOa085ZmtNaGp6VUtqdEVSQ2dZNHgxNmhRcWtSWjRwWlR0SkluQWd6U19yeTJidlM0VEU1eU9EMXN2aG5kVkFjRzdVdDNQcG5tOWdOOUFzMnluWkliR01fWjhQNFJ1Wms4TGl6dXdMMHlKR1cybGF4bVXSAYICQVVfeXFMUG1TTjJoMGRlYThYWHdfVWxwTlNyV2hWX1J0cGZDd2FrVFZxcVdGVzRsd3hPMUg0eHRFclBzN2R3RVM4V2gtaDZyY0g0WnJNemZubUZIQl9Oc1NBU082bFRhNDN0MDVKMHMxdFhXVGZhQ01RZkNZVjlwd3lOanJET2tYNVNMN2hHd3RTY3Y3Mk5nZWF4eXQ4RjR2MHBZWmFRVVNFVS1aZjctV1lyNmRnVHZEQXI0S2NIa1FPS3lhdnFLWGRaS0hSeTZEUVVQMXdKMlo5cjNhRTZMUkwyM3FhWFNwdU9yOWNERnNXT1hLOVdkamN0MkJIZzBZWnBMNV9JLWlR?oc=5",
      "fecha": "2026-07-30T07:00:00Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYTlvNVExdjhVRE1iMGc1ZzBtNGF5eDFRMlBDaEVzbWM4SWY3dlpZMHdTX3VhZWZtRWFvUFZVRGlqZDVIWjZqcXdDcmtVNkxtTEEzWlkwRHFFa2lmdzFQOERzbjAzYzhJdWI3VmRiNU11M2Ftbzl5U0ZtQkxfQU9ZekZBTEpGcTdnY1ZRVUcwZHFlREo5LVR2WlpoY29GMGlNd3MwazdRMUJ2cVhPSGV2MzlsbzRCSFZPaXhvSE9uRkJnZ9IBygFBVV95cUxPNkxObl9FbTExUnR4MGVSaHNvUE1raTAybFVYZjhGd0paZG5pLXhzeHA5VkZkYmtHbkNjVFhtMFJTRlZsVGF4MC1zdFNWT0dJbVlwZUZZZW1FT2JoS21CSUNyZXE4ZGdZNW5VcHhyT2trNWNkWVkyWTFRVzFrUGd3U3dYY3dNTzh2Z3lVUmpGRlVsRmY0UGhMQmM1U1ZzR1dPLTFuQ1UwZDBCOFRhWkxDeGNzX0xDRzdremR0eDlyeEo1TzdsYkJGUkVB?oc=5",
      "fecha": "2025-11-19T08:00:00Z",
      "medio": "La Izquierda Diario Chile"
-    },
-    {
-     "titulo": "Latam cancela vuelos de manera preventiva ante negociación con su sindicato de pilotos y el riesgo de una huelga",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXZQUUNGUlFrMFRGdDY1bHphTE10WlZHMi1lTmRXdXVEV2ZjNFZucmxMMC1hQmM1VXhZLVU0Ylp6UUZlYTlZOVNxbEh6QW9VX2kzWHdVdkNZd29reVF0MkdCaEhSenQ4MGFkaUJDRld6MDhLcmtXMDAyZkt4NTByRlprX3NfdEFsZndWUGV3UXkwWXNWRktPYWZNM3JlNGJLOXZfX19wS0VVNUF0WTNuR2p3?oc=5",
-     "fecha": "2025-11-10T08:00:00Z",
-     "medio": "Diario Financiero"
     }
    ]
   },
@@ -400,12 +400,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmVxS1FRblpwZUdudUU5SVFOQ0toN0ZUdWtGQjBnMmZfVWdNcXNFYlk3NFQ5RklON2VFUEhGdVkwbHI5dDdOMTR6ZW9OQnNFOWR1ZjlVQ3d2SGsyUUlnbGJNNWIyTHlOX0tINTg3dFlKNEhMSkhiOUNlYmlnVXM5LTJYY2QxMnhJc3JWZHNiT09fQlBVQ0lXVGdSanUzOFJ3bTF1d2hfU2o3T3pDWUtMSW9naw?oc=5",
      "fecha": "2026-12-24T15:47:16Z",
      "medio": "Ciudadano News"
-    },
-    {
-     "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
-     "fecha": "2026-12-22T14:40:26Z",
-     "medio": "CNN Chile"
     },
     {
      "titulo": "“Ellos son un Gobierno clasista, de la clase más rica... Les encantaría que no hubiera 40 horas”",
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWpMcEdsZ3AtNmdORzMwR3NiYWVRRDhITTd4bmVPM3NoWWctS0pYSVZQOGgzVXJqOEZ4d2lHUDhzaDdXbm91S1pVUFNrejZ3a1ZHSHEyLWlsMGxsQUlmQkd6STh4ZFYydmFGSEtOaUJPOG85czc0Wm05SmtGMGVJRmJ1WnB3QjFDMDVrOFNsS2REa0gxRjFtbzlORDRsVEdSOVVWX2NQUUV1NVA2VUtaTGg0enFRbkhCYldoSHczRzVSbWNlMUg5SnhEd2lyTVZOa1FJN1ZQOXVpZw?oc=5",
      "fecha": "2026-12-20T15:42:16Z",
      "medio": "CNN Chile"
+    },
+    {
+     "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
+     "fecha": "2026-12-16T14:01:44Z",
+     "medio": "Revista Logistec"
     }
    ]
   }
