@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T20:27:53Z",
+ "actualizado": "2026-12-27T00:00:08Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -408,12 +408,6 @@
      "medio": "Canal Sur Patagonia"
     },
     {
-     "titulo": "Clase magistral presencial en Liceo Técnico Profesional Juan Pablo II, en el marco de el primer Curso de Monitor de Seguridad Minera en la región de Aysén.",
-     "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbEtXd3VsNnpjNmxoSWZadWxtWnFGLXVpZmROQnhUMUZrZ2wycmZpeVJtZ1RhTlBZMFBUUkRxN1gwVTRjeWk5TERsZzFISlpPcG91ZGlMZlRGOVNESjVKQTdfTThzZDFPUVhXMHhnNVdzM0UtMjdBeURQcGNxMk9RaVRNdFRTZEZTS0dxWHo0OWFyaS1CRUJ2XzJBV0lzcDMyZFNWYlBQeGVOV1NDaXlUVS15cWFGU2JSVURRZkl1ZzBNNWE5a25aMzA2UnFrbDBkZkcxZGJhTE12OW1yR1lNak5XUTdXZXRRcTk0dGhVVXg5WjdTTndHcHJhTkhqZVVpaExrcEtCU3VQVjZMUnUxM1c1VVpNQQ?oc=5",
-     "fecha": "2026-11-03T08:00:00Z",
-     "medio": "Canal Sur Patagonia"
-    },
-    {
      "titulo": "Seremi de Minería y Sernageomin de Aysén inician reuniones con empresas para fortalecer la seguridad minera",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1ZER2ExaFJYMTl0YUp5STF4SGoxWEFvRmUxcXE4S05PVmxoRWJCYTNTZ0RXci1lQ2RhRXdORzFuMHZ2ME40ekpISF9DbS04ZXloVFNFemdvVWhibXVEaDV4aFlMcDkxTzNud1FXMjZfZzR4eFNYV1RkQ0hJYjBkQWkzSUVJYlV2b050dm8zUElYS3BBdE5SUWU0LXpVUGNVOTZzdWc3THJRT0hiVUJxOGgwcjMxVlFBb0ZoLXZhV2NoenhWd0xSeGx0Z0hjMWJmR2VGRXBieXVKQ0HSAeMBQVVfeXFMTml2bzVJcm9meHpnWDBWQU95YjI1VlhGcjB4QVcxc1FwSFVOanUta3g1SDRzUnZDRFZ0RXZnMDFHN3A1VUtiMWp5N04zTE56MWYtd19qN1lQeDZlM0x0VF9RYm1kRVlfQm54eVZvSHlDeDQ5eDRLTFNRaXhPXzhQMkQ4NkI5a01WUFp5bWp3dmVZUmFqRTBqRXFGS1JSazRSUnh1QjBkQVRHNEVTa3pGVnRGazVMY0hrMUZqMXV2dlJzXzkwSUx4dVFEamQtYzk1NE1WeDlTTmE2aFh3MUhjYWN2YTQ?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
@@ -448,6 +442,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX0lob0xDUmlJZm1FcnFFS1kzb2xNeEF6ZVlDWUtsZ2ViNllSTHdsQXdDNzN0ZjFMbG81NC0tbjVZZ3Y5SGNKYUZGY0pzNnE4N1BtZWxySjBNRTRobWF4NE1vcDRhTE9pdk84Vm9VcnVIYVUzMVdPSENoZUlkVF9tcmxfU1k5UUh6ZmRnWTBxVXVoMm13djJHWTNqakRIek1VZ0FTYlVXdWlOT2hwMjh4NWx5amgtTGJ1SUU0X3Y4Uzk0YXd6dkdRZlY4TXU0V2ppbGJ1TlpJZkVwVjhDb0NN0gHnAUFVX3lxTFB4QUtreXZXNUpJd3Y2YXhQUG1zc21nM3NVVVY3SUkyamE2M3ZHQi1lLTNhNGFkMGhyV29XdEczaDVwSTVEVzZDOGYzS1NtMEp4QkZCLUh2bnhudkd6d3ZzelVnSDFzeUJ5SXc0N0lUQ3hNQU5nUS1TZjhXazFYMUp1LU1oSVNuY2ZUOXJpbTR0UkQtaHZyWnFsZmo2c1FuZVFJcW0tR1EtR3NEMVhsRUVFRE8yZnRQdXNPMnowWGdJdjNtS1NfTkdEa0F3TkR2YWtzbTFBWmFHMWFVSGY1RDJqUU8xbzlSNA?oc=5",
      "fecha": "2026-10-15T07:00:00Z",
      "medio": "Radio Las Nieves"
+    },
+    {
+     "titulo": "[Opinión] Oro aluvial: una nueva oportunidad para Aysén",
+     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZXIydWNFVlhTYjl2NEtINUpHRFFPTV9xSTlIUUV2QzZpSS1UOXloVHNqbmd3VFJ0MUZRM2dRTGF0Y3h2c2xxSi1sZERqLTEyZmVPUVdrM3lxR0dyUlVyMlhaNmoxLVpmSFpRR0c3cTdXT01lM3NtREQtR2xfZzBUdUJwclhEcjBPSDVVQ2JFWQ?oc=5",
+     "fecha": "2026-10-11T07:00:00Z",
+     "medio": "Radio45Sur.cl"
     }
    ]
   },

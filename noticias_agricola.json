@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-26T20:28:12Z",
+ "actualizado": "2026-12-27T00:00:28Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Paula Errázuriz aborda los prejuicios al vestir en Chile: “El estilo es experimentar, es atreverse”",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnEzQ29meEMxZUlfSmc4TlpxRnJIYXVwYkZ4UEE5em9sMk54VXR1V01mVUJpaVoyV1lMU3lUZ3haLXR4QlZheXMtb2dzT1BRNnJGU1AxRUZmOUYxc3ZMdGtsVmZFNzdwUDNYMmhjZUhWdHVWN3dJelJKRXN0QWF0TWtsREU2MmxnX2hsZEM1eGRBM1htU1EtNGsyMDdWVG5Qa1VtNXZJWHBCWTFkcXdRdUZLdTFyMVVZNEprd2I4YjJyQQ?oc=5",
+     "fecha": "2026-12-26T20:03:39Z",
+     "medio": "Radio Agricultura"
+    },
     {
      "titulo": "Ministro de Agricultura responde a cuestionamientos por orden de eliminar lechugas",
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTRIQW1ZTFBFVGpyT3psdl9sa0ZsZThGM19GOGxubllVb0lTaEw2Tnc5V2R5QVloMkJTdUVQU2RjNlZqTTctR3RQRFQ2NWV2SWRpYnhGN1JNMGJYVHgtNlhnM1VDVGNHc19qaDlXbTcyLWhBTXFCTFJKN0RUV0t2RmFGZjNOanl2Z1NOZFdzT0RTSTZpVmZtcllWLVNHdXFDZFAyWTlaTU1BeFJObHlkaWxmSE96X0Z0clNZYThuUHctLXMy?oc=5",
@@ -37,9 +43,9 @@
     },
     {
      "titulo": "Chile: Actualización agrícola y sanitaria respecto al caso del Río Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc21ycVZoMkZBQS1rdFhWR2Jla2RKamF4VzJ2RDVZaldmc3F4ei1LN1V4cU12UkxXYTN2ekF0MXJ1VUttaDBLcExuN0tlY2poNlZpTFVCRkFJZzBfRE55VlV1T3h1cGZIQmNfMm9sMUU5TmR3R2hZZjhYeFJHYkREU1ZpTllxc0ZTd0tFQkxrU3FHT083S0ZxYWQwdk9ReUhOc2FJc0E0TjlHYUFTTEVEQ2lBSmxwc3I4UnU0S2hSVW96emlGT0ZpTk5wTmwyYTB1?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeTYxUVI5d01pYUtQUHQycWNoQ1gwZmM1YVpMLVdSSGpUN1ZxS1JkZHZhekJZTG9BMy1tY3ZwU2NHam8tMzdEQ3NpaGlqTy1USk9hTnh3dDdGUlZoSFNmUHl1NmluR0R5U0ZZbXZWS1RGZFN0Y0Z3LU1EVUpCdHM1c1BjdXhLdmJwSW4wLUxRamc4aWRiN0dpUXVYX3pYb1ZmOTVyVEh3eTZDYzV6YmVjTjg5RDgwZTBLS1pjSHBDZWZsbFFpYW9QYlc0bjN0TW5u?oc=5",
      "fecha": "2026-12-25T21:10:01Z",
-     "medio": "Diario Laguino"
+     "medio": "Diario Futrono"
     },
     {
      "titulo": "Bocatoma del canal Mallarauco reabre; 36 eliminan lechugas",
@@ -66,6 +72,12 @@
      "medio": "Tour Innovación"
     },
     {
+     "titulo": "Agricultores Unidos de Chile: \"Quien contamina debe asumir las consecuencias económicas del daño que provoca\"",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZE1od2U5alNFemdXZ1Z1NEF2MDE1dlpzMC1VRnRGRERVQXYzckF3cDk4bzlrR2dVWXlodWdNSWg0OGxTYWZ6amh2Z2tWbUFfLUFiRV9sNmEtWTMzZXE4Q011SncyN01iY3BHcE9Xdkt1LU5kQnM4YjZET1gySElQb0RXMFdiVDh3R1YybGZtNDIzU3FENlRUZnVhRWw1ODV2RElUX0tZSThIX0xmUzVra1J6QVc1OUswcVd4TFg3YXlpMDdoZnNaUm1VQ3lENnhJSWZDMnFBMkJCV3pQUzNnV1R3?oc=5",
+     "fecha": "2026-12-24T22:00:00Z",
+     "medio": "El Desconcierto"
+    },
+    {
      "titulo": "INDAP entrega ayudas a agricultores de Paihuano afectados por deshielos",
      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOU3FDWlJCYjZxVVM0R3B6OHZ6VkF1czY3aUQ1NHhVdGRMenZTTUplN2VnWDl1SzZ3djlNbzFYNmlzOFAzUFRBdXZQa3VHaVMwOU9CdDVDeWFZYWcxX05weGd5Rzk5NE5iVVVqOTFYS1Y0WEs1S2xFTG96QUZ4dEJTSlNYTU5EbjlRQUN2Wm1hbEQtOHFhVVZ1enRKSVRZbUlSc1VteW43YmR6T2dXY2Z5bg?oc=5",
      "fecha": "2026-12-24T18:20:27Z",
@@ -82,18 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMmEyMm5WelRNN2JJbDZRT3Y0a3ZlOVRBOWR0aVlGVFdIM0NtS09jczNxZjFuOHUtbHhXS3lxNnkweWtsMThDOXpaN0gyUnJhWG5TN3FSSDNzZ19JRzNHUjY0a1VaVUhSek1LWVUxZlJPR1BqRzhOMTE0MFl2MWdfcl9KcEptWThhLWNFV29kX1d6Q2k3VzFYWnc3eVhRTTg5c182R3ZGM09NNFVPdmtkVGgxaVA5ZGdPM3kzTlR6ZjJldWMxUnFMVXBYa0JIX2tMamx2TUp0bnVaYlkyTUZFdjM4clpfdWNTTGpLNE5tOHFjUFg3WnNVbElBdU9NbkZkYndkRk1vVGlUUdIBqwJBVV95cUxQaDZ6SFM2bGtVNzBvY2tnOTZXSm80aFJfaVVucXdDZHRmU2dMT3RFWmtKZ21iNFZVeXpmMjhFd3BmRlRUQ2NMcXhWb0ljdjZaSHdtbFZRLVJGNW5hbkpyb1c4UENZUkpMbVRvVVhmZ3JyLXZzQlFiSTU1RDNKSi1scmprTWlEbFhLQi13ME1Lc2wtSUhDSDNPOGQwZmNjcTRkeTFIMFZEOUxfM0tUcW84VnhhcVpRTTl1S2tpV01hVVlIOFVEalVtUUZzemY1WWlKaDVEY1JPVllreWZ1RHdfYTZzdXctMDVTeVdxU005cVNqUzc1Mml3ajhEVEE2cE04WnNkTjJNV2V3V0VfVElxdG04eWNZdjVOMTV4SkVDSzJYQS1qV3VWeFFSSQ?oc=5",
      "fecha": "2026-12-24T17:07:06Z",
      "medio": "La Tercera"
-    },
-    {
-     "titulo": "FIA cumple 30 años impulsando la innovación agrícola en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDhoVmVKVFB1LUpxeUc4eHhkUHpCWFlYRGJNMHlCV2ItZFVQV3ZGUTkyUjlLTHNkUEZqLXVuOEZRdjU5SFF2dl9qS1Y4UHA1ME1qNUFsUndNUXpYVmM5bG5mazFRWFBvRGhNdnRDdnJkb0hoVy05T2RDRE1wWm5KZDR0TUpOU00zSGlOd0s5Y0NjVU9oMllGbQ?oc=5",
-     "fecha": "2026-12-24T17:03:30Z",
-     "medio": "Portal Metropolitano"
-    },
-    {
-     "titulo": "30 mil hectáreas agrícolas sin riego: este es el mapa de la zona con las 19 bocatomas cerradas",
-     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbERsUUhTTFhsYUVBOHBNQVZ0RWpvMExYQVhxNkRpa19RUEVWR2xRWlRtN3kyMnFwOTBPdUNvMlFkVkNNSS1HeTJfT1NuTm9iRlAzRVB0X0w3UlJGZDVlaGhZbGw4TU4wT2hKSjdRVXdJRzEwTWljeFBLQk1nT1lPZ0ZFNFdSbjAyUURuLTJCaXpvLVFTY2E2cDdOY2NyakpXbnJN0gGoAUFVX3lxTFBwd0RfUXJZNnJlZER2RFVfN1AxamJkYWlwMkJhcF9zcmlGekpSWC1QQXBTZFFHVWRQcGxZOWdoTDVCSjVCWGlCMnZWbjh1bHNTaEZOUnptYWRTakNwa1FBaTZjbUxfMWJ4bTlTdDNyeGMzMmNzck04bEtsMEdabklmQm5uN0tka01DY2hMY2JBMzd2OHJSeVlFMWkxeVZIWVpMUDlRZTBjRw?oc=5",
-     "fecha": "2026-12-24T14:38:00Z",
-     "medio": "24horas"
     }
    ]
   },
@@ -325,9 +325,9 @@
     },
     {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTNSbUUweWE0b0JfdVIweWY3aXEtZlR3OXBjd0hKZ2NSVmYyZUx1X01EeFh3MF80V0VPcDdSZUNKZVBPbzVaU255OFFuZFh0aks4aXVoUjNIT0J1OGxxLUd4R0NKZjhaQ3hyS3Bwc1dhZTY3SWdVMnVpVTJIbG5HaFA0TTQwSy1YclFKdmJveE1FdUdIU1h1ckRWQQ?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Infobae"
+     "medio": "Yahoo"
     },
     {
      "titulo": "La “huelga de la uva” de California: el hito sindical liderado por Dolores Huerta y trabajadores mexicanos",
