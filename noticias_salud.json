@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T14:00:07Z",
+ "actualizado": "2026-12-27T19:08:02Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -22,12 +22,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVl9QZjJMRTB4WnkzdExJYWROTi1yWU5WaWloWmwyQ09KUWt0LWIzMnhDZ1NhS001SDQ1MElaWmo5Qkd1NTdZUV9QNW55UF8yS2xwYlZvU2NKOWxBd3ZHYXRKWXU3a3czUTV2WEJIRzh1RGlFSkFDcG9MbnBocFFhMGpjal9nVWh1amhrTjVMdDc2REFrU0tZV2RYMVF2Y28zbGtEQUNhc1ZyQndiZjNnaFdZVmd1VE1md2FyNjhpemxUTEJ6dVE?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
      "medio": "Radio UdeC"
-    },
-    {
-     "titulo": "Los centros asistenciales con mejor reputación de Chile en 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORENYUmdkLUI3ZHduYjhvaUxneVZtNEVPYmdWQU9Ya3FGOUpXZ3JlODRfN3M1b1NDSzZUYkdJX1Zpd3MwbUE4dGVOMGdLWnZWeFk1REFiclZSZ1IxdG40THRvVGY0QkFWUzY4c0FYYUpVdENGTlpNYk5DWWh5dWJLdUN3RV9vSXFwVW9EUnBtZUIzR01URzVFaUNsUjR5cE9XV3diR3JyWUVkTGxTTTBwejA2RTFic25D?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Tour Innovación"
     },
     {
      "titulo": "Minsal publica detrás de cámaras de polémica campaña contra el tabaco y deja nuevas dudas",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0FNTkluY3VCVnFRa0dkSFByZjRUdjdDYmtDeUZic0xpY2lRaThiZjBQQmtVaDRfVTRpcEFUS0tqbmZCNFQzd2ZlVElXZVFhTFdEZElsMFpPbkgtYkpQeDZMTzU2bnVlV2g3SWtubjhMc3VkRV96WFBiQmRDTnFLaDh5U2o3VTVUT2swUThENXEyajI3aHRjUkJadE1DZklPeWJMbW13Q2FzdUpoN19oTk5uZWcxdw?oc=5",
      "fecha": "2026-08-24T07:00:00Z",
      "medio": "Diario Financiero"
+    },
+    {
+     "titulo": "Subsecretaria de Salud Pública representó a Minsal en diálogo de Chile con el Comité de la ONU sobre Derechos de las Personas con Discapacidad",
+     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNDliTG04cUlqTzVNeEZ2NEktYUdMUUl4WGF4VWVVRUpCcmJDNF9hbDZ4MWE5bXNZRVVqUEoxMnZPcGRzQWhUVmNKX3A1TUpscnNJUFlCNVBnX3pDbjZqYlFJS3dBSUVRNWFBbHJKTmpoaEhDQTRzRGxJck9wYVhMSmxRS05vcnVJQkx0ZzZsNklZSFlVaUdYSlhheVdVYXNfOW14M01USTBldHVHNEhKR05fTS1NbW5VMHpTajBZYlV3dTlLRklpdVV5aUZRMnpscWtkM0xaZFZQcUdTQ3JsLWlhekZmd2RBYm5QOGQyYWdjdHNqLXBFRw?oc=5",
+     "fecha": "2026-08-19T07:00:00Z",
+     "medio": "Ministerio de Salud de Chile"
     }
    ]
   },
@@ -108,9 +108,9 @@
      "medio": "OvejeroNoticias"
     },
     {
-     "titulo": "ANEF Valparaíso acompaña a dirigentes de la Delegación Provincial Marga Marga por despidos injustificados",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVExUX2pTSl9WbEZQeW5nWUc1UWlVNXBielJBMnI0VHpMQzZPRDlSb1NoLWRDTXRydzlGZzZfYkJYQ2tROVdxYUJFa1pnZWZDb1NhNVA0elpoZ09qeHNsdzlxYTZCQ3N1TnI0dkotUnY0RGV0ZEFhNE1KR0EyWFhTcTV5eGt2OTNwTW5Qc1E3QUptU3plOU43ZGlTVy10ODVaZHNDQThKUE85UFlPczF6MzhpVWhIbDB4YkQ3YjVR?oc=5",
-     "fecha": "2026-12-25T00:15:34Z",
+     "titulo": "Presidente de ANEF Los Ríos participa en la constitución del Consejo Ciudadano Los Ríos 2037",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTN5QTRDNkFGM0JZMkswUGx6UHBYdTZGdU1BVXc0aVVzSTJmVFFZWGpjWnF6bGtGV1NMYVRjcVQwb3kyakpxcXZQMXBZVVFQcEpHX3lqWVp2UmNvWlh5cGFoYndMR3Z3aXpxQUFHXzl3dHJsM29LRlpLbGRBWUVRN2VvOVMydkp6Vng4WVlqdXpheVNXcUlpeXdFM0Z1eDBiQWJXbDVEUEY4cko1b3c?oc=5",
+     "fecha": "2026-12-24T15:13:12Z",
      "medio": "anef chile"
     },
     {
@@ -168,12 +168,6 @@
      "medio": "OvejeroNoticias"
     },
     {
-     "titulo": "ANEF Biobío cierra el año con una jornada de encuentro, formación sindical y fortalecimiento de la unidad gremial",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbFVpQ3RwdUN6YVVXaW0yTE9sSV9NN3g5RjllbVJCM1ItSUVvY1phMmg2ZUxaTlYwdzE2MFN6MExweDJndXR4VnplV1E5RTdOb002dkpwZzNfcU1hT0g4OG9QalFiS2hLMkZjbWRHbzZFT0JxTmEwT0FnOHRlSTM5VTMtOHlybjJyMjF2SHpqY0Voa2FRNUhLMGM2UVRSYlJDQVg2RUNoa1Y0Q202aTdobG1BZmtNcUY5STBUTFRfOURWb1RQdmFpUw?oc=5",
-     "fecha": "2026-12-19T20:20:09Z",
-     "medio": "anef chile"
-    },
-    {
      "titulo": "Chile: ANEF y organizaciones del sector público logran frenar iniciativa que amenazaba la libertad sindical",
      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmNwSFBTWUhua1c4THF4R1ZtXzA0OWdBaDBRekRvUUNRbUJwa29XMGkxVTZaRy12UFBLY0g3Yjc5WDFMLXNhS01qMi1QS3hreEV3eHJiTTBsMVZBMEV0NFEyd3lmWXBlQXZ2YWlCQVpGN3IzX0xWZ25hMFVsNnBZV3RpeHVOYW1lZjdMR3pRMVNfeVBIbHFUWXRwMG5adlhTbUVJN1RqM3QyaklyLW1fX0ZRbENDcW50UHBNSThUM0FaSENtUGlFV2NUMVZRRnJQMHJTVktpaUplWXZVaWpmcDdvcGZ5c2V3U3pmQ3M3MGp6akJCbU1xakZHYjFOTXZYNzl0bTBR?oc=5",
      "fecha": "2026-12-18T18:34:52Z",
@@ -184,6 +178,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV1pqQ3NLNmJmdU9yTzJNd1BIdHVlVUJkamlCa0dob0pJb0VJUXo3X19PTjlqWnNNR1M5Q055TmJHbFFQQnN3Q2VxRGZhWkRCamNsOFVVZjFKYU45WHNQRTBmbHpGSnlHY3VFRV9NX0p4WUJtbXhvVTl3aXVZaG5kSXdqYnJTejZJejdxdzJtVEh5Nk4wNUFDQ3ZzbEp1NW5rSVdEMDh5ZS16c3g3VlFhUm51RmNVX1BjcjgwREItRWJic1E4R0FxOA?oc=5",
      "fecha": "2026-12-17T14:46:47Z",
      "medio": "elmorrocotudo.cl"
+    },
+    {
+     "titulo": "ANEF acusa escaso diálogo del Ejecutivo ante dudas por continuidad del indicador de género",
+     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMVdqUnFMQ2pXSXVtckVic3NmTXltdjVjQXl2RXhPNlJlaWc5STVFQ3BkZjRLNEJ4YUxuTFdsZTdXOVdZU0RsQk53RHcxLWZVRG43U1NUdXdxWld1amsxUm5qMHZ4elpqdlJUblJyZ2MtU3E4VlNtRG9sR0o1ckR3eFgtd1I3RG15LUlNVFkxaDZuY2xRTEd2Mlh3?oc=5",
+     "fecha": "2026-12-10T08:36:12Z",
+     "medio": "Diario Concepción"
     },
     {
      "titulo": "ANEF denuncia más de 2 mil despidos en el Estado bajo gobierno de Kast y advierte posible huelga general",
@@ -197,6 +197,12 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "Cazados por coleccionistas en el Golfo, los halcones se convierten en fuente de ingresos para funcionarios públicos libios",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPalE5Tll4SlgzdHpYN3FxNWg5Y2pzRWZOaFlZbkdFM0NHcEpJSHV0aHpzNmt3SzVjT1J1Y05NRlBteHQxMzZydjVmU29oUTZZNEVhMjR2MTFERnBGdFVBS0QtY2FLOHYzM25NYlNJWC1Hc2pWdXVTNGl6dWRPbWxhNnFCa181RDJxZVl1azdGUGdwTzVncnY4NnlyWTBJZEphTlY4VU9HdUFYZUJPMXBxQWRmQmd1WTJ3TmVLUGRTMUNTb01iSTl4TXpzX2J2TW1IczVNZ25OR2lKZlBpb1BmVGw4bXFkZkN6MVRYYVRFdU1SOHdJalpxT2Jkclg1ck0?oc=5",
+     "fecha": "2026-12-27T14:00:00Z",
+     "medio": "IDNFinancials"
+    },
     {
      "titulo": "SEREMI de Gobierno por reajuste del sector público: “Es fruto del diálogo y de la responsabilidad fiscal”",
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTFR3X2E5R0ZVamlWYzVzc3BRLVMzeFJUaDVSTmgxX3pKZFBtMm1YbmpTd1BpVWRJeEVURmszVllvZXlUYkZydENRcGxDYVpSMTBWcGI0MHdfQm9oUzFZVVl1UFNiU1dXY3cyY1VQQW1DQlVQN3pqeXMzSlBRTUNHUHluNHlwMi1pblRwZ2h1ajlqem5XblBtLXlvLTdMUlAxajIwdEJXdkhvbGlvaVFBVlpvUTdsTTM0ekRpMmo2VEw5VFZJeWxDYWdxSGRvMEtqMUE?oc=5",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ0VfRGFCYkhNRUJpbktqTDMtYkF6Q2UyNFc1N0NpZ2ZYTmxWY25sbUxpV2NJM25sVGlNU1BvMll1SHlYd3l4d21jeEFkc3JpQVNwUVNkQVJvWUR4WVBIeGd3ZG1yNWFjNk9aMUFyakxXRWlTVUJwTlExeGJzYUo3a2xKeDdqbC1IR25FTDFSTUExMko3dGtua3dsazhFZEZnZ1hDYXFtUDF4d9IBrwFBVV95cUxQZkhvT20yeDhFZUZhUHhsOHg4aHhDRDA3a3kzaDhuRDIxWnJoX3VqeHNKNkVoV2VKTUN2XzRNMEx4SmtZRUZBR0RMRVRscE53MFZMT2dXNXNmTGk2OUhuUnROanZuMXBoYlJSSVFON0k1enFJYjhYZEVzaTNEd3BEMkFHaTdkckc1ZnMxUVYyZW5lQWRfRkY2ejFQS1A1TDFhQ1JwbEVhaktMZHVnNV9F?oc=5",
      "fecha": "2026-12-22T01:14:00Z",
      "medio": "24horas"
-    },
-    {
-     "titulo": "Reajuste del sector público: Cámara repone el IFE para cesantes y envía la discusión a Comisión Mixta",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYTR2NE9YOHl6c0g2ckxQS2F6SHRBZWY2TlJWVEtidkRxTVU4N29JSVprOXpIaFZhOU5jQldRczZvRFRMNDFwN1ljbi1aeW5JNzlTVVNpVGtVVGhJdklSUmN3a3ZPS1UzUU1IQ1pialE2U3BURVAtZkNqUlkzT25yZ1EzWkx5d1VuRFkxaDR5MmZoMElucHExbElVVGRLSnhadUItcV90VDE3R3dNU2c?oc=5",
-     "fecha": "2026-12-22T00:09:00Z",
-     "medio": "Puranoticia.cl"
     }
    ]
   },

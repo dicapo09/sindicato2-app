@@ -1,16 +1,10 @@
 {
- "actualizado": "2026-12-27T14:00:01Z",
+ "actualizado": "2026-12-27T19:07:56Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
-    {
-     "titulo": "Cencosud obtiene primer lugar en gestión de personas con CencoFluye",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekJfa2Vld0NwNkJPOWo2Q1V4bW4zZm9hbE1ZZXhKOXVtZk9CSlB2X0RScjNTTjIxU2pwZlZqZllLc1N6aXZST0swb3ZQSVAxa0ZfS3laWjZiallyY2huOUZTV1V0Rzd4X00wa01PVUxaZW40NE9PeTB2VThrZHdHUTdvaGdKQ0xrcEYyMWxKaWZjVTViOEZRTkdtazY4QkdVOTlSc1JlMlM?oc=5",
-     "fecha": "2026-12-25T19:19:05Z",
-     "medio": "Supermercado Al Día"
-    },
     {
      "titulo": "Campaña cross negocios de Cencosud Media multiplicó por seis la venta incremental de una marca",
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSWw3WnNhTmo5U0lUVUFkbDgwVU9MakZ1T0xXUGFsWTR1bzBPWnBMY20xdllKcXNrZDl1eXJubTNvMU9pZ3dGZ2gyS2NFeVRjdzVqdkJremRtTmhxUUxQXzc4RUViMXZwWEJQanZnRHZ1ampWUk1OY09BUTRGMXYzbG1Mb3d4cXZjY04zVGRPLUw2SV9lV0ljRkJBSHk3RXd5S2JPaFZLaG5TbnZkdE0zOHpPYWJ6OEUxWXZZdnJKLTB4UE5QbGVhYkFPYmM?oc=5",
@@ -94,6 +88,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "ADN Radio"
+    },
+    {
+     "titulo": "TRIBUNAL CONDENA A CENCOSUD Y WALMART A PAGAR CASI 70 MIL MILLONES DE PESOS POR COLUSIÓN DE POLLOS",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdXBxWnpPWEE5alFqWkVJa3Zja3BKSlBxN0Zrd3lCY0lLa1VZMERRYWdGZ2dqb1BwV3FwRExqNTR1QWlIQVhieTk3NEJBbXRVYWI3TVkydzRLMG4xOUU2T29GQWJNN01takxTQmxueWpQeHFkQVBDMWtYU0dDQWUzbkdKVm93SEhfa3M0T1pENl9VckJjbjhQTVFMdTk3YkhXNWNOdHV3RmlYTDEzX2VWVUViUWMyM1pnRGRUMHhuNUswX0FydXdSemdTcDlXRm1faHNPTjQxY3M2MDg?oc=5",
+     "fecha": "2026-11-27T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -246,6 +246,12 @@
      "medio": "diariosol.cl"
     },
     {
+     "titulo": "Navidad y Año Nuevo: revisa desde qué hora comienza el feriado irrenunciable",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHlWTXRRLUxBTnFzVTAzZC1nSGNMUDM2eWNBb3pxOHcwblBYVHRNbHBlV0FYQXRicUV3Znc5YXNSYy1ZcU5Wd0VMbnpfNVR4emJhbVJ2MllhYktGSU91VmE0VXlyNXpOUlJjQU1pMTFScnRuYkNadGxBT2VvZUlMblhuOXVFVzNQWHZHV3E5Q25jZ0pyeWNwM0JrX1JqVHFDSEVZNXQxNWMzc0VtXzBwektwaWg?oc=5",
+     "fecha": "2026-12-22T03:11:54Z",
+     "medio": "www.soy-chile.cl"
+    },
+    {
      "titulo": "¿Es feriado irrenunciable este martes 8 de diciembre? Esto pasará con los malls, supermercados y tiendas en todo Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWXZUWGRFRVdfaElMT1JMNTJQMDhvUEh0TTh0Njc0X1ppaW9DNnZHT290N3RlMl9lSEw4eTN6ZmlFeU9vUWlONF9vako0eTlCVjFSWlhaUHlWYXNwbGtHb25uMFRLMko1aS1rVWthQlJLS0xRc1FuWkppMEk2QS05a0hMQ3NoWVNKZ0Nmc2tsOE5nZ1pGQmF4UEU0RE9Ub2haN0o2Vm8tSVl3NmZHR01iMTJKSExrMS13R2dVdVhOeUpWYmk5Ni1UcGVkb0l4R3FmMjJzVEQ3cTlIWjY2TG1Z0gHkAUFVX3lxTE5WM2pEbzVJdzYtemRKYmdiM09aY0hveWd4cFVxMjRIQk42eUEwVkdOMGJwWU9zNE52M2l6R25RdGVvdGJ2NWdSeDM3X1R0V1BrbmNJeVNiMmROMHhjTzI2TjJCbWk4ZjNqNWVPSEh0Q1NmRkJlQXRveFNXaE5pUEcwOHYtTzd2bGtiZlozUTl3NGdJZkZyeHhXT094U3ZWamNEcThORVNVMDROV2hwUjhzRkpOQ0pNQ1pUaVhGVThpRnVOLTVNd09GZzZ5UVJ4el9BYmRfT3A1Tk9tNEc3WGRkM3ZuWA?oc=5",
      "fecha": "2026-12-07T08:00:00Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQN1ctUEU2dk1mX09jQkJacGVrUjlRd0psRGFYSUlfdk12YU1GSHcyRUJZNW5fUUJ6bF9IZHVFT2FfYndGaVpnTVBFZGx6WUltY3VfSE5sTE1ieHJwZVF4Si1xYTZ0eUVyZlI4cVlDbGduX0hFZVVQSXRyVmNsb0RrRjUyZEtzWmZlSlh4VVVRQnJzaTN2RmtFRmotdUxiQUxxRTNKYTI5eEd6aDZnbW5LNTQ5enZvZlMtTmxmeHFBaXRVRVFWejdLd2pmTlJiaDFJSTZLT2V1Y1pZc3Y3TTNNdjdBOXRpdGt0T1JYNEVXZzlhSUM4ekdidnFacGZjMGZDY3AzTGxvbWVySGZDalVRak5rcFRWXzBsdjktbFBhZFo?oc=5",
      "fecha": "2026-08-18T07:00:00Z",
      "medio": "CNN Chile"
-    },
-    {
-     "titulo": "¿Cuándo es el próximo feriado en Chile? Revisa la fecha y quiénes podrán descansar",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWGZXRnl0XzIwRnNld0pidzVLQi1DY0VNMjNEbjhBU2s2TTlmVGRWcDZXM0lWZTM5MktrSlRweFpua1ROWjc1ZEN5ZVhEeG1SUG1WeUVQLWYzQ3BxTGhiOVp4S0xqd1E4T2NwSklsUDczd1E0cUlEd0lJcG1DemZFSGp1Yzd5SW9DcHVMQnNSTzROeFBhVTZ6eWNaTmZmeUh5T2tjWENhbWN2RU9wVlZwYmp1LVBjTFpkemJ1SGV0dXpTUGRZZTc5b2VtTzhRdWUtSTJHMk5XX2dxUW9Sc1E?oc=5",
-     "fecha": "2026-08-04T07:00:00Z",
-     "medio": "Radio Agricultura"
     }
    ]
   },
@@ -328,6 +328,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNkladXJIYVBVbDF2aWdvcU9waE1NNlQxelFOTVdGMzlQdGFGa1E5am1KWmZsdFNoc1VoSzg0czJxWmRHekV4UmhGR3lKclRxQTVLMDJKYmdPUlN4Y09ZY2dzSkxSdlZsTm1aMnlPUmtlejNWa0Q0TUhvbmxvSmJQQ09aaDktRkFEWURQUmM0WnN1RVZtUGdvOHlkMThjU0E1Rk1hVmdOVllZM0ViVUZMV29FcVc1aTV0SERodlNHOEVhRWIxYUk0M25HV21pYll5czNpamlFZTBScTdjcjNJVjFVZkdFWkhZOHc?oc=5",
      "fecha": "2026-12-24T01:31:14Z",
      "medio": "araucanianoticias.cl"
+    },
+    {
+     "titulo": "LAS FAMILIAS DE LA ARAUCANÍA REDUCEN EL CONSUMO DE ALIMENTOS Y COMBUSTIBLES",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2REbm1WSHZIY25nRjF2ci1HOGNpM0Nrd2t0aElNV0d3WEk5U3JrNTJRaWpRaEsySG4xUnVpdGt4YWkyNGUtd3ZfU0pJa3FCdXVkbGJEYlBYcWJ0YXBVaFhzRktoV2ZkMFBESUZXVFNPeWlBSTlfZVpmNGFxUUQ2ZlFZTDFPSllqYWVja1F2aU9RMjlhWmI1VC00LS16ZDRfYy1QV2FvNXpxUFRENXpDRHZBRm9ac2xtT1FjSA?oc=5",
+     "fecha": "2026-12-24T00:47:27Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "MISS VERANO TEMUCO: EL CERTAMEN QUE BUSCA DESCUBRIR NUEVOS TALENTOS FEMENINOS Y DAR VIDA A LA TEMPORADA ESTIVAL",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1RIb1FUSW54ZjBfSUlpTHNFazdYX2F2U2VnY2xRdGJiNDlpQXBMSzVPeUFmMmUwSUZGUkpvN2FBa08xZmlMU2xNTG5iTXJnM3g2cGdWNnM4TGdHeDhXT2R6N29FTzVvMlh6VWYzMmliTEdQamg4ZU1NMF9XeDBFNUJyVXZZZHh1RXB6QVF3NUxtQUtwQ2NJ0gGXAUFVX3lxTE9vVEhvUVRJbnhmMF9JSWlMc0VrN1hfYXZTZWdjbFF0YmI0OWlBcExLNU95QWYyZTBJRkZSSm83YUFrTzFmaUxTbE1MbmJNcmczeDZwZ1Y2czhMZ0d4OFdPZHo3b0VPNW8yWHpVZjMyaWJMR1BqaDhlTU0wX1d4MEU1QnJVdllkeHVFcHpBUXc1TG1BS3BDY0k?oc=5",
      "fecha": "2026-12-19T16:18:51Z",
      "medio": "Loncoche Informado"
-    },
-    {
-     "titulo": "Seremi de Salud retiene más de 200 juguetes por no dar cumplimiento a la normativa sanitaria vigente",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMjFiUHJBM2R2NGFtMDFBRlk0UVpTdkpjQXByaElyZlBYWmNjN0t6Q3NLOXVBcFo3N0hpTVVUczRZMFc5emZvNE40VFpkcU5fWHhINzFYYjVxU3BvVnRCRF9wQndmc0ZJUE5nM2JpdWsyd1dBdVphYnpoTnFKWlp3RGMxUXJHZVI0OFRtRFpqdw?oc=5",
-     "fecha": "2026-12-19T13:31:00Z",
-     "medio": "Alerta Noticias Temuco.cl"
     }
    ]
   },
