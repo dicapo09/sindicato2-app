@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-27T00:00:26Z",
+ "actualizado": "2026-12-27T06:31:38Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Adiós a la temporada baja: Castellón dispara el empleo en turismo y restauración con afiliación récord",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMmJTdjZ0enNYNEhCTW1HRnFObEVReTJ1aS1KWk80bERvcGRid1RWRGhjNmxoTGRiVk5SLWpjaUJDR1djX2NJeWxXMXhXSG1DbmNST2paeG5GeUZ3N2hNcEFvRGlsZ1VmclFBaUR0dUstOE42U3V2ZkE2QW5zdHdVSU9iTVBSUm1ORnhYUzhzd0RudnhuVDRqcFpnVklsd0xBVzRNUWI5RU9jRzFZZzN4Q0E2bFdkV0R3UDZpNEZVa0nSAcYBQVVfeXFMUGZOY25lb2NvME8xaUtfTFR1aXBzYUtVMWJIbnBad0xVWUo3YXJyQXhlX096eDBtNW1zenJ4aUlDWWFCLWM2XzlDczZvMUpLMWg5S1Q5UVh3VDR3bzlMR29fajMtZFktVGE4N0tJeEhrMjFrYzJJMlFSc0NMbmZYX1BCTlIxdl9vUjA5UlFVanRTNGVEYzRfXzVoMEdMRGFnLVJ2LUlsR2ZVX0w5WmxFRlVWbjBhNGl2bUtack5OOU5CNE9XVG5n?oc=5",
+     "fecha": "2026-12-27T05:00:37Z",
+     "medio": "El Periódico Mediterráneo"
+    },
+    {
+     "titulo": "Atraer turistas de larga distancia y mantener el crecimiento del turismo.",
+     "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhSzJJRjlCSUlNME1OTDZ5Q0JzN2w2a091aWNQSGUtQU42aWUxQXZyR2hSRnhpMkVTbnByX3FzdElvbHkxcS1YWUU4a1ZRODlpMW5waTRhRE91RFpLa3plNFE5VktvQ21yLWhfOXZjOTlncDdoN0hjb3VMaw?oc=5",
+     "fecha": "2026-12-27T02:03:48Z",
+     "medio": "Vietnam.vn"
+    },
     {
      "titulo": "El auge del turismo británico en Menorca impulsa la temporada pese al descenso francés",
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQUhidTVDUkFCWGpUZUtmT3NzRTd3MTNIWWpaUDdTaE1aRFl3NHMyVTNVUFBWS0xiRzNmeWdabzYwS1JJczZvQm02QWd2aWVXX08wQV9zMUhsUmtsTU45VVdHeWVVZ0tSeE5venIxdHhwVWpKVlF0NlZ4Y2lEVXJnamFON3VtWHFCUG1CdkNuZU9XMFJGcFE4VHluQW1LeTJDbGFETHhNem5VQkdqbWlkSERGaFkxcXZEMUxVdTZ1Y1puVHpVbF9HMTY2RUMzVDdEc3BF?oc=5",
@@ -16,12 +28,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMm9uSHRGU0N0TFBoX2JKVkdEZm5ZdUt4QVFQOGRBdk5COUNTUGpwOVFaQ3VfbUdmazFndl9rWklCZi14M1ZPbEZsMkpKamwtT3JsNFlqcS15X3dISndZeG5rbU40eVFpWnc2NWJ5YUZvb2ZHbUJVLXJKeWdDVHRkMldJY01GOWdh?oc=5",
      "fecha": "2026-12-25T15:24:33Z",
      "medio": "El Diario Santiago"
-    },
-    {
-     "titulo": "El Niño amenaza al turismo en plena temporada de vacaciones: ya hay cancelaciones",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUWtMaDFaNTNTM0RTT3E1bVl2aWk0RmFxN2h3UTZVbXFUSVcyOTRtOHlBcUZsSU1RZWRHVlQtNXU2S2FocVk4c0Rwa3hIZ3lPdEt6YnJuMDF5bFpmOEJaSmZsMElzMTFDZHhmbF85TjdzZnhFR2lhbXRMNjE4V0V5NjFCTUtmeUw3LUJYLTNNMTJtOVVMbk9BZHY5bE9vNW43SDBBMmpoWERoOHNQRE1TXw?oc=5",
-     "fecha": "2026-12-25T14:25:37Z",
-     "medio": "ADN Paraguayo"
     },
     {
      "titulo": "El Pirineo entra en su temporada alta y dispara el turismo: \"Serán unas buenas navidades y un buen año\"",
@@ -87,13 +93,7 @@
      "titulo": "Sernatur proyecta casi dos millones de viajes a Coquimbo este verano",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0hPbzR2UDV6dnoyamU0TDFxLV93NXJGbHpxR29VMzAtN3JwUDdTcmhDTmYyR0JPdzRvcjRFMjlPeFZHdnpiZkRnZkp1VnViUThqX0lpZlpQc0hISThjRXBWdjZKSFBkMWlFdV9IVV9oa3loejNVc19FSHpaajZVeGVQVER0dWFQYmhnZDlFOWtsUjQtbHgxV1dCbnhBM1hJM1BNaHJuZlNia0ctVFl0bGxEZlJFeEpnVzJmZlU1VXF2QQ?oc=5",
      "fecha": "2026-12-19T23:10:48Z",
-     "medio": "diarioeldia.cl"
-    },
-    {
-     "titulo": "Fedetur: Chile debe convertir su liderazgo turístico en crecimiento",
-     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWNoT3NWdFZvWWpVZ0h1NzhNY0Q2MmpJMERGVmkzWlpGYUxDQ2dpa1VfZTFsU2E5aWotWmFyaXYzc3JzR2twRFZ1cTh1cDZYdjhJUVQ1a0FuNUVQT1hPaFFBb3JkNjJyOVBELUJjb01vMEd0VUd6c2c0dmxQUG5yZHY3QTN3V1N2Yl9BVk43X0NMWWN3djNaX3llM0ZRN2c?oc=5",
-     "fecha": "2026-12-16T08:00:00Z",
-     "medio": "Portal Metropolitano"
+     "medio": "El Día"
     }
    ]
   },
@@ -381,7 +381,7 @@
      "titulo": "Trabajadoras y trabajadores de BlueLink Chile inician huelga tras una votación con un 87% de aprobación",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYTlvNVExdjhVRE1iMGc1ZzBtNGF5eDFRMlBDaEVzbWM4SWY3dlpZMHdTX3VhZWZtRWFvUFZVRGlqZDVIWjZqcXdDcmtVNkxtTEEzWlkwRHFFa2lmdzFQOERzbjAzYzhJdWI3VmRiNU11M2Ftbzl5U0ZtQkxfQU9ZekZBTEpGcTdnY1ZRVUcwZHFlREo5LVR2WlpoY29GMGlNd3MwazdRMUJ2cVhPSGV2MzlsbzRCSFZPaXhvSE9uRkJnZ9IBygFBVV95cUxPNkxObl9FbTExUnR4MGVSaHNvUE1raTAybFVYZjhGd0paZG5pLXhzeHA5VkZkYmtHbkNjVFhtMFJTRlZsVGF4MC1zdFNWT0dJbVlwZUZZZW1FT2JoS21CSUNyZXE4ZGdZNW5VcHhyT2trNWNkWVkyWTFRVzFrUGd3U3dYY3dNTzh2Z3lVUmpGRlVsRmY0UGhMQmM1U1ZzR1dPLTFuQ1UwZDBCOFRhWkxDeGNzX0xDRzdremR0eDlyeEo1TzdsYkJGUkVB?oc=5",
      "fecha": "2025-11-19T08:00:00Z",
-     "medio": "La Izquierda Diario Chile"
+     "medio": "laizquierdadiario.cl"
     }
    ]
   },
@@ -402,12 +402,6 @@
      "medio": "Ciudadano News"
     },
     {
-     "titulo": "“Ellos son un Gobierno clasista, de la clase más rica... Les encantaría que no hubiera 40 horas”",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHhpYk96VF9rOWJSbWdzVlFWajZzOWFDYTl4N2FaNnJWeFV3cXZpZl9KSjI4SkJxc1hneWw4SmJGUTZNTnIzd1J2X0xFeXdfVW1JZ1JzRmJZaFBGZjVNVkMwc2hfcEVZV1dhSURHU1c5RTF3TE1XWlh6dWI1UE5mbmE5d01fcVREbkpPRE9LcnJmQWs0NjNCTGg4WTRHOTFWdDBoSkpPWWR2dlA5YmxlakdnQnBqZU55UElLMWdlVGY3cXN0WTliZl9MemFsZ9IB4gFBVV95cUxNdmRsOTRTOGc5T3RZRmE2UzZqdTdTcW02QU5fbWNDY01ZN2xkeWlGWnk3QUZfeVFVRnZuWGp4MmNGcjdVTlFfSjBuNEtsVk5tYmtrTTFVT3Y4NWwydnpXNmJmOHZHRUxrc2tTckM1dlgyVDlNMVQ2ZjJpc083OG5Bc0ZwQ2xzLWhDRFNNSUo0WVozWldCZG5UbG9PRVoyVmJ2VGo2WDVkekNKa1RHWTYwTjRITzdjZE56Y1pXYXIzaS1fQ2lMMGVsZVFLRmItVUdQV0ZOSFNTTFlEcU1vMUh0dXl3?oc=5",
-     "fecha": "2026-12-22T14:36:20Z",
-     "medio": "AS Chile"
-    },
-    {
      "titulo": "Jeannette Jara defiende la Ley de 40 Horas y critica a la ultraderecha chilena",
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZGYllHTDdLdEdrOWNiaDZ1M0RLSW90MXYyUGRXYXo4cHVya0lfQV9pU2h5dG5kbkZhQ1VlbW8zMDBVN3lJQjA4Z1ZDUFpmRHBLdW9ucm5aaGlsZi1nRVVsc25Zc1RCTHlEYjJOd1Yyc05ZV0RfR0phLUU4Yk1ON2tPblFXZzBoUUltVmo5cURtUy1MdkNsZmREby1mRTJ6cHVZNHNEQ0w?oc=5",
      "fecha": "2026-12-22T14:02:30Z",
@@ -418,18 +412,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWnpDNlh1aGpCd0tjUm9XSEg4UFNmNC1uWFotUEx6aU9JT09KOTl0R0NhOUJmRVNxR3g1YUFWRFVTekQwMUVxMkRwX0liOC10UlZZQ2JPUXBzQ3ZudG9NcjhrZlBqUWhPZ0ZLeXJLTFhZb2Niejh5clo0LWZScGxiNE1GZWVWOUdRSERaWll1XzNCMk5NNGVqZXNEUjd2UEtFTzYzTTJtUklhMUVDNjJYbDNzMUtTRFFDOGJKdjhVY3pUTkFYbE5PRXhXV0VoSnVyNkYzQ1dSMTVmSzIxSHJRVjQwMlFsVHR4TUtrSHZIbDh6Zw?oc=5",
      "fecha": "2026-12-22T13:31:31Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Ministro del Trabajo descarta modificaciones a la Ley de 40 Horas en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVJHQkdMclRNV3BZWDZ0SWdwdU1waWlnd1R3X2NGbmhJMmhIamM3RXloUkpCa3MxRVJFSVByYWJGOThueklsbnQya0FGRTU5MnRFRk1YRzVJOXZFWWNfdlVMU2lrNU1fc19hdG5UbU1GNHhja2hWWFhFbVhCbGhMUExFM0dUbHJqdFdzQVh1MlIxd3dOTHFlZlJPUEdGczBCeUpQbTJRSV95WC0zQzlQT1Fn?oc=5",
-     "fecha": "2026-12-22T00:58:45Z",
-     "medio": "Radio Maray"
-    },
-    {
-     "titulo": "¿Qué pasará con las 40 horas? La propuesta del nuevo ministro del Trabajo para flexibilizar jornadas",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWERtTHNHdC1qOEVNS3RVTmV4R2luREtqNFRCSDd2b09mVUd1MHlTNEVSNVlJdFlVZFNHbW5ibEVISEVJWEo4eEhOZmxBQm9sWGcycXkwVDZhUVdadzdUay1pVElPLUwzdm10UVYycUxsa0c3eERxMEpiLTVMc1dfM2dpUEUtZ3NIT1AwLVpuS0xidEVwTnVFNVNlaHlNeWZkTmQxU2VFSFB2MnJZNnhnbEl0WmhJdm5JMVFQTHZTUUc3a1JEVF84QQ?oc=5",
-     "fecha": "2026-12-21T23:58:19Z",
-     "medio": "El Observatodo"
     },
     {
      "titulo": "Ley Karin y 40 horas: las carreras que cobran protagonismo con los cambios laborales en Chile",
@@ -444,28 +426,10 @@
      "medio": "CNN Chile"
     },
     {
-     "titulo": "Gobierno abre debate sobre eventual postergación de la jornada laboral de 40 horas en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNUF3cXRYMXdwUFVXNTU1aFl3M3NZQ3RfS01HZTJ2bzU0TzdxWXRYeThhSDI3cU53VG1ELU5DbFRwY1RDZVktY09hVUgxRDczMWNtQlBDODJpNnRNWmdIUHp5ZkRneHFtenZjNnlBbnlmOElfWHpJdmlsdTZZSmtqYUZBLVZ6N1pidkpQYmdQM2dURkFWVmdhMGY4V213N1c5RE5zVFBxVHk3LUFLb1NlSnAzZXY?oc=5",
-     "fecha": "2026-12-21T10:44:58Z",
-     "medio": "Publimicro"
-    },
-    {
-     "titulo": "Gobierno abre la puerta a revisar la Ley de 40 Horas para enfrentar la crisis del empleo en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUZJRTVtVmlWN2t0eG5NTEstSVBzNS1kNGRTa3BVZXVVcU1tRkE1ZmkxU3pZOEVpVWNrY29ZcG5fbmdCNG9URHZTNlY5NHBRNWpySkZpZXBSdkpKUmYyZGJnUVNHWk40ZmhLWG1iUFV1NjVjTE9jbzdzeEVlamx2cVB3SGNsTzhkSTlKdXdfTkpIcWs3dVlzTjdjVDdiZTJheEF6MVF2N001YTZnNDdXWVVVUEhsUlo3cFVKMw?oc=5",
-     "fecha": "2026-12-21T10:34:38Z",
-     "medio": "Publimicro"
-    },
-    {
      "titulo": "El Gobierno de Kast propone revisar la jornada laboral de 40 horas semanales",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblZVRXgxYTZucTFCMnFhd0p3THJUd0cydnY0eEVDVUVDS2VMWkFBLVVyUjVLTm9YbUhOUV8zZ3E5Y05KTlZvbHlOUXJYSkMwOEdITV9ZSGNqYlBNMUtabTFEdkFxN3ZHRnl4dmZSQjJIOUdQWFNpMTE2RWNvX0pWX25HMFR4ZEl0MkpLTUJNNzg4WTlOQWI1YjFUODh5RExvOFBtYTBuNGJNMkFwSF84NlhhUnJ5d0Y40gHMAUFVX3lxTE54ZTRpMWlmaDdzc0Q2S003TG02bUJibmlVZW9DMzZzRDVVRDVvYXYzWXpyRFE2UTI4UkhYNjQ1d3NvOHkxTXVrU0p2aDlQUUVFaDI4OGN5anZKTFpTZlUyVFdrMHhtSkV6dXpkWGVpOG01SlBQdi1HZUtxWnNSMjN6Um4zNFBwWDRkVjZla0VnMkJOSUdLWVpqbWRGOVNrcGRJYVM4WnhZMDdLc000S2c3eHpwM0xqSjlNTllIODFnS0YxZ3ZUZ0x2Q2ZPMA?oc=5",
      "fecha": "2026-12-20T18:00:06Z",
      "medio": "EL PAÍS"
-    },
-    {
-     "titulo": "Iván Valenzuela le pregunta al ministro Schalper qué pasará con las 40 horas: ojo a lo que hace el periodista",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWUtpenFOVXlaUkFVdmx5ekJGUktrdVZBVXBhdkJuaVRpblA1U0Jsa1VIUXN1dzVpV3hQWFg1NjNhT2ZDbEM4NEJiTHlGdUU0Qk5sNE1PaC1ucGFfc2RlWmVIWUprTmFzcU5yV1JTTHV1WjZIbXh6U2tZU1owdHBOZmlYSnJXV1ZQY1R6aVNwcElsUGIwX005NXppQ2xwVVNucG0xTTZzaVpfN0JZRjBJZ3FJUWFBRnpaZ1NydmhBRFcyUFZDS0F4amoyV1lBNVRQaG9LSnhEZDFLSlJ5V3Q1X9IB9AFBVV95cUxPM2RJSldKRl95SzN0LU1QYTI5TXBfbmlqa0xwcGRoUHgzLVFiLWxUWUZUU0ZXVXhLTTBzcHpLSWtNcXE2WnpDTFY1XzBfVkJLY0ItUnZsa0JLR25GOXdpQjJSUnNvTUxmUFZOZnc0YndZQTFlV1JudldTMG5FaHN6akxoLTV2djEzU1Z6SkYtWENVdW1qeTB2cE9HaXRITnVNSG5JYmhxWHpodlduUzZER1hSNFA3UzJRNDJsTkR2cWpBb3piYm1yTTlpVUpQdUpja2FLLUxKbHIybXN5UE1RdW16SURZUlBmQzRWRk1PS2x5SmtM?oc=5",
-     "fecha": "2026-12-20T17:44:08Z",
-     "medio": "AS Chile"
     },
     {
      "titulo": "Ministro Schalper abre debate sobre eventuales cambios a la Ley de 40 Horas: “Yo no estoy cerrado a priori a nada”",
@@ -476,8 +440,44 @@
     {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWUpqZmI0STdwNW1xMjJGMHAzM0N0V1RGODhZRE9wS2dtREpZNzV3bzd2Y3hwdTJQeGwzMk54d19iUUhtU2hZRGtzRlZfSTdoSnQzcTc1OTFUWTEzMnF5Q1ZZOUJNTG4tSHZCRGdSUThzb002VU9yRThkelR0djI5Ul9JbS1ETHltOGlOVG5zMzF0SzZob1ZhUVotWWY3TEZ1QTBLT2ROSkl6Z3k0VWVHWlZSUnZGZEtzRG1tQi1pTGt0enNzLUJSTFlKTUFSYTdzY3dVaTAzTUduaHhZdEJpRlpwRGZOSDRwNl9Ec0tXMEd6eFV3aGRiV0xDVHhEbkMxTG05VTB0dXA?oc=5",
-     "fecha": "2026-12-16T14:01:44Z",
+     "fecha": "2026-12-16T08:00:00Z",
      "medio": "Revista Logistec"
+    },
+    {
+     "titulo": "Becker propone revertir las 40 horas y dice que Alemania trabajaba hasta 100 horas para reconstruirse",
+     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOXNvU3J3NWxGVFhuQ05Fa3p5RldNLUNSaHFjNlFNWjM0dEl2bjRtcGFHVGtoenFzOEMybmJ3NGM3WGJvT1dwckQzS29xQUtlLXVmZDZwVXNYa3BNbXM0VUhETEhhWS1va1hvenowcW5hQ2p0NVh0VktJT3dkUHZPS2RWYjlOcFJzYU5ocW96cm5IbzVSRGpBX0RsaDVIeGRQTFVrSE43czFMX3JnNXlkQXl4cTU4TkFtdE5PZEswYWFuWTNpMlNwNVBKVUlsRG9DUnlqOXpCVnpwZ2tDeFU4WVhKMHFpUXVZa2NGTW1TRkJ6Q0tVbXdLUXk5RkhWQQ?oc=5",
+     "fecha": "2026-12-15T08:00:00Z",
+     "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Debate por postergar la reducción final a 40 horas laborales gana respaldo tras alza del desempleo al 10% en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPemhOeVF5QU1lUS12UWV2S082NjcyMUVpd3JxN0kxazVIeWd3Vm1Kdi1RUE9wZzJ6SWM5Z19LcHo2clRiMklCQ1Z2SHppU1p4MGl2M0Z6a0xZV0twbWZyb1ZJY2M4OWI4Q2dzQVdobkxZLVJ3a2NBcW1vM3JNQTJkZEpDZmFFNDdrdHRGUjlBdHhCaHpwU2otWWF4dG5KSHczNWZpd08xV1RfdEZ1UF81UVhON0MxSEhWUktYdzBjbm1GWkpmaHlWOFMxTXpGcWJBeVFzQm9fR2V2c01FSWZOUC1XYVM?oc=5",
+     "fecha": "2026-12-14T14:10:21Z",
+     "medio": "El Pingüino"
+    },
+    {
+     "titulo": "Ley 40 horas: ¿Cuándo es la próxima reducción de jornada laboral?",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
+     "fecha": "2026-12-13T08:00:00Z",
+     "medio": "En Cancha"
+    },
+    {
+     "titulo": "Ley de 40 horas en Chile: cuándo será la próxima reducción de jornada laboral y qué pasará con los turnos 7x7",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGNMVHNkYUdVeHZvNTdXSGdwc29NVVFQSXc4Xzl0elYxOUNaQVBEMnhUV19sbkhpYVVuVzl6OS14Zy1WZE54a3EwU0FqLU9HN1J2WXNrY3VtOEF3MFpocVVsVXZVM1NaeVgyeTBOMjI3djczVTVQdXJoV3UtYnI5OExBVmpFLWJZTnNQX0wtbXJzZnZWcUdzWnEwbW9nV2JzQjlKR3RGTmZ4c21YaDV1eFkyVGh3LWt3enVTWjJFN2RzSUZvYzRnTkVZTQ?oc=5",
+     "fecha": "2026-12-10T08:00:00Z",
+     "medio": "Revista Digital Minera REDIMIN"
+    },
+    {
+     "titulo": "42 horas hasta que el empleo nacional repunte",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
+     "fecha": "2026-12-06T08:00:00Z",
+     "medio": "Diario Constitucional"
+    },
+    {
+     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7: se mantienen las 10 horas mínimas de descanso entre jornadas",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
+     "fecha": "2026-12-06T08:00:00Z",
+     "medio": "Revista Digital Minera REDIMIN"
     }
    ]
   }
