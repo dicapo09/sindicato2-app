@@ -1,10 +1,52 @@
 {
- "actualizado": "2026-12-28T07:22:07Z",
+ "actualizado": "2026-12-28T19:25:36Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Gobierno beneficia con cerca de 1.100 sacos de fertilizantes a más de 250 agricultores de Alto del Carmen",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObk91Nk1aTUtOTUw2eEJPb0FkczM4aHNsaW51c3dtaXJYMVJYTEdwTGtsdEQ3UVoyR1dDYjBta2RoWHlxMUdhZGswMzBlWjIwcll2MWs1UWJyc2NjZHdabkJsZjU1bk1ESTlwLVpidHBDLXhKUUpySGZlYTRkVjZXSDNsYVZrWThkdkdYS21oWlgydUJoRG1lVTd6cjNWTXkwZ0FyTmE0SGU3LWtoREFucDFUeHdzeTlON09BeE5yYklYRDRZeEwtd2Z0TlhoczQzTm5vQnFB?oc=5",
+     "fecha": "2026-12-28T18:46:20Z",
+     "medio": "https://agustinafm.cl/"
+    },
+    {
+     "titulo": "Chile: presión a Anglo American para reparar a los agricultores afectados por la contaminación del río Mapocho",
+     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNDJBa0t5dW8tYjRyWjEtQTVzc1I0WG16NUM2cW5XdlcyZ0RDaXdSeXpsNG52TWVuNzRqaUViYTdjY0IzNzBDbHFYVTVHNXlQT25wd0N2TFdpRERzaHFiYjhrSUQ4dDVkQV8zU3VMTXZlZkdaLUQwU1hldUxQbllETGNuakFiUWdBUENCVXQtdGpwdVRIazU5Ui0tNjBxcTdTZXp0eGFUS3JULV9yUmlaMjNRWlVybkM2Z1dlbW9XTjNhMEVGVmNYb2psNUU0T3Z6dHVnS21JTDJiNzQ5b2VIQmd5bUJjMHVRMERBQk1GYWgxQ25MX2E1dDNwMlTSAZcCQVVfeXFMUHhubHp0a3dPUEFibWpJOE1BRVh0NmMxb0JqZXgwZHR3Z2hhNGRGV1dwMUZJd19xbFFjdkR2SHQxT25XV0VFOV9XNmpDWGpkUld5ckwxd1I5bnRZdlFNbGxQOFhpNlcyeVNGT19faDZYc2lUdzhaOG1tVVBrbXREd00zS052aUltVkc0SVBzaC1BMTdUMkM5b3gxSS1iUDhwc1NWVHVZbGdHa3R3eWxrM3drSloxYXlwQ1dpd0V0TGktd09VSnAyV1FRVkNtWWRfdlU0X2x6bmNEa2J3SWp3RDNaV3JVSWNxOUl6cjQwdUlyNHdGVDBsRVpYZDN0cVNCWkswNFlZTHpBcjFydGRWZzh6T2ViY01V?oc=5",
+     "fecha": "2026-12-28T14:56:00Z",
+     "medio": "Infobae"
+    },
+    {
+     "titulo": "Se acercan 2 ríos atmosféricos a Chile: el 2026 se despedirá con lluvias, fuerte viento y tormentas en estas regiones",
+     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSVZUTkZtMmluckExZnJWSE9OdHR1eEE4MGhHemxyZ1gzdWp0RHNpNU9udVVPODNLRUlyQ0dYd3BqQ1BNZllLcWZ6bWtGV1F3VjhZVTlkX1pyeTVxc3c3aDZlc2RlcVR3VG5ncGdWMFNqUmRSLTR6Z2FmSm04NzdRRUtzT05BbDhiYVZyTVpSYlpDZzhYSXZyS1hRZXVKbnFya1RTWVdPb1dyWk5QbXNKT3JlLWZfbGpESjlBVHVvRFZTZzFLY2RITU8ydzlYNTZGdTlsUjRyYnROWFN5eXNCUk5JODJqNm9MN1dnUUtIYw?oc=5",
+     "fecha": "2026-12-28T14:20:06Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "SAG destina L4 millones para impulsar cultivos de alto valor y diversificar la producción agrícola",
+     "enlace": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4Z09QOTllNWF5MnhheVNZUkNFWFBIamJlcm80T1BfQWdzZk1iN2dQOGE2OEJ4TndGZXA0MTRWSWFGZXlnc0JnWnczN2IyWFJVVWRLMG5YUQ?oc=5",
+     "fecha": "2026-12-28T13:39:46Z",
+     "medio": "El informativo.hn"
+    },
+    {
+     "titulo": "Hasta cinco años de cárcel por introducir plagas que amenacen al agro chileno",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZzkwX0lJQnJlS3dCU3c4QnJRNkw1a2JKd3ppV2RVdTdGa1pxbzBfSGlYU1pGNVJvR2paWnpSS1F5TldaMHFTdXUyU053cDIwR3hOa2NFMTdMTTFPQ1IwY0lqQmd6TGNObnJQTl9lUnRRSE1oUEtZQkh1ek12TUgwZk5udURkcVNjM0Y0SlBzYy1HYlhqSUZucjVIcWlyLThTUWtGMGk3UjRHQmJzdTZxY3JyZHI0R0t5dDBNMDdEM01xUWhteW84?oc=5",
+     "fecha": "2026-12-28T13:22:38Z",
+     "medio": "AgroLatam"
+    },
+    {
+     "titulo": "SAG monitorea fauna silvestre del río Mapocho y pide ayuda para ubicar animales afectados",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUXVwYkRMU0FXVmtlTXhjbUFkaTBaVURWb3QxYl9DVnQ3eGdsMVBiOHdhRUxDdEJUNkdXMHgzeEwyV1hXNVYyYUR6X3RlOWhFeGhoU3kxYTVnb0tORkM5TEJWRkFNV1dnNEhmcWdhZ18wTFZlQWtOYWNzdk96c0ZQVmhrYVVjcF95aDRhS0Jva2tkY25GNGx0VFJtNW9jWDVJdnMxdzROQ0I4ZUJ1UEplNHFjQ3pYd3FNOTVNMGdWeEtxTkNYM083V3R5ckI?oc=5",
+     "fecha": "2026-12-28T13:14:11Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Agricultores de Arica y Parinacota conocieron experiencias de innovación y agricultura inclusiva en O’Higgins",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQnZWZm1OMHJGVThCUWlQeFo2bk8zRTVIVUU0LUY2N3o2cW5PLTQ2TmZqSmlBS0xHUC1nbzVxY3JYMzN1c19YYWRKSHg4NVVPelJ2c0lVX0Uzbk13cnNwbkZtbXJDdlk5bEJRaUFpS0VyUTU3Q2ZNSlRBMGpWYXJjMkhCSUU0Q2U2VVM5NHpIZGZtOGh5YnNpdGRvTjlqaVhFcU9TWi1mVUpmZW5jeEc3MHZIanA2eDhfVkRISkVFeF8xU0FDZlJVUUQ2bUxzNkEyOXVtandtZ2xCT1VNYzFucTgzRHg?oc=5",
+     "fecha": "2026-12-28T12:56:46Z",
+     "medio": "De Mar a Cordillera TV"
+    },
     {
      "titulo": "Agricultura en Chile: reabren las bocatomas del Mapocho, pero persiste el riesgo de pérdidas",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNODl1YXp6QURNaUFzQTRDNURZVU5KeUk4VE9RbEd6T3JwWG9YWGtlQTBKZHNGTXJ6VEphaGJCUjBPWnAwMXh1UkNaMWpjR1V0SEJPX3pER1BiRWxkLUlYSDRTOXBQWmdIazkyQTJ5RjZIcXdOQ204V3ZPSDZGWjZoZEg3ZC04dzJXT2Y0OUNBVTdCQ1pBMXNpTGFYOXVkSHlGeXFvV282MjJWY2hHQmhXSzRJNUo2QXRkQk1Fa2lIMzUtT0l3SEJSZ25FdUp0OW55eEN4YUg1Mnc?oc=5",
@@ -52,48 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVHZHZjYzNHhGTXdTNXlfWXA2NHhOZ2NDaldXNnZrcmsyR0VuOUw3OXp3anlwMmhUeDhnY3lJWEJVdGFNX2M2UGE3NFpZRk9teHhjRmZjanBsQ204Vk85UnppSWI3c0VzRmhhQzZRUFR1ZjQwUDFxaF9MWXV2LUVCczFqVUFfQkcwb1E?oc=5",
      "fecha": "2026-12-26T14:13:42Z",
      "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Autoridades de salud y agricultura en la mira por cierre tardío de bocatomas de riego",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlljTENFMjIzWFpvejh5Y3cxTzhoVGJtT29NdThsZk9ObU9kNE4wbUgwZmRJckdmNWhpaGtOWUxyT1dpeHFsSmM4eWlhVm1WakUyY1lncldONmN2Uk1yZmtVRFJ6bkVEWE5PSjVsMTRyV2owR2tZVmd2MjlzbUlFdXBGS2V5aTZwUnFHLXZmQ3JMYzQ2OHdxeXFhM2tjNkFzZF9LRFAwbFRWRE5GbXFPamV5dHY4Z0hSUjl3allR?oc=5",
-     "fecha": "2026-12-26T14:13:33Z",
-     "medio": "El Clarin de Chile"
-    },
-    {
-     "titulo": "Subsecretario de Agricultura afirma que hortalizas cultivadas en la Región Metropolitana son “saludables”",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQlFZbm5vTUhFX2JRQ1JlbUw1Z2ZhcmFVT3BkSVNPRG51czVSX1hyRGZCMFRwNFVxcUMyTEZBbjNOQTBIVjVFdTNKMzcyRGE1elNleHdMWm5uYlBjUzhQdHZBZzVKN283ZXFOLXdRcE5lcHBTWFAwdmZTOUstWjdKek1tQjAweVN6cE83Mjh4M0hsUjNQeWR1eW9RX1dGQVJKYnpueGFqZ0NGazl5YlBjalVUanJtWnZvWEFZSXF6QlhjYUZCUllRb1NDdU8xRHVJNDdMcjA4c0xTYkxFdGxMSER3?oc=5",
-     "fecha": "2026-12-26T11:43:15Z",
-     "medio": "El Informador Chile"
-    },
-    {
-     "titulo": "Identificados 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV2o3Q3lpT2tYUXRmR21TWTF5aHhqb2FDQW5KeXFjbk9uVC1LWmNlN0hfWTlRMUowTzh6aWxtck5LbGRsUFB5amxFZHBVSVFMVEowMXZrOU9jQjhHR1NxRkNyaWNoOWlmMjM1amRBNVJtYUhJbGFnNXlsS3hwZ2FDTjlxeGVjUWJVRXdES3lEZkYzYzRsaV9rbUxoaXplUVpXdzd2RDNTaDVzNDVz?oc=5",
-     "fecha": "2026-12-25T23:47:50Z",
-     "medio": "https://estapasando.cl/"
-    },
-    {
-     "titulo": "Bocatoma del canal Mallarauco reabre; 36 eliminan lechugas",
-     "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkh2cFZKejBtR3dUOUhzTm1kbFRLc0o4QnFTaWtsT29HdTlIMFlBVTVoWlF3dDh1UUNXaHNkaVBMM2hXUXBDMzNxTDY1MEkydXNRT21ZT3l5T3ctNkdxY1lDTWxHajlIYWVIVDdWVV9ISGNlb191Tmdrd2YzSWVndy1kMTVuMjJEbFFQbg?oc=5",
-     "fecha": "2026-12-25T19:51:04Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Agricultura identifica a 36 productores que deberán eliminar 18 hectáreas de lechugas tras derrame en el Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOFJNd3RRTmxXNjhkc1dkNDNnX2ZhOGpZR1NuRUExTkxobmVoSmxybmFWOEFEUERteE9NTzRWeUFCTjlwd0h0aGU4WFVZOUw0cW1MQjIycEpmXzc3MlVMY2JDVWwtSU5PeU9DS0ZfVmZ4VkdlUXAzWlozdXJvT09nSkROWVYtV05tQ0lWLVlUcl9EYXJzcmRaaUlJZnB2a3RZc1hNU21KcWI1QXZITmNnMmdHWkp0N3VaRWwxTlp4RnE2TVJ1aVR1VmhralpveGMyTWhGRDhJT0ZXVHVEa3ZQd3hB?oc=5",
-     "fecha": "2026-12-25T18:45:05Z",
-     "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "Contaminación del Mapocho: Identifican a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaHFHSjhpUnQtUng0c1JZRzc0dm53cHpITkF2aDJQbGh3Q2RrS0xVSlIyRng1aWJzaGg1OHJ5MGZuUTBXLXNRcnB0cWZ2bXFFZFljUlF0VGJCMUFWTnJ5d19RUkhaX1dvanFQbGlIaHhsVThxR2tTVkM5X1VteEN5N3lWOG16MUctU3ZkcjdfZ2tzemc1LVpLR0xGV2pkUnpZalFxUGN30gGrAUFVX3lxTE9iOW1aTWxGWWN6bWVLVTdwYmxTUlFKOTJ4RVhsWktBODI4TEJPYlNsa3V0Y3VqTmxOaU8wVGhRRE5wbnFNWnVNaWdjV1BsbjRrWDhUamEtZkprd1BxUWVfbGljVlFUWGt1VXZQZmlyTm9SSGFZdFNFb1JjdU1EbmRVcFF4Y1hQX3pqNGxkUU5HRlhjaDVreV9nWEx4QS1QYTJhTE1vNGZFTXpOZw?oc=5",
-     "fecha": "2026-12-25T16:29:00Z",
-     "medio": "TVN"
-    },
-    {
-     "titulo": "Crisis del Mapocho: Gobierno identifica a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUk4QkRuR2trRGJfZjI1MnYxekNvRTFqeFN2d2lSVWxxUmRXWU9MMk9aSjNFSEZIZngwOVdiRnpuMFV5emkwYU5aMEFock1EVkQycGtsb1U4WDZCWEZtM2EzbF91VENjbUt6My1fMlRYdVROdW9SZHVBam5JNWJMSmtCXzB4WENNUU0tUV9YaVV4N0ViNXdSVUlUZTRKTmxRMllabmpR?oc=5",
-     "fecha": "2026-12-25T14:05:32Z",
-     "medio": "CNN Chile"
     }
    ]
   },
@@ -108,10 +108,10 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "INDAP FORTALECE EMPRENDIMIENTOS INNOVADORES DE QUESOS Y TURISMO RURAL EN CURACAUTÍN",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYnk0NjZnNTJwQnZKeGtEajNrWTEyZmQ0ZVA5VDNfeTluRHZmY1kyaDJlaVRGZ21peVlPYk5NaW9nM3hsMktXemNrdFVKSjJiMmNOTEtHa0dWeU1DVWNCa2V5THlkd0gzOFk5eWF0NGdTNVcwR3BSSm1xN3Z2Nzk5RHVjREVRWjNzbjhDZXM2S2tOT3I2S0pva3pVcy1xZ0tKVHhKY09YbWdjVHphWnlJbmhCcUtHaC16RjhNdHZONTZkTVNZQklr?oc=5",
-     "fecha": "2026-12-22T21:34:07Z",
-     "medio": "araucanianoticias.cl"
+     "titulo": "De quesos de oveja a turismo rural: INDAP fortalece emprendimientos innovadores en Curacautín",
+     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaUVFT2hTMWV4c25qa1lvWGdhc1hRaC1MRVRwSGtFc2RETnhMREpmR2xVQVJzUHNESlZZNmNPUnRtYTNYSzczVy10amVxM1pNdGI0N0twQWtaNmc1Mm41RlN3ejk1Z2ZNSk14d0w4bmRieE9PQ3ktYlh0T0JnZ1dVaFJhcHNSSHBNZ05veWhDWnk4VmxqWXBPZzV4V3M1ZnNNTDNpRVdfdW9ZSWVSUmVLdVNYYTB1V2hMYmJyNXVSem9uZjdndXVj?oc=5",
+     "fecha": "2026-12-23T22:01:26Z",
+     "medio": "TemucoDiario.cl"
     },
     {
      "titulo": "Más de 226 hectáreas de tierras mapuche se integran al circuito productivo de La Araucanía gracias a programa de Riego de CONADI - Corporación Nacional de Desarrollo Indígena",
@@ -228,6 +228,12 @@
      "medio": "La Izquierda Diario Bolivia"
     },
     {
+     "titulo": "Temporeros extranjeros tendrán permisos en 15 días en Ñuble",
+     "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0Jjc1djcFN0ekc3NEpULWZRYS1FcXRzVXdCOW8yVTNpZWJCZVlFaWNiUm1xSzlpaUdTbDdpT0N3VWdodWU0X2tlRUhWWllZSnY0azg2Mk1IdXdSQ0dVTjhzekxjbVRLSE15S3ZmdnhKZ1JWdXJJaFgzMEhJaV9fWWJwcEFhWC1CRlJJ?oc=5",
+     "fecha": "2026-10-12T07:00:00Z",
+     "medio": "SanCarlosOnline"
+    },
+    {
      "titulo": "Cosechar riqueza, producir precariedad",
      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tVWY2UVZFTmVjNzdsLW5EX0FqNHZMWGNMZW10Y21UVGE3djdzekpGTC01TzlWbzVmYnJxUmpaNnp4M2h6NUthSGxqWnFkZU00YzA4M3JoaVVXUEFwc0JmMW9xUU41aEdzWWhGTHE4SUZRM0lJd19TaWV30gGCAUFVX3lxTE1Hc3NGSkIwSTFhT0hpYVFWbFViWHJOQ2RxVmJfX0NoQWN6MmRWZFk0LUpRLVN1cmNzN3d5dVNqYkRBTE91dTRSWjNIbDNMWmZoQllUZDFOUjIxNUl1Y1RrSXo3S0RQb19RSGlVREhfYjZOS3dtRnhMY0d0aXZ2MDBla2c?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
@@ -265,9 +271,9 @@
     },
     {
      "titulo": "Temporeros extranjeros: extender el permiso no basta",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYU5TUU9JOUxXOHNZTVBnUUt1VXY2ZUsxdjR2OW5lVzNUcWdxa0V0TnlPVGFaT3o2VlJpQXZzVWRsdGJMenU5YUx6QVdBVDlUVzN4ckpmbUtEWVVRVUNLdWxJb1k2S2xCZTg5dVZhVXBSNXo1cWNfdnl2Q0wxRnBrNFVZNmtyd28tMkMzOXppUUNzUHY1TnZuc2lZLUsxcmZYYUhneDFJX25va3VLdjZJSmpEeTlheVozOVhj?oc=5",
-     "fecha": "2026-07-14T07:00:00Z",
-     "medio": "BioBioChile"
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNk9vV18ySzlrYkUzVU5WbjhhOE12REVCMjBfRHlHUHZqUUh0SjBuMXNiT3lXQjVHU2U0dUNCbHlScGZoQzhkamN5YXJzTlpVc0RnbEw3WU03SjhGbmNSVktRY1dqaGx6aFEybWtTZjctTVhlbzQ1Y1Z2VndzN2NVN2ZReWFVLUVmQjFuNk1aRzE3ejF6RTZHU0lvMUJiTG84V1hpMUFKcUVvaU1pcjcwR2NiU0h0bnM?oc=5",
+     "fecha": "2026-07-16T07:00:00Z",
+     "medio": "El Mostrador"
     },
     {
      "titulo": "SERMIG y Agricultura buscan facilidades en visas para temporeros",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcmlnc2JieWVydXpac0tocGdlelVBN2FEQ29BT01xTUVJZTNBT1VaclhBX1QtRkZiWEk2SXBXZDJyQkotei1Qb29oT0t6M1RWREFBdmMxTS13QVdqem5Db3A5c1JZY1h2dHdoUFFHWkw2OTRpTkowcXY5VGVUWlIzbVdBVU4wVXYtcC1VcDA0dV9aalctMF9tSHZRMXExZ1N3SVHSAaoBQVVfeXFMUG1kQUZidGYzeDBFNDViX0NRZkpfRkRTOUZmQTNfQjBrNGRYUUhnNzFGb2dJUm4wY19mQ1lyRHBVZW5hQ0RMWXZZRkNBeDJOSVZGUnB3S3M3R1JUNURiZGc5UGl4Z0xLYTdxOXBLSUtuTGdBZlI3UTh2Y09lYm9mci1ENlNSX19QaTRNS0RqdDl2M1hoQXljTzRLMXU5Y0N1aGgtMFB2dW9PLVE?oc=5",
      "fecha": "2026-07-11T07:00:00Z",
      "medio": "Diario Concepción"
-    },
-    {
-     "titulo": "Chile flexibilizará los contratos para extranjeros que trabajan como temporeros en el agro",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTXlDZmlER0VYRmRPVDJsSlI4ZzNtNi1hQ3BubG5Ndy00a2JHSEdXdlFIbFBobUVYQlNfZ3A2cVVPTjdkTURZTkRkNnBXTjFqNktYbjk1cExxOElaQU9xVWhOTlFYdUxKN0JXMEVlM2xJenJmbnpNbnBxeENUV291R3BaT0pQLU9ELUxhbHBMRG1NZHV2RmRkNHk2U2w2UjEyVzJXaVVhbG5sQUdBc3BXaEdvSENKREUyTUpaMG95V3JxcmxOWDR1SGtSUFN1b29MY2RISnROeDJfQ1laZUxKNGZyONIB_gFBVV95cUxQcXZWWWJWeTY2bE5QYWFWaXlLaFBjSndTMGgtYmljZUlodjI5U1ZkSURaZFVxa2RZdTFobExuRk9zMklNRS1TWVdYT2h6M2FNdGdTRWJ3MXgxNGdyenMtS0FrOEJzalZDeEhRdGtBeGRXTW1fTnZFbTBET3VBYkVXM2gwM3ZZVzNRVjFnT1lnUXprVk1tR3BqcHBHYjB6LW85WlhxNC1GT3VoZmt0aU91eFM4OVpQVldfRHVUYVVSSFJCR2hDUGU0RVFtUTFiZmdBRGhzRGhWQkxHeEpsdzZVTWgwYmxoM2lrLXJiNURqNXROVHFsS2JuWThTWkRTQQ?oc=5",
-     "fecha": "2026-07-10T07:00:00Z",
-     "medio": "Infobae"
     }
    ]
   },
@@ -396,18 +396,6 @@
      "medio": "- CIPER Chile"
     },
     {
-     "titulo": "40 horas bajo agua y lodo: el dramático rescate de 26 mineros atrapados en Bolivia",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmVxS1FRblpwZUdudUU5SVFOQ0toN0ZUdWtGQjBnMmZfVWdNcXNFYlk3NFQ5RklON2VFUEhGdVkwbHI5dDdOMTR6ZW9OQnNFOWR1ZjlVQ3d2SGsyUUlnbGJNNWIyTHlOX0tINTg3dFlKNEhMSkhiOUNlYmlnVXM5LTJYY2QxMnhJc3JWZHNiT09fQlBVQ0lXVGdSanUzOFJ3bTF1d2hfU2o3T3pDWUtMSW9naw?oc=5",
-     "fecha": "2026-12-24T15:47:16Z",
-     "medio": "Ciudadano News"
-    },
-    {
-     "titulo": "Jara cuestiona a Schalper y descarta vínculo entre desempleo y Ley de 40 Horas: “La ultraderecha chilena le tiene ganas”",
-     "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV1o4ekVzTFlMdnhvSlBvcVN5RDR4YkkwR05rbmo5eVQzeXp5WDYxODFJRy1mUGFlN0hURF9fMlpRa2VrVjdBRnNBemo1T3NGNmhIWnVPZGN4ZkpCVk9WZFVfelFpUVhxYW9rb3NfdDl4TzFRTVRacG9hR3E5a1VxRTRtcy1GLTVLVzR0TThn?oc=5",
-     "fecha": "2026-12-22T14:40:26Z",
-     "medio": "CNN Chile"
-    },
-    {
      "titulo": "Jeannette Jara defiende la Ley de 40 Horas y critica a la ultraderecha chilena",
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZGYllHTDdLdEdrOWNiaDZ1M0RLSW90MXYyUGRXYXo4cHVya0lfQV9pU2h5dG5kbkZhQ1VlbW8zMDBVN3lJQjA4Z1ZDUFpmRHBLdW9ucm5aaGlsZi1nRVVsc25Zc1RCTHlEYjJOd1Yyc05ZV0RfR0phLUU4Yk1ON2tPblFXZzBoUUltVmo5cURtUy1MdkNsZmREby1mRTJ6cHVZNHNEQ0w?oc=5",
      "fecha": "2026-12-22T14:02:30Z",
@@ -432,28 +420,10 @@
      "medio": "CNN Chile"
     },
     {
-     "titulo": "Gobierno abre debate sobre eventual postergación de la jornada laboral de 40 horas en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNUF3cXRYMXdwUFVXNTU1aFl3M3NZQ3RfS01HZTJ2bzU0TzdxWXRYeThhSDI3cU53VG1ELU5DbFRwY1RDZVktY09hVUgxRDczMWNtQlBDODJpNnRNWmdIUHp5ZkRneHFtenZjNnlBbnlmOElfWHpJdmlsdTZZSmtqYUZBLVZ6N1pidkpQYmdQM2dURkFWVmdhMGY4V213N1c5RE5zVFBxVHk3LUFLb1NlSnAzZXY?oc=5",
-     "fecha": "2026-12-21T10:44:58Z",
-     "medio": "Publimicro"
-    },
-    {
-     "titulo": "Gobierno abre la puerta a revisar la Ley de 40 Horas para enfrentar la crisis del empleo en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdUZJRTVtVmlWN2t0eG5NTEstSVBzNS1kNGRTa3BVZXVVcU1tRkE1ZmkxU3pZOEVpVWNrY29ZcG5fbmdCNG9URHZTNlY5NHBRNWpySkZpZXBSdkpKUmYyZGJnUVNHWk40ZmhLWG1iUFV1NjVjTE9jbzdzeEVlamx2cVB3SGNsTzhkSTlKdXdfTkpIcWs3dVlzTjdjVDdiZTJheEF6MVF2N001YTZnNDdXWVVVUEhsUlo3cFVKMw?oc=5",
-     "fecha": "2026-12-21T10:34:38Z",
-     "medio": "Publimicro"
-    },
-    {
      "titulo": "El Gobierno de Kast propone revisar la jornada laboral de 40 horas semanales",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblZVRXgxYTZucTFCMnFhd0p3THJUd0cydnY0eEVDVUVDS2VMWkFBLVVyUjVLTm9YbUhOUV8zZ3E5Y05KTlZvbHlOUXJYSkMwOEdITV9ZSGNqYlBNMUtabTFEdkFxN3ZHRnl4dmZSQjJIOUdQWFNpMTE2RWNvX0pWX25HMFR4ZEl0MkpLTUJNNzg4WTlOQWI1YjFUODh5RExvOFBtYTBuNGJNMkFwSF84NlhhUnJ5d0Y40gHMAUFVX3lxTE54ZTRpMWlmaDdzc0Q2S003TG02bUJibmlVZW9DMzZzRDVVRDVvYXYzWXpyRFE2UTI4UkhYNjQ1d3NvOHkxTXVrU0p2aDlQUUVFaDI4OGN5anZKTFpTZlUyVFdrMHhtSkV6dXpkWGVpOG01SlBQdi1HZUtxWnNSMjN6Um4zNFBwWDRkVjZla0VnMkJOSUdLWVpqbWRGOVNrcGRJYVM4WnhZMDdLc000S2c3eHpwM0xqSjlNTllIODFnS0YxZ3ZUZ0x2Q2ZPMA?oc=5",
      "fecha": "2026-12-20T18:00:06Z",
      "medio": "EL PAÍS"
-    },
-    {
-     "titulo": "Ministro Schalper abre debate sobre eventuales cambios a la Ley de 40 Horas: “Yo no estoy cerrado a priori a nada”",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWpMcEdsZ3AtNmdORzMwR3NiYWVRRDhITTd4bmVPM3NoWWctS0pYSVZQOGgzVXJqOEZ4d2lHUDhzaDdXbm91S1pVUFNrejZ3a1ZHSHEyLWlsMGxsQUlmQkd6STh4ZFYydmFGSEtOaUJPOG85czc0Wm05SmtGMGVJRmJ1WnB3QjFDMDVrOFNsS2REa0gxRjFtbzlORDRsVEdSOVVWX2NQUUV1NVA2VUtaTGg0enFRbkhCYldoSHczRzVSbWNlMUg5SnhEd2lyTVZOa1FJN1ZQOXVpZw?oc=5",
-     "fecha": "2026-12-20T15:42:16Z",
-     "medio": "CNN Chile"
     },
     {
      "titulo": "AVANCE DE LA AUTOMATIZACIÓN EN CHILE: STG PROYECTA CAMBIOS Y DESAFÍOS POR LA LEY DE 40 HORAS Y LAS EXIGENCIAS DEL E-COMMERCE",
@@ -478,6 +448,36 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
      "fecha": "2026-12-13T08:00:00Z",
      "medio": "En Cancha"
+    },
+    {
+     "titulo": "Experto propone un \"gatillo económico\" para postergar la llegada de las 40 horas laborales",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3g1TFYtWkg4RlZBOTlqTVV0cnJ1Y0RGNWRtRE1ndHg2VnRUNG8tdTRQb29ycWQxSm1MOURxaW8xclRHYm1kUEZjQ0hUZWx6YkxoTUNYLXNSbzFlRm5DZHgybUpjWU9JUXVxRzlaTnlPMmpjRkhRTHpfNWxsODN6VlBpeDJ1NjhWUDRpbTBKRzZhdnJCNFhfRmdBX2p1alFScXNwQ05OMlJyR0UyU05PUVEtTDZ1ajl2clhDRlBEeFZycEVBbUszUlhwU1NZVnF3REx4ck5YOTdmdFlNZ2k1ejhpcDHSAYwBQVVfeXFMUFdKSlBjXzJVUloxOVo3cnRzOENlNzFweElrdmFUeFdCeGJNM1hfR3JrRWd5REdNZ1JJcDNqZVJ2QkM3cUxSY2pha1B4RmxfbmN5MnB1ZVUteUhnQjlNaXk1Y2tORllVWGtYRnExWHgySHQ4bUp5cVBrTzNuRUFGNWdXWGplQzVTY19SRGY?oc=5",
+     "fecha": "2026-12-11T08:00:00Z",
+     "medio": "Cooperativa"
+    },
+    {
+     "titulo": "Ley de 40 horas en Chile: cuándo será la próxima reducción de jornada laboral y qué pasará con los turnos 7x7",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGNMVHNkYUdVeHZvNTdXSGdwc29NVVFQSXc4Xzl0elYxOUNaQVBEMnhUV19sbkhpYVVuVzl6OS14Zy1WZE54a3EwU0FqLU9HN1J2WXNrY3VtOEF3MFpocVVsVXZVM1NaeVgyeTBOMjI3djczVTVQdXJoV3UtYnI5OExBVmpFLWJZTnNQX0wtbXJzZnZWcUdzWnEwbW9nV2JzQjlKR3RGTmZ4c21YaDV1eFkyVGh3LWt3enVTWjJFN2RzSUZvYzRnTkVZTQ?oc=5",
+     "fecha": "2026-12-10T08:00:00Z",
+     "medio": "Revista Digital Minera REDIMIN"
+    },
+    {
+     "titulo": "42 horas hasta que el empleo nacional repunte",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVFrQ1kzLTludXVCMFdfc2JHQ3dQb1RkVmpQaU9DTlJpTGE2Zm1tMVUtMmlaZnNFTks5UTUwTjdYZWxEOF82aWVvcHVxV0xndFQ5WHROQ0ZDTWJsa0N2Q0lTVGduaDRNSEZUc2hMM0dzSG1XdWNOYXlmdWhRaGJmbTRMQXBseTJGZXVtSGJ1RllzREViSlFTT3BxRVVYZklpd2c?oc=5",
+     "fecha": "2026-12-06T08:00:00Z",
+     "medio": "Diario Constitucional"
+    },
+    {
+     "titulo": "Chile establece nuevas reglas para autorizar turnos 7x7: se mantienen las 10 horas mínimas de descanso entre jornadas",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
+     "fecha": "2026-12-06T08:00:00Z",
+     "medio": "Revista Digital Minera REDIMIN"
+    },
+    {
+     "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
+     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
+     "fecha": "2026-11-30T21:17:13Z",
+     "medio": "anef chile"
     }
    ]
   }

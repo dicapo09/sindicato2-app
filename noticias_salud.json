@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-28T07:22:03Z",
+ "actualizado": "2026-12-28T19:25:32Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
+    {
+     "titulo": "Impulsan ensayos clínicos en hospitales públicos para acercar terapias innovadoras a pacientes",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeWdCRjhsTE1PVnBRem9YZnNSM2VWRlVVRy16bVo2NlVraFc4cTAzY2NJbFphS0d4YUY0OG95bmlyYVg5aDREeHMzLXpqYzI3Q3dxUWZUTkowajJoVlItUENpT1RXX3RRclhTODdKVnB5QldzVHI5M3pQUUVQVzl6ODZ0S25QM0dwU1hIVTVNdjlNVjJfTXdaVFk5dElxOUdzZnA4OW8wNXJNcm5fLXpjTEhhb2xZWmFEdGZ0b2FhcnVYcFF4Vnlva0k4VHVodUtSbmpMZzc5S3dBNk1jMDVB?oc=5",
+     "fecha": "2026-12-28T15:03:12Z",
+     "medio": "Cooperativa Ciencia"
+    },
     {
      "titulo": "Hospital Militar de Santiago, líder en reputación a nivel Fuerzas Armadas y de Orden",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSUR3Q1JXaTRjSFo2aWo5aVVNMllqSzRwWlp4QkdXVGZBWElHQVhjUUFZS1R2Z21jLUxaVWlTNW81Zk1pbVJ3VTNjOWJHeHNUbXBLNTFNNVdCQW9UWkNRamNVb1laSnVUSjhBQk1mMmx4bkN6RFlpTndCd19wZGQ0bm5TaENOT2xPdG1rdW9fMHo4eTBhTDdZS0lwUEVHd1hucHVGWGFOdnJVbml4NWdoUzU0M3RQY1NwMlFraw?oc=5",
@@ -22,12 +28,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVl9QZjJMRTB4WnkzdExJYWROTi1yWU5WaWloWmwyQ09KUWt0LWIzMnhDZ1NhS001SDQ1MElaWmo5Qkd1NTdZUV9QNW55UF8yS2xwYlZvU2NKOWxBd3ZHYXRKWXU3a3czUTV2WEJIRzh1RGlFSkFDcG9MbnBocFFhMGpjal9nVWh1amhrTjVMdDc2REFrU0tZV2RYMVF2Y28zbGtEQUNhc1ZyQndiZjNnaFdZVmd1VE1md2FyNjhpemxUTEJ6dVE?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
      "medio": "Radio UdeC"
-    },
-    {
-     "titulo": "Los centros asistenciales con mejor reputación de Chile en 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORENYUmdkLUI3ZHduYjhvaUxneVZtNEVPYmdWQU9Ya3FGOUpXZ3JlODRfN3M1b1NDSzZUYkdJX1Zpd3MwbUE4dGVOMGdLWnZWeFk1REFiclZSZ1IxdG40THRvVGY0QkFWUzY4c0FYYUpVdENGTlpNYk5DWWh5dWJLdUN3RV9vSXFwVW9EUnBtZUIzR01URzVFaUNsUjR5cE9XV3diR3JyWUVkTGxTTTBwejA2RTFic25D?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Tour Innovación"
     },
     {
      "titulo": "Minsal publica detrás de cámaras de polémica campaña contra el tabaco y deja nuevas dudas",
@@ -102,16 +102,22 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
+     "titulo": "CONFUSAM denuncia violento asalto a trabajador de salud en la puerta de su consultorio en La Legua de Emergencia",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmJTZ3lBaEhOUE1sVHRLS1VRQ1RQSnhXdVBXRi1seHI4RkNWSVdZTG42UFNQOHhmZHoxRVNkamlYYWh6VDRqMExmWjI1V2pkR25PN1VhRkJEZDVjaE1WeS1UNTlxWFpQRWJQdFJTRG1DNXJicURZMS1VQy1fQ0lhZ3M5Tkx5N2VDd2h6eWJSZm9QYWVnMjVUOVBVN1E2WVYwVmdtekpHd28waXVSdXFkTnB0S1ZGM1V2aVV5YXV3NWEzZmxCTkJvMlFMOXNRUQ?oc=5",
+     "fecha": "2026-12-28T14:02:30Z",
+     "medio": "confusam"
+    },
+    {
+     "titulo": "Teletrabajo e incentivo al retiro: los avances que Anef Magallanes destaca del reajuste público",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzNVaWlWVkVLZmhHLVdTakFOc2xyZVdVZ3pBbzB5NThuN2YzaVNuLXI0bl9RdGYxbGRpM3hUNDE5cHpxeG1hclNyV3pFRjhXSVUxd05KOHNMamp0Mk9JTU9FNDUtWUNVYWhjWDJVcHM0UjQyZmlCQ0hxcEY0NGhDVTBQQkFSZ3paSnZ2NGlSUVBubmwwamVtR3FnZEFxWUlYckxtMUtTckJNb0xXR1hqTTJzdTFKR1FNSVV4WjFzVlNtZ292aFFSZ3A1NDBMZw?oc=5",
+     "fecha": "2026-12-28T11:00:28Z",
+     "medio": "La Prensa Austral"
+    },
+    {
      "titulo": "ANEF y asociaciones de funcionarios de Salud revisaron con el Gobierno casos de no renovación de contratas para el año 2027.",
      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2Y0TmdFT2U2dmNXT2RUQXlEX3ZnSnpuUG9yV2xmR1NmTm5oT2J0SklLYk5wazZVMkxLUTgwQU9pTUhsS2dpREE2LVBKcUdMQWNNeVVqOGpZRlVHVHREbFZWSmI3TThhR21lczVRcUdoVzZxMnljNDhfVEJJY2tZWjUzYkV2cTRBZXhOa2ZUNnJvallSYmhyQ25ZUDZHRmJXZUJJLU5pTS1PbzR0d3hFLUxISUw0YXNRRDBVM3djU2NSUjJicjljQXVXZks3cmw1ZXI1MHpvWTJVTXJGMFpJWHVHZkZmX1RxREJrMXRJUmxLd0ZIbkE?oc=5",
      "fecha": "2026-12-26T23:56:01Z",
      "medio": "OvejeroNoticias"
-    },
-    {
-     "titulo": "Presidente de ANEF Los Ríos participa en la constitución del Consejo Ciudadano Los Ríos 2037",
-     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUTN5QTRDNkFGM0JZMkswUGx6UHBYdTZGdU1BVXc0aVVzSTJmVFFZWGpjWnF6bGtGV1NMYVRjcVQwb3kyakpxcXZQMXBZVVFQcEpHX3lqWVp2UmNvWlh5cGFoYndMR3Z3aXpxQUFHXzl3dHJsM29LRlpLbGRBWUVRN2VvOVMydkp6Vng4WVlqdXpheVNXcUlpeXdFM0Z1eDBiQWJXbDVEUEY4cko1b3c?oc=5",
-     "fecha": "2026-12-24T15:13:12Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "FENATS REITERA PREOCUPACIÓN POR CONTINUIDAD DE PROGRAMAS Y ESPERA CAMBIOS EN EQUIPOS DIRECTIVOS DEL SERVICIO DE SALUD ACONCAGUA",
@@ -130,18 +136,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaVBJWUJYbzF5czRQRkdCUWluQmNNRllhTnB4cHNXLV8zR3FjTWZORXdlS1k0aGJsZ1VXQlFBYmNScnphR0lPUEVZczcyR2ZFRDlENjBfOTdNU3hNMEZtNWNNZ1JYWG93SGtyNm1MXzVHd2diUENWS2xZZWNjUjYxOHJTRF9NeXBIMTJFV29McEJjazVJUnI1VXlfQUdHQzltZmVNb3JxNEQtUmZiSzROUlg4QXQ4VnBYeHVpcFNGVlRfdkg1OWxJ?oc=5",
      "fecha": "2026-12-23T15:51:29Z",
      "medio": "Latam Gremial"
-    },
-    {
-     "titulo": "ANEF advierte sobre el impacto del recorte presupuestario a la fiscalización ambiental tras crisis de contaminación en el río Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUkF1TEdEOFhSYXVnRG1ObFAwbW85a3luc0hPUXlRWFhYTTVOZWhKdjhOZHpBU3hmNTF0aVkwdlhYcDBjU2dCV19xRHl0V1JabFBVNHJZUGJOZEc4a1htLXZiS2Q5emFLR0FJa1ZqdWdBS3UtNFZ4VDk0czFheG9qVkQyNk12cVNDYnEwNnJOV1JRSGtHUW9ZNTB5aWVLRlZMRFlpdzF2cFRqTmF5WkE5NEVyVWVPTnFseURZNTItU2txSVZCT1hRVWxKZ2s1Um0xbDdmOUl2SGdqYmNhVTZoSkRvamd0cEp6cXNjMkhUNVV6dw?oc=5",
-     "fecha": "2026-12-21T19:08:41Z",
-     "medio": "Crónica Digital"
-    },
-    {
-     "titulo": "ANEF Y AFFINDH asisten a la presentación del informe anual del INDH sobre el panorama de los DD.HH. en Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUdBcEtwUkU4SVhlajI3UEtTa182dFNfUl84bmxYTHRLd29YUU5SNWYtaHloaXdZaWYxUklpSkRkQ3Zua0hCVlMyTjJOLVIyTExNYXVWNy12SXZ5bWM4aWhyR1BzZkVvZnRTbmxTMncyWDhoU3ZJZi1xUDhtTkFvZExkRS1wa3F4LXJ3TUZlWjZybjlKUGVtMlBOYUlzNU9OWU4tMlZQZ1YxaVRxZHNUQm1LUVE3b1V2OHdKcmVyazZJdw?oc=5",
-     "fecha": "2026-12-20T21:47:32Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "Anef Araucanía alerta por despido de 77 funcionarios públicos y advierte el cierre de programas juveniles y daño en comunas mapuche",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbVQwX2g4WWQtbERvSXdIWDhOU0lqdWxPRlNEeEJYanNIZEcyVzVGck9yaUVzLXp3N014SktrVElDMDBqM0cyNnBhRWFwWXVEU3hzSjZfaDhMZENxOTE2TVZvMkpfcXNOZ0syVEtEbkV0RTZINDU1MGZqZHJydHdZVDFqTlgxQU0yN2xyR0JUbzVMcFQ1NGpWeWQ1anFUNGtrcWlvNUY4dEpwaHgzYjJnMGlZbkc2M2tsd25OdF9uNk1fY3huTy1CZ3hsUnBEdWZJMUl5TENiUEZJZw?oc=5",
      "fecha": "2026-12-09T19:36:47Z",
      "medio": "Canal 9 Bío Bío Televisión"
+    },
+    {
+     "titulo": "ANEF se reune con Organización Internacional del Trabajo para respaldar denuncia de sindicato de ENAER por prohibición de negociación colectiva",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb2xJUXkzY0pnUWpsLUxndTRVOGV0bmxJZzNkRGZLUENEVDdsTFlPN0NBM1c5dlVaaUNkVzFkSExCaDVNZ2hPSTlhZDMyZlhpNEdKN1QzVmxDRmpNN1BwbDNTalRsWUlGZkZHV3F3bVJEMjFXcDJxckJHSkZpV0szU2FJYkdWeEFzdWhaaGh4NzBaemJ3VWUtekFSUGhITng3azJtMTMzOFVMYV9jYkhnYm1nMnhzcUJyYWE5dDlWa2ZGamNIUGI5UTA1TnMxbm1vazZ2b216bGhMNG90NjJLSjdjekhadllVczdKNkt0OERzdw?oc=5",
+     "fecha": "2026-12-09T16:09:58Z",
+     "medio": "anef chile"
     }
    ]
   },
@@ -197,6 +197,18 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "Salarios de diciembre 2026: ¿qué funcionarios públicos cobran hoy? - Economía",
+     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWDZqZ05fTUVDalVNX0NUSVpCUHByZUwtaE5rd3RhRUxZNnlYVVN1ZnZ3a2xlTktkQktTVk5wYmxOcVBBYldoaFp5ZkFlTk5JUkd1RG5nN3NibFN4ZWZnRGhRZnBnUXdyYTFSWHB4cm92Q3FsWGtkZmsyNTBvSEh3Ti0zNXBCYzhkQzBlS2pEOFM3Mm0yVkJZdldfUDJYOE1vaUZtTlNJelJNMVk?oc=5",
+     "fecha": "2026-12-28T16:28:00Z",
+     "medio": "ABC Color"
+    },
+    {
+     "titulo": "Gobierno de Kast no renueva contratos a más de 3.000 funcionarios públicos: Salud y Educación concentran los mayores recortes",
+     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMjJheXYtX3VyVFo2QVdEQ1cwenBoSkJxVTNDU05DcDNuSExRNzh3SUpscERqYy1tZGNsRE03ZmZTY0pvSzdaRzFhbDBJaFUtTFpZY0JOaUVJY25OWVRwQnFKaHNZZHJxUFFPZEFkMkJKdjV3eTZ0OE5XN2NkTjVwLVJORzcwenRpS2tISlVnVkxFZDEzNGFVdjNoSkcyS1hUMmpuZUdDclNpTnBKbmE4dUZfS0FlOGJpQ1R3QzNONnh0ODFDdE1XdDdRWGhWZS0zMFRSWkgyeHZRbXl3NnhMVA?oc=5",
+     "fecha": "2026-12-28T11:34:58Z",
+     "medio": "Publimicro"
+    },
     {
      "titulo": "Funcionarios públicos en Chile: quiénes son y qué los rige",
      "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNXBMYnlkVnpGdDhWVDktX2hhOVNCMEEtdmNoQ01KTm4zbkdlY09yOGlvNkZRYWJwWEFMb2RlNnpiZHVRQzgxV2g3bndYLXRDaVhoazBjX2NTSDlxa2s0MEVFWVJ6d0ZwZEt3ZDd6YWpRNXVHZk1rSU5CN3JjUUd5eW5n?oc=5",
@@ -274,18 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcTRNb3Fzc1QxSG9zcExWclczTS01RkJuWmptbVpvckt5WjZfSFFUZjhEejJEcXBKTXNPelRVazZSUmp2OHFVMTNUSUhmREVGby1PblFxYTFBVlZId0xQc0JFZllrLUlUUU1oazI3aElhVjZ6eHNwOVlJcGFTVGktSlVuNDI1UVdKVWEwLWZvcnl2RFo2UlVXbGFpLV9sQ1VuOEFPbEtZdUtPS2ZIa28yT2lJZnpPckc1WUxGeUY4YmMzVGc?oc=5",
      "fecha": "2026-12-22T21:11:40Z",
      "medio": "Radio Pauta 100.5"
-    },
-    {
-     "titulo": "IFE para cesantes resucitó durante el tercer trámite del reajuste del sector público",
-     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZV9iUG5QTGpGSUFFVEJ4V1ZuTjhtdzdnRjlTN3NGZXRUb0tMQ21xQlZuT3hxUVJvSlJlTGt0cHZBVnhXT3puMTAtNjZWOExrQzE0RS1MNXkzamZKQkZ6R0ltVnlrQjN5MnNsWkN4OFZJLW5rRnFnTHRZVk0xaHBvMGpuNkQ3ZEtaT1h4bFItTDZpR0txUHFOa2w1SlY?oc=5",
-     "fecha": "2026-12-22T11:58:02Z",
-     "medio": "Diario Usach"
-    },
-    {
-     "titulo": "Reajuste del sector público pasa a comisión mixta: IFE para cesantes y capitalización de TVN siguen en discusión",
-     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMjBrRXFKMkRudU5yd3NMb2x1Vk02dXBMMUM2c3YwTzA0cVdvRjVfUTBHWmlZUC1xRzliWDNyQlhoV3JfQm8tNllHOXg1S2dTRGFUUmU1cTFmbHJaOUxzN202bWJoZE4yVHlmX19sSmppaGZqNjBfMHU3eDBwSVNaR0ZjMTg4ZlBjUDJIb1BoQ2lmZ1VwdG5vV1F6Tkt1eU4zZEtaRUFiMVNXOTlZa2VWZGMwOTVxRmR4OWc1bDkyaHpFSnYxSXF0bDEyYnpJN0ZRc2F6RlNJQW8zVmVwc2h5TNIB9AFBVV95cUxOUVVua3FzRE1IWnFITXl4QlctLXVoT184N1Izb2swSG50czNBMDhIN3hTbGVnY3NyV0ZhZXJ5WXRpUGJtM05YWjlwUWRTWElFbWV3QXBmZjFJYy1FYVltMmp5N0NtQkp5TGVpSG5HRHBKdHB3UjA5QVNzRk9sUkc3RmFGN3hhZUhrcTVSTGU3WHVHb0N1dl9Hbi03YVRsUUV5Q3RndE9jeWVWU0V6czlKNVFVVjFRYTQxSE1BQXB6elE5QkVRRnRVMnRhS3g3YkNXLUthTVI3YVNueTQxQng4c3pGT24tR0Jza0otUkNMLUdvY1My?oc=5",
-     "fecha": "2026-12-22T10:54:52Z",
-     "medio": "ADN Radio"
     }
    ]
   },
@@ -332,7 +332,7 @@
     {
      "titulo": "Hospital de Villarrica atiende las 24 horas a víctimas de violencia sexual todo el año",
      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcDFuelNkTUVCZ1pvVng1bm1QTkYzREZhWk5TUlBrVmRuaklQakJhNlJqX2dCaVpoY2ViaGRZZ193U1N3VDhROURKa29PcUlaQzZQbnFPbnZMa2xBb1FXLVlrcWNlaENGWHhaT0hFenY4Wkc3SWVHWDZzM3BIMFNfZV9iVll1UnU3NDNLN2pqNl9obklySk9IckVuONIBmwFBVV95cUxPcDFuelNkTUVCZ1pvVng1bm1QTkYzREZhWk5TUlBrVmRuaklQakJhNlJqX2dCaVpoY2ViaGRZZ193U1N3VDhROURKa29PcUlaQzZQbnFPbnZMa2xBb1FXLVlrcWNlaENGWHhaT0hFenY4Wkc3SWVHWDZzM3BIMFNfZV9iVll1UnU3NDNLN2pqNl9obklySk9IckVuOA?oc=5",
-     "fecha": "2026-12-06T14:04:12Z",
+     "fecha": "2026-12-06T08:00:00Z",
      "medio": "Loncoche Informado"
     },
     {
