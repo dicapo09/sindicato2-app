@@ -1,17 +1,17 @@
 {
  "uf": {
-  "valor": 41646.35,
-  "fecha": "2026-12-27T03:00:00.000Z",
+  "valor": 41654.38,
+  "fecha": "2026-12-28T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "dolar": {
-  "valor": 1017.05,
-  "fecha": "2026-12-24T03:00:00.000Z",
+  "valor": 1015.18,
+  "fecha": "2026-12-28T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "euro": {
-  "valor": 1085.55,
-  "fecha": "2026-12-24T03:00:00.000Z",
+  "valor": 1087.15,
+  "fecha": "2026-12-28T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "utm": {
@@ -20,8 +20,8 @@
   "fuente": "mindicador"
  },
  "libra_cobre": {
-  "valor": 5.39,
-  "fecha": "2026-12-24T03:00:00.000Z",
+  "valor": 5.37,
+  "fecha": "2026-12-28T03:00:00.000Z",
   "fuente": "mindicador"
  },
  "ipc": {
@@ -30,13 +30,13 @@
   "fuente": "INE"
  },
  "oro": {
-  "valor": 3637.19,
-  "fecha": "2026-12-28T01:18:17Z",
+  "valor": 3596.77,
+  "fecha": "2026-12-28T11:47:51Z",
   "fuente": "gold-api.com"
  },
  "plata": {
-  "valor": 42.82,
-  "fecha": "2026-12-28T01:18:16Z",
+  "valor": 41.8,
+  "fecha": "2026-12-28T11:47:51Z",
   "fuente": "gold-api.com"
  },
  "zinc": {
