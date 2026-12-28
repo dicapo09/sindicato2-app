@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-28T00:14:38Z",
+ "actualizado": "2026-12-28T07:22:07Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "Agricultura en Chile: reabren las bocatomas del Mapocho, pero persiste el riesgo de pérdidas",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNODl1YXp6QURNaUFzQTRDNURZVU5KeUk4VE9RbEd6T3JwWG9YWGtlQTBKZHNGTXJ6VEphaGJCUjBPWnAwMXh1UkNaMWpjR1V0SEJPX3pER1BiRWxkLUlYSDRTOXBQWmdIazkyQTJ5RjZIcXdOQ204V3ZPSDZGWjZoZEg3ZC04dzJXT2Y0OUNBVTdCQ1pBMXNpTGFYOXVkSHlGeXFvV282MjJWY2hHQmhXSzRJNUo2QXRkQk1Fa2lIMzUtT0l3SEJSZ25FdUp0OW55eEN4YUg1Mnc?oc=5",
+     "fecha": "2026-12-28T03:06:11Z",
+     "medio": "AgroLatam"
+    },
     {
      "titulo": "Gobierno exige a Anglo American acelerar reparación a agricultores afectados por Los Bronces",
      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDFNMXJkUUVxellKaXdNU0tfYl8wMFNXZHVCUFdEeENPZUNsa2xQd3BRbjQxRnROa2pJMmpTNUdPdlpfOU9BdVRVY3RwUG5QNHdwYi05QXlHQjRyeHE3MjR5dnVSZjhPYjU0QkxFeFlHNGJrREpvNkxBZUVURUh2bzlmeHZEYzlLM2tMQWZBQm9LX3UxWV85enJEcmNxNENSdHBlem9VQ0czVk0tcWdvT0FTVXlndTBjN21Ddk5xWGphd25XMEE1UnM3cldULUhw?oc=5",
@@ -40,12 +46,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzdWMUZCOXBDbVlWN1A3cFRVb1ItbE83OFFmZUR5N3FaRDNYNnAxTlhldDVESHJLbm1pLW9fcUJQRjdkQUh0SVB6YWVOWEhXaEk1NGp6QzEwSzB5NGZ1Z3VJX3ZBX2k3d1ZBbG5WeW0tS1Nfa1FnaWF2REtZMEwwZE5jSjgyRi1PX084bllUcWJRTHhLMmFMcF8xa0Zob2FNZ2FBd1dKVkt0Z0RaaXRoWEhXOWtMaVdXQkVzTnM0eEFPWEYydXhiNzNvUkNUWXJ6TGVOWEpn?oc=5",
      "fecha": "2026-12-27T18:06:55Z",
      "medio": "G5noticias"
-    },
-    {
-     "titulo": "Paula Errázuriz aborda los prejuicios al vestir en Chile: “El estilo es experimentar, es atreverse”",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnEzQ29meEMxZUlfSmc4TlpxRnJIYXVwYkZ4UEE5em9sMk54VXR1V01mVUJpaVoyV1lMU3lUZ3haLXR4QlZheXMtb2dzT1BRNnJGU1AxRUZmOUYxc3ZMdGtsVmZFNzdwUDNYMmhjZUhWdHVWN3dJelJKRXN0QWF0TWtsREU2MmxnX2hsZEM1eGRBM1htU1EtNGsyMDdWVG5Qa1VtNXZJWHBCWTFkcXdRdUZLdTFyMVVZNEprd2I4YjJyQQ?oc=5",
-     "fecha": "2026-12-26T20:03:39Z",
-     "medio": "Radio Agricultura"
     },
     {
      "titulo": "Columna de opinión | ¿Y la agricultura qué?",
@@ -325,9 +325,9 @@
     },
     {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
-     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTNSbUUweWE0b0JfdVIweWY3aXEtZlR3OXBjd0hKZ2NSVmYyZUx1X01EeFh3MF80V0VPcDdSZUNKZVBPbzVaU255OFFuZFh0aks4aXVoUjNIT0J1OGxxLUd4R0NKZjhaQ3hyS3Bwc1dhZTY3SWdVMnVpVTJIbG5HaFA0TTQwSy1YclFKdmJveE1FdUdIU1h1ckRWQQ?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Yahoo"
+     "medio": "Infobae"
     },
     {
      "titulo": "La “huelga de la uva” de California: el hito sindical liderado por Dolores Huerta y trabajadores mexicanos",
