@@ -1,15 +1,45 @@
 {
- "actualizado": "2026-12-27T19:08:06Z",
+ "actualizado": "2026-12-28T00:14:38Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
     {
+     "titulo": "Gobierno exige a Anglo American acelerar reparación a agricultores afectados por Los Bronces",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTDFNMXJkUUVxellKaXdNU0tfYl8wMFNXZHVCUFdEeENPZUNsa2xQd3BRbjQxRnROa2pJMmpTNUdPdlpfOU9BdVRVY3RwUG5QNHdwYi05QXlHQjRyeHE3MjR5dnVSZjhPYjU0QkxFeFlHNGJrREpvNkxBZUVURUh2bzlmeHZEYzlLM2tMQWZBQm9LX3UxWV85enJEcmNxNENSdHBlem9VQ0czVk0tcWdvT0FTVXlndTBjN21Ddk5xWGphd25XMEE1UnM3cldULUhw?oc=5",
+     "fecha": "2026-12-27T22:20:54Z",
+     "medio": "Epicentro Chile"
+    },
+    {
+     "titulo": "Cerca de 7.500 niños menores de seis años quedan solos en Chile por falta de redes de apoyo",
+     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcTZTdnUwT0hSbGJkRFptOUZIcmRpU2FYVUtrNFR0VTlXX0czVGozZVlWZFQzUjdIQW0wbzNESWRzalpOeVJ4UEM1Zldrc2VzVnJjNno0dWVxRFBtYktBaTNMdkVjTnUwNFhDMWplX2VQb1pvNFJnNllfcm50MnJXcXoxQ0s4a21veGZqVmFDN0dlQVc2RnV3Sg?oc=5",
+     "fecha": "2026-12-27T21:22:41Z",
+     "medio": "Radio Agricultura"
+    },
+    {
+     "titulo": "¿Aumentar la edad de jubilación en Chile? Expertas advierten sobre las dificultades para encontrar trabajo después de los 50",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkNUYUx2ZDRZX0hoZVIweS1IZHhDRmRlVXd0RnhTXzQyandSYUlYaEg2LTNFbnJ2a3pMM2pGYVRQZGRTTUZPR2liZmpJNFdaeE84ZlZfaG1idFZKakhFdmtIWXJzSU9iTGFwaWRYbmVQMXJfVXRWU0QxUVVTdWwyYThoclNCeDdNTjF6OGxGd1hjVDVwWVdQX3hERnM3elFJLWgwcnpLbGRTMkpSTTc3T1F5MWM?oc=5",
+     "fecha": "2026-12-27T20:34:39Z",
+     "medio": "Radio Agricultura"
+    },
+    {
+     "titulo": "SAG invierte L4 millones para impulsar cultivos de frutos rojos en tres departamentos",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFlJTjM5SURITkh1bVNGX0IzME1rTWxRR1BNZldRbVlIc3F4NFNzX1Y4NGVxc1hXT3B4QmFCMTRTdU5XSHJlaTdBbVpaS1phRnlINDBEcDhOTkJxTDRVTk5jRVdZUk5ySzVKNElGLXdvR21pWlVEaU9mcUdJTy1UQ1hrTXlVRnRJbFZqUklySnNyUF9LR3FOOFJnU1J3ejI2XzZfYW5iNlJLaGZ0cDRrZFc0VlY?oc=5",
+     "fecha": "2026-12-27T19:23:44Z",
+     "medio": "Radio America"
+    },
+    {
      "titulo": "Chile: Actualización agrícola y sanitaria respecto al caso del Río Mapocho",
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGV4ZEp0eTNRb2UyLXhoa18xdElETmFEZkgtdjB0RGtxdEpoUzMzbC1fNjR5MVJkaV9kYWE2Z0RVREVaTG03cXRwVFV4R3Y5QWpVcV90b2hFcHZwbHNOblY1VU1ETHNjSlRmeDlLWm5TRVBjWTZWRlBOLWFia1Q3MHc5R0dqcFUyYzN1OTZTdGpqbEl3LTBMRUQ4dzAxLWc3LXlUZ2hoQUx4R1RDZWZrMlg0Zk81QXA1TGFzNWJNanZlTmRTVE9ZLVFSbFBCTkVJNFE?oc=5",
      "fecha": "2026-12-27T18:45:01Z",
      "medio": "Diario de Osorno"
+    },
+    {
+     "titulo": "Agricultura de precisión: investigación de UDLA identifica desafíos para los pequeños productores chilenos",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzdWMUZCOXBDbVlWN1A3cFRVb1ItbE83OFFmZUR5N3FaRDNYNnAxTlhldDVESHJLbm1pLW9fcUJQRjdkQUh0SVB6YWVOWEhXaEk1NGp6QzEwSzB5NGZ1Z3VJX3ZBX2k3d1ZBbG5WeW0tS1Nfa1FnaWF2REtZMEwwZE5jSjgyRi1PX084bllUcWJRTHhLMmFMcF8xa0Zob2FNZ2FBd1dKVkt0Z0RaaXRoWEhXOWtMaVdXQkVzTnM0eEFPWEYydXhiNzNvUkNUWXJ6TGVOWEpn?oc=5",
+     "fecha": "2026-12-27T18:06:55Z",
+     "medio": "G5noticias"
     },
     {
      "titulo": "Paula Errázuriz aborda los prejuicios al vestir en Chile: “El estilo es experimentar, es atreverse”",
@@ -64,36 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUk4QkRuR2trRGJfZjI1MnYxekNvRTFqeFN2d2lSVWxxUmRXWU9MMk9aSjNFSEZIZngwOVdiRnpuMFV5emkwYU5aMEFock1EVkQycGtsb1U4WDZCWEZtM2EzbF91VENjbUt6My1fMlRYdVROdW9SZHVBam5JNWJMSmtCXzB4WENNUU0tUV9YaVV4N0ViNXdSVUlUZTRKTmxRMllabmpR?oc=5",
      "fecha": "2026-12-25T14:05:32Z",
      "medio": "CNN Chile"
-    },
-    {
-     "titulo": "Ciencia e IA en el agro: los avances del INIA en 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ1R6OTdwTmFzSDRUY25FcjNJdVhGbEl4VkJmNV9jVlZyNmllUGhKYUFlWG9sWnp3RXFrTEVucldkVVZRLUdFNjhZZC1KeC1xcUVqVHVEaWVibFNKTGpkTmdTTEwtX3owQkpwV0ZES2U0enpRcmZSa2E2TThYWC1kQmxlaHEtTUF4SDZCNTJzVEN2RktaSDFEMmEyZmlicHRUYzg4Z0lKaW1xNHlwbzRBZWlNdXdYZThMZ2otMnd0SmVBQkFaQXdzQWdqTDNoOGNiWXNCZkZQRlh2V2ZqdlE?oc=5",
-     "fecha": "2026-12-25T10:04:33Z",
-     "medio": "Tour Innovación"
-    },
-    {
-     "titulo": "Agricultores Unidos de Chile: \"Quien contamina debe asumir las consecuencias económicas del daño que provoca\"",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZE1od2U5alNFemdXZ1Z1NEF2MDE1dlpzMC1VRnRGRERVQXYzckF3cDk4bzlrR2dVWXlodWdNSWg0OGxTYWZ6amh2Z2tWbUFfLUFiRV9sNmEtWTMzZXE4Q011SncyN01iY3BHcE9Xdkt1LU5kQnM4YjZET1gySElQb0RXMFdiVDh3R1YybGZtNDIzU3FENlRUZnVhRWw1ODV2RElUX0tZSThIX0xmUzVra1J6QVc1OUswcVd4TFg3YXlpMDdoZnNaUm1VQ3lENnhJSWZDMnFBMkJCV3pQUzNnV1R3?oc=5",
-     "fecha": "2026-12-24T22:00:00Z",
-     "medio": "El Desconcierto"
-    },
-    {
-     "titulo": "Productores de Elqui reciben apoyo de INDAP para recuperar sus emprendimientos afectados por los deshielos cordilleranos",
-     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRENEb0xSZElyRy1jeWRrLTVwbzdNcnVKYTJuY2l0X2pwcXljejk2QkxFcGJ6VDVsR3dZWDhZM010MU1TZ3VTWWs5a2pBTkFodnZMNFFSRk5vRGtGUjVJM05UVUw5UUU0NGtJdGZfdF9yTTQ4R0d6ZEJJZkRlRW5XY0Vfa0ZJZF9hVUlwb2ItaGZyby1ib0pGYUFwamhHVkhJT1A5amlpRjlQNTNCbTBwRnZ6OU4xZTdGM0pIV2FuV2xTNFBXb1JTQ2ttcEh5NkJPandkd2pPTGhjNHBmOE9XdWdxY1JOcmpmdlE?oc=5",
-     "fecha": "2026-12-24T18:13:34Z",
-     "medio": "https://agustinafm.cl/"
-    },
-    {
-     "titulo": "Subsecretario de Agricultura aborda muerte de animales en Club de Golf Los Leones: SAG no pudo analizarlos porque ya estaban enterrados",
-     "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMmEyMm5WelRNN2JJbDZRT3Y0a3ZlOVRBOWR0aVlGVFdIM0NtS09jczNxZjFuOHUtbHhXS3lxNnkweWtsMThDOXpaN0gyUnJhWG5TN3FSSDNzZ19JRzNHUjY0a1VaVUhSek1LWVUxZlJPR1BqRzhOMTE0MFl2MWdfcl9KcEptWThhLWNFV29kX1d6Q2k3VzFYWnc3eVhRTTg5c182R3ZGM09NNFVPdmtkVGgxaVA5ZGdPM3kzTlR6ZjJldWMxUnFMVXBYa0JIX2tMamx2TUp0bnVaYlkyTUZFdjM4clpfdWNTTGpLNE5tOHFjUFg3WnNVbElBdU9NbkZkYndkRk1vVGlUUdIBqwJBVV95cUxQaDZ6SFM2bGtVNzBvY2tnOTZXSm80aFJfaVVucXdDZHRmU2dMT3RFWmtKZ21iNFZVeXpmMjhFd3BmRlRUQ2NMcXhWb0ljdjZaSHdtbFZRLVJGNW5hbkpyb1c4UENZUkpMbVRvVVhmZ3JyLXZzQlFiSTU1RDNKSi1scmprTWlEbFhLQi13ME1Lc2wtSUhDSDNPOGQwZmNjcTRkeTFIMFZEOUxfM0tUcW84VnhhcVpRTTl1S2tpV01hVVlIOFVEalVtUUZzemY1WWlKaDVEY1JPVllreWZ1RHdfYTZzdXctMDVTeVdxU005cVNqUzc1Mml3ajhEVEE2cE04WnNkTjJNV2V3V0VfVElxdG04eWNZdjVOMTV4SkVDSzJYQS1qV3VWeFFSSQ?oc=5",
-     "fecha": "2026-12-24T17:07:06Z",
-     "medio": "La Tercera"
-    },
-    {
-     "titulo": "30 mil hectáreas agrícolas sin riego: este es el mapa de la zona con las 19 bocatomas cerradas",
-     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbERsUUhTTFhsYUVBOHBNQVZ0RWpvMExYQVhxNkRpa19RUEVWR2xRWlRtN3kyMnFwOTBPdUNvMlFkVkNNSS1HeTJfT1NuTm9iRlAzRVB0X0w3UlJGZDVlaGhZbGw4TU4wT2hKSjdRVXdJRzEwTWljeFBLQk1nT1lPZ0ZFNFdSbjAyUURuLTJCaXpvLVFTY2E2cDdOY2NyakpXbnJN0gGoAUFVX3lxTFBwd0RfUXJZNnJlZER2RFVfN1AxamJkYWlwMkJhcF9zcmlGekpSWC1QQXBTZFFHVWRQcGxZOWdoTDVCSjVCWGlCMnZWbjh1bHNTaEZOUnptYWRTakNwa1FBaTZjbUxfMWJ4bTlTdDNyeGMzMmNzck04bEtsMEdabklmQm5uN0tka01DY2hMY2JBMzd2OHJSeVlFMWkxeVZIWVpMUDlRZTBjRw?oc=5",
-     "fecha": "2026-12-24T14:38:00Z",
-     "medio": "24horas"
     }
    ]
   },
@@ -101,12 +101,6 @@
    "clave": "araucania",
    "nombre": "Agro en La Araucanía",
    "items": [
-    {
-     "titulo": "Emprendedora rural de Loncoche inaugura sala de procesos y obtiene resolución sanitaria",
-     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0dKdjBkOWkxRFNoNW8zc3o3YklCSGExUlRhc090bUZFYUJtNEVWX1dJZ25FVEJVWXoybmV5dk9OaEZsN3hET2ppUkhwSTZPOTc4NFRXVlY2cS0wTmk5RjBfMmhObjctN3BVYjhyWkxMdEtVQmJSQTVrU011MlQzc3FjZ05uUi1oNFhydXJ0TlE0aE92ZUpLQQ?oc=5",
-     "fecha": "2026-12-26T12:30:18Z",
-     "medio": "El diario de la Araucanía"
-    },
     {
      "titulo": "EMPRENDEDORA RURAL DE LONCOCHE INAUGURA SALA DE PROCESOS PARA LLEGAR A NUEVOS MERCADOS",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcnZoYUFsN0laRlpaSXprem9LYW80bUtMejRVSEE5dlMza3NDa0lDckZKTGdlNkRXNk16elVzZEZVajJjbEx6djBnSUhyN3djUjM1eDdIUUhlZkljWTVORnBjYlp2QkFmLW9QYkM5bHFlcWZKRm1zWmJxVTFQUGVtN2ZXUG92dENWOU1yU3gyOWV5R1RJai0tOXFPRVBCcGx4M0tYVnVhOXJrRmhqM3F4c3hBTmU0WHpsa3BnS0xpOG5rQ1dEb0pLVFp2SQ?oc=5",
@@ -142,12 +136,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2lMQU9iUEc3NkVNbFFBZkVnMi1oN1dyY2xPRURfV2RhdWQ5N3FUc240eWhmeW9SWlR3SjYxdmxka3Jjcl9EemJNMGJHSDZkQWxsclNHWlREc2hJZ2VOUmhiaTJ6cF9td3dpQ2VOR3VkNFowSHRqR2k0MkdXNVpfTlNmM0VTZ01BRHpUOG0wcU5iUUo10gGUAUFVX3lxTE9zaUxBT2JQRzc2RU1sUUFmRWcyLWg3V3JjbE9FRF9XZGF1ZDk3cVRzbjR5aGZ5b1JaVHdKNjF2bGRrcmNyX0R6Yk0wYkdINmRBbGxyU0daVERzaElnZU5SaGJpMnpwX213d2lDZU5HdWQ0WjBIdGpHaTQyR1c1Wl9OU2YzRVNnTUFEelQ4bTBxTmJRSjU?oc=5",
      "fecha": "2026-12-15T02:16:29Z",
      "medio": "Loncoche Informado"
-    },
-    {
-     "titulo": "Carabineros y Ejército refuerzan seguridad de cosechas en Malleco ante temporada frutícola",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSXlrQlUzRGFIaS1LRDkwSHo1dGFReTFvVkMzLWlobGhlSm1VT2ljNVhPTzZwM3VoMnhVQlpZTWgyWkFkLW9ULS1sUVg3SHFYMWNaN0hCNVVBVkw5NHh2SEtrZVN0WjdWSjN1dEU2cnRDZWltbkd5OXNlS0N1NHZxUlN3SHVzMUVIbVUxaUJJM19oTlF0a2hvRGRRNG5raDdONW5YUTdwWXlfTjZvYnZMZWlBZC1SQQ?oc=5",
-     "fecha": "2026-12-14T20:29:13Z",
-     "medio": "Diario Tiempo21"
     },
     {
      "titulo": "La paradoja de la papa: La Araucanía lidera el cultivo en Chile pero arrastra una histórica dependencia de semillas externas – Novena Digital",
@@ -190,6 +178,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWHlORTBzQXk5cGRFY3VCYkJ2OEdkNUFKbXhzbF93WnJldkhPcFFpTVpaNVp0UEU0WGdxdnhyUTBiMk03TU8zeUloY19rVDU4OExES1Atemh6d0lab3cta2ZKS2Zzblp6ZjR4SG9EX3BNUHU2MDhfUGFsWjEzTHIwcFM0YXJucHJWX0k1Y1JNZDRGbjFrenlaT3VQOFNiaWJRYjJEaUhjYmRaaEYyZUtFc2NtNnpXTWxkSFN5OUd5ZVVLcUpBMkRLRURuZ2FyQUlQWWg2aGZFeHRhbGhIZmdPNXNsNWM2SFBwUjdDb2k3dEl1STA?oc=5",
      "fecha": "2026-12-11T08:00:00Z",
      "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "SUBSECRETARIO VENEZIAN DESTACA LA ASOCIATIVIDAD Y LA TRANSFERENCIA TECNOLÓGICA EN LA ARAUCANÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTF9qUzZBTElmMzJMYTYxWU5Ba3NDX2xFNmw1R2NxU2NGOXVHYzVmZ0lTeldFZmJCVzBGRkE1OE43WHdUcDZfUEFkYnR1NVNBTjlscXJabk1leS1BQmNqOHpFUlNHcnE2WFRBRldEeHFvTlFPVjhlX2dPcUdjU1ZLNmJhdjkzVmlhSFUxX25HZ3RxVHZXX1doVUduUC1ZemszRGZsX3dqTlo5cktxeEtjX0lwTm9wRm1NQjR0eXE2UFk0emxsbW5DZk02NGlXeTc0U1Y3aWFB?oc=5",
+     "fecha": "2026-12-11T00:49:13Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "INIA impulsa agricultura sostenible y adaptación al cambio climático junto a comunidades mapuche en Icalma",
+     "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjlPX0poZThCTk9rNmxXWm1PWVJzQlRXeXhZcFdiS1BGaGVoNWJ2ZkZfdHZacE1tUkQxX1lCejYyTUJEZVZSc2RUOUgwR0VZdlc1a2lMcGE3M0pKaGdVODEyT0tGWWlJSlBPa3Vha1NNcnlwNjhDMWZfSFlIZ2N1dXE4d2lKT1RuWXdqRVJ2Zm5pUFR0eXhZRW5NOGQ?oc=5",
+     "fecha": "2026-12-10T16:11:11Z",
+     "medio": "El diario de la Araucanía"
     }
    ]
   },
@@ -325,9 +325,9 @@
     },
     {
      "titulo": "La comunidad agrícola de California honra el legado de Dolores Huerta",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmMydE0yeVV5R3pGcHpBVWxvX1VjVk5IQnZUZ2tXMXhzYmc4NEloY3d4aV8wMTZYcWR2N2pMUDhMNm9iSmxFVWwwZDFRM1ZQWG1TMUZoWDBZMXJkUWNjaGRHR3lKQl91SC0xSG5oNk9tZU5sd3d6T0ZBTXlueFptYkszWmdkYWs2ZUF4cFdYMDZBSmpHUEdXRDQyV2o4OVJtSVBNZU9kcnAxT3BRNDVzYTFhcm91SC1BM1l3QmZXTdIB2gFBVV95cUxQRWppNUJ4U19fQ3Fyal9Ob3NsVmx1OHI0YVd3NnJFNnc1MmhJTUM1TXJpaGZYRy1BanhZR2hKaXlPaDAzZHhQZzBqVmRxb2FZT1dJQ25SU1NuSnlqRTByUl9uNDNQRXNDM1VlemZuR2dpOFhkVlZwQmh1R3NOb0NhRjNaaDAtb2F5eDBQNzA4WnBoWTZFRDQ0X3JCRWJnU3dkOGQxY3NRYVpRcEVOVGYtcGtYQmZFZ3h6M1Nobk43VDdJRElmUWswR2lnT0xxeVNwV3Z0Y3VFR09JZw?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTNSbUUweWE0b0JfdVIweWY3aXEtZlR3OXBjd0hKZ2NSVmYyZUx1X01EeFh3MF80V0VPcDdSZUNKZVBPbzVaU255OFFuZFh0aks4aXVoUjNIT0J1OGxxLUd4R0NKZjhaQ3hyS3Bwc1dhZTY3SWdVMnVpVTJIbG5HaFA0TTQwSy1YclFKdmJveE1FdUdIU1h1ckRWQQ?oc=5",
      "fecha": "2026-11-20T08:00:00Z",
-     "medio": "Infobae"
+     "medio": "Yahoo"
     },
     {
      "titulo": "La “huelga de la uva” de California: el hito sindical liderado por Dolores Huerta y trabajadores mexicanos",

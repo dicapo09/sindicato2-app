@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:08:02Z",
+ "actualizado": "2026-12-28T00:14:34Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -24,6 +24,12 @@
      "medio": "Radio UdeC"
     },
     {
+     "titulo": "Los centros asistenciales con mejor reputación de Chile en 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORENYUmdkLUI3ZHduYjhvaUxneVZtNEVPYmdWQU9Ya3FGOUpXZ3JlODRfN3M1b1NDSzZUYkdJX1Zpd3MwbUE4dGVOMGdLWnZWeFk1REFiclZSZ1IxdG40THRvVGY0QkFWUzY4c0FYYUpVdENGTlpNYk5DWWh5dWJLdUN3RV9vSXFwVW9EUnBtZUIzR01URzVFaUNsUjR5cE9XV3diR3JyWUVkTGxTTTBwejA2RTFic25D?oc=5",
+     "fecha": "2026-11-18T08:00:00Z",
+     "medio": "Tour Innovación"
+    },
+    {
      "titulo": "Minsal publica detrás de cámaras de polémica campaña contra el tabaco y deja nuevas dudas",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZnROck40US05UUhrSnkyaC1ydU9ETU42SmM0WjBWNkhkaUZEaURsb1k3dkpreFk5LVp4a2xWTEUwdndkMzJYSy1EMGxBTllZUmRUdVpNczZ5Q1g0OTRFekFSYWtaRGtLNFVCb3Z1dl9ST2t1dU1ic2xnUXlRQVljU29PaWpFa3A1d3dRNnU5SWFtZG5rZHd1VE51ZUhmUGltSUE1S3V3Z1lTTlBfd2w5NkVWVEYwZUlyWkM4NW51Y1JaSVJ3WHlQZ0VSZE8xMWo5cmd2ZGVIS0hZMk55NlNxa2UtZzlvNUo2eV9vdkZn?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
@@ -40,12 +46,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMVJwdGNuMFowZHA1dlBNTDNJV1c3TVRFVzcxbFBVeGZTOFJyak54OVpwXzRGRHNaUmRMV2ZYS0lsWjQ2aUsyR1ZXQjJxTGN3WlZVV1I2dnctalRtV1dhUDYwdkQ4NmkweTB5MXc3Qnk1RDNsTllGUTdCTjZKS0JUdHFaVy1Xeng0X2lZRUEzUWxRU1NPSTdTNzVPbEFxN3p6cnBwWU9PNEE4bFJ6OGhQNzJRVU1nVGgyX3ZFWEhBMEM2dGRNV2o5dHdaTzJKTXNQczlYYUVMTU9WNUExNlpuZ0hYNkNTZVhMSjd1MlBTSnBpUnR2M0Iwc0ZlUlFPZXNhSF93?oc=5",
      "fecha": "2026-11-13T08:00:00Z",
      "medio": "Diario Sustentable"
-    },
-    {
-     "titulo": "HOSPITAL DE TEMUCO ENTRA AL TOP 10 DE LOS CENTROS PÚBLICOS CON MEJOR REPUTACIÓN DE CHILE TRAS GRAN SALTO EN EL RANKING MERCO SALUD 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXNMOTFKOXgzZm4xazE5YlFrZ0dLVlhjYmZiMWJZV0RrUF8tbE5KRk9MLTJyWEJHUjhuMkhLQWVzcFNpZTRSZGpLR05LZUl5SHRuMm5KN2lncWtBUXQxSngyOVdTSlNvMERBMGkwb3hrWEpIYlVfdDQwMjk5VGJsbHA3NDVMcV9WakxUYzJUc2piaTJVaEF2WmdrN3NsUHNyVkZoVXZkdjJaQ2wzam9HWE9DMWxQUldqYktRdlBjalQ2SHd2OTRxVWtvVWNLeUg5ZmpaczJDS09yeWdhS25WdU1xQnNZME1KTjE1NmhRX1kyQXZna3MyVnpVX21sRk5EWGFBOWFGaDUwOC1S?oc=5",
-     "fecha": "2026-11-12T08:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "Con apoyo de ProChile, empresa chilena llevará soluciones inteligentes a hospitales de Costa Rica",
@@ -132,12 +132,6 @@
      "medio": "confusam"
     },
     {
-     "titulo": "ANEF y asociaciones se reúnen con gobierno para dar inicio a segunda etapa de mesas de reconsideración: se revisarán casos sin fundamentación sólida",
-     "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSVJ2aU10WnZBRmxMNVJ2b0JFRlBRUTRUa0tXNjY3Y2dFM3M2OUEzTWZDWm0tWHZoeHJncnd3UzNfWWw4QmZWMk40eTRHMktoWWRIZW54dWNFR2lCeDZQU2k1Rko0WWw3R0ZQQWQtMDViLUstZEc3cE5FNjV3Y0czaVZ4cDU1NDluNTJSbDNDYlFsNWpQN0ZvWWdOTGpWVUJsOEpFaFNmbTlESHFhSm0xRUlZVVU5SjVrRjZkcmNabFl3ZWQ2N25od2N0VU05WnFoSzVFU3ZScWJ1dUtqVjVjVGFDYXltUzY4bVZ3NnVmRHJRWkhuclhB?oc=5",
-     "fecha": "2026-12-23T15:59:16Z",
-     "medio": "anef chile"
-    },
-    {
      "titulo": "ANEF y organizaciones sindicales denuncian debilitamiento de instituciones medioambientales en medio de crisis por contaminación del Río Mapocho",
      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRWp4eG0xb2p3eGtiWTdsM1A4U0JEZ1pBTXF6d3FnN3llUWkxMURtOTVDZmtyLVJhejZqUzNIZXRlQmltNTVYMmJaX1F3eW5lam1zRUJZSm5xaFYtUnRFWE9pYUlhWjlVTnFUVnJOZ3NCaU5oUnlIYllHcjhiQ0RiWVN1c0RNN2VUYm9ZWmJqTE1hLVByTHBEZHd6R0FITDM1UEFVUnlya3otWDdqVUdJaGRpYnU1dVV2SzQzb01MRmd1TFkwUE9DLXRZa2lYTTMxYXVIWTZXM3cxOVN1RHctNV9WYXZnOHRQTzJtZHRKQy01eUlUbFRCZ0xxOXVKbzJqWE94VdIBhAJBVV95cUxPRWp4eG0xb2p3eGtiWTdsM1A4U0JEZ1pBTXF6d3FnN3llUWkxMURtOTVDZmtyLVJhejZqUzNIZXRlQmltNTVYMmJaX1F3eW5lam1zRUJZSm5xaFYtUnRFWE9pYUlhWjlVTnFUVnJOZ3NCaU5oUnlIYllHcjhiQ0RiWVN1c0RNN2VUYm9ZWmJqTE1hLVByTHBEZHd6R0FITDM1UEFVUnlya3otWDdqVUdJaGRpYnU1dVV2SzQzb01MRmd1TFkwUE9DLXRZa2lYTTMxYXVIWTZXM3cxOVN1RHctNV9WYXZnOHRQTzJtZHRKQy01eUlUbFRCZ0xxOXVKbzJqWE94VQ?oc=5",
      "fecha": "2026-12-22T14:52:11Z",
@@ -150,28 +144,10 @@
      "medio": "Crónica Digital"
     },
     {
-     "titulo": "ANEF se reúne con gobierno para trazar cronograma y métodos de trabajo para revisión de casos de reconsideración de despidos arbitrarios",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSjdia2IyazNnWmU4eXU5WE5oem81WXpZYW44WVF0Y3FiVV9UdDBtMHF5NW9BMEpLRWtZY3lwTDRsdVRWcC02ZTN1bjhxZ1pSV1Z3QmhIWEEyTGFvU3FMQUlIYVI3cWdrel9QeFViWnhUaWdBOVRWVGx0aG9uRUNqX0QxT0hZd1hETmtMRlVMQzlTTm5pYWNsWFNwdzEwV0NfLXpVS25OdExYX1VKc0kxZzc2bjV2SVZKVEZraVV1SkN6UHBhRXdiQnc5eERqZWhvU3V4Zmk4b2lUMXhjYXptTnRIWEN3M3pJ?oc=5",
-     "fecha": "2026-12-21T13:23:34Z",
-     "medio": "anef chile"
-    },
-    {
      "titulo": "ANEF Y AFFINDH asisten a la presentación del informe anual del INDH sobre el panorama de los DD.HH. en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUdBcEtwUkU4SVhlajI3UEtTa182dFNfUl84bmxYTHRLd29YUU5SNWYtaHloaXdZaWYxUklpSkRkQ3Zua0hCVlMyTjJOLVIyTExNYXVWNy12SXZ5bWM4aWhyR1BzZkVvZnRTbmxTMncyWDhoU3ZJZi1xUDhtTkFvZExkRS1wa3F4LXJ3TUZlWjZybjlKUGVtMlBOYUlzNU9OWU4tMlZQZ1YxaVRxZHNUQm1LUVE3b1V2OHdKcmVyazZJdw?oc=5",
      "fecha": "2026-12-20T21:47:32Z",
      "medio": "anef chile"
-    },
-    {
-     "titulo": "ANEF participa en tercera reunión de comisión que revisará las no renovaciones de contratas en el sector público.",
-     "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNXZiYjViUkxMaU1jZE5wYnUxX2V6YThFYkpTS1ZyQTVmSTlYTWFRcU11T0QxVmlCNjAxbjZtbFM0bVNFdWV2d0tzaVVFQUhxRVlTb0FoOXN5cEJNbFd5UGJtVC01bnVWMkFnT2VBVEhNdDFNaGpZLVVMTFdlMEpiVTg3XzBRLTNET0R6dlFycjRSMHNOVGxPdkZWYzJZaml0bkgxUEVPOWNjeGprZUJBQUVISm1OeFVkMTdrd0ZEWHR1X0xSdjVWT2NvN3RFUTdaS0duZGpzVF9EY3FpSzBOUm01amNDX2M?oc=5",
-     "fecha": "2026-12-20T03:51:30Z",
-     "medio": "OvejeroNoticias"
-    },
-    {
-     "titulo": "Chile: ANEF y organizaciones del sector público logran frenar iniciativa que amenazaba la libertad sindical",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQmNwSFBTWUhua1c4THF4R1ZtXzA0OWdBaDBRekRvUUNRbUJwa29XMGkxVTZaRy12UFBLY0g3Yjc5WDFMLXNhS01qMi1QS3hreEV3eHJiTTBsMVZBMEV0NFEyd3lmWXBlQXZ2YWlCQVpGN3IzX0xWZ25hMFVsNnBZV3RpeHVOYW1lZjdMR3pRMVNfeVBIbHFUWXRwMG5adlhTbUVJN1RqM3QyaklyLW1fX0ZRbENDcW50UHBNSThUM0FaSENtUGlFV2NUMVZRRnJQMHJTVktpaUplWXZVaWpmcDdvcGZ5c2V3U3pmQ3M3MGp6akJCbU1xakZHYjFOTXZYNzl0bTBR?oc=5",
-     "fecha": "2026-12-18T18:34:52Z",
-     "medio": "Public Services International"
     },
     {
      "titulo": "Desvinculaciones de funcionarios públicos 2026: Cifras, demandas de la ANEF y negociación con el Gobierno",
@@ -190,6 +166,30 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU3hjX1ZBeHRFWnFoUjdrekl6MHAtcThrSWRkcDhmbHpaOTA1X0NwTDhEd3l3QkdEbzJlRXdFakd6RUxsakVsUDVrN01lSGNOR2FrQWFLX2dxQUoydlZKaHNmRVM5ZW40aFl3bEVTRWgwRU9hRDZsazV2Q2RaQWZGengtMElod3lSMzdRTVdjaHI2S1JfZ0VsS0Z1TlV2elRqcUdhNXZBemxrcl9jR0YxTGhfWWViWUg3Zi0wZ0RTZ2cxUEtwZlVvUjRXLXF4REFRZnc?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
      "medio": "El Desconcierto"
+    },
+    {
+     "titulo": "ANEF denuncia más de 2 mil despidos en el sector público y advierte posibles movilizaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2RfVDV0NHlSR2lqeGZKQnZtdnBYTlZDcXc1WjgxUDZRV1VPQ3gwQ3Iya1M2RlNfZWtHWm9FTlk0WHZSOGFsZ0N4a2s5RDlKbGJzSzZfSm12X0UzZmtaNjgtcGRsV0ZSN1o4alZwQlI3aWFFZFY2dnZaZXR6Umw3SXlIZEZsV3hUVWJOVDRCVG81N3REeXU1ZEMwQ2Y3aGtaVGRRRTZOLUZvcEx6SUVlNVQyM09NNUN5Y2laRnNUVUhvV3h5VDhBV3p3?oc=5",
+     "fecha": "2026-12-09T21:07:08Z",
+     "medio": "Chicureo Hoy"
+    },
+    {
+     "titulo": "ANEF Los Lagos denuncia cerca de 90 despidos en el sector público y exige el cese de prácticas de amedrentamiento durante las mesas de reconsideración",
+     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNE9Xc1ZhTDFWV1JHTEpmM3BUZnFSRFAtLWk0a3o1NnVIN1phbXByMUwtV2NTRmdmeDVsamNKeVUyQmQ5VV9iTFpKOGlLUDRJV01SbFFZb0RqZEJ4THEzUnNmY2x4MDM1dEdhWi0zVzdMdXhndEJBc3A1Tk4yR2wtVDdMTkwtM1B4cXBHbjNMMUJULVBPNUxVRWhlRXZFQmtiVUF6a3NzSGNMa3lKTnB0VDRKMl80Zk5scWkyUG8zTGpURlFlWEhKU3pOOEE5Z0RzS3JfRW84RzdIcGhZbFhBN2N4ZURfV2xRcFVxaHcwdmxfTWtPQ1ZEal9ydw?oc=5",
+     "fecha": "2026-12-09T12:45:01Z",
+     "medio": "anef chile"
+    },
+    {
+     "titulo": "Anef proyecta en más de 2.000 las desvinculaciones en el sector público y advierte alza sobre gobiernos anteriores",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMUIwV3JQQW9QMlp0dkNXQWZwMHI1N0Y5SFN2d3VQOXNaRURRM1J6ZC1rNGdMMnI0UGotV0I1ZExEaVkzTDFDMk1qZ3BNb3VkWEF5N2dRTWFQZHB0TE9NWU5vMDVsVmJCSzdFZWxrR2hUR2QxaVh2WEZzSmx6QWFPbjM2VnJvaExZQ05TTlBUVDNET1ktc201VjN2eTZDU2wwdFB5bTJLUUlmaW80SDYxR3hndlFYNmFtNnE3MDVObW10Ym50eGFuM28zWXRoSGVOSmk2TnplWEhuRGpwaklJRG9sbw?oc=5",
+     "fecha": "2026-12-09T08:00:00Z",
+     "medio": "La Tercera"
+    },
+    {
+     "titulo": "COLEGIO DE PROFESORAS Y PROFESORES Y ANEF ADVIERTEN SOBRE DESPIDOS Y RECORTES EN EDUCACIÓN: «HAY UNA CLARA INTENCIÓN DE MINIMIZAR EL ESTADO",
+     "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWExsV1RtTDZra1Z0bmFxeHhaa2pKc1JkZ05oSVdudmRDWkY0QkM2U25uemxJbWh6c2p0bV80TmZXbWlHVURMUVhfaU96THc5MVlhNERBTU9MeUctUGJGVEtDV2pzTlBtYXBLV2ZfRENkc1ZNTmlsVWx5dmRTVDhQb2FzUDZmb3NqNHREaUprQ0ZOM2JfeXdFa2JHMkttMWE1T1pBVDhXNnhOaktNREZzOXRwdWNOanBJM200bF9FU0J0ZnhRY2xTN0hyUFAyRXJybDNnNDl3aHNyLTNydVA1dGNUZ3dlNF83eGtRcHN0VWNvd0xmdEM5aXBQVzlCUWR1cElUcjJsR1dyUUlOMTROOFRR?oc=5",
+     "fecha": "2026-12-09T08:00:00Z",
+     "medio": "Colegio de Profesores"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "Estos son los funcionarios públicos que ganan más que el presidente Abelardo de la Espriella",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTdIU1NkVzdtejRvdTBtMy15S0UxODBpSThtdm5qbDJmYk1UdlktMDFVN2tqUGV4dDFOUDJULWdXYXFYdUVZN3FNazZTbXRmOTdXekhzd3lneXZ6bHF3SEpfakc3N2NfYjgzS3p2NVlOLXBxZ0xsaEhWZ0dhUk5GZ1hFaEJYdUREYmkySW9iTmhBQV9qWTZrU3hZaF9NdVlBNzVJd05KLTBHeWZVMXBmWS1lYVVCVEF0WEwxX2RqdFJxMlV6V3ZnSlFoWGdFSjBuTlprY2RyQU5Pbk3SAeABQVVfeXFMUFF1XzRkbl9vWUNKbXBmRDdpendsUzZIaklxNVZZZmJzOE1PZDAwSWFDVUFJQmFXTTJ0WDlHNzE2YU82anBRU2N5LVdxdTNTb3F0OEJtSG1wcFIxT3hsYms0U0VsXzFzQmF3RXVTUzFjbjJMOUx4Qm5xTWcxdDBkak04bkVpQ3ZWV0pyQnhNYm1Xb3JOeGNtNk1jTklLNUxqa1gyTUlFUEdORWJIQVUyZVhUNWtCLUg0bC1ubThhZlV1eXRpVmRNamw5UjNYVXducUtrTDZ1aDQ2VlZDMDAxOW0?oc=5",
+     "fecha": "2026-12-27T21:11:51Z",
+     "medio": "Portafolio.co"
+    },
     {
      "titulo": "Cazados por coleccionistas en el Golfo, los halcones se convierten en fuente de ingresos para funcionarios públicos libios",
      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPalE5Tll4SlgzdHpYN3FxNWg5Y2pzRWZOaFlZbkdFM0NHcEpJSHV0aHpzNmt3SzVjT1J1Y05NRlBteHQxMzZydjVmU29oUTZZNEVhMjR2MTFERnBGdFVBS0QtY2FLOHYzM25NYlNJWC1Hc2pWdXVTNGl6dWRPbWxhNnFCa181RDJxZVl1azdGUGdwTzVncnY4NnlyWTBJZEphTlY4VU9HdUFYZUJPMXBxQWRmQmd1WTJ3TmVLUGRTMUNTb01iSTl4TXpzX2J2TW1IczVNZ25OR2lKZlBpb1BmVGw4bXFkZkN6MVRYYVRFdU1SOHdJalpxT2Jkclg1ck0?oc=5",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREkxLWJoTUxReTh5MWkxNnh1d0Q5TXlCcXJHR1pSbUZHSjVuY2FSVC1NV1l4UGo0R05fbWVmS2Y2cUQ0QXNYcUdYWUVUZDFwUHExZ1Q2REFMdGpBeDVUcnVlcUF3Z2JsaFpLTmdVZFlLdlJ0MGk4R1NtTlJFcm5XWjdZNHVyZEtsZXpiWHMtREsyYXNUWVdPOEZZby0ydVhaTDFLcjhPbmtCVnZ0VmVj?oc=5",
      "fecha": "2026-12-22T01:19:40Z",
      "medio": "CNN Chile"
-    },
-    {
-     "titulo": "Reajuste del sector público: Cámara rechaza eliminación del IFE para cesantes y pasa a Mixta",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ0VfRGFCYkhNRUJpbktqTDMtYkF6Q2UyNFc1N0NpZ2ZYTmxWY25sbUxpV2NJM25sVGlNU1BvMll1SHlYd3l4d21jeEFkc3JpQVNwUVNkQVJvWUR4WVBIeGd3ZG1yNWFjNk9aMUFyakxXRWlTVUJwTlExeGJzYUo3a2xKeDdqbC1IR25FTDFSTUExMko3dGtua3dsazhFZEZnZ1hDYXFtUDF4d9IBrwFBVV95cUxQZkhvT20yeDhFZUZhUHhsOHg4aHhDRDA3a3kzaDhuRDIxWnJoX3VqeHNKNkVoV2VKTUN2XzRNMEx4SmtZRUZBR0RMRVRscE53MFZMT2dXNXNmTGk2OUhuUnROanZuMXBoYlJSSVFON0k1enFJYjhYZEVzaTNEd3BEMkFHaTdkckc1ZnMxUVYyZW5lQWRfRkY2ejFQS1A1TDFhQ1JwbEVhaktMZHVnNV9F?oc=5",
-     "fecha": "2026-12-22T01:14:00Z",
-     "medio": "24horas"
     }
    ]
   },

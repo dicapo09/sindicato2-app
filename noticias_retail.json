@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:07:56Z",
+ "actualizado": "2026-12-28T00:14:26Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -78,6 +78,12 @@
      "medio": "Canal26"
     },
     {
+     "titulo": "Colusión de los pollos: quiénes recibirán indemnización de Cencosud y Walmart y cómo se pagará",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTmRvdW1VZHl1MTZwRGp4M3JkN19zaTlRcUczS2lkVXl3RzdHMmlhTTlkc25aTmV1NXRUNmtCbWh2b0RuUTRLUHpJNHE2NTc1UDg0RmhoeEdrVUZoLWtnZEdpS2xBck02NG5GMy0zODRmaUxtRGhvR3l1VTgyOFJJaENNYkxzd0Q4SG8xR3R4VUxvVnpwbUdYQnRxcnhnVXVoaXE1ZDgxMzI1UGxNY01WRDhFemJORm5Hd2JCdUprOW9rSnV6ZFM0bTFYemRZXzVYVGdiS296cDQ5VnhrcXNIZTJFSHZBYzFWbWJNRnZ0eUxvUQ?oc=5",
+     "fecha": "2026-11-27T17:24:37Z",
+     "medio": "Radio Pauta 100.5"
+    },
+    {
      "titulo": "Walmart Chile abrirá en 2027 convocatoria para proveedores de Valparaíso",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNemFGZzJFSlN3ZFhBdkExWS1PRW9mWnBtMlhqdjdqcnNETlgtRmZucGNWb1ZUZWZuelJRTjdUa3hCRHE3RUo1LS1hdjF4Z3hqZ0RqM2NrbHl0Zi1zVTNkcTdHTUZfeE13VGhvVm1QdjZqQTJieGNEVGFoaHItRGJxMnMwWTk2SUEtQnFFRDJIa01odFZhZDhTcGMyRUk4ZXVucHB2ZkZLcGpxR005NjlV?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "TRIBUNAL CONDENA A CENCOSUD Y WALMART A PAGAR CASI 70 MIL MILLONES DE PESOS POR COLUSIÓN DE POLLOS",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdXBxWnpPWEE5alFqWkVJa3Zja3BKSlBxN0Zrd3lCY0lLa1VZMERRYWdGZ2dqb1BwV3FwRExqNTR1QWlIQVhieTk3NEJBbXRVYWI3TVkydzRLMG4xOUU2T29GQWJNN01takxTQmxueWpQeHFkQVBDMWtYU0dDQWUzbkdKVm93SEhfa3M0T1pENl9VckJjbjhQTVFMdTk3YkhXNWNOdHV3RmlYTDEzX2VWVUViUWMyM1pnRGRUMHhuNUswX0FydXdSemdTcDlXRm1faHNPTjQxY3M2MDg?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -128,13 +128,13 @@
     {
      "titulo": "Prisión preventiva para el líder del sindicato del crimen y otros ocho imputados en el Biobío",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc0ZZMkZTb05kX2RjbUR1NUNPcmFEMU9pN1pyeV9YT1Z2X0VEb3dDQ1djNTJWdjJQSklkazJiaEZWYmxZOUs3UFk3WXdwLWNncVFVa0ExVC1jQzY4YW1sbjBsb29IbzZhNURzVHRjb1NzUnlCR2pQTk9fVkVESHZDNlY5YVc3emlsbE5TVTB0al9hSXhZVkIxcFMxUklxMHJLVmwteHllbUpic1FVUDZGY215OG1tWEx0eC1acjAwVHV5TVJHNE1zLVQ0Ums0Qm9CV1dQRGZ1VGE?oc=5",
-     "fecha": "2026-12-19T14:27:16Z",
+     "fecha": "2026-12-19T08:00:00Z",
      "medio": "El Mostrador"
     },
     {
      "titulo": "Líder del \"sindicato mafioso\" en el Biobío pretendía construir un estadio en Arauco",
      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOODQzcGdxT0YxXzFxOWFfR0cyZzBPV2pGUVdUNHZwdGR2QlkwdG5SbHJ5TTZydWNvbm1hdkhTcFMtX09ob1BDVElrRmFhNFFVRVBTNEJ2ZE94bTVvZUZOYzNvNXNjaTVtaVc1SVNiQXhUczNwdmcxcXF4d01ubnJDVE1HWW1BZm02a0hDNlltQU1vYTFDMDhkYnZqaHhyeWpmZVBxMzkxdjJDZHVTTWN4dHVqSDBxdm9hbjcwYnNjMFNhVEdnTGo3MjdfYmhReVdqQjlxZk1WdUJlc1dELUHSAYwBQVVfeXFMTzhldTBBd0xOMUt1VTAtM3BESzB1czNCbVBLQUhuSmFHS29PVFBESUZ2RkNRZmd2VEhnV0FibFdXLTZNMWY2Mmw2dVBwSHpOZXdqcmlnY014bGtqN1J3S3lxZk1QUmdkSEVOM0hXZHV0b0V1UUN2NEpMbWpqajUzeGtoUUItZy1nRnREdGQ?oc=5",
-     "fecha": "2026-12-18T19:08:00Z",
+     "fecha": "2026-12-18T08:00:00Z",
      "medio": "Cooperativa"
     },
     {
@@ -282,10 +282,10 @@
      "medio": "notichile"
     },
     {
-     "titulo": "Confirman multa contra McDonald’s por no otorgar feriado irrenunciable: Empresa obligó a trabajadora a prestar servicios durante Fiestas Patrias dos años seguidos",
-     "enlace": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQN1ctUEU2dk1mX09jQkJacGVrUjlRd0psRGFYSUlfdk12YU1GSHcyRUJZNW5fUUJ6bF9IZHVFT2FfYndGaVpnTVBFZGx6WUltY3VfSE5sTE1ieHJwZVF4Si1xYTZ0eUVyZlI4cVlDbGduX0hFZVVQSXRyVmNsb0RrRjUyZEtzWmZlSlh4VVVRQnJzaTN2RmtFRmotdUxiQUxxRTNKYTI5eEd6aDZnbW5LNTQ5enZvZlMtTmxmeHFBaXRVRVFWejdLd2pmTlJiaDFJSTZLT2V1Y1pZc3Y3TTNNdjdBOXRpdGt0T1JYNEVXZzlhSUM4ekdidnFacGZjMGZDY3AzTGxvbWVySGZDalVRak5rcFRWXzBsdjktbFBhZFo?oc=5",
-     "fecha": "2026-08-18T07:00:00Z",
-     "medio": "CNN Chile"
+     "titulo": "Supermercados de Chile A.G. informó que las salas de supermercados del país permanecerán cerradas el viernes 18 y sábado 19 de septiembre, debido a que ambas fechas corresponden a feriados obligatorio",
+     "enlace": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4Qnd3UWQzd2NhRTFneUMxbFZaNWgyX3ZINlowWk15S0NkZTliRWtLd21lNlJlaTBSUWRJRVlDemJFWnZZVWVqZHFFSVVHMXA5dFE?oc=5",
+     "fecha": "2026-09-12T07:00:00Z",
+     "medio": "Instagram"
     }
    ]
   },
@@ -316,12 +316,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYW9kbWNyOG9IOVo3T2p0anVRZ1l4WGhJUUNYUEJJSjJSVVNSZDdhZTZiNzZLUldUSV9obkRVdFIycFktVE83elBNYXNMU3ZudElUNUVDZ3V5Zkx6Zi1LdzZCYnhRWDVfdUpsZDF0UjdEYXhwWlFSRTVJdFhsdFgySWhvRG1FbWlEVmpjLTdlNDktclBNdTM4X2xR?oc=5",
      "fecha": "2026-12-24T09:31:25Z",
      "medio": "Radio Temuco"
-    },
-    {
-     "titulo": "ESTRATEGIA EMPLEO 360 IMPULSA 125 OPORTUNIDADES LABORALES EN PUCÓN GRACIAS A ALIANZA PÚBLICO-PRIVADA",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORWxTRE51RkFDV1FoY3cwQjhqR3ozSm0wWU1nNW9uUmlIcm9jRmVaUHNTZUxJMmVtSUVhQ3lpbng0NlFRQW5naXpDSUJCVTZlRnZ3RG4tdmRXX0ZMaFgtWmR6ZlhvQ0FkWk11SjVJY2xaWWhhVWVEdy1LTWVsemdpSU9WeklyMzVjNGN6MzV2RXFBMDMxbnEwVVVXUTAzWTJpUHVSd3hlLUtGRHF3SU8wekQ0MjFlcUU0V0xVX2VQQTFBMS14bVFuSEp1RmtUNTNfZkFJOEV1dWJ6Ri0wUmc?oc=5",
-     "fecha": "2026-12-24T01:46:14Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "OPERATIVOS CONTRA EL COMERCIO AMBULANTE EN TEMUCO DEJAN CERCA DE UNA TONELADA DE MERCADERÍA ILEGAL DECOMISADA",
@@ -380,8 +374,14 @@
     {
      "titulo": "Gremio de La Araucanía advierte por caída de 5,4% en las ventas presenciales del comercio",
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1RIb1FUSW54ZjBfSUlpTHNFazdYX2F2U2VnY2xRdGJiNDlpQXBMSzVPeUFmMmUwSUZGUkpvN2FBa08xZmlMU2xNTG5iTXJnM3g2cGdWNnM4TGdHeDhXT2R6N29FTzVvMlh6VWYzMmliTEdQamg4ZU1NMF9XeDBFNUJyVXZZZHh1RXB6QVF3NUxtQUtwQ2NJ0gGXAUFVX3lxTE9vVEhvUVRJbnhmMF9JSWlMc0VrN1hfYXZTZWdjbFF0YmI0OWlBcExLNU95QWYyZTBJRkZSSm83YUFrTzFmaUxTbE1MbmJNcmczeDZwZ1Y2czhMZ0d4OFdPZHo3b0VPNW8yWHpVZjMyaWJMR1BqaDhlTU0wX1d4MEU1QnJVdllkeHVFcHpBUXc1TG1BS3BDY0k?oc=5",
-     "fecha": "2026-12-19T16:18:51Z",
+     "fecha": "2026-12-19T08:00:00Z",
      "medio": "Loncoche Informado"
+    },
+    {
+     "titulo": "CÁMARA DE COMERCIO DE LA ARAUCANÍA ADVIERTE SOBRE EL COMPLEJO ESCENARIO QUE VIVEN LAS VENTAS DEL SECTOR",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQkdKcDFyTDZCSnVSbkpKZlN2WjlKREd5WjdRLUJJZVprT3dkbDJENGI2bUw3TEJ5SHUwbXBjVTgxVVRWc3Z1Q056MElYXy1uRXBXMmxSeWdZM00yZ2tKTXo3dGFvQU9yOGpDSy1xaWs0ZG9QOExBb0hPQ0hPc1VueTVKQnp5M1JyeG5KRVFhc0pUMUxzaWtkTHRTZjZkbFJBSjNNa19tQzlSalhXNjZLSUNkRXRMdjBHVHhDdzJsZ0t5MGhobjU0VnVUa0dLTmRyOGVINTFyNmgxMXhQM0syOENR?oc=5",
+     "fecha": "2026-12-18T23:04:45Z",
+     "medio": "araucanianoticias.cl"
     }
    ]
   },

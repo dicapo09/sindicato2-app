@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T19:07:48Z",
+ "actualizado": "2026-12-28T00:14:17Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -162,6 +162,18 @@
    "nombre": "Minería Chilena",
    "items": [
     {
+     "titulo": "Gobierno exige a Anglo American urgencia en proceso de reparación por emergencia de Los Bronces",
+     "enlace": "https://www.mch.cl/gobierno-exige-a-anglo-american-urgencia-en-proceso-de-reparacion-por-emergencia-de-los-bronces/",
+     "fecha": "2026-12-27T22:37:47Z",
+     "medio": "Minería Chilena"
+    },
+    {
+     "titulo": "Segundo Tribunal Ambiental decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
+     "enlace": "https://www.mch.cl/segundo-tribunal-ambiental-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los-bronces/",
+     "fecha": "2026-12-27T20:38:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
      "titulo": "Comunidades locales: De la formación a la inserción laboral en la industria del litio",
      "enlace": "https://www.mch.cl/comunidades-locales-de-la-formacion-a-la-insercion-laboral-en-la-industria-del-litio/",
      "fecha": "2026-12-24T20:13:52Z",
@@ -186,7 +198,7 @@
      "medio": "Minería Chilena"
     },
     {
-     "titulo": "Fexmin anuncia novedades para la edición 2027",
+     "titulo": "Fexmin da a conocer novedades para la edición 2027",
      "enlace": "https://www.mch.cl/fexmin-anuncia-novedades-para-la-edicion-2027/",
      "fecha": "2026-12-24T15:00:00Z",
      "medio": "Minería Chilena"
@@ -207,18 +219,6 @@
      "titulo": "GreenMineTech realiza último Comité Estratégico de 2026 con avances en sus primeros pilotajes tecnológicos",
      "enlace": "https://www.mch.cl/greenminetech-realiza-ultimo-comite-estrategico-de-2026-con-avances-en-sus-primeros-pilotajes-tecnologicos/",
      "fecha": "2026-12-24T12:11:00Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Sernageomin dispone clausura temporal de la función productiva de Los Bronces",
-     "enlace": "https://www.mch.cl/sernageomin-dispone-clausura-temporal-de-la-funcion-productiva-de-los-bronces/",
-     "fecha": "2026-12-24T00:27:16Z",
-     "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "MMA reúne a equipo de expertos para evaluar impactos de descargas de Los Bronces en el río Mapocho",
-     "enlace": "https://www.mch.cl/mma-reune-a-equipo-de-expertos-para-evaluar-impactos-de-descargas-de-los-bronces-en-el-rio-mapocho/",
-     "fecha": "2026-12-23T23:33:30Z",
      "medio": "Minería Chilena"
     }
    ]
@@ -468,16 +468,16 @@
      "medio": "Cooperativa"
     },
     {
-     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVTVwc3Z2aXdtZUFjOEF5MkdkOXdIOUpTMWF2LURlTHBUSTNZb3FFTVhaalhNWUF2aHhyZFZBbVhpall4cU5XQlZ3N0N1LWVTVF9Jd3pNSi1VaC1qX1RzSlJzYl9UY2tSckU3b1FpRGxEWXVZbko3aFVTV2g0WEQ1UkZtaENLaXdlMlBDT1F1V2tfbFBVNFdmX3U5N0J6cmlUWlNyX2lSbzc1ZTY0WjZXUEs3QmFRRUhxSVpWdS1vSXpUdmVwek5WeV9McEdtTF9EdkNRVWVIUzhadkc5dS1wT09TbnRTbGNnOUo5Ty12WGhWZ9IBjAJBVV95cUxPNnJZN1RVMVl0cmFuZ2ZNZlh5Ql8zUnVYVkNKNTNNNGQtVFJQTUFHbWFxVWNSYWktQmRIWEQ4RjhQOWJJZ1VocERRc3VhU2ljZWdRWGQtOWw3cDRzOEpSTm9wT0YyQUJDOG1ZaVdpX1hMdDFMdHcyUVJYcXFMRy1aZ2x3OTdzT3Q4Ums2VXBzR2s3dllaZm1nVm1SSWI3RzdBN1BYc2pwdWNjbkFkc3dMMk5nWk15Ym05LUZUa1hpS2t3ZjV2R3BtLUhtTzEwSGF1YmlhcWNEQWd1TjVtQV9FUS1laXA4aTdBeFNwamVDM3ZZRV8tTWdkRGhRTGI0VU1kZk01M1AyXzE3eFFt?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "Sindicatos de Minera Centinela inician huelga y advierten que \"impactará progresivamente\" en la producción de cobre",
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1NSSFV5Q1RYSTN4M3ZLQk1DRTl1eFNoT255QXltMGdsVV90bW1seFhWSmswZ3hOdWs1UGFkVmpkeE5tOHlRY25menBsRnhVQU84Mi1mdE5TekJxU3FwMm9SZUtzWGZlcEFyQjNhN2NKOWU0WUF5aWozbkxONVl4RU5lVGxDbVNsM0ZjdVgzaw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
      "medio": "elciudadano.com"
+    },
+    {
+     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVTVwc3Z2aXdtZUFjOEF5MkdkOXdIOUpTMWF2LURlTHBUSTNZb3FFTVhaalhNWUF2aHhyZFZBbVhpall4cU5XQlZ3N0N1LWVTVF9Jd3pNSi1VaC1qX1RzSlJzYl9UY2tSckU3b1FpRGxEWXVZbko3aFVTV2g0WEQ1UkZtaENLaXdlMlBDT1F1V2tfbFBVNFdmX3U5N0J6cmlUWlNyX2lSbzc1ZTY0WjZXUEs3QmFRRUhxSVpWdS1vSXpUdmVwek5WeV9McEdtTF9EdkNRVWVIUzhadkc5dS1wT09TbnRTbGNnOUo5Ty12WGhWZ9IBjAJBVV95cUxPNnJZN1RVMVl0cmFuZ2ZNZlh5Ql8zUnVYVkNKNTNNNGQtVFJQTUFHbWFxVWNSYWktQmRIWEQ4RjhQOWJJZ1VocERRc3VhU2ljZWdRWGQtOWw3cDRzOEpSTm9wT0YyQUJDOG1ZaVdpX1hMdDFMdHcyUVJYcXFMRy1aZ2x3OTdzT3Q4Ums2VXBzR2s3dllaZm1nVm1SSWI3RzdBN1BYc2pwdWNjbkFkc3dMMk5nWk15Ym05LUZUa1hpS2t3ZjV2R3BtLUhtTzEwSGF1YmlhcWNEQWd1TjVtQV9FUS1laXA4aTdBeFNwamVDM3ZZRV8tTWdkRGhRTGI0VU1kZk01M1AyXzE3eFFt?oc=5",
+     "fecha": "2026-10-07T07:00:00Z",
+     "medio": "Infobae"
     },
     {
      "titulo": "Chile. Arranca huelga minera en Centinela de grupo Luksic: Empresa niega igualdad de condiciones para trabajadores que cumplen mismas tareas",
