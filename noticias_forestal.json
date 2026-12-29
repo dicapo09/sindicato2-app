@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:05:21Z",
+ "actualizado": "2026-12-29T21:31:59Z",
  "fuentes": [
   {
    "clave": "forestal",
@@ -34,6 +34,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeFBBbGgzRlBYMlZlOUdiLXhxZFRZOW1tZGJhTlNXVzVMeVk4cm90TzRJbFFFcWlyWVMxUnBYaEdTMHhnXzl6YS1ibmo5RWtFZldTR2taR3hfeGp0SmZveThUWWg1YVktc2NVZlF3MnJNbHRlSkcwUjFlZFFMLTZFUGhULVJoZnd2a3pzeHVFRmt2WGJmODZPNTFoWXhmWWNCZFUxOFh6eVMxMWY4cTdTazJlZDI2OVFWNVVmcGxvUkY1Q3ptb3B6UlA5TE0?oc=5",
      "fecha": "2026-12-05T22:25:26Z",
      "medio": "Epicentro Chile"
+    },
+    {
+     "titulo": "Alcalde de Puerto Montt evalúa querella tras incendio forestal en sector Alerce: acusa intencionalidad",
+     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZ3Fpa19XMHU5YzVBQXNDb3Q3djM1MmxmQThENHNBVko4TUprcXRTbkRYcDVoVXZ3XzkyMmFHZktDOGlQVnBpMkY4bzcyczJPRTVCN0ZyZUJBY2t6T09RbVl4ZEpoaVZpWHdSbXRoMFJrWmYyNWxiTDFPUE1oekpUSWp4X1NHcTlKeVdnY0RHbmJIR0RzU1JFRFBUSmJpV0N2OGNmSHVyRmRPRkhEbjFMRGlnVkN4RHZZWW9oRU96VEwzblRodmRoQi11bVBXc1czcTM3bHpkcmJpS3NFZlJHZEl4SVQwVzlJbHlMRmxrenp3cjdLOV82c2NuelRJUzY0eFJEZEg1WDFTVFVDVEpCaw?oc=5",
+     "fecha": "2026-12-03T08:00:00Z",
+     "medio": "BioBioChile"
     },
     {
      "titulo": "Víctima fue baleada 10 veces: indagan muerte de hombre en sector Forestal Alto de Viña del Mar",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV2w0ZUY5YVByTHhIZmFCSkZGR3JKeEFnbWJsclF3UGYzT1FXX2pTVG93SVdDMGRrODMzMWtmUktCUWRIS3lFdThpR0c2Ym9DOWRkNy1salZoRDhxQVZRak5QeFp2MzlqNG83dVBkVlpuVm1maVV5OWEwVEFpS3RuZUhLLTNXakVFRlk1Z2F2aW11V05aZE0yeGNZbHlMdDl2VGFJUDNFY3BOQWJVdHp6SXRDb0hwb2xKMHdFSUFZR3laVGJFa3ZHbDF1Wng5TE9Jemc?oc=5",
      "fecha": "2026-11-16T08:00:00Z",
      "medio": "Portal Innova"
-    },
-    {
-     "titulo": "El grupo argentino Faro Verde le compró 94.000 hectáreas al gigante chileno CMPC y profundiza la concentración de tierras",
-     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbmx5c1lldWhNRmlEXzc1US1DbExkeGIydzRsRVdwc2Zpd2VabW5XejZYMFJQZGh2QzkzSm85V1lMYXRwaXlSVzkydkFCZjB5WjNKZFBudVBrcHIwRjVZMVZWbFhua2tNZ3dOejRKV1JqQ0thNzhaZFJWdGFtUS14YnUyUjRVT0Ffc0lkU3FPdDhZSnR5RlRlYmd4TmpJT3g1NkpLWkhER0xFazRXNzFURWZHV1lHUzFrck1aYVZSMFdHZFh1dGpycmxfSm1DSFdtWnhBbjFYZ21FQ2JUMXd2NlhpNzJVY1d3dTZ6RXoyNWVwTWVkcG1CVUJn?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "Perfil"
     }
    ]
   },
@@ -171,7 +171,7 @@
      "titulo": "Punilla se prepara para incendios forestales: Conaf advierte una temporada “altamente compleja”",
      "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZE1nMmR6ZzVhQ0hpVHBMLTBLOXc5U00taFZRaVNVNjd6cUtaeWo2QXJ4TnJvSFFOM0RvR0Y0ejlUSGdnazQ3MXNwZlh1VjJkVG5YY3pXS0hPODQyX1h5eDNySzc5UGR2REM2al9UaUJGbzI0ZTVkcURLTm12cXR2T0NVaTJzYWc?oc=5",
      "fecha": "2026-09-21T07:00:00Z",
-     "medio": "La Fontana"
+     "medio": "lafontana.cl"
     },
     {
      "titulo": "CONAF ÑUBLE instala sus primeras brigadas forestales de la temporada e intensifica operativos preventivos",
@@ -197,6 +197,12 @@
    "clave": "araucania",
    "nombre": "Forestal en La Araucanía",
    "items": [
+    {
+     "titulo": "GREMIOS MADEREROS DEMANDAN AGENDA DE REACTIVACIÓN ANTE CRISIS PRODUCTIVA Y LABORAL",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTS0waGpZRktyRUVJbnFkSm5ITkw0UWllWjhWNXllQk5nZk9DcU9aSjhnV1FLV1MyRFFqSTlFN2I1enM2RV9IYW9pTmRvc1RsZkFXMFl6STNHQVIzQ0ZYWUNhU3gyTnd4WUEwT0tlRm0wRDhnZno2NlBVT1RreTdGV1AxZS0wNC1hVnlvVUh6UTd2YnltQXZkdU1MdWRVdVpHa1ZIVW1mcUxWTWV0TUp4b09JbzNOcHBpT2lRWWVmUHBSVDFB?oc=5",
+     "fecha": "2026-12-29T15:16:49Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
     {
      "titulo": "CONAF ADVIERTE RIESGO DE RÁPIDA PROPAGACIÓN DE INCENDIOS FORESTALES EN CINCO COMUNAS DE LA ARAUCANÍA",
      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbFlrNUZFakJqUm1Jc01CbDBPSFVhSmlLRzVCLUljS2d0NGc5Mk9OWVRZckYyb01nTXNZZFRQdnZucEJaaU51WlN6M1o4bzBtTXdNSEdJSDBvVVZ6RmZyOThHbXhUNWlRUGh4THVmT1NxdmFha08zTWJGWUNYSUQ2cVNVU0RoTFo4Yk80NHN0TVY0OFpqOHFDYzN2VExRQWVORUdnZXdYUVF0a0h3TkdtdGxPTzI3V0w3cFhFYW45eERPcHBHR251Y0x3UG53WEVna00tZVZtSE1ZMGNpY0E?oc=5",
@@ -246,16 +252,16 @@
      "medio": "Alerta Noticias Temuco.cl"
     },
     {
-     "titulo": "LA ARAUCANÍA REFUERZA SU PREPARACIÓN ANTE INCENDIOS FORESTALES CON CORTAFUEGOS, ALERTAS Y EVACUACIONES",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUW02ejdBZmE1NGJLdWJyd1BMMHgyNlFnUk9sYVhGX0RCd2JLNWlsNzVZdk5PbmJtVWwxeF83RDN3bkhJSmFGTWhCSlliQ0VHN01MS2hITnl4NWp4YTRvQVdKa0J4NVhIbWtwUG0yakkzVFJnOHJnZWRlWUwyajRTUjhwbjJ0X0U3aG5NNnhJNldHOGhCRlpZakFFczZsVGN1LUNjdWFqcEhtdEZpVGRVaDRlVS1sSFZDZFBzeUVGeGR6MHZvd2JFSVhlcjVpUHRNTEhWUkRTcFNHVjMzc3Fn?oc=5",
-     "fecha": "2026-12-07T08:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
      "titulo": "Escuelas Preparadas: 60 establecimientos de La Araucanía han participado en programa de prevención de incendios forestales",
      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDFZTjZqSGFRNFZfOV9qZlBndE9xYmVUNnNNVmpXZTdscWNWelNIM192Ukh6YnF1Q0RseldrQUlTVEdnZk9Pc0w5elEtWUJnS2dWYjNsSUE2QVhPb25OVEFtZ3pYR0c0a2hJcGVKdWxQQk1BRVI5a21RZTA2YjFDR0VaVzJVeDVnVVVr?oc=5",
      "fecha": "2026-12-07T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "LA ARAUCANÍA REFUERZA SU PREPARACIÓN ANTE INCENDIOS FORESTALES CON CORTAFUEGOS, ALERTAS Y EVACUACIONES",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUW02ejdBZmE1NGJLdWJyd1BMMHgyNlFnUk9sYVhGX0RCd2JLNWlsNzVZdk5PbmJtVWwxeF83RDN3bkhJSmFGTWhCSlliQ0VHN01MS2hITnl4NWp4YTRvQVdKa0J4NVhIbWtwUG0yakkzVFJnOHJnZWRlWUwyajRTUjhwbjJ0X0U3aG5NNnhJNldHOGhCRlpZakFFczZsVGN1LUNjdWFqcEhtdEZpVGRVaDRlVS1sSFZDZFBzeUVGeGR6MHZvd2JFSVhlcjVpUHRNTEhWUkRTcFNHVjMzc3Fn?oc=5",
+     "fecha": "2026-12-07T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "MUNICIPIOS DE LA ARAUCANÍA FORTALECEN SUS CAPACIDADES PARA PREVENIR Y ENFRENTAR INCENDIOS",
@@ -279,12 +285,6 @@
      "titulo": "HASTA 20 AÑOS DE CÁRCEL ARRIESGAN AUTORES DE INCENDIOS FORESTALES Y LA PDI REVELA CÓMO LOS INVESTIGA",
      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV0RoLVdwWU1idDMxSThBN01zYXVXSkNVdVVKbnB1OUNEdHF2YkpGRjdqY0RCU3ptNWE1Y1NQaXlDd1BHbG15ZVhXSnFFR2xiV0R2ZGRvZjB2R0d4ZTBRbVVTS0p1SWtUeWNsNmZqNjhKbERvX2NaT3luTGhTYU1WRTh5QVFUSU9uRHYtb1dNcjJEenVXeFNGWnJpNDlzdm4zSWd6X1FUamdCc1dfREgyZHBBSFVPQnlLZUJISTcyc2hMNXVlUWVBOXFPUTRJOHB6WkxkRmJXUmgxcWtrb2c?oc=5",
      "fecha": "2026-12-03T16:48:05Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "DECLARAN ALERTA TEMPRANA PREVENTIVA POR INCENDIOS FORESTALES EN LA ARAUCANÍA ANTE TEMPERATURAS DE HASTA 33 GRADOS",
-     "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYmJDRlNJTGpWOTVTcGVROUdJM0Q4TER1MFBzYzBENXIyX3BuYzJJcXpDa25oR1lrV09RajhaMGxheTdzay05d3dzeEJaamt6NUVqc1dFQ0pNZzBuVlhxVU1OSGtnU3ctb2RReFl3N003SC1kOWlsaEVDZGctc0lUZW1UWERLa2ZIV0l1UVY2eHV1bk1SU1R0UUpvTmRYM0JsclpoMEJRU1Azdml2NElnTnduT1NNTk5HVVdFekRwZlRvaXJpQjg0QnJGYlBBZno5ZXZVZDBGRHhaZTJ4M2VXNHRXZ2MtUlhzUm5mR3ZkUQ?oc=5",
-     "fecha": "2026-12-01T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
     }
    ]
@@ -402,12 +402,6 @@
      "medio": "- CIPER Chile"
     },
     {
-     "titulo": "40 horas bajo agua y lodo: el dramático rescate de 26 mineros atrapados en Bolivia",
-     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmVxS1FRblpwZUdudUU5SVFOQ0toN0ZUdWtGQjBnMmZfVWdNcXNFYlk3NFQ5RklON2VFUEhGdVkwbHI5dDdOMTR6ZW9OQnNFOWR1ZjlVQ3d2SGsyUUlnbGJNNWIyTHlOX0tINTg3dFlKNEhMSkhiOUNlYmlnVXM5LTJYY2QxMnhJc3JWZHNiT09fQlBVQ0lXVGdSanUzOFJ3bTF1d2hfU2o3T3pDWUtMSW9naw?oc=5",
-     "fecha": "2026-12-24T15:47:16Z",
-     "medio": "Ciudadano News"
-    },
-    {
      "titulo": "Jeannette Jara defiende la Ley de 40 Horas y critica a la ultraderecha chilena",
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZGYllHTDdLdEdrOWNiaDZ1M0RLSW90MXYyUGRXYXo4cHVya0lfQV9pU2h5dG5kbkZhQ1VlbW8zMDBVN3lJQjA4Z1ZDUFpmRHBLdW9ucm5aaGlsZi1nRVVsc25Zc1RCTHlEYjJOd1Yyc05ZV0RfR0phLUU4Yk1ON2tPblFXZzBoUUltVmo5cURtUy1MdkNsZmREby1mRTJ6cHVZNHNEQ0w?oc=5",
      "fecha": "2026-12-22T14:02:30Z",
@@ -458,7 +452,7 @@
     {
      "titulo": "Debate por postergar la reducción final a 40 horas laborales gana respaldo tras alza del desempleo al 10% en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPemhOeVF5QU1lUS12UWV2S082NjcyMUVpd3JxN0kxazVIeWd3Vm1Kdi1RUE9wZzJ6SWM5Z19LcHo2clRiMklCQ1Z2SHppU1p4MGl2M0Z6a0xZV0twbWZyb1ZJY2M4OWI4Q2dzQVdobkxZLVJ3a2NBcW1vM3JNQTJkZEpDZmFFNDdrdHRGUjlBdHhCaHpwU2otWWF4dG5KSHczNWZpd08xV1RfdEZ1UF81UVhON0MxSEhWUktYdzBjbm1GWkpmaHlWOFMxTXpGcWJBeVFzQm9fR2V2c01FSWZOUC1XYVM?oc=5",
-     "fecha": "2026-12-14T14:10:21Z",
+     "fecha": "2026-12-14T08:00:00Z",
      "medio": "El Pingüino"
     },
     {
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSGNMVHNkYUdVeHZvNTdXSGdwc29NVVFQSXc4Xzl0elYxOUNaQVBEMnhUV19sbkhpYVVuVzl6OS14Zy1WZE54a3EwU0FqLU9HN1J2WXNrY3VtOEF3MFpocVVsVXZVM1NaeVgyeTBOMjI3djczVTVQdXJoV3UtYnI5OExBVmpFLWJZTnNQX0wtbXJzZnZWcUdzWnEwbW9nV2JzQjlKR3RGTmZ4c21YaDV1eFkyVGh3LWt3enVTWjJFN2RzSUZvYzRnTkVZTQ?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
      "medio": "Revista Digital Minera REDIMIN"
+    },
+    {
+     "titulo": "Aplazar Ley de 40 Horas gana adeptos y abre disputa",
+     "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EVkU2bHg4enVoWXpYRmd2SWRpM1ZsbVBzYU04Nk1uakRSVGZndExsMDh6WllmRkxGbXBrLUNHTEtNYWRJZ2lvcVBtLUwxcUR3Tksya3FfQ0JIX1hWVXJyclhqVmdtWVkwemVqTEZRNk9JMUd5RVRqeVM1MllJemM?oc=5",
+     "fecha": "2026-12-10T08:00:00Z",
+     "medio": "veredictum.cl"
     }
    ]
   }
