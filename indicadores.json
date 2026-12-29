@@ -30,13 +30,13 @@
   "fuente": "INE"
  },
  "oro": {
-  "valor": 3619.08,
-  "fecha": "2026-12-29T07:20:23Z",
+  "valor": 3557.59,
+  "fecha": "2026-12-29T17:22:24Z",
   "fuente": "gold-api.com"
  },
  "plata": {
-  "valor": 42.62,
-  "fecha": "2026-12-29T07:20:22Z",
+  "valor": 41.42,
+  "fecha": "2026-12-29T17:22:23Z",
   "fuente": "gold-api.com"
  },
  "zinc": {
