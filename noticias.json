@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:25:16Z",
+ "actualizado": "2026-12-29T03:12:09Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -28,6 +28,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNYjY0cThFVnZEQWNvVFo0MU5hUWVFeVdTdEs4ajVsTFE1ZzNwajlNS2hWWmxXbV9rR3ZxbFNqUXNmc1NFaG40V1RzRVZMa1pKUmpKZTFpelNkcjNKT25lakJOUS1nV2F2NDhFZmRRSEZDYkxNRVloT1BncTNqdlNMMENLRjV0cW9uMTByeVhCa2xyN0c4T1p1UE9VYVphUUpoU2pCTWhiaEJscUx1M3ZlOWd6VDZxWUtlSzE1SURTMTk1LS1VUXZDaVlwSkhqYV9YSmVnMWVGVXNDelNVSmRPU3NqZDNpYVJtbThCNlg3Tk1fZEI0MjJjQkJONEFJM1NVTjlVUy1hek5CY2pocEpaWWxDZy0xUHo5cHQyZmwxV0NQY2lsbktJUjRRRXRnZw?oc=5",
      "fecha": "2026-04-10T07:00:00Z",
      "medio": "El Divisadero"
+    },
+    {
+     "titulo": "¿Buscas empleo en Minería? Así puedes postular a las vacantes de El Toqui, gigante de Oro y Zinc",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDF0TXNVdGtRdXZ0V1dOSTRWQ3pFWGs0SVJ5VWJtMTJtQzVCbTR6U2pzODBvMVdOV0tqWFVmb0p0RlRpOXQwX1pLNlpsWnZmNDU1NkExRmtQNmhMQjlyR0ZlYS1ndGJNMFdjYUJCV0p1T0EtTVMzVVhZam9wOTlkZUVqY0dhM0dQeVZoRFVtZ3hRTkloOGMyVnJkZ2d0Z3J1YlpOZHlvMzE4b2hjVUMxS19hbk9ZMDBONGdaMXJsTnZ1RVZGdTNPMw?oc=5",
+     "fecha": "2026-03-14T07:00:00Z",
+     "medio": "El MagallaNews"
     },
     {
      "titulo": "Minera Pacífico del Sur comienza cierre de deposito de relaves en Alto Mañihuales",
@@ -162,6 +168,12 @@
    "nombre": "Minería Chilena",
    "items": [
     {
+     "titulo": "Segundo Tribunal Ambiental renueva paralización de Los Bronces",
+     "enlace": "https://www.mch.cl/segundo-tribunal-ambiental-renueva-paralizacion-de-los-bronces/",
+     "fecha": "2026-12-28T19:20:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
      "titulo": "Emergencia en Los Bronces: Ministro Mas detalla ante comisión investigadora las medidas adoptadas",
      "enlace": "https://www.mch.cl/emergencia-en-los-bronces-ministro-mas-detalla-ante-comision-investigadora-las-medidas-adoptadas/",
      "fecha": "2026-12-28T18:59:00Z",
@@ -214,12 +226,6 @@
      "enlace": "https://www.mch.cl/antucoya-centinela-y-zaldivar-estan-formando-mas-de-200-aprendices/",
      "fecha": "2026-12-28T12:04:00Z",
      "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "MOP lanza Plan Sectorial para la Gestión del Riesgo de Desastres 2026-2030",
-     "enlace": "https://www.mch.cl/mop-lanza-plan-sectorial-para-la-gestion-del-riesgo-de-desastres-2026-2030/",
-     "fecha": "2026-12-28T12:03:00Z",
-     "medio": "Minería Chilena"
     }
    ]
   },
@@ -227,6 +233,12 @@
    "clave": "reporteminero",
    "nombre": "Reporte Minero",
    "items": [
+    {
+     "titulo": "Codelco propone bombear y reinyectar salmuera en Salar de Maricunga",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXMtM2p0WlIweGpjR2xPRVlHcTB0dFhYS3AtT1hyVVowUnBRQ0Q4OUhLZWZjYVN5Z3VvWUVBQms4NXMwMnlrSGIwenlUdEV5emRkZDNPZFUzc0x5MmphMncweUlWekJfaGotVjduNVZfcUNyd0MxQS1sQ1UtTE9KSE9vWXB2X0VITVlYSldsWmwtRjIxRmJlUzFUZHEtTDkyemQwTHRSdlR2eDZIVWZ4cTJzSTF3Um5OMEVZVC13?oc=5",
+     "fecha": "2026-12-28T18:56:00Z",
+     "medio": "Reporte Minero"
+    },
     {
      "titulo": "Níquel, cobalto y petróleo: los intereses estratégicos de Estados Unidos en las riquezas naturales de Cuba",
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVm9ySGw5LTdoTVF3WklaYUlTYTRUY1YtNDFnT3hBMkk4S3AtWUNteXdYZy1pY3lKSXBpRFFtZDF2WGVhakpFMGtHeG1nc1c2LU81Xzg0czdHQ3QyUUU2bkN4X2VtRi1WYi00cUNuQnU0NjNpcUh0aGQ2M0wxdGUwSlQzYTd5WUUtcVNoczRPcmYwY21SOUxRQzg2Uy1VNUZaNzFV?oc=5",
@@ -310,12 +322,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN2g2MmMyZkwwaFBxQzdPQWZyREVSMFJITUtBUGxaaUowckNZaWk5OHBrZ1B3bHFhcGNPWVpVcUc2TWVPOGtPbFU4M3Jtd3JNemk2NnFkWk85NnY2S0Nycm1uWGlCOGtpYllUeXFrOVVGbW1HLXdLVlg2b0RHbUtONVlSVzJ3TW9mTFFnY0ZYVXpTM1lVQnREWGR0ZTlOYjE0N0RhWTBWRUtfSm1X?oc=5",
      "fecha": "2026-11-29T08:00:00Z",
      "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "SEA presenta plan para reducir 30% tiempos de evaluación ambiental",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzNLRGg5bEtDM3gzUWh2a2RoNjNvQS00Rm5TajNBb0tnV1p1U0pOaTBHcFpvcHRsZ2pKWVc2QkZjUHJKNThUQjdsbGNlZkVCdHNhNEtlQXJrUGdQTlRVOFNMUUlYWEtCMEwxcTRraHcxTVFJSGg5Yy1OOTdGakVDS21JZVVWeS1vQVZkbVNjRlJiTnhuejVVNFVxSFZJQWgzNjVta1NabjlzdHFRZjd1UTFJTGZPa0phZE16aFNFY3o?oc=5",
-     "fecha": "2026-11-24T08:00:00Z",
-     "medio": "Reporte Minero"
     }
    ]
   },
@@ -354,16 +360,16 @@
      "medio": "Interferencia |"
     },
     {
-     "titulo": "[El Desconcierto] Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVGg0WkRSOVo1dG5rcGNGZC1MOENBb0NjcVlZek9Tek5mdGdJSFpJUWtGUmFqZkx0M2VwcTNRZUlQSnVmbU12UFlrUUJ3M0g4YUota1VQV1hRTmxNSUxBa2JyNThjb1Via3JKS3ktZUlrVUwtNjJ3d3dubVNmT05xVkxRN1Q5R1ZITzhzaENPazZiSUROSnV2ZmxDWTF0TlpvakhvVS1GcEpEQXU4Q05EU1MzMFJvRFRuRktpYjg0a3pYNzJaSkw4V0JyTjVqeU1SbExmQ2dn?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "Fundación Terram"
-    },
-    {
      "titulo": "Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZIRFEtb3Bqc0pXOWJ3WWxwcVpxaW5UMWNNSU9zeGliZWh6TW1JTDhaUWR4T1RwVm0zMExnU09yQ1NUd3ZFZEpMMmRBRWhXQzNQRTZ6anVqcG5xZHlCMFVLRmpaNGlacTBqYldpRWRLYS1ZYVFQUUJZampEbjk1cEh0c1ZXWGxXVTI0cWVHODJadEVKVEU5MV9wdGVnM0pyVlpkazZhRW1KLV82MmU0R0RnSUNNZDJJTUx4b0ZKS0kyaXl2WWtVajdYbFgzdmhHN2lXZEFxMA?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "El Desconcierto"
+    },
+    {
+     "titulo": "[El Desconcierto] Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVGg0WkRSOVo1dG5rcGNGZC1MOENBb0NjcVlZek9Tek5mdGdJSFpJUWtGUmFqZkx0M2VwcTNRZUlQSnVmbU12UFlrUUJ3M0g4YUota1VQV1hRTmxNSUxBa2JyNThjb1Via3JKS3ktZUlrVUwtNjJ3d3dubVNmT05xVkxRN1Q5R1ZITzhzaENPazZiSUROSnV2ZmxDWTF0TlpvakhvVS1GcEpEQXU4Q05EU1MzMFJvRFRuRktpYjg0a3pYNzJaSkw4V0JyTjVqeU1SbExmQ2dn?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
+     "medio": "Fundación Terram"
     },
     {
      "titulo": "Director nacional de Sernageomin visita Aysén para reforzar fiscalización y seguridad minera",
@@ -426,6 +432,12 @@
      "medio": "SoyChile.cl"
     },
     {
+     "titulo": "Sindicato N°1 de Centinela ratifica convenio con 98,7% de aprobación",
+     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHFaUVZzeVpYdmV2dlUzN3p6bmZQal92VE5aZXB1aEIzdWpQTHN2bTNtV2hrQy1NMzctTFp2RVNQWWVBUVU1RWNLai1fVWJ1UTBfVHpybnRvQlF0ZEFvUGpUbjJsX1d4QXRpQUozZ21mUlUzYXlXUklrejZQOEQxTTJsbGF1c2M?oc=5",
+     "fecha": "2026-11-28T08:00:00Z",
+     "medio": "Chile País Minero"
+    },
+    {
      "titulo": "Las aristas judiciales que abrió demanda de Spence contra sindicato de trabajadores de la compañía",
      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcE5DOXRxaXl6blBhZ0RLc0c4dzh3MDZuNldIN3dIbG9vRXVGV0haZDUtMlpkT3FyQ3JzN1l4dVRZbzI5TmxwU25yendqdUNjb0FtUWg2YlhQZTY4ZGpxbUpZb3R1R25OZTF3NEpQZElZVTM1NnFSVVExQXZZOVcydTc1Vl9TaXQ0UjhJU0xYUmFyelFPOGw5dw?oc=5",
      "fecha": "2026-10-19T07:00:00Z",
@@ -462,16 +474,16 @@
      "medio": "Cooperativa"
     },
     {
-     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVTVwc3Z2aXdtZUFjOEF5MkdkOXdIOUpTMWF2LURlTHBUSTNZb3FFTVhaalhNWUF2aHhyZFZBbVhpall4cU5XQlZ3N0N1LWVTVF9Jd3pNSi1VaC1qX1RzSlJzYl9UY2tSckU3b1FpRGxEWXVZbko3aFVTV2g0WEQ1UkZtaENLaXdlMlBDT1F1V2tfbFBVNFdmX3U5N0J6cmlUWlNyX2lSbzc1ZTY0WjZXUEs3QmFRRUhxSVpWdS1vSXpUdmVwek5WeV9McEdtTF9EdkNRVWVIUzhadkc5dS1wT09TbnRTbGNnOUo5Ty12WGhWZ9IBjAJBVV95cUxPNnJZN1RVMVl0cmFuZ2ZNZlh5Ql8zUnVYVkNKNTNNNGQtVFJQTUFHbWFxVWNSYWktQmRIWEQ4RjhQOWJJZ1VocERRc3VhU2ljZWdRWGQtOWw3cDRzOEpSTm9wT0YyQUJDOG1ZaVdpX1hMdDFMdHcyUVJYcXFMRy1aZ2x3OTdzT3Q4Ums2VXBzR2s3dllaZm1nVm1SSWI3RzdBN1BYc2pwdWNjbkFkc3dMMk5nWk15Ym05LUZUa1hpS2t3ZjV2R3BtLUhtTzEwSGF1YmlhcWNEQWd1TjVtQV9FUS1laXA4aTdBeFNwamVDM3ZZRV8tTWdkRGhRTGI0VU1kZk01M1AyXzE3eFFt?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "Infobae"
-    },
-    {
      "titulo": "Sindicatos de Minera Centinela inician huelga y advierten que \"impactará progresivamente\" en la producción de cobre",
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1NSSFV5Q1RYSTN4M3ZLQk1DRTl1eFNoT255QXltMGdsVV90bW1seFhWSmswZ3hOdWs1UGFkVmpkeE5tOHlRY25menBsRnhVQU84Mi1mdE5TekJxU3FwMm9SZUtzWGZlcEFyQjNhN2NKOWU0WUF5aWozbkxONVl4RU5lVGxDbVNsM0ZjdVgzaw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
      "medio": "elciudadano.com"
+    },
+    {
+     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVTVwc3Z2aXdtZUFjOEF5MkdkOXdIOUpTMWF2LURlTHBUSTNZb3FFTVhaalhNWUF2aHhyZFZBbVhpall4cU5XQlZ3N0N1LWVTVF9Jd3pNSi1VaC1qX1RzSlJzYl9UY2tSckU3b1FpRGxEWXVZbko3aFVTV2g0WEQ1UkZtaENLaXdlMlBDT1F1V2tfbFBVNFdmX3U5N0J6cmlUWlNyX2lSbzc1ZTY0WjZXUEs3QmFRRUhxSVpWdS1vSXpUdmVwek5WeV9McEdtTF9EdkNRVWVIUzhadkc5dS1wT09TbnRTbGNnOUo5Ty12WGhWZ9IBjAJBVV95cUxPNnJZN1RVMVl0cmFuZ2ZNZlh5Ql8zUnVYVkNKNTNNNGQtVFJQTUFHbWFxVWNSYWktQmRIWEQ4RjhQOWJJZ1VocERRc3VhU2ljZWdRWGQtOWw3cDRzOEpSTm9wT0YyQUJDOG1ZaVdpX1hMdDFMdHcyUVJYcXFMRy1aZ2x3OTdzT3Q4Ums2VXBzR2s3dllaZm1nVm1SSWI3RzdBN1BYc2pwdWNjbkFkc3dMMk5nWk15Ym05LUZUa1hpS2t3ZjV2R3BtLUhtTzEwSGF1YmlhcWNEQWd1TjVtQV9FUS1laXA4aTdBeFNwamVDM3ZZRV8tTWdkRGhRTGI0VU1kZk01M1AyXzE3eFFt?oc=5",
+     "fecha": "2026-10-07T07:00:00Z",
+     "medio": "Infobae"
     },
     {
      "titulo": "709 trabajadores de Minera Centinela inician huelga: empresa asegura que producción no se verá afectada",
@@ -502,12 +514,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV0dwWTBKc1JTUGowVFdKMWctQXNkMk13a3hGRUJsWFBMZURoN0VCU21aMWV0TGk3VG8xTWViLXZoRkpqWGFHWE9zblRGM0RISUIwMmdvT2wxWGtXSHRocUk2VGdxUTB0bGRGOEVvWE9ZanJhU2xsWTlrcm5hVzhxTW1iNi1TdEFPMjljMnRjYVBPZGNhUnl2TUhCcmhtVENfV0RhdXdHbGRLZ9IBsgFBVV95cUxNQWM2SnJrdy1DZTZhaGRRamFQeUdNTVNVZVRHRUZoY2RrZDRpWmNDS3E0YTM2RzBacERVUzMwMzhZM2lYazZKVTI0SjI0dmFwLVFxYkJVaVdaZXIxMzJWRm1LbzdfU0UyVlZSbXYwRm0zYUl3VUE4cE1FTkh5NUo4WTVnUUdMVVpnd29NSm51WmppTzVRZHRkNnBWZm5jTEVFM3FzdXJlSVVib0VIVURuUEtn?oc=5",
      "fecha": "2026-02-08T08:00:00Z",
      "medio": "La Izquierda Diario Chile"
-    },
-    {
-     "titulo": "CANDELARIA LUNDIN MINING ALCANZÓ ACUERDO ANTICIPADO DE NEGOCIACIÓN CON SINDICATOS",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEtoTVhCNk1zZEF1S2QtZENrWUxLQ01iWHV6ZzBOemQ3eDdWZlhGU2pIN1lybFRYQ0RyVXR1dFY2eGx6NlNqdVRTdjJCaVU5bVRod1JVQzdZRUFTaDhlOG9uMmVhZ1dQS21pT2x2WUEwckk2VkxkYlJlTVFEa0prSG5uQXJYOFZoRi15eXIxajZUcmJnUzQ1Z3RtaklhLWota1pja0JHLUFNeTA?oc=5",
-     "fecha": "2025-12-21T08:00:00Z",
-     "medio": "Revista Minera Crisol"
     }
    ]
   }

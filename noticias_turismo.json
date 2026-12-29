@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-28T19:25:34Z",
+ "actualizado": "2026-12-29T03:12:29Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Brasil desplazó a Argentina como principal emisor turístico en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQVRxZ2I1WXZmcFBUYzBPM0pUMFZwa3ZPN2hwbExyR0p0SDlyeEd4ZEtHOVN2WkxsbFZnVnVDR1Z1cVBudGl5Njg1MVJQMmV3eEw1eDdKVmQ3NzR4eVZwdnVBa2c5Nnk2SHRMVzB5ZjdYZVNsV1llOS1yYkUwMW05MTBDcmZ0bUltNU1TR3hJWW8weGNXYnUySXRvMDdaNW9rYWNHQ0J3UGJTT041eWhJQ3JSZUZwSFBNMGVLRTB0NllWeUJkLVA0R0hnYXlRYUY5Ylp3?oc=5",
+     "fecha": "2026-12-29T03:02:28Z",
+     "medio": "Pulso Turístico"
+    },
+    {
+     "titulo": "Verano 2027: Chile proyecta 26 millones de viajes internos y más de 2 millones de turistas extranjeros",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaUNCQWhTMEJQbEtpaXVUWTdkT01XVEJKTXZrYWZReF9wbnM5M3lCdkNfdUpOZXZvS2ZsM2pORENicXNaVnNQajdUYk5tYlhsZ0kxSWFTVndJSFppY1Y1R2JlXzNEZDFsRDdvRGdidFA2Z1Rpb0t4QXJGWU5iN2trY0dFaXdLUEFVekF6eWZha3RVYnFqMG1nMEc3ZDE0UUotbkNVQk5BaXlRcE5CajFxRHR1WHZSd1lJYkplSDVFZ2dSbEpqcW5VMDVEdXhIOFBjcWw3NlRKUUNWdUV2?oc=5",
+     "fecha": "2026-12-28T14:45:26Z",
+     "medio": "Epicentro Chile"
+    },
     {
      "titulo": "Aysén se convierte en la región con más empresas certificadas en turismo sustentable de Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOU44NUVZMjFldkhpZnV6eTVVQVI5eS1mTUZOYWtCb3JaTjlvU0t4LXJFZ2V5Tnc3bm80dUhOQU9qRTROcmUzUzMzd1NfYjFkSllxM3RsRFFKTEkzemkyQUZ1d2hOczAxNHJCM1BMR0F5NXlxNk1MUlo0YlYyNVdwcXMxTXRTZFlBeXdJM3FyM2syVUFLM2VKdjlRVWVNWHpoYUoxVlN2T0UtUXV2ODZ5dEpaUmp3WjRRdnlZMmpsZVhYSXR3LWE5a1ZxaXBEMl94ZXRUYzdzdjZkc0dnLTBmR3hqWGE?oc=5",
@@ -18,6 +30,12 @@
      "medio": "Informa Al Minuto"
     },
     {
+     "titulo": "La actividad turística en Chile cae un 15,6% en el tercer trimestre",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0VqNTYxeEt3UWE5blNiQjRqeWpHTVM0Z1NBcEFFMmRBNUJtOS1tMjhXTU95NjNlUjhsMEozSW5rbGVLNVYyaEhDc0JLVHhqaDM1V2oxS29jalNqR2MtempRYS1jZWtDZXQyWnhhcUJ1YktwYl9sUkxWOS1TUGgzV2p5cUkyWTdZNEFmU2xmRlBDR3hXQms3QTBQdW1YMTJsckQ1cXJndGJ6VGxHN3hkNFFsc0piOWtCcl9raw?oc=5",
+     "fecha": "2026-12-27T13:02:59Z",
+     "medio": "Expreso - Diario de viajes y turismo"
+    },
+    {
      "titulo": "Fedetur advierte posibles efectos del derrame contaminante en el río Mapocho sobre el turismo en plena temporada de verano",
      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMm9uSHRGU0N0TFBoX2JKVkdEZm5ZdUt4QVFQOGRBdk5COUNTUGpwOVFaQ3VfbUdmazFndl9rWklCZi14M1ZPbEZsMkpKamwtT3JsNFlqcS15X3dISndZeG5rbU40eVFpWnc2NWJ5YUZvb2ZHbUJVLXJKeWdDVHRkMldJY01GOWdh?oc=5",
      "fecha": "2026-12-25T15:24:33Z",
@@ -28,6 +46,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUzdoU25mQThuOEtJd2VYZU1reUY4eHhkQzhOZVdsYWFQNkcyNXF3QjFWZnIyS2tBdmFnZHlFZVFRalRtWE5XeWdlVXZDRHVwR0dUcGxONy00R1NDcDl2YWdTTmljV1pmdWs4amUzRDdtZzc1eXo5eGcwaGdWbG00clFkVWd2OHJ1YzRWZVZhZGhJdVVFNTdpQTBpTFQwRkttUTVNTC1rby1yS04ydHVGSTBXUkM?oc=5",
      "fecha": "2026-12-23T15:13:41Z",
      "medio": "Servicio Nacional de Turismo - Sernatur"
+    },
+    {
+     "titulo": "Aysén lidera el turismo sustentable en Chile con 23 empresas distinguidas con el Sello S",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSjJyWVdkb1VuZ1VZZHc4QW9kSWNrNmp0MnVLTXFOc0E1ZEZzVmRqSXg2YTZNQlNlQUdHMUdfejVyYUFxYmk0OHAya2lOeE5hejNHS2Nqc3RfWHZpUzhlVnNoSW1pMDlvakF1LUtuTkR6ZGhhOHRGem5uNE9BRjdpdHl0MkFibzdyaFg2eUJLTkp3OHdiMUFXVk5HeTFXODkzSFk3R0VpbTNSNUNjVFQwakdKdFE3RFNyby1NR1RNeEZ2ejRJUDl4QklMWGV0bjhGb1pnZmJn?oc=5",
+     "fecha": "2026-12-22T22:38:13Z",
+     "medio": "El Divisadero"
     },
     {
      "titulo": "Dirección de Turismo llevó su propuesta turística a Chile y promocionó la Fiesta Nacional del Chivo en el Festival de la Guinda",
@@ -70,30 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQW5mZk1sV1ZrMGF2emduOFdHZi1iTTFwMTczbXZUUENxZkVCWFR1VVoxRUg1aVc1UkVudkFZQWw3cFlUYldfeVNzUFdKYl9TN1hORnpJWXJzN1NFYVVfTmtIdlVPdWpnM3hMVUZPaUh0Rm94ODlYQndoS01vQWhxRExPUE5IVmxBLWNTTzNOaGJHRXBQUWVCUHUtazlqZVMtYUhJYXgtclE?oc=5",
      "fecha": "2026-12-15T19:23:17Z",
      "medio": "laconexion.cl"
-    },
-    {
-     "titulo": "¡Por octava vez! Chile conquista el premio mundial de turismo aventura",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVC1id0ppMy1VSmJsbHg2dHdGQVFSeGp6RktQOWw0ZHB4TnFIRm5wMjlZdmRSMTgwcG0zZ3p1bzhCbnlYcEc2LWRvbERLWVA5elZlZzNLWURyOF85b1h1MUJSQmx6NUF5NzVZOWwwQkwzdS14a1Njb2RZZXA5Z0RGeTZhdkw5aFVnNkc4aVVhaDVUREJYcldtZjZxYlVVSzNMMmMxMU8zei14aFVKMUZF?oc=5",
-     "fecha": "2026-12-13T08:00:00Z",
-     "medio": "Diario El Centro"
-    },
-    {
-     "titulo": "Los «Óscar del Turismo» vuelven a coronar a Chile en aventura, por segunda vez consecutiva",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaGVTbkxYLTBUNWQ4aGhqTGZKU3BSV3RqV2pUWXhMNk1WSVp0bFZVNTlMUjk3Wnk4RTNyWkh6YUhZM1l0TjdTajM3eWZSVmtHNDIxd3BpYnR4Y2ZCY3VTRXh0dzQ3cC1IZTctSVU0d1U3NnZlQTFINTNMb2I5WHk0bDJwaGpWS1VmZGFVU1AzajZkbldaRmVpU0szd19ldWJKOGNvQ3llYmZQY3h6Y0xtS1lfUkVqQjRmMlE0bHQ0X2s1VjQ4cUo1NUd3?oc=5",
-     "fecha": "2026-12-13T08:00:00Z",
-     "medio": "Canal 9 Bío Bío Televisión"
-    },
-    {
-     "titulo": "Gobierno Regional y Sernatur dan inicio a la campaña “Vive la Región de Atacama 2027” para potenciar el turismo y diversificar la economía regional",
-     "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaWFPNVFKOTlNYjRtMEw5Q1FVX1l0eWl6c1dpcy1OdTJ2ZkhFWUVTVEpZTko0NU1uTC01R2FTNW1xZXZfR3RjOGtvd1pCTnQtdi00TlU0MkVzcW1HbS1qMUpreXFMWTYyaElWbUxNdGtoLUYyLVhBX05XY0dURXpac2xjNHpGYlBEVTRIbDdTa1BuOHN6QzI0U1BXZDJtVGlDUE9IdHdBQWY0VktydUQzZ2kyYVZOSU9vb3hoWVM3VDZ5R01qczZFRVRuZjJMd3EyT0lNZFAxQmViTnM2NFEwS1QybEVleTlJY1lmbXRxd2dLdnhLaTUyY05POXJsc19JOEFFbWpTZDdvYUxuaWRKTmtR?oc=5",
-     "fecha": "2026-12-11T08:00:00Z",
-     "medio": "Tierramarillano"
-    },
-    {
-     "titulo": "Subsecretaría de Turismo, Sernatur e INN ponen a disposición de la ciudadanía normas actualizadas de Turismo Aventura",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdGJKVUNkeDk3UmRwQkE4ZUtSQXlqbGtCTlo1aXhneFRLOTRXNkZQbXFKdzdSSmJCamowU291cVBlNjlNN0k2SEFPUUgtTkh5TGliUGlxeHRaV2lTRmdxQk83ZlktWlV4c1UzQU9Bb3Q5WmVsU3ZVWV9rT2w2N2RuWUIydXdMaXJFLVpUcUJVN0h0WlFPNUVKV1p0cnB3YVk1T05nYUNObzR3eGpGakNUd1JQcXJKeEtPRGlWMi0tY01oREpPajdzWUJxdEx4ZDRKQUp3VUhTNEZETnVkYmdZ?oc=5",
-     "fecha": "2026-12-10T08:00:00Z",
-     "medio": "Radio Festival"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "lacustre",
    "nombre": "Villarrica y Pucón",
    "items": [
+    {
+     "titulo": "VILLARRICA Y LICAN RAY INVITAN A RECIBIR EL 2027 CON MÚSICA EN VIVO Y FUEGOS ARTIFICIALES DE BAJO IMPACTO",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV2k5QllMYnhXbjRDcXdRTWI5TGw4YkRqdzBKdEdnN1hOdkgtZ0FRUDl3Z0V5ZW90dXRqOU90dEhrYlRSMk4zSWw5eW9ZOHdISFFWdngtbFp1SVR5b1NrbGM1R0JiNkl2S1R2alM1WUZ1d3E1SzJGaG9TakVmZ3NYSzQtNmlTR0FrakpmN3ZKVF9WdDdEZmVWOVpHMzlnMXBkYnR4ajY4Q20ybGdKdFJ1aG5pSmF6MjkzOEVpdHBQcHQ1cTJ5YjA2MEw3SGp0R3lHWmozSWhPNms0ZmRpYzl5RmpMRXc?oc=5",
+     "fecha": "2026-12-28T19:32:33Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
     {
      "titulo": "Crece el rechazo político al proyecto de Aguas Araucanía en Licán Ray ante el riesgo para el lago Calafquén",
      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWNkZVpoNmZXcUQyaDBrellqdkQ3dEd6ZWFJYW9wNWxZLTJId2N2d0R4ampZdVNxMnBJbmRaWC0xdmtPOEktX2dfQ2drMFViUkJXOUFMSDJ0ZDRZTjl5d1cxblpDYm5MTDhlUnk1aTBuUDBTbHBVUzhJalBZaTNPOEpOT2FVWVVENVZQTDQ3N1NtWmppV1ZVZNIBmAFBVV95cUxOcWNkZVpoNmZXcUQyaDBrellqdkQ3dEd6ZWFJYW9wNWxZLTJId2N2d0R4ampZdVNxMnBJbmRaWC0xdmtPOEktX2dfQ2drMFViUkJXOUFMSDJ0ZDRZTjl5d1cxblpDYm5MTDhlUnk1aTBuUDBTbHBVUzhJalBZaTNPOEpOT2FVWVVENVZQTDQ3N1NtWmppV1ZVZA?oc=5",
@@ -130,12 +136,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU0xiMlJkWGhaYk9sZVBWYW1Sc0twMUFvN3pHTk5ud2x3bHJlYTZyQVE4MHNQVno4aFo0V2pLWkpVdWkzTHZBTlNQQmZwSUNhclhwTXpzdGRxdUM2eWhJN3lrY0RjaW82blB4TjJRWVRKNHlNQUNMYzBtTkxMQ2VGZi1tQkpMdWtxN0pnNFNockdsT2tnWEM4MFdNcXZLbDBxYXJtMjhlekRUYTJEeWNnYUo4SUNOQXZmUC1MbjZlZ3gwbGxJNDg4aEV6b2NIU1BvQWhF?oc=5",
      "fecha": "2026-11-26T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "villarrica lican ray",
-     "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43dHhOcUNzbUlvQXhwZ1ItOFBlYkFsaWx5dG91NW03T0JvSlhSbXpGamdhRWEzMTYzQmRLVXVNd0FEUDZzc1c4RGw4QnZkWHVVLWpYS0tIMmNFdGREMDlHTFB6QQ?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "araucanianoticias.cl"
     },
     {
      "titulo": "LA PARTICIPACIÓN CIUDADANA MARCA EL INICIO DE LA CONSTRUCCIÓN DE LA MARCA TURÍSTICA DE VILLARRICA",
@@ -273,7 +273,7 @@
      "titulo": "Aramark busca trabajadores con urgencia en varias regiones de Chile: así puedes enviar tu CV",
      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQlRPcWxDMGQ2bzVfN3NjVE5aREp3bVAxc20xYUdacVA4dkFIM00wTXpQSXg0cHlXT3BIQWtQNlJBR3hFeDBVVW9PZXNrNXV3UGR2OUFYYTMyMldJdHE5RjdIRUhBTUc4Q2VnZ2F1Slk5WllRSWF4cDlGeW80eUxMaUZLbG9Da2x5bVJoMkRvWFp1aGQwdkRjcHJtSnBvaUR6T2RnZHNhRWZ5cGJmUXZObTdQVGRnU1ZySlFrdkk4eHBPdHJMZl9acg?oc=5",
      "fecha": "2026-03-03T08:00:00Z",
-     "medio": "elconcecuente.cl"
+     "medio": "El ConceCuente"
     },
     {
      "titulo": "Aramark inicia reclutamiento laboral urgente en 5 regiones de Chile: Revisa los cargos disponibles",
@@ -300,22 +300,10 @@
      "medio": "G5noticias"
     },
     {
-     "titulo": "Omar “Caballo” Suárez denunció que un socio intentó asesinarlo en un hotel de Corrientes",
-     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1VNUk1WRWNPVFJtcXdoVXJBcjF5WnBRWUNzTFRUcjk4NS1uX015QWR2czNtd0h0aG5fdllYR0VYODNXNElhOFlwNU85dTlySlVDUzEzcThiM3lnd0dKTmYzbWtNMXVDZlltQmRLOE5aR1lYWTBBQnJPSmRZdE9GSFlmX3VGS3VvdnlsY1owVGNmLVdUZzRsTXNiWU5JQ0N4dnRtalJZdE1XLUM2d1ZsTDg3YUZvZ1VYUnJXUmZDY1BRVFFYNXd0Sng2SQ?oc=5",
-     "fecha": "2026-12-16T17:52:57Z",
-     "medio": "Canal26"
-    },
-    {
      "titulo": "Una pericia expuso los gastos millonarios en el hotel de Moyano: Casi 6.000 kilos de langostinos y 1.615 botellas de vino",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0NUQWVGbUhNM2RNSG85WlhTeldzOTdfU3B0ZW5reEFlTUxZWkJZMDJJZW0ySG9WZGhNLU50U3FJb0VNM2ppU0ppZjdxaE9yM2lQQUhPUGlkRmprLW4yMXBkVDZxd1FueEh6Nlg4WUktVXdJRVdrTVlfSlc0bEphMGJiWFdLMlpYNldfdjlxVEVNbUdqc2tjU0JqRXptU3NIaTNydVIzWjVfQ0kxMUVrbFhoZ0NMcEtkV0lHVlZINjhIWFR4c3Y2V1lOQ3FaQzBxd0FDWkdCa2RXQdIB3wFBVV95cUxOcjV5M1UzYnpVei1kMkVUaGkyMEhFTGQ1Nk9MeWJuRzJ2eVNzbTFnc21OeEdRSzRENE90S0M3cUxQSF9sdTQ4WHpTRG1jYjZkODBVNlpkYUVNcEhxMUZCY29IdTRIaW43TXF5UlZIMEtraDZfT3BlVHhFX3k1dGlvOWtncUpLTG0xc3kzRjhBZHJzcU5TTUJXOHFhbjFIdnhvRzlXRERjLUx5VXgxN1JyQ2Y3QlRmbnFla1RkTEVuenZVUHZ3UkJ2WVEzTEtjN1ZmYnBuaU14VVFsNkZfTUNF?oc=5",
      "fecha": "2026-12-12T08:00:00Z",
      "medio": "Gente de Salta"
-    },
-    {
-     "titulo": "Sifup celebra sus 62 años con exdirigentes y fundadores",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlRCWnVnbjgyaDlwcUgxMlJ4WmNQZllUOWFNLVpnY2VjNEVGX2JvMFFJSVlGSVN6dnBBR3RnYllzWEZsRGdwdHhjVl9ESmJ6Sm0tbjhVWk9ZY2x3aEtiVFBoU25IblJzZWJZWVJXcEt4X3otRmpyQkQySkJTUzd6OVItZEFUMC1sM0dRYjJNT2Nla2hDWHRPN2NwV0E5MFl1ZUxtT1Zn0gHHAUFVX3lxTFBXUS1KYzVzRkIxX1FlM1RpUndrZWp3REhZblFLVldNQzVEQVNiYU95UEh6NDFFUmh0QWgwYUZtYXBXOEVVSV93NkZZaEZyZGRaSzRPWmNfbzRtb2ZZdkxFRnJObk45SmRIRG55QTF0MjR4RnBnRllLTzFFLVg3TV9Hcl9BVHExTzlxTG5wMlZUUlNBLVlaQzY1c2xqTTFrcFA4MnpmOFZJaFRxYTRWZi1yQWw0NS1GbkZuemZvNTE5eWdPNV9WUkk?oc=5",
-     "fecha": "2026-12-10T08:00:00Z",
-     "medio": "La Tercera"
     },
     {
      "titulo": "Sifup cumple 62 años y celebra un presente de acompañamiento integral a futbolistas y exfutbolistas",
@@ -372,6 +360,12 @@
      "medio": "laizquierdadiario.cl"
     },
     {
+     "titulo": "El poderoso sindicato de pilotos que está revolviendo las aguas al interior de Latam",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaERkODlRTGFDMVJCU0trZG5lR2FaeU1OTHlUZHdrTm9ZMGtKbmdldndkZTh5cjZkMDgzeDl3Vm1rUXhvQlFNdXJqdWEzTTNDT1FfTlIzcUVGXzBzQ1pnS254UjRQdWlaS01TSTZIWEh0UEQ2S3VLcFM2M0QxSlBqckVOWVFzNUt6RFVLVXZqR3d3bzFINDNJSm5oandmWklVQVRXaUZ5dHBXU2VFZlQ2Y0J3?oc=5",
+     "fecha": "2025-11-13T08:00:00Z",
+     "medio": "Diario Financiero"
+    },
+    {
      "titulo": "La Ronería se coronó el ganador de la decimotercera edición Negroni Week Chile 2025",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUFoVUF3TE4za0JuaWVtWjdUTy13eENqR3N1MjVYUmFPZHd4YjJsVUw5aWM2UTJYMlYwTlpzQUU3SktnQmpFT1Y0UElTOW85MldkcUZ2X0JTaHRTZTFTa21nWjRaOXZ0REREenBDOWxyZG92eEsxWENWejFHYXVXWDVxcGw1bmtkcW1EYmdvOHU0X0pjN1VTSFRDcGRvTTMzaWVCX2wwX2xDWU1URUxYUjFJX01OUVd1?oc=5",
      "fecha": "2025-10-10T07:00:00Z",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkNfV083akFyZU51R2dpZU02dnpkZlFRVEFreEx1aG5UZzJTS0ZBclUwS0g1Uk9ySGZ4cUY2N1NMWE9XZ3JMOGYxM2RJY1BueGQxbHJBS052c2pCTHVDYzhTb0tuOUd3VlR5TnpPOHFleTVqQnlEajROLWdIekkySy1OUWI0R0ZCYmkwMFNwbmtFb09QUVZyaHRUNlFWZThKNE5OY3A5VVlCWkdwMTFKQ2h2cFprenBwZXVfMXo4QS0wY200X2VoZ1Q1TUJjbmM?oc=5",
      "fecha": "2025-09-30T07:00:00Z",
      "medio": "La Tercera"
+    },
+    {
+     "titulo": "Hermoso homenaje a Luis María Bonini: gimnasio para futbolistas lleva su nombre",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmVMd1UxQXJRcHgycDVOTGFVSHItaUlydGtTemkxa1hqbXZjYlhuS19mLWhIUFE1VnJ3eUJXRHp6c08yR0loSUxCa0l2dU40TC1ZMklSRzRZdS1pbVdlMkVkWHZNQVZFRVItZGRsZVpxQjVodU1KbHhfUG95YXZ5NXM5TndNVTIyd0I0b0pOcXhDaFNMQjJqTWZfZ3BiODdtQk9LZtIBqgFBVV95cUxPTEVxaWRaQzJGUGM2MDhRZVlqbDdhbjZYMnY2cFhrbk9hNEgxTDlDdnRBQkpRSW1lUXlBU2FTMGRXUVppbjJvYWlkZ2pKdVZ0ektyNTl5djBMS1FSSlZ5NUxZV05wRGRrQ3lTR1dkaGxXc0JzVTQ4SFJ6V29haGxKZFFnSXo5N0RyVXhLeE9NZl9GRVkyYVA4MTliejFPNTR5MVJqWXhGTEFYUQ?oc=5",
+     "fecha": "2025-09-12T07:00:00Z",
+     "medio": "RedGol"
     }
    ]
   },
@@ -394,6 +394,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM2FLTkZMVFR3dm5Ca2E1QTRFOS15Tkk1ekNoZnNnSFAwaGxxLW4xbVU5YVo1SVBzSWJLTUJpZmpYMnNtbzJRTVBaeUN6WUxjZ19hbzdCeEZhTG5IY2kyc3pDYUlHeHh6QXFBdmpLRHNDZ1JCc3J0ckx0S0ZPUk1udWE5QUc3NEhXY1JQUUZFckJnbTJIbU8wTjBXTHlsYzN2?oc=5",
      "fecha": "2026-12-24T15:47:24Z",
      "medio": "- CIPER Chile"
+    },
+    {
+     "titulo": "40 horas bajo agua y lodo: el dramático rescate de 26 mineros atrapados en Bolivia",
+     "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmVxS1FRblpwZUdudUU5SVFOQ0toN0ZUdWtGQjBnMmZfVWdNcXNFYlk3NFQ5RklON2VFUEhGdVkwbHI5dDdOMTR6ZW9OQnNFOWR1ZjlVQ3d2SGsyUUlnbGJNNWIyTHlOX0tINTg3dFlKNEhMSkhiOUNlYmlnVXM5LTJYY2QxMnhJc3JWZHNiT09fQlBVQ0lXVGdSanUzOFJ3bTF1d2hfU2o3T3pDWUtMSW9naw?oc=5",
+     "fecha": "2026-12-24T15:47:16Z",
+     "medio": "Ciudadano News"
     },
     {
      "titulo": "Jeannette Jara defiende la Ley de 40 Horas y critica a la ultraderecha chilena",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObFhPTnhFMm9jdTVUMC1ob25hckV1eE5BQk81RE9ER3ZHdFFZRmhhbVRSTUtMM1NUYjRBNWFYdTd4cU5DQTNWZXZmYWpLM05IUm5tZjNIYWNJNjQ0eldneGRZbWw4OGxVZmpXTi14X3pXVWM1eXA2NVFJbjNUYi1qUUlkQ28wX2FzWG00SmRGTFNFY19RMkdPZHFYLXdvYVJKRDl5MnFVajdlNTloRWlCTTRZQU1rSnBpWkJ4WkJFeWlpYlNKZDJMUTNraHdJcGd2dWZVTk5HN0YycXp4ZHNLRjk3N0Y0QUJZUXpxTjlHOVo?oc=5",
      "fecha": "2026-12-06T08:00:00Z",
      "medio": "Revista Digital Minera REDIMIN"
-    },
-    {
-     "titulo": "ANEF, ANFUNTCH y APU se manifiestan en la Dirección del Trabajo ante la decisión de no renovar la contrata a más de 55 funcionarios y funcionarias",
-     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU5KaFU1NjUzUXI3NWU4akQySWd4a1JYMnJRcHpPWmVSZ0pFRW05R2RSVnl2d2I3MnNScjI0bWpFTThEbnE4cmlpajVKNGlOMUNPbTRaNUxxRTN0SVZTN3RpSnJaQjdQVVRHRVJ2OF9QbXFoMktTaFBjM3RURlZpMm1XazgySi05U1A1aWQ2NWdMc0szWTdGd2U4dEhmZjJWZ29YcHJLa3lsdnFjSVNiNVAtTTVmTV9pZ1FjZG5XN3Y2TzRRWkd4d1hzNE5UdHhWS3VHallaNjZFcFBzeTktUU5fTXpkd0RYSHNVbWRpYjZ1U2tC?oc=5",
-     "fecha": "2026-11-30T21:17:13Z",
-     "medio": "anef chile"
     }
    ]
   }
