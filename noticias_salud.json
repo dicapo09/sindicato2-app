@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-29T03:12:26Z",
+ "actualizado": "2026-12-29T13:05:27Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
+    {
+     "titulo": "Cómo funciona la IA que podría anticipar la fecha de parto tras una simple ecografía",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbzdZdWY4QTFpSzJzajU5dnE5TGEwTkVRWWZ4ZHdIeVduY0RianR6X2hNX1pwa3RicXpyaGVyLU9fWlRPXy1Uci1nMHlaMTNiS3g5MXFnZkRKc01NSVZvRTRDM1FEQlNTVnNwdU0xR2d6MngwZWZaMXZsdnJ0dmJxQnYzUDROajB2QmFyTWpGb2FIMENkU0tMN0pNeUZGN1ZISkhLNWQ5bzNFWTFPVXgxaEc1VFQyQXBwdmN3ZVFoWWFrNkMy0gHfAUFVX3lxTFBiV3I3MHZNUnJSOVRfWXVfeWRjTlp1RG5HVlhtdVJSdFQ2aUJtMWhDR011bzN2bFhzaDNKNUhmQWpBTWNvcnB2ckFlNzZxWHBDZ0ZmNkNrVjVHM3MzcHZDeDVoOWp0VnMtQ1pWb0FLZms2VFZUQ1JfWnhlYmlOaV9ZVXJwWTJ3Ykt0M2ZCaUZuNTY4Y0tpQ1ZIZWVLVXhZVWIzT2xHV1FJTy1lZ1hFSlUyc3dwaVV6cklURUJJcGpDVlhzaHpXc2F1VG5pMTlldjdRQzlmZExZLW1JTEQ4c2s?oc=5",
+     "fecha": "2026-12-29T09:00:00Z",
+     "medio": "Infobae"
+    },
     {
      "titulo": "Impulsan ensayos clínicos en hospitales públicos para acercar terapias innovadoras a pacientes",
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeWdCRjhsTE1PVnBRem9YZnNSM2VWRlVVRy16bVo2NlVraFc4cTAzY2NJbFphS0d4YUY0OG95bmlyYVg5aDREeHMzLXpqYzI3Q3dxUWZUTkowajJoVlItUENpT1RXX3RRclhTODdKVnB5QldzVHI5M3pQUUVQVzl6ODZ0S25QM0dwU1hIVTVNdjlNVjJfTXdaVFk5dElxOUdzZnA4OW8wNXJNcm5fLXpjTEhhb2xZWmFEdGZ0b2FhcnVYcFF4Vnlva0k4VHVodUtSbmpMZzc5S3dBNk1jMDVB?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNDliTG04cUlqTzVNeEZ2NEktYUdMUUl4WGF4VWVVRUpCcmJDNF9hbDZ4MWE5bXNZRVVqUEoxMnZPcGRzQWhUVmNKX3A1TUpscnNJUFlCNVBnX3pDbjZqYlFJS3dBSUVRNWFBbHJKTmpoaEhDQTRzRGxJck9wYVhMSmxRS05vcnVJQkx0ZzZsNklZSFlVaUdYSlhheVdVYXNfOW14M01USTBldHVHNEhKR05fTS1NbW5VMHpTajBZYlV3dTlLRklpdVV5aUZRMnpscWtkM0xaZFZQcUdTQ3JsLWlhekZmd2RBYm5QOGQyYWdjdHNqLXBFRw?oc=5",
      "fecha": "2026-08-19T07:00:00Z",
      "medio": "Ministerio de Salud de Chile"
-    },
-    {
-     "titulo": "Cuenta Pública Participativa 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UQzEzMVdXcnYtcXpXYXRodmlQTlJvQl9fX1o0Mk1RQ2tzMXVVNGZHbHZlTE9Cd1lENDJ3X3cxWWxzR09yWXZuY3B6U2RuZUU3WFZ0Ul9MS3ZHcnFleVR0RllWd29CekE?oc=5",
-     "fecha": "2026-08-10T17:45:57Z",
-     "medio": "Ministerio de Salud de Chile"
     }
    ]
   },
@@ -104,7 +104,7 @@
     {
      "titulo": "Trabajadores chilenos solidarizan con el pueblo cubano y condenan agresión militar de EEUU",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0trOTVOV2VmZWFwRGdaYjJFRHZhdjh6YkNuYXVhcGVCam1YS3dCbTFCX0hRZ28zb3k0T0tQcGlUblFOSmRfVVo1OU9xbnIxYjNJcGlCYTVxbG91cXNXQ3BUTVkxY19CVGhIaEI2ZG9KeEFOWTRwOVRvU05ha2VKQzZFa1hYYmstRmctWTQ1Z0RiSTNEaFVOUjJsVTI4MFhUQkN4a0ZOTWx1SldRQ3BB?oc=5",
-     "fecha": "2026-12-29T01:52:30Z",
+     "fecha": "2026-12-29T01:53:11Z",
      "medio": "El Siglo"
     },
     {
@@ -198,6 +198,30 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Gobierno no renovó contratos a más de 3 mil funcionarios públicos para 2027: Salud y Educación concentran el 43% de las desvinculaciones",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbU03YlJud1NYY3pFQ0d4cW1rMkViRUpEcUJ1TkpDM3kyWGx5VFByTUwzYUkzVzUyM0oxYzV4ZWJDUkZmVmRKME83UjdEY2t1czJ2OTZCanFWTEMyN1NxWTVjUjUxY0g3N2k0TmV1TUpSSlVPaHdaQjlpd245eUw5b3ZqcHl0NjRhYlAyeDhzR3JvNmpPLURsOWJhTlhNN0NxUXJSNHNFT1gzaDVCOURpeXFFU1BSMDVZcVN5Yko4REJBbUhoWHRZTVBLNUE1T2FBWWEzcDlDOXJtaVFfSkRSRXhIRzAzZ0RKYUpuNkswQkxhTWJ2YlhxZnlESEVaNEJJQU1DanRLeXA?oc=5",
+     "fecha": "2026-12-29T12:51:47Z",
+     "medio": "noticiaslosrios.cl"
+    },
+    {
+     "titulo": "El DOCM publica la Ley de Presupuestos de Castilla-La Mancha para 2027, dirigidos a potenciar el gasto social, las políticas de vivienda, el desarrollo económico y el reto demográfico",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQSTlxQmpzamV4MElnaFZha2pmZjU0UW5PWGVUTkR0aC02QVdYLU1QVVV0ZE05V0hrbm9wU3VGOGtMVUlHRTY5aHRZWUFwVThDLUN4dG9hMTdXdnpkWVZvN2xKLTJxOGV0V2o4bkRwMlJwbDlaMlJ1Rk9PRUlPQ1A5eTRYMU1URGpyalBMOGp5Z1lXaHlTeE9rczBQTlpFWVN0bzgxMVhfZ19rMGxQaGthQXJQSkZYM3BmQnJwSGFxZ0RBYTFLX3BTSUMwYkFpTGg1aUdqT0NhSjJ1cDNBSkVhQV9vbnM4NWRvd051M3l0QjFUaDBzdjZ5aFhTSkFoX0tPamF3R3VSZTlweHg3dUxzXzBaZWJkaVJ0NzB6emloVGNuOGI1SkFtSzFKMG1uNkhmRHRoVjB0QTZFN2FKV1lhRTlGa2dfeEQ5OURTeFYzUE1Nc3JyU3RjZ2xzeUk3V1ctamE4?oc=5",
+     "fecha": "2026-12-29T11:46:36Z",
+     "medio": "La Voz de Puertollano"
+    },
+    {
+     "titulo": "Publicada en el DOCM la Ley de Presupuestos para 2027, con un aumento del 7,56% en Educación",
+     "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iUzlzLVB4VTZZRFRQbnpRcVpsUnc4QU9uSkIyMUhGY2t1ZnlwNDdVSnMwekZkTmVNaUdSUUZJQ25KSHB2QlVZcW1oeGtkS0cxcTVSS2lpNXRncUhQeTdV?oc=5",
+     "fecha": "2026-12-29T07:52:43Z",
+     "medio": "UGT Servicios Públicos Castilla-La Mancha"
+    },
+    {
+     "titulo": "Publicada la Ley de Presupuestos de C-LM para 2027 que entrará en vigor el próximo viernes 1 de enero",
+     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQazdkMHBOV2hVR00zUWNXRW9TTlFjbDJtZEJIanRoMnJlV2xVLVg1TnRFQ0RLYV82WWUySTByQmthVm9QQThnUnphUmhiRi1GMk10OEJQT1NKR2pxWUxRU3ZPXy1kZVhldk9zMlhmdi1RdjZCTGxkUS1wRGFzRm1ZVTlUNHpUQ0R0V01IdnVWLXpjSGt5bWtNLUlSR3BQUDc3R0pJNEhWYmNKaWlzX3A4RjExbjlmR3pKZEs5YTNXOVliZEFuUHRtbVFKOEV4NlhhUUQ0TUczNDFQREE?oc=5",
+     "fecha": "2026-12-29T07:46:16Z",
+     "medio": "Europa Press"
+    },
+    {
      "titulo": "Ley de Reajuste del sector Público",
      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLU0RvenBVWE9lOFFWd3AtRlNEeVFEcWdBLXBlNXlYR1RLal9Fb0pITHBsU29IdmhxMTZ6OWFuT005WV9Zd09VQkRYRUlfVENROHRaamhkQzNUcVRVSldUSTJkUk9vZ2ZDVjZkM2pFemREeUR2MEU3Qw?oc=5",
      "fecha": "2026-12-29T00:27:58Z",
@@ -214,12 +238,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaTFXR01Td25pYUQ3V0JUSW45clhHa3I4SnU3SmJOUTQ5eDZYQVZxeGwwWUJPM3puMUdudUV0NC1yajR0UHAzaW5FNGdKbUptT001dS1MWjlpamJUWEFTSnVQaHRac2VDSUYtREhwM2RuWHlfTFl1cy0tUDdiOTA5emtNOXFxMDh3eHI5NVJkM1piS3o5OVVVX24xb0tfN0NTdVZ3a25GdklZWHlycDdMMGpva083bGta?oc=5",
      "fecha": "2026-12-28T21:11:57Z",
      "medio": "Carey"
-    },
-    {
-     "titulo": "Salarios de diciembre 2026: ¿qué funcionarios públicos cobran hoy?",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWDZqZ05fTUVDalVNX0NUSVpCUHByZUwtaE5rd3RhRUxZNnlYVVN1ZnZ3a2xlTktkQktTVk5wYmxOcVBBYldoaFp5ZkFlTk5JUkd1RG5nN3NibFN4ZWZnRGhRZnBnUXdyYTFSWHB4cm92Q3FsWGtkZmsyNTBvSEh3Ti0zNXBCYzhkQzBlS2pEOFM3Mm0yVkJZdldfUDJYOE1vaUZtTlNJelJNMVk?oc=5",
-     "fecha": "2026-12-28T16:28:00Z",
-     "medio": "ABC Color"
     },
     {
      "titulo": "Gobierno de Kast no renueva contratos a más de 3.000 funcionarios públicos: Salud y Educación concentran los mayores recortes",
@@ -240,6 +258,12 @@
      "medio": "Portafolio.co"
     },
     {
+     "titulo": "Cazados por coleccionistas en el Golfo, los halcones se convierten en fuente de ingresos para funcionarios públicos libios",
+     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPalE5Tll4SlgzdHpYN3FxNWg5Y2pzRWZOaFlZbkdFM0NHcEpJSHV0aHpzNmt3SzVjT1J1Y05NRlBteHQxMzZydjVmU29oUTZZNEVhMjR2MTFERnBGdFVBS0QtY2FLOHYzM25NYlNJWC1Hc2pWdXVTNGl6dWRPbWxhNnFCa181RDJxZVl1azdGUGdwTzVncnY4NnlyWTBJZEphTlY4VU9HdUFYZUJPMXBxQWRmQmd1WTJ3TmVLUGRTMUNTb01iSTl4TXpzX2J2TW1IczVNZ25OR2lKZlBpb1BmVGw4bXFkZkN6MVRYYVRFdU1SOHdJalpxT2Jkclg1ck0?oc=5",
+     "fecha": "2026-12-27T14:00:00Z",
+     "medio": "IDNFinancials"
+    },
+    {
      "titulo": "SEREMI de Gobierno por reajuste del sector público: “Es fruto del diálogo y de la responsabilidad fiscal”",
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTFR3X2E5R0ZVamlWYzVzc3BRLVMzeFJUaDVSTmgxX3pKZFBtMm1YbmpTd1BpVWRJeEVURmszVllvZXlUYkZydENRcGxDYVpSMTBWcGI0MHdfQm9oUzFZVVl1UFNiU1dXY3cyY1VQQW1DQlVQN3pqeXMzSlBRTUNHUHluNHlwMi1pblRwZ2h1ajlqem5XblBtLXlvLTdMUlAxajIwdEJXdkhvbGlvaVFBVlpvUTdsTTM0ekRpMmo2VEw5VFZJeWxDYWdxSGRvMEtqMUE?oc=5",
      "fecha": "2026-12-27T07:09:22Z",
@@ -258,34 +282,10 @@
      "medio": "EFE - Agencia de noticias"
     },
     {
-     "titulo": "Los mejores y peores funcionarios públicos y ministros del Gobierno Nacional actual",
-     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUVV4RDEzbkdWREQ3MXA2RmdERTN0Z3M5eTduVXdhcXRrYW5kdTdfdnA2LVdydmI0dDJMLWtSMEhyUWM5YVJScTZCcUUyZGtfMUI4bHY5emhmcE1GMmtvdUVYbnE2M2c3b0R3SmZTX1dZTTB5OTA0UHZCZ3JISzZLRGNlVnRzX1pjTTJ6OC00V2dTS0hpREZHVW1KSnVjQnZTUHd2Y2pmdG9MVmFCLWtZdEhXNmJSYzdwMnE2LUR2ZFhrU01keTNLX2hVNEVPSFI0X0J2X2VCWW9YNGtoLWFFUTVINTBQbDFyeWfSAeoBQVVfeXFMT1d4cGtieWdLUlBhUFJPQ1BZQ05fMnNNczZYNFRFZ2UxNy1VcEh2bDVERXQ4VHVyZ0pISzRkNE5VcXVMWmNnOVltbGdjLXVHRHZKdXJ1cEZHR1QzbHk5dEdoWXdib3dBTzAwaDRBY0I5aG5vejdYZDBXS19LbjhVSmFVLVFPUzQ2aGVuQUQwQ3VCb2xWTm12Y3lMUU1FWEtZUkNxVEN3Z0tlZEtFLUFGeF8tT0l3TkNycy01Smh5dVB6dEZfTDh2Y3BWZ1NtSXRqdVB1Mm04TGJRQmVtZTBfVFhlZDd6bHo4VmhB?oc=5",
-     "fecha": "2026-12-23T05:01:35Z",
-     "medio": "LaRepublica.co"
-    },
-    {
      "titulo": "Reajuste del sector público queda a un paso de convertirse en ley tras aprobación de la Cámara",
      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNHZYTml2MlotTWNWcUpzMm9fbjc5aEIyN2loSXd6cHZhVFZOTXdVcHFGY2ViTGFYRzdQMzZMc0FxY2xJeEk2ajc0UDByM1ZSaFIycWdKbV9kUEw5bEFPdVozVUxwc2pmMzJEZ0hxUTZOZWwxMlJXZUpiU3FzaDRJUDktNTU3YmtWU3YwSWpUdXRMaEpMMnFGTUphdlhZMkRLSDNBMVNGRERpM05Oa3dQQXJNRTNsSGlWdmdoVlI5WUxWb2V3ZWlNZFFoMUE3M1BNSXNDUlk4eS04SmY00gHkAUFVX3lxTE5xNjlTOS1YVm1jOTJuY0c5cXdxT1d1UnVHYTRMZkc0b1h2MFBaVWJEME1uWTc5ZlQtRmIzVzdfU21GNDhENjA4SF9BcjRPam9pa2xmMWpqaElBYWwyTXNSLU1McDl1dDFrYVNZRUw5V2RXLVVJUUVLSy1JajdPSUFyTTNlWmFmYVBPcC04bEFJMVE3QkpmdWthNXZUQjhOWVozaFZmWmJaQl9zNUNqNFFVV1hYOGFOZkp5TmNMWmw4QzIyUDVKNXR3bWhtMGhTc0dZYmpqSGQzMmhTcThPR3hzZjVQNA?oc=5",
      "fecha": "2026-12-23T01:43:47Z",
      "medio": "La Tribuna"
-    },
-    {
-     "titulo": "Quiroz celebró despacho del reajuste del sector público: Descartó recurrir al TC por normas aprobadas",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHdtTHNXRWVWekV0SGw2NV9CY3JhMFlTRUk5Nm11aWJxVmtxdTdRTUxtNm5USjE3ejlmZml4Ujlkd3RqaUd3cmp4V2YwdlByckE3NElLa1UwMEhFbk5kYWJxS2cyNTEycmpKWGRKWmU3d0VwNGlDSEFkempSS29yT1c5bW1UTWtiUEk5d2RJQjhDVXUxM054RjFOdEY4dEFzNi1OMWlR?oc=5",
-     "fecha": "2026-12-23T00:12:40Z",
-     "medio": "SoyChile.cl"
-    },
-    {
-     "titulo": "Quiroz celebra aprobación del reajuste del sector público y descarta acudir al TC",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQWhqVWFRRVR1dndDUUNITlBXeEkzZUNIU3pjSWdhR2EwMDNaYlJaVlExY2tBRHNrcURfdmIyUFBKOG0zemlzUnU1eThnUEtnODA2aFBBbVQwZENlZjBVNi1OMXduTjRVTWxMTFZaQkN2WUNpZ1VydEF1MlJVdWNkRllCb2ZzaVRldG40a3hGdmluc2Z4LWsxNG80R3RvTWNyRjhkNTNsVUYyQ2pm?oc=5",
-     "fecha": "2026-12-22T23:23:00Z",
-     "medio": "Nuevo Poder"
-    },
-    {
-     "titulo": "Cámara de Diputados aprueba reajuste del sector público con 133 votos a favor y lo despacha al Senado",
-     "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR09PVE5YVk90UG9QMV9QdnRfaEJEZ2NNTGJhZXpEUzVGc1AyVnhQdENhdVY3TVJXS1FfcjVnaURMTkN5cmVSWlFYT3RrVlZNRGVrSC1jbE5TOGhkb0VnSmZ5SkEtdTNEQmhmSERzZDFkc1JDeUh6a1psaktoUFlKRFVzWUxBbS1UUlhQblV3eTdGQWV0VVlNNlhsUXcwNmFScGJqNm10enc1UmtFU0cwWmFxa2Y2V2V3MnBmb194eXZkVW1tTURQeC1wd0dBOGhseDdZ0gHnAUFVX3lxTFBQMk8zemZyNjQ4dklvZmZjeVFHcFZQTERYSS1aakhrNHJxWkxicTVMTUtvdHlTV3VBOWs0ZzBfeC15S1B1Nm44bFc4OW5uV0ktT1FUdWFPczRtTmd4U0hhR01TTnBWa0hlWFFXVC1wblgwTGVLdnlnVUF4emU4YnhPeDBQNnNLLWJ3Z19XR0h5VlFJWV9hTUlSRnNNTGdWUW1SdklIWkdKU2pIUU9UM05ZT1ZvUERDeTRMbU1GMUg2RWItQ3BmSGUyWW9fYlBxYXIzWFFwaVZsdWFZd0x6V2E5TTg0a3lFaw?oc=5",
-     "fecha": "2026-12-22T21:14:00Z",
-     "medio": "ADN Radio"
     }
    ]
   },
