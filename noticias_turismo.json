@@ -1,21 +1,39 @@
 {
- "actualizado": "2026-12-30T02:59:47Z",
+ "actualizado": "2026-12-30T12:15:09Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
     {
+     "titulo": "Corfo impulsa nuevo polo de turismo gastronómico que integrará a siete comunas de Los Lagos",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ2hKVUl5LU5DQzhUTXcweGYybFpycUJmT0lKMmlTMTg5RjBJUHVEVmFHejg5bmFER2NON3NKaWh5S2Q2SmltR2N4bGE4VlB5eHU4Q0NNZi1rSy10WVZOVlVSU01naDlSNU9POFJuVjNmZ2dBWEk5MGY4R1pwMlRRcFd5NDljdU9VOXRHY2dhN3FTdXB5RllBbjJRUmduMDFOMWl4UEZzaUxNSGQ1ZFFJVEIwdFJVd1NwUkJrc2tGeEoxZnVUSExXQlhrQ0lsanVjTmc?oc=5",
+     "fecha": "2026-12-30T11:30:39Z",
+     "medio": "Diario Estrategia"
+    },
+    {
+     "titulo": "La inflación no frena los viajes, pero cambia las vacaciones: turistas buscan ofertas y evitan la temporada alta",
+     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTFVQR010ZEM4eUxLNGs5M25ZeTByX1JleUpLcVRHeG5fNndFeVhmNnQ4aWlTdEVJV1RRZkxOWFhGdFVHcFZLeThzWE5ITUFLMWdEVUR6OXh4T25ublJ4aW53b3BheXR3NTJBUC1jR1h5OC1uaTkzSlB0eW9PLXVyd3BpczV4MWQ3bzlmc2ZmN2pOMEtEb0ZHS2JfWlJBVUJLX0lSakJEODBseXRHTkoyZXJLMWVJalpDdno4TWk0QVVQV1ZVWTFiLXdVS0JLTTlY?oc=5",
+     "fecha": "2026-12-30T11:11:32Z",
+     "medio": "Revista Merca2.0"
+    },
+    {
+     "titulo": "Con exitosa Rueda de Negocios, SERNATUR O’Higgins cierra sus acciones de promoción turística 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDFiaVRXWW8wZ21JVDBMR3VZREJwc0RCaFdyUE52ekVZdkZxNExGRmJ2R3lOUGxRUWluNkJQMnZPWmNfc2djeFNtaW9TMk9IMk9iOThuSkM3TUR1RVBWYWRjaEI4b1NuaEdiWG5uMWtUaTI2dWMtQTljZTNrT0ZiU0MxMEgwXzBkSlBXaVdfN0lLcWJISWtDUjhhLTN6RlJLTW5nWnZ3cFdXdVFMYzhmOXR2T0NZLTY1a3NteQ?oc=5",
+     "fecha": "2026-12-30T03:45:14Z",
+     "medio": "El Urbano Rural"
+    },
+    {
+     "titulo": "Río Negro apunta a fortalecer la conectividad y la seguridad durante la temporada turística",
+     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM1UxNHFzNjR1MXVtcFB4NjA3Y2pOSUFQVHVZdWgwSXFWMFl5ZGFsZHNWMGY3UXVIcmpLaWpydFdiUV9wSVg2eklxaDJydmt1b0c0QXJzbEJNMWlpVklzcU03RjQzblFQd3VjR0ZXcjV2ZGdKLUlDTGFOenZXNFI2TmZzcXFha1MxaHZhMzFxeUtDQmdrZDhDV21NTm9CcV9iR1lJNVRlZXEwUDVtNTZXT3pScTVpbUpDaDU2TzM2NU9YVVZYd05ISG9La3RHRnlZOTVEVDNUaGJzV1kxZGx4aGxR0gHnAUFVX3lxTFBLSk5UZEhsLXpHQnhoMW45UzJzSTJjSm5PMGFueXc1NTVVc20tT1pJdG1sMW9kTUtSdzF5aWhNZmFiYkJVUk5uNF9SNkJxZUpsQUxhb3pYQm40RUVYbGt6NEkzWDNTbGJfbzFRVkRZa2RzbWYyM0xTS2hsVElNM0Vqa0FDNFMtT3NnaWp0YXlESGRvZFotaC1kLV9xa0oxMV91YndUQWY3allVeExJUFBKd2FvVF95TUx6bU9HQ3JIZWhSeUM4bm5aY3RoSmpKVGhGY0VwU0o4U3h2SFJhWEVaMU1wa2RaVQ?oc=5",
+     "fecha": "2026-12-30T03:22:48Z",
+     "medio": "Bariloche Opina"
+    },
+    {
      "titulo": "National Geographic destaca a Costa Rica como el único destino de América entre ocho lugares ideales para escapar del invierno",
      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQakV5WFh4MGVUOUliajFTXzdWMGpBSFBBZTR3RHhRRUtzNnFhYlVQa1QwNG40eURRbDRYZDVxTmhVRUFRRGdWUlJ2cmRFTWZrSUNjcnlOdlRieE1DVnNHcXF0U1ZHQlREQmw3dkpsMDhsRjdwWUM1czk2eGFKRmVRNVVLaWE2R3FMTTdVejFoNVF6ZnVJOFM2UmNlVFNZekM1TXRMaXJSU0t5RkI2anlGb1prQnhDODB2d2puS2kwcnkwSHc4b1B1UVA5R1FXOW1zRFFaaUJPY05tSll5MDlubU9rd0RRa09xNjZOTmpnZzEtcmJCWkhZYjVicTdTLUlZd0ww0gGeAkFVX3lxTE9ya3JPYXFQNkNuSFRzRXBlWjZ0TlJKTmoxZkpRM1RGQ2t5dEJQREZNRHVGMndIWXA5QmZtQUJqcDVXLUJaZWlHVFpEUTh4bEdtQ3doR3lVU1RxclF1T21tdThfcVJKVU9LTmJxM1FzSFVidEFyQUdhUVZPemVkV3o1bmtOSWt6dEtiSy1DV1FNaVBGTTFDUFN1dXdqUXhHSW51bVA2RmlzWU91SUF6VmViZm5jVG9teVFmWHB5c3Q3cFo5Zm54elFPRUtkMTRPenMwN0NiVXJXXzNGSFpNNWcxWXlOdkppblpxLWNQVHdQTW1CZUItTHJtTGZBX0RrT0hHcFhfUkkxZnNmb2lEWURHRFVKeDR5QzVyVVZtR1E?oc=5",
      "fecha": "2026-12-30T00:21:00Z",
      "medio": "Infobae"
-    },
-    {
-     "titulo": "Destacaron la oferta turística de Mar del Plata en la presentación de la temporada 2027 en Buenos Aires: \"Será un gran verano\"",
-     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZmlHSXIxeS1SS2NXUGdVNUk4TVhabDBQZGZWMFY5TThtbGNqS2prYWhIdWJERWp3Z3NuRGljQnlvYnNSbnp2Z01mQlV6YWdmZVhpNHFqSVVQeHNrT2dYQ3Y2cDA3MTFNQ1MwTC03QmI0MHlvVk05OTByQ01IWWVsbndxYWhaU2hyYWNQMzZORndYOEdhdkFlTk9iWnRSb0RneGw5X0t2Ujl3Sy1OSlVXS25qa0pIQnJLdU91MEdmUXF0Q2ZGeUhXN1doeFhfbFhfWk9MS2FCZGR4Ym9VaWJhS19QdEFYanYzUDhiZlBjVU83eF9abVgxVDhTTzU5clU?oc=5",
-     "fecha": "2026-12-29T21:05:00Z",
-     "medio": "0223.com.ar"
     },
     {
      "titulo": "Gobierno lanza Plan Verano Seguro 2027 con el despliegue de 1.435 carabineros para reforzar la seguridad en destinos turísticos de todo Chile",
@@ -76,24 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTVl4UFZhaXlIaWJJV0t1c2VVUFNEYklqaXJGaFBUMXZfOEMxNFJnQVBnX2RmMDBxS2kwNVlrMGJxUlJuUVVOVk1zX0RGdkh1UDdwMzZfMHRGbXFtdGdNMVJST2hBVzR1WWVWWE4wR0p2ZDhLN0F3TWRwMXgwZF9DS2RBdHNaSV9GeGo2R1pHcm5wWGVBMFhfdk5MNmlEY1FralAwTUo2dkgzZTJaV0sw?oc=5",
      "fecha": "2026-12-27T08:00:00Z",
      "medio": "Informa Al Minuto"
-    },
-    {
-     "titulo": "Gobierno proyecta cerca de 2,5 millones de viajes dentro de Chile para Navidad y Año Nuevo",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUzdoU25mQThuOEtJd2VYZU1reUY4eHhkQzhOZVdsYWFQNkcyNXF3QjFWZnIyS2tBdmFnZHlFZVFRalRtWE5XeWdlVXZDRHVwR0dUcGxONy00R1NDcDl2YWdTTmljV1pmdWs4amUzRDdtZzc1eXo5eGcwaGdWbG00clFkVWd2OHJ1YzRWZVZhZGhJdVVFNTdpQTBpTFQwRkttUTVNTC1rby1yS04ydHVGSTBXUkM?oc=5",
-     "fecha": "2026-12-23T15:13:41Z",
-     "medio": "Servicio Nacional de Turismo - Sernatur"
-    },
-    {
-     "titulo": "Dirección de Turismo llevó su propuesta turística a Chile y promocionó la Fiesta Nacional del Chivo en el Festival de la Guinda",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaFA1UHBtX2hsR1RFOUpKU2ltTGVpZUM4alJyMVl0Z2gwSWlubXZfdENGTjdrc0xCeFRFVF9XM0VEQkhzWmlUaEVZU3B2THgzOEFQOTlFWl9jeE5oLTgwN25mb1lSTFlxR000S3psclZBV3ZxZ2k5TzhidldldmFjUU5MU3VDZXN1YmlxV245T3V3YnlnWWRQMkhpS3dGYmhnRHVpQnRLM05qV3dpdXU5ZTRfUUo0THlUWFV1N0tTaWlyZ2RZVGRobHdENG9LY0w1TVdNMWN0T2xhS0pBYUxUdjNKUWFtaW0yRXlDLQ?oc=5",
-     "fecha": "2026-12-22T11:39:24Z",
-     "medio": "Municipalidad de Malargüe"
-    },
-    {
-     "titulo": "Licantén abrirá oficina de turismo en Iloca para potenciar la oferta local de cara al verano",
-     "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNanVXTzB3YTIzVVZSZlIzb0dXSklER2NDSDdMWWs3VUVRdmlPQ0NrUUVaOVRHWFJXV2U3NHJjYjZUQ0xZRkVvUExQOGV6ck9nVGI2UHR2ckx2aUN3QXdxTjRRUm1ING1OdlZvM3F4YzlUQ01Oa1RFOWZEVVVIZ2l3empxdm1OY2RSZzFUVW1SWnRUeGRSWVhyTGVSaWFHdXp0dl9fWG90TDF1RHU3clpnU01jQVN1aGtfS1VPQUxyeHJHUExaa2w0OFNwRF9yN2dyZXQ3aC1jM1JBSy05UzEyQVdLclpMX2E1OHhlSzlZT0ZxcC1aeFk3LVpJaFQ0UQ?oc=5",
-     "fecha": "2026-12-21T18:42:52Z",
-     "medio": "VLN Radio"
     }
    ]
   },
@@ -112,6 +112,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcWNkZVpoNmZXcUQyaDBrellqdkQ3dEd6ZWFJYW9wNWxZLTJId2N2d0R4ampZdVNxMnBJbmRaWC0xdmtPOEktX2dfQ2drMFViUkJXOUFMSDJ0ZDRZTjl5d1cxblpDYm5MTDhlUnk1aTBuUDBTbHBVUzhJalBZaTNPOEpOT2FVWVVENVZQTDQ3N1NtWmppV1ZVZNIBmAFBVV95cUxOcWNkZVpoNmZXcUQyaDBrellqdkQ3dEd6ZWFJYW9wNWxZLTJId2N2d0R4ampZdVNxMnBJbmRaWC0xdmtPOEktX2dfQ2drMFViUkJXOUFMSDJ0ZDRZTjl5d1cxblpDYm5MTDhlUnk1aTBuUDBTbHBVUzhJalBZaTNPOEpOT2FVWVVENVZQTDQ3N1NtWmppV1ZVZA?oc=5",
      "fecha": "2026-12-17T23:51:27Z",
      "medio": "Loncoche Informado"
+    },
+    {
+     "titulo": "VILLARRICA Y LICAN RAY DAN INICIO OFICIAL A LA TEMPORADA ESTIVAL 2026-2027",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzc5Vlp4UmdOc0lYaW81QXZHTk1yZGRHWnA0cUg0N2FjRXBNR05jTjh0SUVxdnV2ekU3b2dUd2hHeldpUHRITFZSdDB6M3IyeGozTHVqZ2JPbk93eUVkZloyYkQ1Z0JDTU12NWFrU1VIanF0WkROWkVhU1NxQUR6WFVWeW5JWkZ5aU55NGx0R1RNaUtIV2NDLTVCMzg3UlQ0WTRWZEJJQmRNcVRjeTJVMWtQdEltdzBWQUs4?oc=5",
+     "fecha": "2026-12-15T22:49:58Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "IMG-20261209-WA0014 – Planificación Turismo (1)",
@@ -166,12 +172,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDVBTGhvVFZCUDRDV3lVNjB6M0FycWpNYkwzM3lBYWpaX0RXbjY3M2lNNGkwYmJoTWFVOERXOUtrRENnRFZlZ0oxcXBVXzFrUm83b3l0RUtOMzRYQ0c2THlCeWJjcHNYZzMyWEQ0TzZFVWN3Wk1PS19Nc2t5cUNvZ1dQc1l3MlVCMnN2Yk1UOUNybG9OcHVvd3JQWXBvWTBvQnFSLUxBdmxnLU1JSDlxV0pJYlc5MUxMRnVHUElOYw?oc=5",
      "fecha": "2026-09-07T07:00:00Z",
      "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "MOP y vecinos inauguran camino Cudico-Pino Huacho en Villarrica",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnBWbmk4dE05Q2czbHNKbVZwMl9uX2hsVjFBbURPNHBGUGQydDFsOW9VSmpxUlNKOXpHaVpwV3NjRHM2UW1nOXRGemZVLVA1LUZaU3BIQzhucUxBeFV6aldaa25GOFRoTnNPeFFmNzdlWERSWHppSHpYWThLaWRvaFVxVnlabERieTUxWnZhMlZjTWJnOWZWeGhSZ3NrUQ?oc=5",
-     "fecha": "2026-09-06T07:00:00Z",
-     "medio": "El diario de la Araucanía"
     },
     {
      "titulo": "APRUEBAN HISTÓRICO PRESUPUESTO DE 1.630 MILLONES PARA POTENCIAR LA ECONOMÍA Y EL TURISMO EN VILLARRICA",
@@ -252,6 +252,12 @@
      "medio": "Meganoticias"
     },
     {
+     "titulo": "Sodexo busca trabajadores para minería: hay vacantes en Coquimbo y otras regiones",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEttSExtZDRDV1UydWlvZ0h6d284TWNKYjh5TUNfbU9aNFpxZ0NnYmhfOWItZ04wZG9QY0cxV1VnaGxhem4yeVhSUHlQN29KV1F1c3pCOFp5RW92czJfajJXZXhUaFowdnY1ZVBIRTdhYXYwSFRFNGFXSXg4RWNyM0VMUFF2UmN1azl5WndOM2lZNlZNS2F4UjRsNjdpa0c5VHo1TVA3RWxRU29iUGFtV3UzbFV5R1QwV0pWbVdsZktwZkFT?oc=5",
+     "fecha": "2026-07-07T07:00:00Z",
+     "medio": "El Observatodo"
+    },
+    {
      "titulo": "Gastronomía y las 42 horas",
      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TQ3ZUTVdQTkloc1N0YVo5QUh4RTlISWJVU3M0eFZWZ0l5WHFBS1c2X1Nwb3FELXNBV2pJX19EclF6WGZRV3JvSWJzU2RnXzhWaEZiREp1ek9QcmJ1b1Z1dEotNzUxV3J5NkNB?oc=5",
      "fecha": "2026-04-08T17:22:26Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2pwcWU5VEFNdW5UVG1wN3JmYlFSWURfcDNiaEItWlVERnhieXZieXpybEZIU2F5VmpSS3BhOVl3Wl9TNktoNDVoU0RKR2NrRWFyaXlkblM3NXZEMmtPSWZ1a0FYRDNBNWppQzhfNXNuOGp3UlRyWFNFSExGVlVwemFuaFFBdDgyQzBmRFpUeWViZw?oc=5",
      "fecha": "2025-04-14T07:00:00Z",
      "medio": "GI Español"
-    },
-    {
-     "titulo": "LEY KARIN Y SU IMPACTO EN LOS RESTAURANTES: UNA OPORTUNIDAD PARA MEJORAR EL CLIMA LABORAL",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWZnM2xPNHhrTUlYZ3ZNcFJobTl2OWp6WVBSN3EzWUdUYl80cENRM2pwV1ptU3JCZHdVMjZ2bHEtajdlZVRDTEFzVmJWckJDLVZrOGhBVW9jQ2txMDlOUjNRdS04RVROTjRvc2lyNUFTWGNYSDNNOU03YTBCRjd5dWZhR0NQdVlPWGVPZjZkQWZoSWpsS2paLWx6Z3hrYmFVdGdaSWg0YlJSM0U3V3BRN0dFS05nRG9XZUFEcU1KRQ?oc=5",
-     "fecha": "2025-02-07T08:00:00Z",
-     "medio": "Achiga | Asociación Chilena de Gastronomía"
     }
    ]
   },
@@ -304,12 +304,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR0NUQWVGbUhNM2RNSG85WlhTeldzOTdfU3B0ZW5reEFlTUxZWkJZMDJJZW0ySG9WZGhNLU50U3FJb0VNM2ppU0ppZjdxaE9yM2lQQUhPUGlkRmprLW4yMXBkVDZxd1FueEh6Nlg4WUktVXdJRVdrTVlfSlc0bEphMGJiWFdLMlpYNldfdjlxVEVNbUdqc2tjU0JqRXptU3NIaTNydVIzWjVfQ0kxMUVrbFhoZ0NMcEtkV0lHVlZINjhIWFR4c3Y2V1lOQ3FaQzBxd0FDWkdCa2RXQdIB3wFBVV95cUxOcjV5M1UzYnpVei1kMkVUaGkyMEhFTGQ1Nk9MeWJuRzJ2eVNzbTFnc21OeEdRSzRENE90S0M3cUxQSF9sdTQ4WHpTRG1jYjZkODBVNlpkYUVNcEhxMUZCY29IdTRIaW43TXF5UlZIMEtraDZfT3BlVHhFX3k1dGlvOWtncUpLTG0xc3kzRjhBZHJzcU5TTUJXOHFhbjFIdnhvRzlXRERjLUx5VXgxN1JyQ2Y3QlRmbnFla1RkTEVuenZVUHZ3UkJ2WVEzTEtjN1ZmYnBuaU14VVFsNkZfTUNF?oc=5",
      "fecha": "2026-12-12T08:00:00Z",
      "medio": "Gente de Salta"
-    },
-    {
-     "titulo": "Sifup celebra sus 62 años con exdirigentes y fundadores",
-     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlRCWnVnbjgyaDlwcUgxMlJ4WmNQZllUOWFNLVpnY2VjNEVGX2JvMFFJSVlGSVN6dnBBR3RnYllzWEZsRGdwdHhjVl9ESmJ6Sm0tbjhVWk9ZY2x3aEtiVFBoU25IblJzZWJZWVJXcEt4X3otRmpyQkQySkJTUzd6OVItZEFUMC1sM0dRYjJNT2Nla2hDWHRPN2NwV0E5MFl1ZUxtT1Zn0gHHAUFVX3lxTFBXUS1KYzVzRkIxX1FlM1RpUndrZWp3REhZblFLVldNQzVEQVNiYU95UEh6NDFFUmh0QWgwYUZtYXBXOEVVSV93NkZZaEZyZGRaSzRPWmNfbzRtb2ZZdkxFRnJObk45SmRIRG55QTF0MjR4RnBnRllLTzFFLVg3TV9Hcl9BVHExTzlxTG5wMlZUUlNBLVlaQzY1c2xqTTFrcFA4MnpmOFZJaFRxYTRWZi1yQWw0NS1GbkZuemZvNTE5eWdPNV9WUkk?oc=5",
-     "fecha": "2026-12-10T08:00:00Z",
-     "medio": "La Tercera"
     },
     {
      "titulo": "Sifup cumple 62 años y celebra un presente de acompañamiento integral a futbolistas y exfutbolistas",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkNfV083akFyZU51R2dpZU02dnpkZlFRVEFreEx1aG5UZzJTS0ZBclUwS0g1Uk9ySGZ4cUY2N1NMWE9XZ3JMOGYxM2RJY1BueGQxbHJBS052c2pCTHVDYzhTb0tuOUd3VlR5TnpPOHFleTVqQnlEajROLWdIekkySy1OUWI0R0ZCYmkwMFNwbmtFb09QUVZyaHRUNlFWZThKNE5OY3A5VVlCWkdwMTFKQ2h2cFprenBwZXVfMXo4QS0wY200X2VoZ1Q1TUJjbmM?oc=5",
      "fecha": "2025-09-30T07:00:00Z",
      "medio": "La Tercera"
+    },
+    {
+     "titulo": "Hermoso homenaje a Luis María Bonini: gimnasio para futbolistas lleva su nombre",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmVMd1UxQXJRcHgycDVOTGFVSHItaUlydGtTemkxa1hqbXZjYlhuS19mLWhIUFE1VnJ3eUJXRHp6c08yR0loSUxCa0l2dU40TC1ZMklSRzRZdS1pbVdlMkVkWHZNQVZFRVItZGRsZVpxQjVodU1KbHhfUG95YXZ5NXM5TndNVTIyd0I0b0pOcXhDaFNMQjJqTWZfZ3BiODdtQk9LZtIBqgFBVV95cUxPTEVxaWRaQzJGUGM2MDhRZVlqbDdhbjZYMnY2cFhrbk9hNEgxTDlDdnRBQkpRSW1lUXlBU2FTMGRXUVppbjJvYWlkZ2pKdVZ0ektyNTl5djBMS1FSSlZ5NUxZV05wRGRrQ3lTR1dkaGxXc0JzVTQ4SFJ6V29haGxKZFFnSXo5N0RyVXhLeE9NZl9GRVkyYVA4MTliejFPNTR5MVJqWXhGTEFYUQ?oc=5",
+     "fecha": "2025-09-12T07:00:00Z",
+     "medio": "RedGol"
     }
    ]
   },
@@ -389,6 +389,12 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "Ley de 40 horas: lo que el capital no está dispuesto a ceder",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSk5nYVVIVm9KZGE0cG1HZ040SWtNUlBuMVJMenJlajQ4emRUMndjeVE5QkFzSldlbklMNko0TExzcEFnRE13cENMbDZ6MWVZZlE0Zno4UnUtMDcwMHJiMDJxU2xuajJLaTJzT1Z0cWdPTVBZOUpWVWJmeTBMWDFWVjF2aFlqbmxpdWRmdWw0UHJCMDdh?oc=5",
+     "fecha": "2026-12-29T23:01:12Z",
+     "medio": "- CIPER Chile"
+    },
     {
      "titulo": "Vacaciones progresivas en Chile: cómo obtener días adicionales de descanso por antigüedad laboral",
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZWhsWFd0czFqVDMtbk5DRjg1S2todF9IdFZQWDJJMnM2V1JHM3dUR0YwY1RUblpmbWl1Q0dTUGRDOVI3QTlzSHAzbUEyT21Gc1ltVjJWTG0wWWFta0NLYUVuMGJMSnc2dXVOc0gyZ0JnNnlyU25yeXF6aVVzdFZ2T01TUTUxTjR0X3JuNi1wTFViOVVHY0VqcEp0dS1BMlEzTlV3T1dzNXByR3U0ZUdZRjhfMFk0bmZyZmZ3?oc=5",
@@ -472,12 +478,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
      "fecha": "2026-12-13T08:00:00Z",
      "medio": "En Cancha"
-    },
-    {
-     "titulo": "Experto propone un \"gatillo económico\" para postergar la llegada de las 40 horas laborales",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3g1TFYtWkg4RlZBOTlqTVV0cnJ1Y0RGNWRtRE1ndHg2VnRUNG8tdTRQb29ycWQxSm1MOURxaW8xclRHYm1kUEZjQ0hUZWx6YkxoTUNYLXNSbzFlRm5DZHgybUpjWU9JUXVxRzlaTnlPMmpjRkhRTHpfNWxsODN6VlBpeDJ1NjhWUDRpbTBKRzZhdnJCNFhfRmdBX2p1alFScXNwQ05OMlJyR0UyU05PUVEtTDZ1ajl2clhDRlBEeFZycEVBbUszUlhwU1NZVnF3REx4ck5YOTdmdFlNZ2k1ejhpcDHSAYwBQVVfeXFMUFdKSlBjXzJVUloxOVo3cnRzOENlNzFweElrdmFUeFdCeGJNM1hfR3JrRWd5REdNZ1JJcDNqZVJ2QkM3cUxSY2pha1B4RmxfbmN5MnB1ZVUteUhnQjlNaXk1Y2tORllVWGtYRnExWHgySHQ4bUp5cVBrTzNuRUFGNWdXWGplQzVTY19SRGY?oc=5",
-     "fecha": "2026-12-11T08:00:00Z",
-     "medio": "Cooperativa"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T02:59:44Z",
+ "actualizado": "2026-12-30T12:15:06Z",
  "fuentes": [
   {
    "clave": "banca",
@@ -34,6 +34,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb3ZxeDVVcW9vemZ1NHlyTy02eFlKV2xpeU4wdlN6UFdldkU5SWlPMU1NZFV4REgzU21LS0UybWFVNzZKT0dxSEtrTnNlZlFSbTFiR2tRLXdUd1JOZ0IxQ3NDamx5a1RvZkpEQm9VLWtRYnYzRnBvdGxrVWpyZ0o4TkxwcDVmdUFTakNnSG11WVFjUnBWSW9heFI4QkZkUjFlbGZSZXE1WjhSLXZPcmoyWGM2OGFDYkJzcndEbTZIOXNveXQyMUhnaTJuMnRiMnV6Y3ZRVjQ3eWotR19XcEd2VmNZcHFja3A0Qjl5TWtZLThkQ1VLc0pXVndOdm5WdC1vNllwaXVJZmlVazA?oc=5",
      "fecha": "2026-12-11T08:00:00Z",
      "medio": "BioBioChile"
+    },
+    {
+     "titulo": "La banca confía en que el nuevo Gobierno ponga fin al impuesto al sector en los próximos meses",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdm0xVGF1SENmTGJjbkc1QnRhcFd5M3NEd0NxM2N4NlZKbm1va2cwWjV6UWlGOFdyQ3E3NFZ3c2ZOdjdraVdDbWZKYjNvam1ydEczUHoyeU9iNjV4WHZxeU9SLURHRWlwTTcxQ3RaMXF2MDZEUThaR044aUR5N2o0LUUzTHhERW1kX0tNZzBDWThVc3NzN2lEbFdoejVRZFdWb2RXMFRWM293b1lUdHZoakVQVzQwSDRjamg4ZXdaT3YyaHB6Qy1FYTFhbGgzYW5MOXlCOTNneFdPTUZBMy1YdzR5TdIB9wFBVV95cUxOZHBHMWlvMVFnLWozVWpJS0JrNXcybXVFeEpLYTg4cUV1QkRPaUlWeFdIRHk1NjF2TDFRZ2pRUWNhc2RYalNkdEFLbHNGT2pYcC1XTjhqSXVUWEJXSUxFRlFDOERoWU9iZnhiU3JNNzZZc25LcHVFZ3VrX3MyM05aY0JOZHV3a0QwTFdTbU5aUlJIVkhNTUZHRjZnVEZoaVIxcXhQQUJtYW9nV29KSHRBWUM5WjZEZURaWDZMbnVucHI3UEZsY3RKNTBDUFNsc2tSV1JNRnFtdzgwa2ljNDE0V3VSRHNvd3owOWp4b1NFOVU4TmNSblVr?oc=5",
+     "fecha": "2026-11-30T08:00:00Z",
+     "medio": "Cinco Días"
     },
     {
      "titulo": "Del Santander a BBVA: el impuesto a la banca hunde al sector",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPc1JVQ0FvR1lZNlhsaWJNRHdjaGVmelExdk9FZS1WTXFfSGtJaExaYlJrblRvYUpZVHpzRVRGSk9xWWY0bGpuQUdfV05uLS1RaTEzaXdJZnJWektmZC00c05LLWpXUXNqQ3FWcHpxSWhULUZZWDhGcmxpZW80UHhvdXlaSVhucmNEUkVIT1E4eFJXc0hzaEdReGRLQk51RHJtM0twcFYxMWFCWTBLU0IxSVBWRnotWWUyQ2hZempGTm1UOF9mT2s4MkxmTERNUnpqUEcwa29CS2thNGY3SmozVXc1clliM3ZUaHhQVGtYZGtmYWNNOGFPTU5xZ0JvbEE?oc=5",
      "fecha": "2026-11-10T08:00:00Z",
      "medio": "The Clinic"
-    },
-    {
-     "titulo": "Banco de Chile deberá detener cobros a cliente por operaciones fraudulentas cuya responsabilidad no fue acreditada",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQmljLTRHak9kM2plN09jWjB6cDBySXp1eWw4M29PTnB6RkJTb0JHZDI3cmV5YjdLYVYzUHJxeE16U2JPWkVjWXdudnYxa0c3V3lia01fNWFBOG9HQ3pMQWxid0ZDSUZOZk1JYnVhLU80SHhwdVNrZnVpQnVpRUM0MmdJY19pZzNTdml5N1l0bW5yR25yS0d1T0UxZ3V5WE5JdWszaFNIbG1qMl91WnhrYnBTZHNmWFRvdVZWVnRya0lfZHhMWUlGYUlBMFZhd0dMU2ZPN2w0c29OWUNDSWREVk9GbjEteHk2SGtlc3Jn?oc=5",
-     "fecha": "2026-11-05T08:00:00Z",
-     "medio": "Diario Constitucional"
     }
    ]
   },
@@ -102,16 +102,16 @@
    "nombre": "CMF y Banco Central",
    "items": [
     {
+     "titulo": "Banco Central de Chile elevará tasa clave de interés al 5% en enero: sondeo operadores",
+     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVERFNXEycGx0Y2RYcTVuclRzZ29VcUwwWGc1N3hoOTZQR1RtZHdsZVBmSWJCbklwcDZBZmVmR3JjeGJRazlMcUpRQTc5T0ppMDd2VW94cTQ2eE1JZTJDcmxVQ29QRUhVcGFobkw4RGgxMUdNSEVoSGRmTm14UEN6d0x0NDBHczlGRHFiTkN6NE91VUMzR1pfVXNJeDc0MENrZ0o4T05iUnRJcjNHSEpORGg2c0RhNUpsbUhCRmN3RnJMSy00SzNvcl93QmUxckl5cWhRM0Z3?oc=5",
+     "fecha": "2026-12-30T12:02:03Z",
+     "medio": "MarketScreener España"
+    },
+    {
      "titulo": "El Banco Central y el IPC sin apellidos",
      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHJCZFI4blZadmRway14dndPQWFQZlAzLXNQZmxmOVFpNU03bG1QbkpfWHBQaERJZk81ZFBJZ2N0Qm9VeVJSVzI3NHR4TWFhOEp3Qnl4TjM1eW52N0U0bm5OWTB5dzV5V2RSa1dDVGJ4WjhIdkM1VUxUVklrMTFOVzk5Yw?oc=5",
      "fecha": "2026-12-28T15:59:30Z",
      "medio": "- CIPER Chile"
-    },
-    {
-     "titulo": "Valente dice que la llegada de Juan Andrés Fontaine marca un cambio en el actuar del Banco Central",
-     "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcWlXd3BtdlZrRkdvaDJjVks0RlNMNk11SUtqVTFLTzhYYi1PWEtPdnhqX2dTLVBlQ21nM2FSeHAtY3pScTlvU3g5LUYxMm5KS0VkMXlFWnFyZDM5ak1HcWl3U2NKYzNQaDhmXzE0NnpoaGRjRExxNldxbEFaTTFMeVRpcFF1WGFscjJQdEUybUVhU2xGY2cyZlc3S0Y0ODVRRFRSWUNYa1JkVmZHdDZtbmQwOTB4QlBSalVzd1J2UWpBLXBJdVF5cnh5aFA0U1RDNjBfTlNR?oc=5",
-     "fecha": "2026-12-24T14:44:49Z",
-     "medio": "La Tercera"
     },
     {
      "titulo": "De una y sin cuotas: 3 razones del vicepresidente del Banco Central para subir 0,50 la tasa de interés",
@@ -198,6 +198,12 @@
    "nombre": "Mundo sindical",
    "items": [
     {
+     "titulo": "Por paro bancario, la Anses adelanta el pago a jubilados y AUH",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeEIzb3I3ZnF1WF90akxfQ0piajQyUC1hdlcyY1dTdEoxdjJIUzZ6bENwWUlOSEY3Qld0Z0VNdzNlbHFSNmh2LUZPNHJpWTRCLVpJeVJPUUtGUktVcVIyQ1hSdEZwZ3VLSlJUUXVkdGVWZXNmTmo2SnZheUlIQVlSdDdKR2pFcE56UXBKaEJ0SWdtRDQ0eHA0SzZ2MU5YcFU?oc=5",
+     "fecha": "2026-12-28T19:58:44Z",
+     "medio": "Perspectiva Sur"
+    },
+    {
      "titulo": "Cuarta Conferencia del Comité Permanente y del Comité Ejecutivo del Sindicato Bancario de Vietnam, Octavo Período, 2025-2030",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa2R1TnQzSzhSemFjSzlZWDBzYUtDRXJPelI2eHZ0UXI0Zzl2UXlabHJHVjBkc0xsVGJLRk5tSjQxUmd2bi1CcFdxa1czT09sdzZlUmlYWXU4SVFpLXlhTVdJOUthWTdTbm90Z3FQN0VTb0lIZ2ZBejYzanVlYUdDWlMwZ2pOZFdTMjBwWUs0VzJfRWxtOG9mX1BJbE1oZWRVRmRxZzc5Y0syVjUybkhncmVOc0I5NmlxbWEzVWFIdl9kZ0hVUHFpdHluUQ?oc=5",
      "fecha": "2026-12-25T14:05:26Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFVSRXNGeXVqMHZOcktwVmdWdTJCWHk1S1J6WkpPeVU3MkVlVlVuS3hGN1p4TWNwODF5QnVrc0pDN212VXFrbld6WUtLQ3BVZl80MkQySjBTUnQ5ODJCUE9PVmtwSjZVTjB1V0lKYnA3SUZyR3hEUHpDeTlwRFlNRUVHbkZEZ0RDTVpUb3F2b3FfNEN5RXlCM3M1TzVVTW1oUm1fSy1adWVXaThrYnp30gG0AUFVX3lxTE9jTTg4OHdXb3MyV1dGQWxWTEl3S1h2eDZ4VWlPZkg4WEQzMXBwQW1PVC1QNnVWcWh1Y2paNTJYRUZYdWJUdUt4NnZyNHRzRlJBSHFDNzRrdVJlcmJGeFVYUzJiV2g3OGNZYU5lb1NxY1dTSjQwT2hIdWFLdHBUMnBHaUdLdWVHYTZXZ1BORzVGSFFYY01BOUxPb2pzbE9XMHVNbWRLeEN6NWR0RDZyZ0NVZUtCSA?oc=5",
      "fecha": "2026-11-26T08:00:00Z",
      "medio": "El Economista - Últimas noticias económicas y financieras"
-    },
-    {
-     "titulo": "Paros por despidos en el Banco Santander: qué días se verá afectada la atención",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1BraDBGMHRoWUd4MVEwTDN6MExqOHUwWG1BalpVOTNJd1FuOTVwNkpYMzFCRlVyYlZKb2Y0cVJXTWtibzdKVkwwSXE3MV9kMmpnLXl4ZmhLRHFnb1ZUOHlvTDRDOEhya1EzajhNb2YwUXBIT3p4cHRZT3RFMldxZXV0T1hQWGpXS1I1SWNEM0I1bGU1SnlPT21R?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
-     "medio": "Gestión Sindical"
     }
    ]
   },
@@ -293,6 +293,12 @@
    "clave": "leyes",
    "nombre": "Leyes laborales",
    "items": [
+    {
+     "titulo": "Ley de 40 horas: lo que el capital no está dispuesto a ceder",
+     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSk5nYVVIVm9KZGE0cG1HZ040SWtNUlBuMVJMenJlajQ4emRUMndjeVE5QkFzSldlbklMNko0TExzcEFnRE13cENMbDZ6MWVZZlE0Zno4UnUtMDcwMHJiMDJxU2xuajJLaTJzT1Z0cWdPTVBZOUpWVWJmeTBMWDFWVjF2aFlqbmxpdWRmdWw0UHJCMDdh?oc=5",
+     "fecha": "2026-12-29T23:01:12Z",
+     "medio": "- CIPER Chile"
+    },
     {
      "titulo": "Vacaciones progresivas en Chile: cómo obtener días adicionales de descanso por antigüedad laboral",
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZWhsWFd0czFqVDMtbk5DRjg1S2todF9IdFZQWDJJMnM2V1JHM3dUR0YwY1RUblpmbWl1Q0dTUGRDOVI3QTlzSHAzbUEyT21Gc1ltVjJWTG0wWWFta0NLYUVuMGJMSnc2dXVOc0gyZ0JnNnlyU25yeXF6aVVzdFZ2T01TUTUxTjR0X3JuNi1wTFViOVVHY0VqcEp0dS1BMlEzTlV3T1dzNXByR3U0ZUdZRjhfMFk0bmZyZmZ3?oc=5",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
      "fecha": "2026-12-13T08:00:00Z",
      "medio": "En Cancha"
-    },
-    {
-     "titulo": "Experto propone un \"gatillo económico\" para postergar la llegada de las 40 horas laborales",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3g1TFYtWkg4RlZBOTlqTVV0cnJ1Y0RGNWRtRE1ndHg2VnRUNG8tdTRQb29ycWQxSm1MOURxaW8xclRHYm1kUEZjQ0hUZWx6YkxoTUNYLXNSbzFlRm5DZHgybUpjWU9JUXVxRzlaTnlPMmpjRkhRTHpfNWxsODN6VlBpeDJ1NjhWUDRpbTBKRzZhdnJCNFhfRmdBX2p1alFScXNwQ05OMlJyR0UyU05PUVEtTDZ1ajl2clhDRlBEeFZycEVBbUszUlhwU1NZVnF3REx4ck5YOTdmdFlNZ2k1ejhpcDHSAYwBQVVfeXFMUFdKSlBjXzJVUloxOVo3cnRzOENlNzFweElrdmFUeFdCeGJNM1hfR3JrRWd5REdNZ1JJcDNqZVJ2QkM3cUxSY2pha1B4RmxfbmN5MnB1ZVUteUhnQjlNaXk1Y2tORllVWGtYRnExWHgySHQ4bUp5cVBrTzNuRUFGNWdXWGplQzVTY19SRGY?oc=5",
-     "fecha": "2026-12-11T08:00:00Z",
-     "medio": "Cooperativa"
     }
    ]
   }
