@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T12:15:07Z",
+ "actualizado": "2026-12-30T19:53:32Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -66,6 +66,12 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
+     "titulo": "Salud pública vivió dura semana con paro en Cesfam de Puente Alto y despido en Hospital del Salvador",
+     "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNLUtYQ3o0bDQ2M2p1WnNyazI3bWVjZGFVREhHMnpCa0t3SUp6eGdaZEZ4Ymo0dUR4SjI1NGRkZkZsZWM2eFRzUkFJVHY4OTczaHpJVWQ4czVKY2R6cGZib0Z0LXJwTkhNNmRWUTBaYkhKS1NOU2tkc3A3YmwxazhqQlBZRkd6Q0prUi16MS1aVDhxbW9RSXF5akU4S1FJMUJqRGRwWG9VOGVjX3dfRENvR1RaanNnNExKUU5YaXdTd2hMSmdHYjNEeW5qYUdMLUdqdV9ITmpGbXh5dDkwdWZJZlluTEdyXzg2cEF0OGxKbTZPQlZwbU5kODNaZG5WWndyQWhsN1ZmTmkzeTJHLUZ4SlJBbw?oc=5",
+     "fecha": "2026-11-08T08:00:00Z",
+     "medio": "BioBioChile"
+    },
+    {
      "titulo": "Con apoyo de ProChile, empresa chilena llevará soluciones inteligentes a hospitales de Costa Rica",
      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdkxLNVdMNXB0MEJnTFpsTEt3ZVFIM2o3X1VwOTdqdXJrNnZNalh6TUdzRV9GWmNOWEhRRUJWc3VqV2EtM0o1M0E0WU0wLTdBMDJ5R2JvU0JjSzVtd3VLa2tycGxOWTZuQXcxUkc3eUNIbDNQRW11UGlrakJuOUk4bC1KNTJZV3NscDNUSW41WHphOGs0dG5MTWhqSHNveDVpSzgwRFZmcE1YamJLWi0yd294ZlJwdVVCNExOQS0wQUp1Y2IybmNoOXM0TTN5V1Yxd0ZOUmpWbjdaYUlaY1ZJNmRreUpCRFVzRzdIbjR4VXV1VUlkbU5Dczh3?oc=5",
      "fecha": "2026-10-26T07:00:00Z",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYlIyTTRVdFRFVDY1UXhGYVVHNFd2MUQ0anN3U3NMZ0dLUUQ5RlB3emU2SzNhQXBvOWcwb3lFSFd0b01xc19fMldxNXZJM25sZUNPdlNqUG5TQ3VJQ1h5aGx0el9sdnIwWVIwaGY2d3ZqbUZpOUliakQ5Z0dqQ3FVazkxX1E4dFpaWEpTVWRHY1JnTHdpYmVCWmtsQ0RobTVLdkZRV0ZTaFVYSmZpUlRfODBVT2FOYmpWVUtiYlRUMDNvT204RXl1SFd0ejQtYVlYaVdiQUV4UUptWTBjZmlj0gHkAUFVX3lxTE1lb2tIdTliRnF1RVpJM005Z1MzLVpucFZfYjFsSkJldk5IX042WG44R3dWdGNvVWY0NG55T1FDRlBuTnFsS25TOUZRUWdwOHVMeGtBcGVzZm1zOVBlbW41c0xUOTAwX3JYa1FZZXZLM01NSmpncXRfbzFlaXJmaTF0TW1UNEw3eTRYeEdwY0hreTlKdUxZbk0wcnY0VmJvLVR1Y09EaU9URFBzNUh6T0huNFJmNkZpUk55ZHYwNzBmcXpFeWhSVDk0cFhwaUF5QUJtN2RfdEhRQmVUMWY1UENLNzE3Rg?oc=5",
      "fecha": "2026-09-17T07:00:00Z",
      "medio": "The Clinic"
-    },
-    {
-     "titulo": "Ministerio de Salud presenta proyectos de inversión 2026-2030 para fortalecer la atención oncológica en la red pública del país",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQckhya2FlR3IwUENPNy1ELVVyNm5ZSWYwX3JPWlFRcTMyN3V0aktnQVJRclRRZ0Q0V0RENGJKYlhZa0NrS21pejJ6NXFiQUFVSEpfV3RfN2JoYk1oNnd1NlluMWVVVWcxVElfcldvLXJ5Zmk5bzRrcUFpZE9iX1pFNUFFakNHenpFazM4U3h0a19EQmc5QTRERGxkVkxfeS1PQUw3QmlwVTlyTHZYZHNNU1QzS3Q0eHFubGhNTEl0ZWxOZWxsMnlLcnNnUGFjREg2VEtwUjNRVkQyOWg0R05lbnhBYzM?oc=5",
-     "fecha": "2026-08-31T07:00:00Z",
-     "medio": "Ministerio de Salud de Chile"
     }
    ]
   },
@@ -101,6 +101,42 @@
    "clave": "gremios",
    "nombre": "Gremios de salud y públicos",
    "items": [
+    {
+     "titulo": "ANEF advierte que más de 3.000 no renovaciones de contrata debilitarán la protección ciudadana",
+     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0pBOVVhN3A0NzREMnJiZThYcmNhYV9laDJNa3J3OU8zN1dQeVlVM3luVU0xMklmQi14WmtqZ29JdG4tSkRPQmg5RlFXeVNob0dyMmNMaGhpMVVsVEpGVGF2eDRuMUZ4YkxhYldJbjk4b1Z3TW9SSC1jRUxVUHllbkN4cXlZWkZwS0ZJcmNqSFdsb2lzd0JMRFpuTWFrQ19WTGVTbHR5Vkx4Qmd6Y19SeFpzRjZ2LTlyN0Vpc1FQcWNaX2dSY0lkLU1B?oc=5",
+     "fecha": "2026-12-30T18:21:34Z",
+     "medio": "Radio Nuevo Mundo"
+    },
+    {
+     "titulo": "ANEF y doce asociaciones de funcionarios se reúnen con el Gobierno para revisar casos de no renovación de contratas.",
+     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQU0NTN2RjSmdscXZDb0p0cnNnUzFtcER0cWpXMHRXWXl0U0RHVFZVNUN5LXU0VWRnRHpleWoyOUZEcHZnb3hFZUJQbmgtb1phWHpfaGp0ajllUTNVa183S2FjSnFqUU45VmUwMEswd2YwM0JpTHRJY2lIWHVDT2J1SEhmWDFQVTdkRlN0dlNZYVVQMjVhblZ2NURueVlvQkdwMWg4NjN6cHdsb254YUpUaDFJdXpOZ3FjX0ZMZGowWFJZYS05ZU1YLTBsRkl0VXVzaDdxRTV3dUJHYllmT1czS3h0VEtmbF9YYUtF?oc=5",
+     "fecha": "2026-12-30T18:14:54Z",
+     "medio": "OvejeroNoticias"
+    },
+    {
+     "titulo": "Salón Clotario Blest reunió al ajedrez regional en el cierre deportivo de ANEF Magallanes",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaVdPcGpwWlR2RVgyX1BsRWJQZjRZdGVBZXBZNnBNZjE1dGlwY1JmcHh6YTE2TDBtRVAzVExXSEhLTndaOXhqZjNmN2JiaXJ6M2dEdGIycGhDMUZyU2JuTFM0OWpxVUY0VU9Da0FuOVlNZUxvczR0aDZhbUVNQkx1R3RRN0J1NkFnc0ZzUmZFekxLN1R6MlVIcHZKRTZuZlczY1JUOE1KejMtSXF5ei03NzJfaHgtbEZG?oc=5",
+     "fecha": "2026-12-30T16:31:09Z",
+     "medio": "Radio Magallanes"
+    },
+    {
+     "titulo": "Fenpruss Hospital Kallvu Llanka de Cañete celebra 16 años de historia, trabajo y compromiso sindical",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWW53dHM0M3NIME9xXzBRcG9XS3l2anFIb2ZGSElWb0ZCcGxFSk01N2d4LUpPbERzYXZDR2dtSFN1aXFiajd6U1F2Ukw4Z1J3VHhlQlg5eTVLMHpFMWJNc0NiYzRndUcwMXh2QW9MQTRXY3pLLUxJR3duSldnZVBnVkhCX3JTSExPOEoxTjcwS3dKQzdEbWl0VmlLY1VZckNhNno4ZzhEN1NSRzgwSW9GRWRiZFU0Z05GdFJOQllxVXpmYlk?oc=5",
+     "fecha": "2026-12-30T16:15:31Z",
+     "medio": "Fenpruss"
+    },
+    {
+     "titulo": "Fenpruss Maipú y Ancosalud abordan futuro de la concesión del Hospital El Carmen y promueven participación de trabajadores/as y usuarios/as",
+     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVnZXUXZsa3o0dUpDb0JuWW1NRmhNVEZVSWtKVGRvNElMVWFNMXJ4QmhaT3duRVF4UEFLZ1V3WTVFZV9QVTFXRGZybngxTmF1T1RYV2VXQ1ZJSzI1ZXVnOW5JYnVuV0hLNmVnQXpuVEI4QnpEVEhyWTlEMTU1OHZPRFBnWFYyeTFURi1jZWxWR3VrMEQwUjdNemdLVWZvVXM4ZnpCMks5Z2VTM1dHYnRkMmwwWGlRODlCUHRIajIyaVI4cUhHOHZMVW9TUlFuQnpNYURObWMzLV9iWlZfRlBqdUJDcFBTNnUyTnRZdWhZY0pDN0lHZzBMZQ?oc=5",
+     "fecha": "2026-12-30T16:10:40Z",
+     "medio": "Fenpruss"
+    },
+    {
+     "titulo": "Fenpruss fortalece alianza de trabajo con Anamuri",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdHpDNlRXblNwZzgwTzAwTDhHZTRWQ2N3SjFqd29rQ3pFOHJ2ZldxdDFNZExPakZyMlR2YWViNHh3azh5VjN0bEswZjBBS0VERWJiY2tzMV9SVWZfQTAzZ04yOUlRUmZXcVNGbVpUWUdKTFpWTW9ZbG5iUEFhSkdfSw?oc=5",
+     "fecha": "2026-12-30T13:14:36Z",
+     "medio": "Fenpruss"
+    },
     {
      "titulo": "Más de 100 despidos en el sector público de Los Ríos: ANEF cuestiona reincorporaciones parciales",
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTk1jcWt0VU9LWmE0LVFKdFh2NTFFTUxxVHo4X3VVZER4N3h6S1ZrcDA2azFQS2JpODl3enE2OHpQWnh3ZWlPcDNfRTRUeU53dXZ6RTlOYS15TUlsb3VxN3JrVEdXVmpZMmlIY0lhaHV1eDBneTkzaFlQR1BfTHV0NDRFVGFjejF4VE1RV3U2WkZZaXloaUVWaXZ4by1RM1oxNHhaMG5LRGFldUM4cjJqOUZCSXJlVU1aanllaDhGQQ?oc=5",
@@ -154,42 +190,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSXhXRW5xWVRrY0x0SjFoZEZCMDNsazJlNTg2cDBWdFBXbXo1VEt0MkZsNXNLb0w3WWU4QXNKSUY0OW1zZzhUaUJId3FUekxJNWE3ZWpJT2EzMVZ4MW84LXdZbVU0aUlPNjd3VlFvZWV4bFcyY2xZZ0xkWEg3MzdpbGx1S0hCWTdGM2VQaVphRW9pTXJiaThvVUtoMzVmd040RXN0VmdhM3RXOWROOUo3YVhGVzJrcjJOYWJ0azJXeGNxUV9leUI2R1lMVXpyU3FrZU1Ra2MzX281YTZncmJtbWhodTUySll3YV92bU1n?oc=5",
      "fecha": "2026-12-28T23:11:27Z",
      "medio": "OvejeroNoticias"
-    },
-    {
-     "titulo": "ANEF y asociaciones del área de salud participan de segunda jornada de revisión de casos particulares de no renovación con el gobierno",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2lwX05ic0Y0a0dCUXQyVmpMbVk0Um5nLVd4MEtFQ1NoWGpkSVhETlpsbFQySEdUSml2c3lxdmZyRXR4NFgweGREYkFSbVM3MXhEalQzV0tsYkVESWpaTXFoSXFlVVBqd2p5ckZwVHhheFA5XzRFbWwtcjE3eC12Zkw3UTJUSlg3bGY5ZDFoYTd1SkJwLTJpa1d1cEZSamZRM3h6eWFiYUlzalpHbXRyWUZhTnhvWmNrT1Y5QU9LWHA0Y3doWWpOUXFxNVBwbmJHdWFTREp3UTl0VUFNQXZWNGkyREg2dw?oc=5",
-     "fecha": "2026-12-28T21:12:57Z",
-     "medio": "anef chile"
-    },
-    {
-     "titulo": "ANEF condena acción militar de EE.UU. contra Cuba y pide pronunciamiento regional",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVZ6MHF3NDgtY2I1dUh4d2R3Z3p3dVZzTjl3cmZpRXJCMThBakNSSDliM1FVV3U5dUMzWmYyRXcyeElUSGp4b0ttcnVNVmdDWVBYblc3a3VaRGZ2UUhTcExpU1V0NnpVbllvZnN2TzdJaEp6UERZa1lQMnpQbWxGbjhpUTI0ajVTdjgzeDRNVXdfVHpuY2NDVkdrS2Jpa3JSYUdOVDY3em5TQ1E?oc=5",
-     "fecha": "2026-12-28T19:43:26Z",
-     "medio": "Crónica Digital"
-    },
-    {
-     "titulo": "CONFUSAM denuncia violento asalto a trabajador de salud en la puerta de su consultorio en La Legua de Emergencia",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmJTZ3lBaEhOUE1sVHRLS1VRQ1RQSnhXdVBXRi1seHI4RkNWSVdZTG42UFNQOHhmZHoxRVNkamlYYWh6VDRqMExmWjI1V2pkR25PN1VhRkJEZDVjaE1WeS1UNTlxWFpQRWJQdFJTRG1DNXJicURZMS1VQy1fQ0lhZ3M5Tkx5N2VDd2h6eWJSZm9QYWVnMjVUOVBVN1E2WVYwVmdtekpHd28waXVSdXFkTnB0S1ZGM1V2aVV5YXV3NWEzZmxCTkJvMlFMOXNRUQ?oc=5",
-     "fecha": "2026-12-28T14:02:10Z",
-     "medio": "confusam"
-    },
-    {
-     "titulo": "Funcionarios públicos: ANEF reporta 71 notificaciones de despido en 23 servicios de Ñuble",
-     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT3JRdUlhd2ROVUI5WnFNemlvYnBRTWdqbVg0RHB4eEFmbG10WFB0Qy1TZWRjR2pPOGtuT3JFd0UyWlRhWXkwM0Z1MjFkTllnbFpPdDlFMVVCcnJvSlpaMW5PVHBfM3p4ZHhzbXY0YnFzaXRWQjBRLXdsVGs2ejg0U002OFQzcHZkakY5T3ZpX0VJUWNYb0RFakNkQV9mTnQyUGxocmlHd1lHR0hGVmhieDllSGJqT2dMZHBSRFFEYWtMSVk?oc=5",
-     "fecha": "2026-12-28T13:05:19Z",
-     "medio": "Radio Contacto 90.7 FM"
-    },
-    {
-     "titulo": "FENATS Nacional reacciona al cambio en la dirección del Servicio de Salud Aconcagua",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0w0dW10TXo0RlU2b0txRFo4azhEMmdNVzRRN1h2NFhMRGFpYWtCVnQ0enRRWUJRTkczZ3pYdHpOUUd5WWxEaldHRVRVSUFNQkRHRkdWQzlDQ2p6TnQ5N2gtM2ZlRS1ueU1GRnVpYXFndHY5Tjc3UFI0cnFHQUFxVnhjWFloU21VWi1LQ0QzaFBQdDBJcTJRLUNDMTk2QnM0b3lkTlhialFkUzdIWXJHUlNn?oc=5",
-     "fecha": "2026-12-28T12:14:00Z",
-     "medio": "Canal VTV Los Andes"
-    },
-    {
-     "titulo": "Teletrabajo e incentivo al retiro: los avances que Anef Magallanes destaca del reajuste público",
-     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzNVaWlWVkVLZmhHLVdTakFOc2xyZVdVZ3pBbzB5NThuN2YzaVNuLXI0bl9RdGYxbGRpM3hUNDE5cHpxeG1hclNyV3pFRjhXSVUxd05KOHNMamp0Mk9JTU9FNDUtWUNVYWhjWDJVcHM0UjQyZmlCQ0hxcEY0NGhDVTBQQkFSZ3paSnZ2NGlSUVBubmwwamVtR3FnZEFxWUlYckxtMUtTckJNb0xXR1hqTTJzdTFKR1FNSVV4WjFzVlNtZ292aFFSZ3A1NDBMZw?oc=5",
-     "fecha": "2026-12-28T11:00:28Z",
-     "medio": "La Prensa Austral"
     }
    ]
   },
@@ -200,8 +200,20 @@
     {
      "titulo": "Gobierno no renovará contratos de más de 3 mil funcionarios públicos para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdDdQUGxZeTdpVk02RTBTc1ZPbnBSX0xlTGVZTjZ3RnNGNjZqbVRVdEdSLVNIMEVpMEtiZnJCTF9Eck9Va1dkZkZwSG91TkduSENwSTFlSF9zQ2dBcEZ6bjdVZi14clNCeS1kc0tQSVBBN0lQbWVacllUd05jaHM3Q2ZsMFU5RmFyQlRxZVdNYTA1cW0wcWE2NUMwMF85S1R5NDlz?oc=5",
-     "fecha": "2026-12-30T11:17:58Z",
+     "fecha": "2026-12-30T11:25:26Z",
      "medio": "Publimicro"
+    },
+    {
+     "titulo": "Ley de Presupuestos de Andalucía para 2027: medidas tributarias",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVWZxQ05Ra001bzBEOTFhRW9tZGZxbnNJRmRCbkZqNllQOXdsMDN2MVV0enlNMnJFU3dGbGx2T0VVc0lrc3lXWl9mT19GRXJDWE83T1lUQUc0RDM3Vm9yZi04Tm94QmN0bFMtTUZCV0JqaVVzMU9tR2c4c0ptMUxhWXFlUHc5alduMmtMVndSRWxSN1RuSXdIdERQX3pZX1ZucFR1MzJBMzZQWjItNEw1UWZIam9MOFI3RTNLMUJEUV9ISFVEcTljTDNNNHpJWG4yajJvUDlvbDU1QXpjSEdn?oc=5",
+     "fecha": "2026-12-30T11:12:24Z",
+     "medio": "Fiscal Impuestos"
+    },
+    {
+     "titulo": "Medidas tributarias en Canarias recogidas en su Ley de Presupuestos para 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeU9FajcyTFp4by1JdnVxdW1TcDBXbVQwU2hfWmxjeDdNazRzU0w3U0FrRXAta3owZ3RpQzQ3RFFFMUlRRVZfaVdjSC12YXRnbk1JNHZfUnV2MElwOEgzUTZBOXJnVVNqZDItdXREdjJCVWE3WHhMTEpsb0NEYlFNdEkxU0sxS1ZQU3NTWWtJb3ZHUGpjczk2SXpGUFEtYWdROFJ2TXJjY1RHbVZJSU9TcHZLUVU3eEswaThsUTZSd2lCeWhfOGloQ0plcENBU2c?oc=5",
+     "fecha": "2026-12-30T11:01:11Z",
+     "medio": "Fiscal Impuestos"
     },
     {
      "titulo": "Asueto para funcionarios públicos el jueves 31 de diciembre de 2026 por las fiestas de fin de año",
@@ -214,18 +226,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdG9lRnRQamd4NFFOVEJiR3BoZHhvN3N3WGZQbDNPc3BxMXdnWWZYX3I1VnpHeE44Y3pzaUt1b29fNmlmcGwtYTlnQWYzVU1XdUszdGpTQW16VU42b3h1Ul9CNFRxbmM3U2UzZGdyaEtrdzB2MXFtd1NNLUNRUUpheUw0UXRxYk81UC1wenllcGE1NUcwM1FHU3dRQWpYWGpQQUpLUXpuWFZnWWpEdmh3SzVBQ0d6UTFpcWg4eFRNazE?oc=5",
      "fecha": "2026-12-30T01:11:35Z",
      "medio": "El Día"
-    },
-    {
-     "titulo": "Año Nuevo: Gobierno concede asueto a funcionarios públicos para este jueves 31 de diciembre",
-     "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9IUEpzcEN4WWJPak9zU0pNcm1kZ2lad2gwOGo5X0Z5dDA5Q0ZXbHBOWWF4bUxwQUMwOEJj?oc=5",
-     "fecha": "2026-12-29T23:02:11Z",
-     "medio": "Howl.Link"
-    },
-    {
-     "titulo": "Adrián Barbón firma la Ley de Presupuestos Generales del Principado de Asturias para 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWDRZVm5ZY082cEZCZk10RnBXSkJEUUFGSUV1V1pHeGZ1N19MWnJMOVZBdmhyaFM0Q1RjYTQ3dnY3TkZmNzNTSl9wVGQ4RktJekZMa3Z5dHZBVUtKWmF2cklxRV9pVGFTV1d0NklOamlPTmJOLUUzY0h4ZnBoR01iVzR5NlpRSVBwTW9mbndEYlJFc2NGZnVEWUNHa1ljY0pGYjAtaE4wRkdJM2VpM0U2UmZXSF9DcG1ZSmhVX2d6RkEzYjVnMmhjd0NjMHlBLWV1WjBMQ3RQb2xLYzdUTnVOOXJEekpjWm45WGxkbNIB8gFBVV95cUxQZTJIMHl6MVR2cjRZRnpKbkthcWVlcllrVmZuOFFsYjgzYi0xY0J2OVM2aWxadm1JT1NXZjJUZUNOd1YyMnRxRmRDR1ktUUxMRDc3dThSSjhLdnItX1BiaTA4a1lhQlM0ZnY2V2l0ZGhTbG94YXBwSmV6ODI5U0JSRG5iTWhYTWM4eXhuWVF3SldwNy1NLW1OZlBLZFZMQzFVaGREQkNmR09OMDI1aUdmTEMwSk9oTTlvZTc4U1JQTklyWUNUZDdxanhEdHVVTzJiY0ZRU19MSmd0VlptaE9XNkd2OGx1YnZwVC1DaXY4dFhfZw?oc=5",
-     "fecha": "2026-12-29T19:07:00Z",
-     "medio": "Radiotelevisión del Principado de Asturias"
     },
     {
      "titulo": "ANEF denunció desvinculaciones \"arbitrarias\" de funcionarios públicos y anunció acciones",
@@ -293,6 +293,12 @@
    "clave": "araucania",
    "nombre": "Salud en La Araucanía",
    "items": [
+    {
+     "titulo": "IPS marca un hito médico al aplicar polilaminina por primera vez en un hospital de Villarrica",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRm82REJLUDA1bUlxV1hKRmV6aXlZR1k0OGFDT25Hd1dmY2hXcDUwYjdiM1Bjc0N6R2lOVF84TlpjcVBJbkd3OHZGQkZIaUhKWHZWS01ENDcyTDV1WFJyajJSZ3pVM2JvVTkzSmI4WDQtSVExNVk5X29XS0VlOHhWTTVObkhheExvaVIyR0JBSXIyMjJUMkxmc0treE92YlNkRUVvVlFvcEUzQUpzZGlqUTBLMVBYYzNtSU1WSjY2NjRXaE1lNVlFb055SDdvMkdic2JGQg?oc=5",
+     "fecha": "2026-12-28T15:25:05Z",
+     "medio": "La Nación"
+    },
     {
      "titulo": "Salud Municipal de Villarrica entrega recomendaciones de autocuidado y horarios de urgencia para las fiestas de fin de año",
      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkhrb1FuZk1qZFZoY2hlRVIzV3dkbGlPUndocUdsUUdhMnJPTTVqNFlxak9hVEp6Z1JndXpSMVRMTDliOXh4UGd1am9vdnFPSlJ6NzRuN1lSc3h0YTNuSUNTY1NUSmVCQkhlNk00QWowY2xpeEN3ZUw1UjJIMGV5Q3RrdXBhODBsX2J6SnZDZ1JjQUF5dGY3bTRVaFhkZG91ZzFjQQ?oc=5",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
      "fecha": "2026-11-18T14:45:51Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Cesfam El Carmen de Temuco sufrió tres robos en una semana y municipio anuncia querella criminal",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUZqUmVhSHB5YjBWcGZtaTVIMDRWTDZTdkJIZ0ZSSHFxUWVGTnVYaHV6TWdzZVN0WkJCMTJMTThNNEhSV2FNVlV4cHRqWUExQlY0X3NVR1NFQ2t2ejhFOVJUd2dBSnpBUGFBLTI4TTdyMjhjS0VCbGFoNHB2QVF4WTRDVEt4dU1mcWZfbDFhdzZCQTg5TlF2RUQ1RFRwRHpNVDF3R1M4V0wxZUdWQmRSRk16WmYtemdRRmhjY2NhLUZtdw?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "laopinon.cl"
     }
    ]
   }

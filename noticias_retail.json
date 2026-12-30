@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-30T12:15:01Z",
+ "actualizado": "2026-12-30T19:53:26Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
+    {
+     "titulo": "Walmart Chile inaugura mural sobre la historia de Puente Alto en un Express de Lider",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGY5NmZsNm53Snl5MzY4dWZTWGhaNl9ERWJPWHZFak1wQlVmeHdnSjhVR3ZZalJhUzAxZ2JINVkwVUdjSTlpQlhLYzlFUzV4azF0YVBDVjRncGMtZHVNRU12TGZQTUl1QzI4NE9Pc1ByMGRvTXhhT0FYOFdBaWFYU1p0b2t1VWZNeGc4Zkx2Tk45RHJSU2Nka21UZjR5cERiSnB2R2g5VW83cDhXQ2NJSGxVTzZ3U29GOGZjYjFtbw?oc=5",
+     "fecha": "2026-12-30T19:26:51Z",
+     "medio": "Supermercado Al Día"
+    },
     {
      "titulo": "Falabella destina 50 millones de dólares a renovar sus 71 supermercados Tottus en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVlV1bU9tcnhMWm5pMjJOU3ByR3FlNVNlZUIzRTNYclY4ZTVIQjdoZlNCMlNYQmFhOGctaFRjdHgwOE5iSVhxZWtRWkVyVFhFS0M2cV9sRm9zbllVRS1TeDBTcnFDU2FDWkk0M08tZlNUVzg5WEhETEJNemV4MklYbV9KYVkxUFptNl9WQWVHeTF1S05WVWd2YloyVV9FNUtBYmpfVEJXb2xIUW5hcDUzU3lacmd5UHdEZ1JRMER6M08zMFNnTkE?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU2hWUzZ6NWdSU2RZcFBjNzFhWHQtVEYyeTlwbkhzWURHYkNzeENMZnAxaThyWHpDRWdodFpvLV9pamRDM0pEU0o2YnRQUTVnaGY5Um56dTYwV1NTVVVQTFV3Z0xlS2UtRW13NG8xQnA2OFJnOUFKNFQyZ3pvWm8tWTI4UUJ3eHB1bGViLVY0WWdXODN6UWtlYmFqUDRuWGd6VkVrOGJ1Y2FYS19lT3lvM01KcUtrU3hJM0NPN0FJLVpLbzNkeVl2dEQ2ejQ3ZXNuaExIV0JrODVhaHZNam05ZW1NRUlsVzBncVRZRGRQdnF6UjJOczVFSmc5SWZpRnhVdFFra09oTDdXSEx1WnZ5WWx3?oc=5",
      "fecha": "2026-11-28T08:00:00Z",
      "medio": "Canal26"
-    },
-    {
-     "titulo": "Colusión del pollo: condenan a Cencosud y Walmart a indemnizar a consumidores en Chile tras histórico fallo",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTB6TF9xUG9JR0dCcG1hZVlkYWFJU2JOREZFNzNIc0Vhcm41OGNWNDY4c255b2Z0WTNhcVNKZFhEUjRXdUNaZXhkZTJpZGxlcHJMQzhSb1A4a2tQczFscndscG9UWV94R3pDZnllNjZoVjZyNlZpTGdKajZlMC10c0RxYzNwSWxLUkJxa1R4VW5seHh0blBIRHY1Y1h6ODFvYjlLVzZxWE5ZamJRNm55Ui10Q0VMRDhIQktkcklLeFB0V1dsTExyU0JibzBfRDlsamJjNGN3WE1EZ9IB7gFBVV95cUxNd1plb1NIcjJXVlkzTkJzQ1JfSTZWcUVYVXN6aUN4TmhBVnZBNndhY3BDUHM4ZmlDLWlnaWNjb0dsVnV1TmhhVjEtSGg3Y1p2Q29wYnVQekdqQkx0RVlGaHN0V0sxMEhwSWxzVEZ5NlNJWHFtU3pfRUNULWlMa2VPWFVRUHhycWxPZmpMTzdkVGZOOVlvRkxpT0lLMTF1VllmZUN5MFhtRjVCbHBqTm1xcm9TNG1RWDduZ0wwaW1BMWtnMVdRTmRtM2J0bXJqSEptUnNBb0pSMVZOWTNPc242MnphWE94QkpGMW95ZklB?oc=5",
-     "fecha": "2026-11-27T08:00:00Z",
-     "medio": "ADN Radio"
     }
    ]
   },
@@ -174,22 +174,22 @@
      "medio": "El Canal Marítimo y Logístico"
     },
     {
+     "titulo": "Se reúne Mariano Ortega con Napoleón Gómez Urrutia, líder del Sindicato Minero",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVVZRUVIMW5FOWJnZ2cwdWZvTnBHcFIwWlVFYm51RXh1alhlVElEaGRLZ1R2OEI3bENOLTRfUlF4ODdkMTQ3d3lnYXFuZ09ja1BlcXhlczBnOGRSeVhUdHpySjZ0dU84V09rblpzQ0hkLU9YdE9qOFI5ZnhTVUJRZUwzQlAzNU5FdWNCSThSdEYwaFM1ck9kZFlDR1lSbTJmWlNld3hyOG1OTnBWQ1JYMnlvM2w5UQ?oc=5",
+     "fecha": "2026-12-10T00:03:34Z",
+     "medio": "Gente del Balsas"
+    },
+    {
+     "titulo": "Salen a la luz nuevas denuncias de abuso sexual infantil contra el líder sindical César Chávez",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTU5DaXdOd2VfLUVLcVd2d01JS1BNbXhDdVVRMDAxdW9ibDM5VHlxRVhfaFQ0bGJxZ2JhczRNdUNZbUVaeEVYdVhLS1pJMGttbTdZa0VFdG5hSXo3YlFya0hSeHVBODhRMmVYMzV3WGo0X0Z2RVZKSXF6eU5UTGp6N2F1YWtvakhNQ0V3QnQ0bVN6VVlfZzVYNmdJWDBPMzhtbFltLWVUUk8tNFFqMllmS3VOeDFac2RHZ0F1U3RoX28yQ2lZVWRNLXBic0fSAeABQVVfeXFMTk5aQ294UzJaSHhwanJ5a0E5SzR5ZDNLQnl6amhvQ2FhMnhJYnA0M0g1eWdCYV9oVERiRGpWSnc1SkVWS3hpRUx0cHVidzAzOEdCbWFLYXJiUXhYODQ2NTBsVWtvNmJ2T0Q2RmlFWFpxR0wzYTBtanYwSVpBLVIxc2ZuZkxWeHNyRGFUaGhTbjBPSWRxa0pEWERDODZfNlZKU0Z2S0hFYTRpNENkN1RCY0hzWVE3blM5QnBGc0N2eW5TYzgybF9MNmZGdlExeEY0cjA2ZXdZcnBqaUxNZHhTeFg?oc=5",
+     "fecha": "2026-12-09T08:00:00Z",
+     "medio": "EL PAÍS"
+    },
+    {
      "titulo": "Se reúne Segovia con líder del Sindicato de Trabajadores",
      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1FOUjlsYWVaa00zcVliNVBXcGVTdW5HVHhGTGFoNEUzWGhoa2xOZ1FKMkxtbkpUVFR3M3RzUTZoOGNWcGJkenVfb3lPUmJadTZYa3VQOW1ZUkZWUVp2X3pnWXJrWnZNR1NSWTE4TDdObUZGYVJwU1Z3ZHdWeWtKMkw1M0R6T2s3SzFaWVlfYlYyc01q?oc=5",
      "fecha": "2026-12-09T03:19:25Z",
      "medio": "El Norte"
-    },
-    {
-     "titulo": "Marcelo Segovia fortalece diálogo con Sindicato de Trabajadores de Monterrey",
-     "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQlA2a0YyTl9mbF9BVkFtSmE5UDQ1ZTR0cDBkT0lnUnZGU1V2ajRDcmk4bWc1SkpmN3Rjb0lmTEp3U3VyblljTjEyN2dmU3FZS1dOUzhhY0w0dEhtWGQ0OTRPakduLTdBTUFsQ3VnRkhkbktDTjd1d29zUzVxQUhJSFU2RE5hWHJnQ3ZiZ3ZyX2NtV3dzY2FLLUFldVpKOVh6akppNEg4aFNXZ0lpeV9lQ2VhQVQxRHcwaWI2MDljY0RQbkFqWHphemRR0gG-AUFVX3lxTFBSU01WbzNYQ3dBR1JWOTRReWYxdmV2NEd2SFhwVlhXbm1mLWVLS210RWJweWI4cWJYMjJOS0Q2OEJRam43MnlMbkk1eVppeC1FUjE3Q0lrLVRRRGJkalNER0xHc3YzS2UtN2JPNEhxZFlFS2pfV1RYZ1pacGx2WVF6emtBdGdMeW1rRVNKQVU2WlZIM3lrWHF1Zy1iVm8zektCck5LdGctSmNiU25neG1JOENJMkl1cEhoNHJteWc?oc=5",
-     "fecha": "2026-12-08T23:12:17Z",
-     "medio": "La Política Online"
-    },
-    {
-     "titulo": "Marcelo Segovia se reúne con líder del Sindicato de Trabajadores de Monterrey",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM2pySEROVnJNd3FVck8zcXdyeko0NXgtZ2wyTUFKaGRTQnRQbHA0bEJCbGlVbUZkY0lXSHkwaWR0VFBkZEVHT194eGFPV09JZEJ1dlBvTFNhYTM2cVVabzNmV1hrNF9obEs1RWpFeGJWMHdMbVVDVEY4cEdhOHZoOTBDUzN3dUR4bGZlV3pVQ2dqbHBhUjJNYlZBOW5wV1ZNQTFqRC0waDBUVUIwVG04N3VuTE5qY1Y0VWFlZFhoT2w1Nk92T2g3dk12OXU3ZDhuREE?oc=5",
-     "fecha": "2026-12-08T08:00:00Z",
-     "medio": "Reporte Indigo"
     }
    ]
   },
@@ -205,9 +205,9 @@
     },
     {
      "titulo": "Feriado irrenunciable de Navidad: quiénes pueden trabajar y qué compensación les corresponde",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTVRRQXlrY3NJV3JkMlNtUHI2eWtZanF2V2VwWkd0MUJDMDBaX3R3eTFpUWY2ajQ4cmoxQXhqV3o5TUM3TTI5NkhHdVFRb2w1NnQwWFFsZ0RhV0pVbkswbWVtVGx2X3dWQUYxVmJYQmIyQlhYY1JCTE5xM3dkQ08xclhtMXdpQ1o4anJQVll3cG8xZ3kyQ0c3UG5oY2s5VGhCa21RMlZSYTRUNHFxcWhlX1NtUGVGZUZvcWxPWUFvaTdMeW0tSW0tYw?oc=5",
-     "fecha": "2026-12-25T13:46:56Z",
-     "medio": "El Observatodo"
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQlZja0NscmsyRlpUdEgtQXcwMmxZRWstSWJwS1hnQ2NycEI3NFVIcEl2UXJSVkdkSU4tUUNvcjlYUE5jRjR0V3Q0Znp4bE5aNnUzeWdtbi1ac25pWF9WTWZVeEhlazVCSDBGTHdGc3VZdV9lcVpwZExOQWxURXVVZm9fcFB4TlpvU1J5YWdnUWVUN3QyWHRzZmdEV0lzU1htcmQ3SmRXSHhWVGVPLUNxcmhFemJIenBOa1BCcjJlbTlGWWs?oc=5",
+     "fecha": "2026-12-25T13:56:54Z",
+     "medio": "elnortero.cl"
     },
     {
      "titulo": "Qué comercios están abiertos hoy 25 de diciembre durante el feriado irrenunciable de Navidad",
@@ -294,6 +294,24 @@
    "nombre": "Comercio en La Araucanía",
    "items": [
     {
+     "titulo": "Desempleo supera el 10% en La Araucanía y número de desocupados aumenta 23,7%",
+     "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlB1T2o2VEVndGZaS3pHTU1sMXBvVjBsUkhTTmxHYnRoZVdiWTl4c2VjaXZPeUV4TENmNlU3MVFUeUt4VGJwSzMyTFA2QkMwam1IVUVxVUNrbzdhN3RYU0ZnS21jNUkxa1VJWWFUbkFNUzZoZzVnemJRenI1dmIzbGxiQjYzamlUNjZuRnJlWnJHdnE4MGdqd3BjZmRwM2Fx?oc=5",
+     "fecha": "2026-12-30T12:53:50Z",
+     "medio": "Diario Tiempo21"
+    },
+    {
+     "titulo": "La Araucanía cierra 2026 con casi 50 mil personas desempleadas: tasa de desocupación sube al 10,1%",
+     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3BxQ1g5aHhnSHZTSGtjMVFRcTUtd1BwTFlwZ0k3elM3Zmc1a2FLMzQ4dGNTcml3TEdKRUZEcUVWUnZWVlJJSjk4M2RadnJPZVZsUnE5eUNfNV8wRDNvbjJNQk91VDRYTXpBTWM3d1hhRk9MeTY2blVHdmJMOEdheS1uNDNwdl9rSFJ5bWMwZmhNZVZ1VlhPSmJTOFAwdGdEZXhsclZ1VVAwalNWOHUyaXRDSTZmRTdyYUNDcFNR?oc=5",
+     "fecha": "2026-12-30T12:51:35Z",
+     "medio": "Novena Digital"
+    },
+    {
+     "titulo": "Refuerzan patrullajes en Temuco ante el aumento de las compras de fin de año",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVduaU8xaG1WU2p1Qnp1UmxVN2JLakQ5akZqT2FEbE1JT0JLaWE4eF9DUzBSVzNVVzJpenpnZ0VPQ3dYUmctdU5WVkNJLVFLY2NncmpqQlBrRUtxZ01sN2E0TzNmRnlVMTY5WVdzZWZzZVlPWVBPcDNEem4xNFJWVlZMbUV1eEExVlpZM3NkN2l6V2tVWHBFRWFnNTcxSThZbkhJ?oc=5",
+     "fecha": "2026-12-30T12:35:26Z",
+     "medio": "Diario Tiempo21"
+    },
+    {
      "titulo": "Plan Navidad Segura en Temuco deja 14 detenidos y casi una tonelada de mercadería decomisada",
      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RVkR2ci1hR2k1YjBjS0lPWUs2U2ZfZDktR3RXaHlySjFJVEJmQ1VJeWlCLU0xVjNTTWdybEo0UzF2WUVXeU05N1prSE5fZTFXdDVBSzdNWGp3MDZjRWtkem5pX3dFNGVDdFY5b3BtRy1GQ29tSkNpbkRlak4?oc=5",
      "fecha": "2026-12-30T01:41:36Z",
@@ -322,12 +340,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TXN6OWhtUE42Y0cxX2Rwd2xvZTZ5UFFXdUNUTi1CSmZVTWlqT1pFaG9wZFEzRjE3TzZEa0FiSEpESHN0U3BDV28zUU9zOTBjWUtwOWprYk1tTzE0T05pVzNFQ0wyZ1Q5UVhTRVdId1Z6a0xLZlE?oc=5",
      "fecha": "2026-12-24T11:00:42Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "MISS VERANO TEMUCO: EL CERTAMEN QUE BUSCA DESCUBRIR NUEVOS TALENTOS FEMENINOS Y DAR VIDA A LA TEMPORADA ESTIVAL",
-     "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNc1c2Umd3VThLSnE0cFdVU1BqWGNDRW9pLXNMXy1EWktsWkphSXphNDZXcGdZa29YR0JGTkp6enpQNnlzZldBUWV0cjF2R3ZXR2xCMUFPWEJCcHc4ZE1zLUhIOHlodDVmRG11bExmc0tPQmU3ZXZwa3VJdFYwLXNoN0x5WnhBczdkXzc0SEh4QWJWT3dNeFRHUlk5Ny1fb2JGYU9ERG90bXNDTThzdmNNZjlzRXBRSWJRYnloVloxb2dUN3RmRzkwNzdTTTFDWGRRLVRnUGtsZzRjVlREdEFueTBQOGJqQ3B6QVpV?oc=5",
-     "fecha": "2026-12-24T00:05:07Z",
-     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "SEREMI DE GOBIERNO LLAMA A REALIZAR COMPRAS SEGURAS E INFORMADAS EN TEMUCO",
@@ -370,18 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1RIb1FUSW54ZjBfSUlpTHNFazdYX2F2U2VnY2xRdGJiNDlpQXBMSzVPeUFmMmUwSUZGUkpvN2FBa08xZmlMU2xNTG5iTXJnM3g2cGdWNnM4TGdHeDhXT2R6N29FTzVvMlh6VWYzMmliTEdQamg4ZU1NMF9XeDBFNUJyVXZZZHh1RXB6QVF3NUxtQUtwQ2NJ0gGXAUFVX3lxTE9vVEhvUVRJbnhmMF9JSWlMc0VrN1hfYXZTZWdjbFF0YmI0OWlBcExLNU95QWYyZTBJRkZSSm83YUFrTzFmaUxTbE1MbmJNcmczeDZwZ1Y2czhMZ0d4OFdPZHo3b0VPNW8yWHpVZjMyaWJMR1BqaDhlTU0wX1d4MEU1QnJVdllkeHVFcHpBUXc1TG1BS3BDY0k?oc=5",
      "fecha": "2026-12-19T08:00:00Z",
      "medio": "Loncoche Informado"
-    },
-    {
-     "titulo": "CÁMARA DE COMERCIO DE LA ARAUCANÍA ADVIERTE SOBRE EL COMPLEJO ESCENARIO QUE VIVEN LAS VENTAS DEL SECTOR",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQkdKcDFyTDZCSnVSbkpKZlN2WjlKREd5WjdRLUJJZVprT3dkbDJENGI2bUw3TEJ5SHUwbXBjVTgxVVRWc3Z1Q056MElYXy1uRXBXMmxSeWdZM00yZ2tKTXo3dGFvQU9yOGpDSy1xaWs0ZG9QOExBb0hPQ0hPc1VueTVKQnp5M1JyeG5KRVFhc0pUMUxzaWtkTHRTZjZkbFJBSjNNa19tQzlSalhXNjZLSUNkRXRMdjBHVHhDdzJsZ0t5MGhobjU0VnVUa0dLTmRyOGVINTFyNmgxMXhQM0syOENR?oc=5",
-     "fecha": "2026-12-18T23:04:45Z",
-     "medio": "araucanianoticias.cl"
-    },
-    {
-     "titulo": "Temuco se sitúa como una de las ciudades con mayor victimización comercial del país",
-     "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcnBhRFNuOTFmRk80a1UyN0NSQWJ3M1NwRDZIcnRYaDVZa3NGYVlIZkFpZGxDS01nUDN6U3RXVV9QVUFDMDA1Y0piSmFvaEVreGplLUN4M1g0Q0x2OWt2ZVV0b201dnpFS0YySWRJVjJpbnFhbDZBV0RIWEpQRktZT211dmxrQ3dDTjhmSVdTWnZjQWttOVVFMEJ4VmlPNTYtV0wxa2lsa0dOVHM?oc=5",
-     "fecha": "2026-12-18T18:11:20Z",
-     "medio": "El Periódico"
     }
    ]
   },
