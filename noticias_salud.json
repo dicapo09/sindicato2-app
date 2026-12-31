@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-31T01:18:49Z",
+ "actualizado": "2026-12-31T09:50:53Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
+    {
+     "titulo": "Científicos chilenos crean primera red de datos clínicos para enfrentar demencias",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTDd5cUNrMzAtMU04VWdQQ0xRTkRNa0J1TmNKNWV1c3hKc1VNVVZfRVZCYXhpa004UloxZ3dacW9IZVJuNFExZE5tM1BqUlp3SDlENnFZQkNIbDZsSEVZZmpTU0xPWlNkSkRuVXJNR2ZTXzlMYl9sQU5leHl5d1pRVXRVblN1alktTUlRcklwVEJqVkVKbnFENUlpaTdjcXk1UE9KanB4QjJ5d0FnNzdITzV5X1hzdFJ6Q0ZEYnhwa2RLNzFrVS00a2lqM1UwZEtfanp2d3pZMFMyZ9IB3wFBVV95cUxPb3NRMDhhVlNVQlZINmUtSVBaRElJRllfQnQ4dHIzZWd6ZEJSTzY0c1J0QU9oR0p5Znhqb2FUczNlbzBZZkZyX1N1b3oxcnFibHJkeVNCa0hweTV2RG44ZVJBTzFtZlZzYXNtSXZSNWcweWxKbWRGQzNrTUpfcjlzNEZqWlRjVC1QdFk1X2YzNnRNQVB4c2VZNVpHcDdDLTlsSG5IV1dsTmNYRjVuUnIwdVF5RFpLbTN0Y3ZkRTRmT0FwZjRRNTRZYWl0WUExYV9IVnhJYXhub2lqU3AyZjFz?oc=5",
+     "fecha": "2026-12-31T02:24:00Z",
+     "medio": "Señal En VIVO TVN"
+    },
     {
      "titulo": "Cómo funciona la IA que podría anticipar la fecha de parto tras una simple ecografía",
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbzdZdWY4QTFpSzJzajU5dnE5TGEwTkVRWWZ4ZHdIeVduY0RianR6X2hNX1pwa3RicXpyaGVyLU9fWlRPXy1Uci1nMHlaMTNiS3g5MXFnZkRKc01NSVZvRTRDM1FEQlNTVnNwdU0xR2d6MngwZWZaMXZsdnJ0dmJxQnYzUDROajB2QmFyTWpGb2FIMENkU0tMN0pNeUZGN1ZISkhLNWQ5bzNFWTFPVXgxaEc1VFQyQXBwdmN3ZVFoWWFrNkMy0gHfAUFVX3lxTFBiV3I3MHZNUnJSOVRfWXVfeWRjTlp1RG5HVlhtdVJSdFQ2aUJtMWhDR011bzN2bFhzaDNKNUhmQWpBTWNvcnB2ckFlNzZxWHBDZ0ZmNkNrVjVHM3MzcHZDeDVoOWp0VnMtQ1pWb0FLZms2VFZUQ1JfWnhlYmlOaV9ZVXJwWTJ3Ykt0M2ZCaUZuNTY4Y0tpQ1ZIZWVLVXhZVWIzT2xHV1FJTy1lZ1hFSlUyc3dwaVV6cklURUJJcGpDVlhzaHpXc2F1VG5pMTlldjdRQzlmZExZLW1JTEQ4c2s?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1JpX0w4Wm1GYTl1ME9uMXBnT05CUnQwNFVXejFEdzg3UEdaaURGeUJmQkJZcEhiSTgwNzd3bm13V2dkVkRibkY5OGh0TW02MHZvMTBFaTNtbHJDM1dSWkZmX3g3ZDVSRVlqcHQxQjhVVm1ub3pKSm5OM2VUMkJyOGRzemczc0NQaVhHVEZVRXBJZVZQZnpsUVZXRzNsamNmbXFNVW4xUXVsSWFmdm5RbURQdTNfRFZPX3Z4VWRLOFRRY2M4aWNZ?oc=5",
      "fecha": "2026-10-03T07:00:00Z",
      "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "Cerca de 200 mil personas viven con demencia en Chile: impulsan plataforma médica en siete hospitales públicos",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYlIyTTRVdFRFVDY1UXhGYVVHNFd2MUQ0anN3U3NMZ0dLUUQ5RlB3emU2SzNhQXBvOWcwb3lFSFd0b01xc19fMldxNXZJM25sZUNPdlNqUG5TQ3VJQ1h5aGx0el9sdnIwWVIwaGY2d3ZqbUZpOUliakQ5Z0dqQ3FVazkxX1E4dFpaWEpTVWRHY1JnTHdpYmVCWmtsQ0RobTVLdkZRV0ZTaFVYSmZpUlRfODBVT2FOYmpWVUtiYlRUMDNvT204RXl1SFd0ejQtYVlYaVdiQUV4UUptWTBjZmlj0gHkAUFVX3lxTE1lb2tIdTliRnF1RVpJM005Z1MzLVpucFZfYjFsSkJldk5IX042WG44R3dWdGNvVWY0NG55T1FDRlBuTnFsS25TOUZRUWdwOHVMeGtBcGVzZm1zOVBlbW41c0xUOTAwX3JYa1FZZXZLM01NSmpncXRfbzFlaXJmaTF0TW1UNEw3eTRYeEdwY0hreTlKdUxZbk0wcnY0VmJvLVR1Y09EaU9URFBzNUh6T0huNFJmNkZpUk55ZHYwNzBmcXpFeWhSVDk0cFhwaUF5QUJtN2RfdEhRQmVUMWY1UENLNzE3Rg?oc=5",
-     "fecha": "2026-09-17T07:00:00Z",
-     "medio": "The Clinic"
     }
    ]
   },
@@ -136,12 +136,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTk1jcWt0VU9LWmE0LVFKdFh2NTFFTUxxVHo4X3VVZER4N3h6S1ZrcDA2azFQS2JpODl3enE2OHpQWnh3ZWlPcDNfRTRUeU53dXZ6RTlOYS15TUlsb3VxN3JrVEdXVmpZMmlIY0lhaHV1eDBneTkzaFlQR1BfTHV0NDRFVGFjejF4VE1RV3U2WkZZaXloaUVWaXZ4by1RM1oxNHhaMG5LRGFldUM4cjJqOUZCSXJlVU1aanllaDhGQQ?oc=5",
      "fecha": "2026-12-30T12:08:34Z",
      "medio": "RioenLinea"
-    },
-    {
-     "titulo": "Fenpruss Aconcagua fortalece sus herramientas de comunicación política y acción sindical",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdFJucnVHWDV6S2VDa2dnUkkzQ25xWEhqMzdLeWZHSUVLV1NFYlhwWjVucC1GcUhNM2ZVNDJ5b1pfRTZrbWxpSW4yQmJQUW10WnpOM05uLTN3eEhIcU1TQWlHRWowNUc0RUZvWlFMUVdGaUJ3bTl1c3d0a1ctVmxhOG5heWE4VWFRUWh4OUdkU3hQb1V2MFBING1CbzBWNU90SFJ4WkFoTE02UzZGbkJKQjg2cUM?oc=5",
-     "fecha": "2026-12-29T20:14:00Z",
-     "medio": "Fenpruss"
     },
     {
      "titulo": "ANEF Tarapacá estuvo presente en el reconocimiento a docentes jubilados y jubiladas",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT3JRdUlhd2ROVUI5WnFNemlvYnBRTWdqbVg0RHB4eEFmbG10WFB0Qy1TZWRjR2pPOGtuT3JFd0UyWlRhWXkwM0Z1MjFkTllnbFpPdDlFMVVCcnJvSlpaMW5PVHBfM3p4ZHhzbXY0YnFzaXRWQjBRLXdsVGs2ejg0U002OFQzcHZkakY5T3ZpX0VJUWNYb0RFakNkQV9mTnQyUGxocmlHd1lHR0hGVmhieDllSGJqT2dMZHBSRFFEYWtMSVk?oc=5",
      "fecha": "2026-12-28T13:05:19Z",
      "medio": "Radio Contacto 90.7 FM"
+    },
+    {
+     "titulo": "FENATS Nacional reacciona al cambio en la dirección del Servicio de Salud Aconcagua",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0w0dW10TXo0RlU2b0txRFo4azhEMmdNVzRRN1h2NFhMRGFpYWtCVnQ0enRRWUJRTkczZ3pYdHpOUUd5WWxEaldHRVRVSUFNQkRHRkdWQzlDQ2p6TnQ5N2gtM2ZlRS1ueU1GRnVpYXFndHY5Tjc3UFI0cnFHQUFxVnhjWFloU21VWi1LQ0QzaFBQdDBJcTJRLUNDMTk2QnM0b3lkTlhialFkUzdIWXJHUlNn?oc=5",
+     "fecha": "2026-12-28T12:14:00Z",
+     "medio": "Canal VTV Los Andes"
     }
    ]
   },
@@ -220,12 +220,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeU9FajcyTFp4by1JdnVxdW1TcDBXbVQwU2hfWmxjeDdNazRzU0w3U0FrRXAta3owZ3RpQzQ3RFFFMUlRRVZfaVdjSC12YXRnbk1JNHZfUnV2MElwOEgzUTZBOXJnVVNqZDItdXREdjJCVWE3WHhMTEpsb0NEYlFNdEkxU0sxS1ZQU3NTWWtJb3ZHUGpjczk2SXpGUFEtYWdROFJ2TXJjY1RHbVZJSU9TcHZLUVU3eEswaThsUTZSd2lCeWhfOGloQ0plcENBU2c?oc=5",
      "fecha": "2026-12-30T11:01:11Z",
      "medio": "Fiscal Impuestos"
-    },
-    {
-     "titulo": "Asueto para funcionarios públicos el jueves 31 de diciembre de 2026 por las fiestas de fin de año",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNktBOXBrNzM0eXpEbTJyMzcxQnREdFVuTjlBZjlERWlzaG1XMzRseTZLblp6dXZLeTB6bHl6ZFVOclhFSHBCaEpqXzgwTW5md244eG85NkEtXzZkeTBLODNJSnBQVnFjS0NMYWJPMU85Tkx5bDVuTDZfNXZGbXdtcmJvQVFDanNFcjd4TUh6ZDlvTFlRY0w1UlJNYkx2dTYtaDF3SWJDbXZOY3FJVWNDb3h5ejVxdnAwUjhZbjdKaTdQZzY5NlBsZGZ3Znd3c3h1eEE?oc=5",
-     "fecha": "2026-12-30T02:27:31Z",
-     "medio": "Prensa Mercosur"
     },
     {
      "titulo": "Gobierno no renueva contratas de más de 3 mil funcionarios públicos",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVEI4bDY3bDVvOG54enFtdGhTN2djTy1VeTAtRzBSNk91Uk1mWVljNXRxTkFLUFkzNDhFNWhVZ1FmdkxyZGhmVEFWcFhGQ0Vhd1Y4Y2ZYTUdESTZJZXo5SWtidUIycVo0U25CQ3RXVF9oTnI2ZVZ3UFFyTTY2WmU0dUFTbzJ2bmw3UzVNcUFSSWl6T1FYVDZMMVg2UDFjREFtTm9SQUJObHA3bDVMSlJtVE5aWUd2WkRNb2JKYzNycjFUM1ZpenJadkZ2c210OExWUkdxX2VHRVN0QjdGN0JIR2xodnVXbkE3UVR2MA?oc=5",
      "fecha": "2026-12-29T12:06:29Z",
      "medio": "Gobierno de Castilla-La Mancha"
+    },
+    {
+     "titulo": "Publicada en el DOCM la Ley de Presupuestos para 2027, con un aumento del 7,56% en Educación",
+     "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iUzlzLVB4VTZZRFRQbnpRcVpsUnc4QU9uSkIyMUhGY2t1ZnlwNDdVSnMwekZkTmVNaUdSUUZJQ25KSHB2QlVZcW1oeGtkS0cxcTVSS2lpNXRncUhQeTdV?oc=5",
+     "fecha": "2026-12-29T07:52:43Z",
+     "medio": "UGT Servicios Públicos Castilla-La Mancha"
     }
    ]
   },

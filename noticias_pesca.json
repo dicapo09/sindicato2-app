@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T01:18:39Z",
+ "actualizado": "2026-12-31T09:50:40Z",
  "fuentes": [
   {
    "clave": "subpesca",
@@ -34,6 +34,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWc2YnJlMlpKeHd0SDFhSEh3QVhycm1KdVA4T1cyTURuQ1VWWkRIbkJzT0xKVm5mbEtpVWJHOGFjeDh2QnZfYlJsVWRIZndOaVpjMHRlUjFsVTBNLXVMd2NudjVnUXFTNVU0ZWMxZFN5dmVEUUhkUGUxRGlHUWJkTw?oc=5",
      "fecha": "2026-12-28T16:10:26Z",
      "medio": "Ex-ante"
+    },
+    {
+     "titulo": "Subpesca autoriza recolección excepcional de 1.342 toneladas de huiro negro en Huasco",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDBKb05zQ1hhS0tJcGN0b1ByS19VWkZjNjlUT0xLOUdpMUx4YkhkMzJBdTc3VGxtVFk4QW5BOHU2SmhwbkFMS2JMS0szaVVVVlh3clRGem1iTXpPRVR1Y0xSbUpOWlc1a3lvUGJFRUZxZzAyTFdWNEpCVm9NRWgtcVVpUGFTdWtQVE9uUWFscnhmaVlydUF6WDBwcFpVN0k3UjZJOWxsdDZjdw?oc=5",
+     "fecha": "2026-12-28T14:04:27Z",
+     "medio": "Revista AQUA"
     },
     {
      "titulo": "Sernapesca aprueba renovación sanitaria para la importación de material genético desde Islandia",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUkNROFhYNFBqYnQxMHdMbll2bXNYWVFEUHJjWEwwWGlhMFpRSXRzSmYyRWxPbnN4M2cwUzZjeVRQSFRwQzZEU1pXWVRNd1VBQk9sWDhxaUtYS1VqVGp6Z3BqUVEtLWUzVncwSThFbHFCNGo0OTRpMUpTVjBWeWhiSXJObEZ3bmtJdDNwQXRaRE5tNTJ4aGVfNnhlVU9YR2s4V1JSRFhjTTRpcmh2QnVwVFRjVWJqNTVsdHJ2XzMwVWNORklfTGU0d1JQOEZIZVBUd0Y3OVM0M1NmdjRUbkRITVlnWlk3MFp3ek1ibURjRUZCeUIxSndvUm5wT1JlZHFGSWFqUzFMQjFWbmtvWWlaR0Yxaw?oc=5",
      "fecha": "2026-12-22T15:05:34Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Subpesca emite resolución que permitirá a algueros de Huasco recolectar más de mil toneladas de huiro negro",
-     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNzNBYU82TjAwbWllOHo1NWFwajlYdFVIbWE3QWNWZnY0SW1iN2JPd2ZhMEMyU3VIczZhbmRzTDJRMlV6VzQxMnpWNF90OVMzaEs2TTJCMUpRdUlTU2tmOUo2eTR6RzhadGtkT19qakV5aE5TcWRLckFsR1NNaGtOSHBubnQzYm95Z2dPQkZCSTVTWlNDejB0MktnaG83LXhwZGQ1bHF5LTVsenJpdldFbm4zWlFERllzY2tVbUdHSWVtWllnUDd3U0N0c2trOXNtaHNRZnNmMmlMaG9pb1NHTUg1dW0?oc=5",
-     "fecha": "2026-12-22T08:00:00Z",
-     "medio": "Ministerio de Economía, Fomento y Turismo"
     }
    ]
   },
@@ -101,6 +101,54 @@
    "clave": "aqua",
    "nombre": "Aqua",
    "items": [
+    {
+     "titulo": "María Cecilia Martínez: “Tenemos la misión de demostrar y generar confianza entre los chilenos que no conocen la industria”",
+     "enlace": "https://www.aqua.cl/maria-cecilia-martinez-tenemos-la-mision-de-demostrar-y-generar-confianza-entre-los-chilenos-que-no-conocen-la-industria/",
+     "fecha": "2026-12-31T09:50:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Felipe Sandoval: “No basta con conocer cuánto recurso tenemos, también necesitamos saber dónde está”",
+     "enlace": "https://www.aqua.cl/felipe-sandoval-no-basta-con-conocer-cuanto-recurso-tenemos-tambien-necesitamos-saber-donde-esta/",
+     "fecha": "2026-12-31T09:49:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Favet continuará como proveedor habilitado del PAC de Sernapesca durante 2027",
+     "enlace": "https://www.aqua.cl/favet-continuara-como-proveedor-habilitado-del-pac-de-sernapesca-durante-2027/",
+     "fecha": "2026-12-31T09:48:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "SalmonChile recibe reconocimiento por su apoyo al programa de becas de Les Toques Blanches",
+     "enlace": "https://www.aqua.cl/salmonchile-recibe-reconocimiento-por-su-apoyo-al-programa-de-becas-de-les-toques-blanches/",
+     "fecha": "2026-12-31T09:46:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Harina de pescado enfrenta fuerte caída global y Chile concentra la atención del mercado",
+     "enlace": "https://www.aqua.cl/harina-de-pescado-enfrenta-fuerte-caida-global-y-chile-concentra-la-atencion-del-mercado/",
+     "fecha": "2026-12-31T09:45:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Incar² fortalece su vinculación con actores clave del ecosistema acuícola en la región del Biobío",
+     "enlace": "https://www.aqua.cl/incar%c2%b2-fortalece-su-vinculacion-con-actores-clave-del-ecosistema-acuicola-en-la-region-del-biobio/",
+     "fecha": "2026-12-31T09:44:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Proyecto Fondequip permitirá a la UCSC fortalecer el monitoreo de ecosistemas acuáticos",
+     "enlace": "https://www.aqua.cl/proyecto-fondequip-permitira-a-la-ucsc-fortalecer-el-monitoreo-de-ecosistemas-acuaticos/",
+     "fecha": "2026-12-31T09:43:00Z",
+     "medio": "Aqua"
+    },
+    {
+     "titulo": "Transparencia pesquera: Chile avanza hacia la implementación de estándar internacional FiTI",
+     "enlace": "https://www.aqua.cl/transparencia-pesquera-chile-avanza-hacia-la-implementacion-de-estandar-internacional-fiti/",
+     "fecha": "2026-12-31T09:42:00Z",
+     "medio": "Aqua"
+    },
     {
      "titulo": "AquaChile y estudiantes de la UC exploran nuevas alternativas para economía circular",
      "enlace": "https://www.aqua.cl/aquachile-y-estudiantes-de-la-uc-exploran-nuevas-alternativas-para-economia-circular/",
@@ -112,54 +160,6 @@
      "enlace": "https://www.aqua.cl/estudio-advierte-desafios-logisticos-y-portuarios-ante-el-potencial-crecimiento-de-la-acuicultura-chilena/",
      "fecha": "2026-12-30T14:24:36Z",
      "medio": "Aqua"
-    },
-    {
-     "titulo": "Héctor Cárdenas: “Estoy muy agradecido de haber tenido la oportunidad de ingresar a esta industria”",
-     "enlace": "https://www.aqua.cl/hector-cardenas-estoy-muy-agradecido-de-haber-tenido-la-oportunidad-de-ingresar-a-esta-industria/",
-     "fecha": "2026-12-30T09:50:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Ventisqueros analiza las perspectivas del salmón chileno y los mercados para 2027",
-     "enlace": "https://www.aqua.cl/ventisqueros-analiza-las-perspectivas-del-salmon-chileno-y-de-los-mercados-para-2027/",
-     "fecha": "2026-12-30T09:49:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "CEO de Camanchaca llama a investigar intereses detrás de campañas contra el salmón chileno",
-     "enlace": "https://www.aqua.cl/ricardo-garcia-chile-no-puede-renunciar-a-sus-ventajas-competitivas-frente-a-campanas-contra-el-salmon/",
-     "fecha": "2026-12-30T09:48:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Estudio aborda flotas óptimas de wellboats para impulsar la acuicultura oceánica",
-     "enlace": "https://www.aqua.cl/estudio-aborda-flotas-optimas-de-wellboats-para-impulsar-la-acuicultura-oceanica/",
-     "fecha": "2026-12-30T09:47:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Producción de centros de cultivo de salmones en Magallanes creció 26,7% en octubre",
-     "enlace": "https://www.aqua.cl/produccion-de-centros-de-cultivo-de-salmones-en-magallanes-crecio-267-en-octubre/",
-     "fecha": "2026-12-30T09:46:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Cosecha de chorito aumentó 22,2% y alcanzó 390,9 mil toneladas a noviembre de 2026",
-     "enlace": "https://www.aqua.cl/cosecha-de-chorito-aumento-222-y-alcanzo-3909-mil-toneladas-a-noviembre-de-2026/",
-     "fecha": "2026-12-30T09:45:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "SHOA participa en campaña oceanográfica del IFOP entre las regiones de Los Lagos y Aysén",
-     "enlace": "https://www.aqua.cl/shoa-participa-en-campana-oceanografica-del-ifop-entre-las-regiones-de-los-lagos-y-aysen/",
-     "fecha": "2026-12-30T09:44:00Z",
-     "medio": "Aqua"
-    },
-    {
-     "titulo": "Club Innovación Acuícola confirma fechas de InnAqua 2027",
-     "enlace": "https://www.aqua.cl/club-innovacion-acuicola-confirma-fechas-de-innaqua-2027/",
-     "fecha": "2026-12-29T15:30:00Z",
-     "medio": "Aqua"
     }
    ]
   },
@@ -167,6 +167,12 @@
    "clave": "salmonexpert",
    "nombre": "Salmonexpert",
    "items": [
+    {
+     "titulo": "Seis nuevas armas para combatir los piojos de mar que golpean a la salmonicultura",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUnMtclRiYVNGbWZPMkRFdnpQZFpwZ09LdWhhSl94X2pVTng1eG80VnBqVUdScVBHV2lXZjE4eWM3cW03NGtKRk0zUG44WW0zcWZOQXpETGZsNWRTU1lHdGdHb2VzNFZsc1JLMWN4TjFNa1dsVlRjN20zZlpPT01yLUw5WkxiekU4TjM2T3MxUTBWR2tvVGZxMFhXWk9DbVhvZUxlYzdqczNuczEwVUI1akxxU01hV0pSWGhzQi1DMWZ2cFI5ZHB5NDc1NGdZUU9rNlpldGE5YzBNUQ?oc=5",
+     "fecha": "2026-12-31T08:20:00Z",
+     "medio": "Salmonexpert"
+    },
     {
      "titulo": "Valorización de la sangre del salmón: AquaChile y estudiantes UC encuentran innovadoras soluciones",
      "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNc1RoX0xkMjdDdzY2SjZxTjRKLWJseHFGYzBnUk5heGhPd1FldlZObkxnRktRY2EyRGdKalJYU2tRZkRub0RtVk5LQ1UxNmtDb1Bta2NDNzZkU2tNbVU1THk1R21FSTVYSjBpbjM4OXptU0FDSzhjR1lhVFZTeWpGMHFFbFdPcVNKbXZlNW5xTXNmd1NVTkFoSTc3aEY5LTVTRkFtbnhaS2NWeC0wSE5LQl9XbENBWDlQb1FkUEdqblBzaUJ0blM4THlDaTdLVmZmY2lJUWNfVTROQUQxdmtpR1FSYzJ0eUF6bktib2h2UFprT3lwV3RJdlJNeXdRcTE1WXZV?oc=5",
@@ -189,12 +195,6 @@
      "titulo": "Dan contundente respuesta a los 120 chef famosos que están contra el cultivo de salmón",
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWEdaamR6bS1iV3hIZmxGZ21nZmZLTndDLWNVZkhPUjg4UWhiTWFXekVha0FwMG1pdnFQZHFaRkdndGlaSlNWQXQzZThNRzlSR2c4SEtjZUVVQ3dVTDRrWkZhWHppRW5RSC15LVBDX2NrOWdWQ0xaUV91b3llU3RndkNqY0xHYkdQaGJPd3VXRDk0MFBwOWg5UXdoVGk4dHdNM25OalRZMVFhUGJBUXB6UmdfYUx0aHZlSml1R3NGdVl1YzJKYTRMYVdKVHQwNkhtd0U5SW5zY2RVLUozb1Z4VWhjYzJQay1qRnc?oc=5",
      "fecha": "2026-12-30T08:30:00Z",
-     "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "Salmonicultura 2027: crecer en competitividad desde el territorio",
-     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSHNIc2EweGRCVFUwd245ajZURllfVGthczFuMmtib3E3dmpDeHYtOThBT3E3eGRKMXBaeHhQbW5rRUgxZ0hQUEZiWWJBRWdzVk00NkM5TUgxNUFaRVpBMmZ3N3VSNi1jQjFudzNoX2I4QXBvWDhFOEc5MklyWHdDSjZ4Sld2Y2tTbHU0amVzSDRjQlRtWW1keWZKcm1ac3RKY3dDYUR1VVJNUFpScF9aNEdMQ2N4VTY2bW1aM1YtQzUzUFdSVkdSeg?oc=5",
-     "fecha": "2026-12-29T16:40:00Z",
      "medio": "Salmonexpert"
     },
     {
@@ -240,6 +240,12 @@
      "medio": "Salmonexpert"
     },
     {
+     "titulo": "El salmón chileno es parte de la solución: proyectan buenos precios y más adquisiciones",
+     "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQmh2S3hvZWhfRmxSdnZXcXhvWE1DWWVteW00bG0zOHVfd0lTV1ZYRkZnbkNLTXBfNkN6RkdpVlVrS3dKNGI4YXl0cDBsREU3aVdNbjZSekpfYURHdmszWWJ4eHRlNUlSNGdzNGZaYndLWUpmeEM0bHRuRERjU04wM3lnSGZGU2c4cjBXRmFKWWI1ZDVZb3RfWTliZmRNVGZXbm5PT2JGajBIV2dpQ2JCcHRaSzNpaS0wclU2aVhQRkxBSFlSdk5RM0pqWE40azJsNXN2SkJYanI0UnRJX0NaTjZxWV9mRFE1ZHdjb2RLM0xCT1BN?oc=5",
+     "fecha": "2026-12-14T08:00:00Z",
+     "medio": "Salmonexpert"
+    },
+    {
      "titulo": "Las perspectivas desde AKVA group luego de su adquisición por Yanmar",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMXVIejhkc1I1dWIwajhIMGNvWkV2Y2ZvNl9GaWJZR2hNcUtZSkR5UWJ5U1VEX2FTQmtwOGx4WWF5dl9TX0NxUTdROUVqTTJaeXhRakE3UGNxcDNWVGpfcFBDRXhRajh0UXpBRWx5aDl0cHFuM1FzdDFtcjBRc2FOdnhNclFDMlRaZHctMF9fVUIyM09BZTJMOUNZejdDaFFvcmxBMm9JUjY0V3lkMlV6cUVPbGRkZzFDNHFBQUE3Q0RSend1eW1UVXdxQzI0UQ?oc=5",
      "fecha": "2026-12-14T08:00:00Z",
@@ -248,12 +254,6 @@
     {
      "titulo": "Los avances de la asociación estratégica entre Fiordo Austral y Saria",
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX3l0ZXNYN2xWSmlncW9NWlVTc2NEYngxeUJGZllBaDZlRHBVLUNFcEdYdE9wWXp5Rk1xWDk5U1BOaVhkQ3hub3NyRU1jRm9UdHZhQmlUdkZLYXpkanlPcWl1dmk0d0J6MUMtVVFKd1BfZ1FXZ1RVRkVqWWRyU1FqMTh2Ul9FSjFRbWpYdWY1Q0hfYmZ4bDRPQUhtdWtramhMVFN3enk0QVpsS2pVbl9qcWZ6OUs1dWRacS10Nk4zc3hfOTJYWHk1aElHWGVYRnZac3RGODRn?oc=5",
-     "fecha": "2026-12-11T08:00:00Z",
-     "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "Biocontrol en salmón: identifican microorganismos para enfrentar la Flavobacteriosis",
-     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUTYzZGNkakt4NUg3c2FBNGp1d2tBV2hfcEw5UXNLX0tOTEFfT3lLR1ZyWURWSnJKeTFtM0RPNXA3UHd5TFlqbFZ0U0Z3SkFsR2RFVDlTMi1icFhhREhZMjh6QV9mR3JkQUlQSTg5NTdWX1oxSDdJODQ3dkRxalA1ZzRNNEt3Ty1kblNHSk56aDBicUhpUlNpc2F6dDBjQUJwdS1HUnhaQlR1Y2xFN2tqWnh6UzZqcF9uZXp2YVRIdlROZHNGUVJoX0RjODBYTllWb2RiN1Vpbkhjc2dCWE5GUG03NkF5dw?oc=5",
      "fecha": "2026-12-11T08:00:00Z",
      "medio": "Salmonexpert"
     }
@@ -462,12 +462,6 @@
      "medio": "El Divisadero"
     },
     {
-     "titulo": "SalmonChile explora nuevas oportunidades de colaboración con emprendedores de Chiloé en Navega Fest 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaW1XYVdPVFlfSXExSmI2a3ozZ1EwZDY3OU9zMW5RMGZLNHBBNVNlc2ZXcFYtcmQyZkdNZEp5dWwtTUJ2dXpQM1JyaHFPUzllQWN2MnBTNnRYMFZpUGw5VGJGLTlobXpZaDMza2JXYjdRU2tzbW9CQnpsZ0dLZE1YZERqSGFYQkt2SmpGSEFHcUJRUmY0WnBUakgwd3ZET1VuaTkzVzNMVTgwQkZjNVFUUHdVNGRuXzhsWVBNN3FPSEx4TXZ6RUVuSjBodFItVzNsamE1Sg?oc=5",
-     "fecha": "2026-12-28T20:01:05Z",
-     "medio": "Mundoacuicola"
-    },
-    {
      "titulo": "[LA + LEÍDA EL JUEVES] Hernán Rebolledo de Citecma: “La acuicultura constituye uno de los principales motores de la economía”",
      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaEFaWDZYTC1fX1JWYmFUb0ZRa1dCMkpDZm5XQ2FZYUZUZks2SXZCTm1IUnRKSWU0TU1GLXFWaWptWV9WUmh6VERHZ2FubldrcnVlTktKYVFyamdvbG04dUlDXzEteEdwbzlhcFNHMVhHSVBaRW9iazFvYjZwcnA3SGxqWXlXaXZZZm9TZU5fekFON2w1Zk9GcWNjMEFZSXM4elZoSW9NTWNta3pGUnlNcnlMbTJMcGxHLWRBVg?oc=5",
      "fecha": "2026-12-24T10:17:11Z",
@@ -504,16 +498,22 @@
      "medio": "G5noticias"
     },
     {
-     "titulo": "SMA inicia nueve procedimientos sancionatorios por superación de producción en centros de cultivo de mitílidos en la Región de Los Lagos",
-     "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNkV1SUpJNzRLNW43ZWhjUFdhRHFLMEctbmtyTEFKT202ZW1mT05VUXpFamxQaUxReHpjV3VuZHBXdktNNHFFQkx1dWtfTFJEZEkzZWg5Wl9DWjc5Nk1STVRnZEt3VXI0R2FBYW1ueDZnNmppd2RvbWNfRUJwZWFQTjRZUEV6M3hQSUdWaDJwOE1TWnhrYmVCSndFQWtUWjdIZGcxbWlobm04M1U1WmxDY0ZqNWNkZXFmakxmUDFBWVFTWUFRTUMtbndZYVBZWkkxSVRnaWs1dHVyaGJKN0FuYndDaUYtSjZLckgtckVVR195R2d4emZ0bUVvaE1OREJ5dGJn?oc=5",
-     "fecha": "2026-12-14T19:51:55Z",
-     "medio": "Superintendencia Del Medio Ambiente"
+     "titulo": "Pescadores artesanales de Los Lagos y Aysén impulsan uso",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPODVxM3A5MVV1ckVxZi1LOEFMOVJKWGVEaDhOQTlTNmw0TjJiMUpyV1BBMm83S3JCNWMtbUVjVzJpMi1pSmZNQzJ5eW9uaFY1YVI4c1l6c2JXeFBkVm5RdjJUVUdlSWIzTFM4MWlVdVJGeVgxczA1Z19qVU4zZDFZakgzN3hpUU15ZXV4NFp6QWVhV25nZFZSbmlwQ2lrQVlmNzY0VHU5aEFsNDc5c0MyaC0yUW9FeXdQbm9LWFdoeDJpUU9uOUJyQ1IyUE4tTkR3QTdBWlNoRQ?oc=5",
+     "fecha": "2026-12-16T08:00:00Z",
+     "medio": "Diario Constitucional"
     },
     {
      "titulo": "Subsecretario de Pesca conoce en terreno el potencial productivo de Blumar en Magallanes",
      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUmxHaloyWjItX3phazY3dm5leUhoeFFobHJmclpWQmR0QW9UaGJyM2lJWjN5WUpKMU1qZTRUVzRndEoxaVdHOW9ORmlUWXoxUFVnbjdXUU9CaTZuWnQtYUhYX1dTbUNVbzNmMGhXX0hzZ2RQMlVqNW8xRUQ3TWRnYlVrOU1EZjlJNTBTc09ub2lOQW84VU1DX2t1Z3BsMThvQzhIcWxrek0tcWhsYlE?oc=5",
      "fecha": "2026-12-14T15:01:01Z",
      "medio": "Revista AQUA"
+    },
+    {
+     "titulo": "Proyecto GEF cierra cinco años de trabajo en el litoral de Aysén con avances para la pesca artesanal y la conservación marina",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTnVpeE1JNVB0Q0V5VEczRjVUN1ZKUzN6Tm1malBWZTNRRk1IR0xWUzRZTnZxekNpd21qNjFkWEhuZzFXT0ZlZVVEWjY5ZG1pejlrUFloY1NaSGFZLUpWOGNkcVh5NmhwMkRNR3RXQi15c1hGTFkzUnVSSjBKTjF0Rm11TENpeldjMmRkS0pEelNJRnVIRFpoOEVjMTdYYkJqaWExNDRvODBnNHQ3TS0wS2drbVRJN1lZNEE5bkktNmNhMS1xM2lxcTZhRGRPSXdYMXQ5dGVvV0pQYS11bmFNNWwtell3bnZScE1wYnYyQlk?oc=5",
+     "fecha": "2026-12-13T08:00:00Z",
+     "medio": "radio45sur.cl"
     }
    ]
   },
