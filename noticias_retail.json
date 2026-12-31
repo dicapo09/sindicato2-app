@@ -1,15 +1,27 @@
 {
- "actualizado": "2026-12-31T09:50:47Z",
+ "actualizado": "2026-12-31T18:08:19Z",
  "fuentes": [
   {
    "clave": "retail",
    "nombre": "Retail en Chile",
    "items": [
     {
+     "titulo": "Supermercados refuerzan control de verduras y diversifican proveedores por el Mapocho",
+     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWIzMHN0RVZ1WHl6Mnc0TTl2TGpEZFM1bGRoN296S25kT09wYURnLUd3Zy11T1dJTUhzRDBRVjB3Q2RfdDlyWmFaWk5wWVdmNkJNaldvQ3dvRXhOdDloNXdvZE5YQUJhU0VUd1ZmbG1GVktNWV9NUUxJVGFSOFl0RExFc3l5c2F4TkYxM0xmMXFKbG44WklRMkJSeEk0Tm5fYjJxc2VTS0ZnRExIZHZaNkZ5TE16YzVnd2pVbXVoU1k?oc=5",
+     "fecha": "2026-12-31T16:01:48Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
      "titulo": "Walmart Chile inaugura mural sobre la historia de Puente Alto en un Express de Lider",
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGY5NmZsNm53Snl5MzY4dWZTWGhaNl9ERWJPWHZFak1wQlVmeHdnSjhVR3ZZalJhUzAxZ2JINVkwVUdjSTlpQlhLYzlFUzV4azF0YVBDVjRncGMtZHVNRU12TGZQTUl1QzI4NE9Pc1ByMGRvTXhhT0FYOFdBaWFYU1p0b2t1VWZNeGc4Zkx2Tk45RHJSU2Nka21UZjR5cERiSnB2R2g5VW83cDhXQ2NJSGxVTzZ3U29GOGZjYjFtbw?oc=5",
      "fecha": "2026-12-30T19:26:51Z",
      "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "Año Nuevo 2027: a qué hora cierran los supermercados y ‘malls’ en Chile y qué estará abierto el 1 de enero",
+     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOWI5bGhaYTVRUzhNMTlZX3ZhcVNvNWxYTExyNDZGdmhHR3ZNLVpIVXhFUU5MS0o4Y0tRem1TMmlWZWNoU21iSjJHQWdXVmxMWUNXZ3p4Z09GNmx0VzYtQlFjTkZXYmxYWV9PYlZQcUd6dENxZHhUcWpneDFoRVlIdVl6dmxUeHIwRG42dFFwZjRpNWtZdGh1ZGl4Z2tWN2pfa0pnbWVlX0dKcHBlLTNlUzVpT1dVeFJlaTU0c0dyMWZIZENxbmxVZEZ5RTNmbXZsSHZzXzUwcVh6TkNV0gHwAUFVX3lxTE5NakdZa2I5c2tsVHNBdDdfMXAxY1A0b21rWTJpZDVjck1JbTNMaGwyRWhGMVV3eGtidzFsd1diLXpCSmduWkZFUFNmZEpERjZxWGxPYXVkMVVNUUhweVlBQ3R1Q0hwU0hQc2k1ZXFwcXZYcElWTUlYeDExek9uUi12X084dnk5YVdYcnZFOFhUQm9lcnBOaHFqZHBJVzVZMllNVm52QU03UUppREF0SU0xWmV1RWYzUUdzZXRzYV9aV1JrRk9nbW1TQkZvTzZsQXEzekJVeUFjMHZhY0NEaFhjSGo4SW5fSEgzQXh3ekxQNg?oc=5",
+     "fecha": "2026-12-30T18:38:04Z",
+     "medio": "EL PAÍS"
     },
     {
      "titulo": "Falabella destina 50 millones de dólares a renovar sus 71 supermercados Tottus en Chile",
@@ -82,18 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMmRmVTFyQUJsRlhVS2FrX05kdVMxS2JXeVN2Q2pBTVNVdlRFWDJ4SUhSbmpkTmZqc3NYNC1HYkl2SHdTcVZBOUdBRklWeEExUFp2c1NXLTBaV2Zya1UzbGlWdFk2cExiZGZnQjZZZjdOQmdjV0Jxc3VMUzNBMGFPUEIxdjFjUURYTDVTN0VWSTB3ZEk3aGM1QW9tWmF6VG11REVkZW5DbDFnbFl3TUk4?oc=5",
      "fecha": "2026-12-02T08:00:00Z",
      "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Walmart Chile, Nestlé y P&G recuperarán espacios públicos",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdmJFZjVTUEpUcG9kYTgzYUhyT25jYTVyNUNBLUtjVEd1X0VXU0FhdTdEZnB4eG9NaXk0UDhpR0cwZjFpS1VTMjhqRTg3czVMNkl3NG1JZnZPYV90ckowOWVUc2w5MVdwTVVDN2NpWnJCRXB0NzNhMFJ2cUk0cVVxLWdQeFpENWY1eUNRaVByMUgyQzRqa2RTcVZMcXVrZDRCTmV1TXdUSV9tLXdOaGRXQ3lVZEJmVU5PbG9oel8yc0FUbkpjblpXTHA2RXNJSWdOZlhtOUxzMnlMUQ?oc=5",
-     "fecha": "2026-12-01T08:00:00Z",
-     "medio": "Supermercado Al Día"
-    },
-    {
-     "titulo": "Retail y Cencosud: mayoría femenina en 100 mayores de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVltUWdmeHRLX1ctODFFNUQyY1hZRmwtMWl5S3otTGp5QnlfY3RhR00zMl9HZGxoekdWMDhSaEREWnBWbTA5STRJLUUyRFlwcWtES2NNVnJmY2FIb3JGb1c4M05HX1NvRnJETk0wSkhSenNsSWFhOVEyMWtUWjlHdTRMOUx6eUQxVlRQaXRwRXpocXc?oc=5",
-     "fecha": "2026-11-30T16:51:48Z",
-     "medio": "El Ecosistema Startup"
     }
    ]
   },
@@ -127,7 +127,7 @@
     },
     {
      "titulo": "Líder del \"sindicato mafioso\" en el Biobío pretendía construir un estadio en Arauco",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOODQzcGdxT0YxXzFxOWFfR0cyZzBPV2pGUVdUNHZwdGR2QlkwdG5SbHJ5TTZydWNvbm1hdkhTcFMtX09ob1BDVElrRmFhNFFVRVBTNEJ2ZE94bTVvZUZOYzNvNXNjaTVtaVc1SVNiQXhUczNwdmcxcXF4d01ubnJDVE1HWW1BZm02a0hDNlltQU1vYTFDMDhkYnZqaHhyeWpmZVBxMzkxdjJDZHVTTWN4dHVqSDBxdm9hbjcwYnNjMFNhVEdnTGo3MjdfYmhReVdqQjlxZk1WdUJlc1dELUE?oc=5",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOODQzcGdxT0YxXzFxOWFfR0cyZzBPV2pGUVdUNHZwdGR2QlkwdG5SbHJ5TTZydWNvbm1hdkhTcFMtX09ob1BDVElrRmFhNFFVRVBTNEJ2ZE94bTVvZUZOYzNvNXNjaTVtaVc1SVNiQXhUczNwdmcxcXF4d01ubnJDVE1HWW1BZm02a0hDNlltQU1vYTFDMDhkYnZqaHhyeWpmZVBxMzkxdjJDZHVTTWN4dHVqSDBxdm9hbjcwYnNjMFNhVEdnTGo3MjdfYmhReVdqQjlxZk1WdUJlc1dELUHSAYwBQVVfeXFMTzhldTBBd0xOMUt1VTAtM3BESzB1czNCbVBLQUhuSmFHS29PVFBESUZ2RkNRZmd2VEhnV0FibFdXLTZNMWY2Mmw2dVBwSHpOZXdqcmlnY014bGtqN1J3S3lxZk1QUmdkSEVOM0hXZHV0b0V1UUN2NEpMbWpqajUzeGtoUUItZy1nRnREdGQ?oc=5",
      "fecha": "2026-12-18T08:00:00Z",
      "medio": "Cooperativa"
     },
@@ -197,6 +197,12 @@
    "clave": "comercio",
    "nombre": "Jornada y comercio",
    "items": [
+    {
+     "titulo": "¿Qué estará abierto el 1 de enero en Chile? Revisa qué supermercados, malls y comercios deberán cerrar.",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUEpWWU9YX1dwMWU2M2hRSnNkTUNFQzZjWlFyUjJVSXF2b2dBY091RlFiSkJCa0hVMTctWTZIU2hGY3R5TXI1U1VhMVB5eG5fQzUzQUo5WDJQNHd4cVpGbnpwcldPZEZ3ZzBNblZwQjJOSVZqSlhUS3Y3WFJ1RFpzRTdZV3JmcjMxc1VCQkFndlN1QkMzSklYaDA5U2FxMG5ITjA2YlZ6VTlhZmtZVkZCVlk4b3RfVk43QTU0eHRaalhQcEtvWmhSZg?oc=5",
+     "fecha": "2026-12-31T13:53:03Z",
+     "medio": "El Observatodo"
+    },
     {
      "titulo": "El 1 de enero es feriado irrenunciable: qué comercios pueden abrir y qué cambia en Chile desde el primer día de 2027",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPazJ2bGw2VnpBVzdTalBQRmI1SHJCckdqNnpDWElGbld5YmE1VGgzNHJucHlfbjFhWmlWTE5ZSXJLNVhKcklMeHhzbml6eTdDRDBXOUdYNEhFdjNZYlVFVFIwdHJ3bVF3WGZ4ZThIcTNFVUdzNjdEOHlqOU1sb0wxQy1WazlQSzZIVDFIcGpvZHZFRVhSZFF1Y2k5cXdRazUzMV9FLXVVMmlyd0h6ODV5VjRJeDFtOW5zaVB6NGVhRDA2cEJ3STliSmtIR1VlT0NhZDZmcTZaS3M1bTY2c18wbHN6ZWc?oc=5",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUs4VVd6NUcya08xNGE4NkVTNWZBOXBGdkxqN2dZSXo2c2xqeFhweDJGMlcyT3RrWnA4c1RLdTJKcHY3dXVNQlUwbDNIaHM4dTdCVjlBWHU1X0VidjlHOVpFYVFHUTd1SEhqY2NoektZVG50M3NVb0FhUzA1Wk5NTVJacjlZUVRIYmFkTnRXOWtQOTNPbTExVU1XV2lTaXNINTRmZnZ1azNoMVlRZFI3djFR?oc=5",
      "fecha": "2026-09-18T07:00:00Z",
      "medio": "El Observatodo"
-    },
-    {
-     "titulo": "Chile.- Feriados del 18 y 19 son irrenunciables para trabajadores del comercio",
-     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONW11OFZMcUFMNFBGRjQ2Smkya1FyaTlZZ3JuREREM3NhY1FoemdLejdFdnE0M040bzVJZ1hDNVFSMEc2M3dqcm12NHRoMUxTSzF1Mi1sTS1FUERsMmI0VTBBSGdOLUROeXQ5S3RiRlNzSlNPVENXVExNRXNWOEdVWnllaGgwNEJfd3FNcEp5a3lJY2RaakV2elQyTkZxTUpjcFRxSFV6MW9rdC00Q203NnBpektIUC1Fd2RhUg?oc=5",
-     "fecha": "2026-09-14T07:00:00Z",
-     "medio": "notichile"
     }
    ]
   },
@@ -293,6 +293,12 @@
    "clave": "araucania",
    "nombre": "Comercio en La Araucanía",
    "items": [
+    {
+     "titulo": "Operativos contra ambulantes dejó cerca de una tonelada de mercadería ilegal decomisada en Temuco",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU52Z0pWZ3JETmxRU3NNbnlHU3dwSWlkMzh5eEk4OWF1X1Jxd2hLaWR2VWR3UlZlWmpUZUZfS25kTUppdWN4ajNNZUw3dkUtcUpxNmNXU0V2VGhmVDh3bWdMNDVIMUF0WHdMdDBPS3dubmxkVkdLLU12UWZRSGI4WGZiOTkzNUpSWFpnSnZ3VFlSeTJhSUhadzBMX1g0OTlaRU5aWnNvRGJxMVVyckRKMw?oc=5",
+     "fecha": "2026-12-31T15:49:04Z",
+     "medio": "SoyChile.cl"
+    },
     {
      "titulo": "LA ARAUCANÍA EVIDENCIA SEÑALES DE ESTABILIZACIÓN ECONÓMICA Y REGISTRA UN CRECIMIENTO DEL 0,6% EN EL TERCER TRIMESTRE DE 2026",
      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYXpFcWNjdEVFMExJOUotTWhFN2tCcDdseHN1bDV3M2piTS1JWnoyTjNRdmllZzllZVBwYXMwZTZTdVJ4MHdadEdDeEUwOEtKWGtqaE9mc05aMVRYOU9qWGxoWjhQTm84UUZSa2pObGVEc0stUWdMVUZNbEZSNmVROTZPR2RPNExIaVE3OWQ0WE1aa1RqdkV6Mi1PWWt0bzdTNnkyd2JZc2pEdDBHcy0xcm1oQklxTnRWa0tZbUw2UjMtNzlYaUVQbXBkcXJiRXJBNGZRdkhzOTBXUXdPbTVpQUFLc3NBMFVfRWxDQlduYjZqWUZfbHpWdDhROA?oc=5",
@@ -316,6 +322,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVduaU8xaG1WU2p1Qnp1UmxVN2JLakQ5akZqT2FEbE1JT0JLaWE4eF9DUzBSVzNVVzJpenpnZ0VPQ3dYUmctdU5WVkNJLVFLY2NncmpqQlBrRUtxZ01sN2E0TzNmRnlVMTY5WVdzZWZzZVlPWVBPcDNEem4xNFJWVlZMbUV1eEExVlpZM3NkN2l6V2tVWHBFRWFnNTcxSThZbkhJ?oc=5",
      "fecha": "2026-12-30T12:35:26Z",
      "medio": "Diario Tiempo21"
+    },
+    {
+     "titulo": "Plan Navidad Segura deja 14 detenidos en Temuco durante su primera semana",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNFdxYXRkcEdNNWxobFpLemNMSDNfOWVsSjI3WEJVVDNLX2VBWnd1M1RBVDZ2bTJ4TUZaZEFKWDhRM2pTYkExMElXMlB0X0w0NlF6bTZEUkVYV1lKUW41bjhRanZvN2NjUFpqVHl3Q2Rucmxna2RUdGx2bHFMZGxKUW91b1JkTGUtTWRWeGVEVWZneUJyQ0FZOXhyeXQ3eHM?oc=5",
+     "fecha": "2026-12-29T15:14:03Z",
+     "medio": "SoyChile.cl"
     },
     {
      "titulo": "Operador Tienda Reponedor/a para Supermercado en Villarrica, IX Región - Horario Rotativos AM y PM",
@@ -354,12 +366,6 @@
      "medio": "Novena Digital"
     },
     {
-     "titulo": "Inauguran espacio Txafkin en Temuco para impulsar comercio y regalos de Navidad elaborados por emprendedoras mapuche",
-     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeDc4WVVxMUI2NUJNQXZNX2x0Tnc5WUdaUkh1VERtaUVkRUxZTTdSQ2s0ejc1dFJVSmdVQ1FmeUgwbENRQUtqSG1XdV9PY09NSmVUVXFmNWx0WGJxRnFsRzlnLVNuZUltbHNQNmN5RmJKbXpJTFhNOUxoTEF6SVlETGQtazFMd2w0RXZJSlRFUmRBWGJIb245ZzRkcmd1VnR4WGEzZA?oc=5",
-     "fecha": "2026-12-22T22:06:29Z",
-     "medio": "SoyChile.cl"
-    },
-    {
      "titulo": "CONADI inaugura espacio Txafkin en sector Los Pablos de Temuco para impulsar comercio y regalos de Navidad elaborados por emprendedoras mapuche",
      "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMHl3Mzd1ZlpYWVJxTnFoX3h3ajZpLTdJZ1N2UHhYYlZwMFRyMEo2clRhUkdYVmMyZDNjMFJaMW1KZ0FzWlBPdWJYaTN5WGNEVmJOLVNGUS1HYUQ5bnhpQXg0bGFFTWc2b0ZOWUJjajJWQlUweWMtZWw4V0JhZ3pZV09JdHJhWXYwZU92eGJlZEhKd3k1MVFtQ3puWE9pMWtwSzBaeThLS3hxYXVQMnhGSU93NjFfTDIzZjg0SjZ0ZldKc1lnbThOaXdoTUJ5U2RaQmV6Qi1CS3oxd2tvcllKc05WZ0V0Zml0RHBrNTNqb3dyT01VY295WEhqUk9XWFVLbF9YNWZUaXNxeXM?oc=5",
      "fecha": "2026-12-21T20:07:05Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQkdKcDFyTDZCSnVSbkpKZlN2WjlKREd5WjdRLUJJZVprT3dkbDJENGI2bUw3TEJ5SHUwbXBjVTgxVVRWc3Z1Q056MElYXy1uRXBXMmxSeWdZM00yZ2tKTXo3dGFvQU9yOGpDSy1xaWs0ZG9QOExBb0hPQ0hPc1VueTVKQnp5M1JyeG5KRVFhc0pUMUxzaWtkTHRTZjZkbFJBSjNNa19tQzlSalhXNjZLSUNkRXRMdjBHVHhDdzJsZ0t5MGhobjU0VnVUa0dLTmRyOGVINTFyNmgxMXhQM0syOENR?oc=5",
      "fecha": "2026-12-18T23:04:45Z",
      "medio": "araucanianoticias.cl"
-    },
-    {
-     "titulo": "Mujer muere tras caer desde el tercer piso de céntrico recinto comercial en Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXVIVk5uQ0pxUllBZjE5c1djZmFKNUdRcXM2VVVxR1d3czlKbjAxdmI0VVdLOUFMaHFTTENfZWhqb194TlFDMmc5TE1jMVJlNzZlZzM2R1pRX1FleWxqcjZEZFhXUTdGeDNySlNRalNPRUZ2dnVUWFMxSTNON2dLVXV6TGpJZHZEcEJvT0NNZFpvaUgwd1NWczNkdjdabXUyNGg2VmNJVlBJUQ?oc=5",
-     "fecha": "2026-12-18T08:00:00Z",
-     "medio": "El Periódico"
     }
    ]
   },

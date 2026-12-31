@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-31T09:50:50Z",
+ "actualizado": "2026-12-31T18:08:22Z",
  "fuentes": [
   {
    "clave": "forestal",
    "nombre": "Sector forestal",
    "items": [
+    {
+     "titulo": "Una nueva etapa para el sector forestal chileno",
+     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN3B3U2EtM25tMnE2VklCZkV2SEdaMkhFc3gwS2lXREtkR2g0WlJ3YUpnOHlpSGMtSUJHY2w2dFNTZUs4Ujl4aUZ0VU9OZDJBdTdWeVA1Znp2MUtuY0ZpYmRFRGdPc09qMFdYbmtNT1E5MHVnanZ2dGROcmpxdXZ3Skh1MHY0b1BPNmdlYnl2THI4V0cyaEYtYkE2ekJPemZMcGZHbDIwZUtlaHdiQnNyQ3NVTnVKQmV4OGwzTGl3MA?oc=5",
+     "fecha": "2026-12-31T14:13:56Z",
+     "medio": "BioBioChile"
+    },
     {
      "titulo": "Declaran alerta roja en Lampa por incendio forestal cercano a un campamento",
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlJNZHBzdVlqeU5PaWlIZm9LMU0xR3d6TUNoSUtfbUJWOE5XWTluOVJ0akpRY1JsVGZndkE1ZEdfMDhYQU1mNlM0d1FiWGRkdFc0T1J0Z2VnNDhJWjYwdFVJV2hhRzFhaDQ5cm03dUlKTUoxZ1FsSmRMMXczZTJramxUZlBySVlrdHlnZ0N5b1RfYjlaVXVMMjR2QjB6M1p2b1dSUGphcHc1ajlSWjJaNF82SWxpQW5GSnRr0gHcAUFVX3lxTFBuWjg1b2ZYNHRsNERWanRoZU92ckdFcWFDUml2SXRDNmRZb2dLOUMxOXgycWJmMU55M3RCbHBhWmsyWGpxYVE4ZGhTVUhnRERYR2p1YWZyMzVkV3UydXdVT18wci1TVTVfNFE2M1VNTVRjcUhlcWRzYmJ6T2xpb2xXNDVscmhCZHIwdnFtdFlCT3NrWEYyR3pZTWphRWhEZVNXS2pZWDJfZW8yN3ZFbDU5bWlJaWtfeGZEQ2V1N0RZMGJOa1ZGQVlMdlk1VWx1dzFBeFBoS3RldDR4XzE?oc=5",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjVCY3N4NTE4bVRkWjV1NTZ2NDBUeWE3YWJUajJMYXFsTnRmTXU2M0hIVjE5NFBkWEtHRFRIXzJXU0o4TlBmTzZodldveVVlVkFKUEQ3WS1kN1FZZm9hclNTWmFrMkxqZXZ3emx1d3JzejlJNkdjdmtxc3ZzNFpwelZudzV0UTc4djJubTVDQkl2cV9ESHg4QjZ3aEhkLXBVYmFwYm1jOVBDVU0tSjhqc1p0Q0V4Vm05bWRseEZfOThwdlF5LUwyUTA0b2w2dWFWaVppVkdqcVE4dw?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
      "medio": "Canal 9 Bío Bío Televisión"
-    },
-    {
-     "titulo": "En medio de complejo momento para sector forestal se realizará la versión 2026 de la Expocorma",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMWlkaUhzd05qYjBoU3dxdWFHTkVtUDR6TG9ZTlpkTkNEam5vTWZOMk1JRFR0djhqajJYMjEyeFRHZVhIQUtYZExuUVU2TU1ZaGlIN2tVR2xVb2VZanIwSTFQdmhJd016Uk9ZdlNDTU9QeEh3b2cxMGQ1bFdHRU9uSjQwQkNyTlpjWkR6V1RuakFtWm4wbXVTejYxdFdNOTVRTzIycnhVSU1COUMwd1lZSjNjTk5wU0RpN19KMUhqME9xdXR3SENsQVNWU3d2UTdoZXRNZjlTYVozeWd6Z1o0YTUxdG9SQzNqQ1lEWWg2cUFOWW9QUzFCbklfYmdhSEVIRms1eWFB?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "BioBioChile"
     }
    ]
   },
@@ -198,6 +198,12 @@
    "nombre": "Forestal en La Araucanía",
    "items": [
     {
+     "titulo": "Fiscalía investiga ataque contra Forestal Cerda en Pailahueque",
+     "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ19QdEprblBfM0xxMVZ5eG5ZUVdhY3dvZG1TeXFDdElPb09uMjE5MmdDQXBhUmQwclJqZUxLN1NYQ0NIbWZicUlUYzR6bXd0RkVhNVItRzRCeDlneURpM05nV2tvb0xtTktnYmxtOWltWHFSSi1rbDAtSmhfdXhIN2ZKa283b0R4dlVsT2d0ckk4dDctY1dOWU5OWVA2VnV6eFRFSjZlUQ?oc=5",
+     "fecha": "2026-12-31T17:39:53Z",
+     "medio": "Las Noticias de Malleco | Region de la Araucania"
+    },
+    {
      "titulo": "FISCALÍA INVESTIGA ATAQUE CONTRA EMPRESARIO FORESTAL GERARDO CERDA Y SUS TRABAJADORES EN ERCILLA",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObzNwcTB3d08tR3hvcS1jWF9rU3hWWFBOM1FWX2hqTFAwaU9yZUQ5ckprZzRXNEFCeENFM1hUdlZ4RmNtQmpvNGVzQ3lTMVV5LUVqZGNpTmFwWEpQaHcwUHotQVI3Y2FESFNmSlRTSXpfSDdGQ21ac3UyZWNhQUUxeTJBMFFBMEh1UWxYOGhpYlJsbmVpMlc0SlZhdXhJRU9OSDJUUHlOZ09NSVA0R0c0ZWFSVkN6WFdlUmF1UmJoMjRVOHBlaFhYdHBsMG9RQXNwSVF6a3hkazI?oc=5",
      "fecha": "2026-12-31T00:48:36Z",
@@ -220,12 +226,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVdqb19UMWdSb2Nka09uOERnME90TUVERDBZUWRrLS1VYkcyLXRZSUh3OG1HMTl6ai1tTjctLWpsODBwYzJQbHptSlpSM1pEcDF5M3FLbTB0RmZMV0tXUmtQQVpxMWozY1NiVW8ydEJzTUQ1VU5uallpWVg1ejE4UWg2dmlYS3FzWWhsTGwtNk43Sk1mUzR4dE43Q0RxcWstX3hKaHF2SHo5S3VEN2gyUEpOOXJoZ2VyaDhDZk1Cb3DSAdQBQVVfeXFMTXZyRVNVUVozc1Zqc2NQNlJRR2JiM2ZING9uWXZ6cU1mUzRIVVl0V1BNNHNEYXJDMGY5UkdwWU5LZWEwN0tCY1VSRWpNNjJYTklxV1lfbmlIQWhSNE1sbzFKdGtLbTl5eEF6YjQ5UFBzMTJHMlloSGRoWnZEVks3TzdKaTVqbDl4dFBtT19TVW5BWUZfWkkxcENKWGJtd2w1RGlndjYzWEV3dXZkYnJuYmlhbjRGOV9sZExZMWhUcW9XcWJDNGJub3U3bzZfa1B4RjF3UjI?oc=5",
      "fecha": "2026-12-30T13:47:29Z",
      "medio": "ADN Radio"
-    },
-    {
-     "titulo": "CONAF suspende quemas en La Araucanía por clima",
-     "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUzNRNE5UVVdQTGlHZ083WWtydk9tSFo4OW1acVRiX0JVVnA5TWZMYmpmeHFMbW1lUjJZb0h3S0tnSXotbFpwWWdOXzdSQWZfRTBhUHNOV29udVRBZG1OTzFqdUNSc2E4TXdCRVN1MVJGMG9ialE?oc=5",
-     "fecha": "2026-12-30T01:41:36Z",
-     "medio": "Alerta Noticias Temuco.cl"
     },
     {
      "titulo": "SUSPENDEN TODAS LAS QUEMAS CONTROLADAS EN LA ARAUCANÍA ANTE RIESGO DE INCENDIOS FORESTALES",
@@ -300,6 +300,12 @@
      "medio": "Vietnam.vn"
     },
     {
+     "titulo": "SOIMA celebra su Congreso en Paysandú rumbo a los 120 años del sindicato",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVR5dTN1ZkVEX3JPWUdCNjhhM2duRXJobkFkR2lDQTdZN1JrMmkzMkFfM1M0M25JQVRWdnRBdWg4Z0N3N3VvbWllNl9scEduYl9RbU9XcC1vU1lIUEJtR1FscU9QOHZNMXEyVGZvZnJRT2tpb2FMQThhX05JdHBURk9OeGZrYloxcmV0Yk5vanZ3YkxKN1UwOXpndkc3MkZVRF8ya1BfUDBJTUstU1E?oc=5",
+     "fecha": "2026-12-07T08:00:00Z",
+     "medio": "Somos de Acá"
+    },
+    {
      "titulo": "Un estudio de UGT recalca que un 77% del sector forestal de Cantabria ve insuficiente la gestión preventiva de incendios",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWElpcTdnVU5GTFhpRHpISHJoWW9DZEJVRkR1Q0JXVVpTVl9xS292NDdpdVNCckl2bjZUbUZseTQxWTZNdmw3RlBWbmtyV19iNXZYRnhmaE85TjBzNHBqQ1hHbF9LZnZQcjJ2ajJudnZmemY2SWtEWno3NjhabVJweGFfNWJwMnRQMnBVeklta0VXUTVCNm96VTc0cDl5a3FWU3pLbjV4SERLcGZGMDFfODRiUk9ocDhha0lYMmQ0R2RjaU9WZzdZOWR6NVREcU9tbjAxZkw5M1k2eklId3RzQWFzSjMtdUVQNEZ2M2h3?oc=5",
      "fecha": "2026-11-30T08:00:00Z",
@@ -354,6 +360,12 @@
      "medio": "Economis"
     },
     {
+     "titulo": "UGT Ceuta reclama una prevención forestal permanente ante la ola de incendios que azota España",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaEtQQXFDRXdvNGthSGFHeUM3X2VKN2Zocl9LZ3o4QWk5MGpNM1JBM1JUR0hXR1RKckFEWVBPN3M3cjNjTE0wZzhzR1pBc2JuampZUHNKeEJOY2EzUzljalJRNXRrV2xDeFYtc1Q5djdsM3hkVklSb290OEpJRlM5NXlTOFBXTnd5Zm1XU3Jld1BnRVZQLVFHV0xwczB3dEFPOFV6aVpvNE01VGdDTnlVbVc4WlJsdzVKb21aa1Vjd3cxTjczYUllRDdEbjhLU1M4d24xSVFKaG01X20xWlB30gHkAUFVX3lxTFAyMjUxZzJDVnozR2w4OVBkWHBycE8tRGlKSGdvRlFVRjFGblF4OFVwR1RRQVp2VkhYTmcyQmJvSnhxX25GcVViZDdmTEh1amN0SVFSeGVkTlplMFY2UEJwT3l0WnhIUjhWWTlRTF9CbEI2cjZSemRIUDdMMDJCamRsOUIwVFhMV3V4S241Tm0zcmI4bk1NVGMxT0Zab09icWNuNF9ldVFiODA2dzRRT3pmOE1yNldNY3ZHV2cwb3Y0RWZ2emwxZVBfWDh1cHViZ1lvRVh3SlNhbjNnNGpIY2hjR196VQ?oc=5",
+     "fecha": "2026-07-25T07:00:00Z",
+     "medio": "Ceuta Actualidad"
+    },
+    {
      "titulo": "Conflicto laboral en Forestal Arauco: sindicatos denuncian despidos y precarización laboral",
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVk9obHVYQ0hUcTJZeHZabW91SDBwcGhPb1RjU0dKVTNFUF9RbmU4NDI2VVJNVWdHOWotMkZvemRaclFHYWVwNEZORzdJNGtxXzhoVUQzUjNnQU92NlFpeXhLMmdIMlNTVWFOS3p6ZzRhWUtkTVpOdXJHc3o0ejhFM2F3QXJIUXlZZnJtWm5SdW1lUQ?oc=5",
      "fecha": "2026-06-30T07:00:00Z",
@@ -370,18 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNi0tcXJsRFVsdTczTzBfRURxM0ZZRV9fMjBteUo3bVZ4N1BOZm1sWTA5MTJJTjlaU1ZUdTVFeFg5ZHBLS0h6dlFtNUtPanRIVHNNb2NoX1pPbTg4aXFFN1FBOXR5UVVkLXpHOUVxVGcxc3JDTTh5dHhhdU1oUzFhZ1JRVzNEZUJtLXlkYk9UU3QzWWk4aUhreGtJTGxtdE9wUjRsOTY5ZFVONEE3WWs3ZkFfZlZhWWlaN295NVpad3lrSzJJ0gHKAUFVX3lxTE00OXk4c2ZPY2hVTTZmQW40WFE5bW5YQ3RkRXJoTkJDbW9weHdIQXFnT1A0QUtid0JTSUliaFZXdlladVExVEJZLTFCMUI3S0Q0MEhHaUhHeGNGWHRLcGthUWNKWTVhNnZ5WTNSSEVjQW1JZGtjR0VYcS10bVlsR1E4NWo1MTcyTFlJNWlGLS1QdzZVa3NDdURQM1dUV0xLMEVuNFMwVDB6djlyWURKSEhZOENqcnEzNGN1NTlXeFF2SzVtNlZ6WERxclE?oc=5",
      "fecha": "2026-06-19T07:00:00Z",
      "medio": "Ceuta Actualidad"
-    },
-    {
-     "titulo": "Oposiciones. Distribución de aspirantes para el examen de la categoría Bombero/a Forestal Conductor/a",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdzNxYUZsdVNGbDMzUG54VVg0V09tSUdiRUJEd0cyVHpJX01xZnEybVRhSWJwNEU0djdDZHUwYnlUQW9hZDM1VUl2aDkzdW10czVmTFdKM3NNZGFaSDRnMEJ1bDhyT0ExZG50WXVyRUdGV09xRjd3b1E0VWZwcXhyRGVKcmczelpta3JTNmhEbThYd1dXS19Ta0F3Q3NlTERWTm1nRnNGTE1BT09paVNIVXZEZGpsdkZtc3UxdE1NdS1iR0dYOG1HUlJXSXVlQjNKUHVqWHJSWnM0UQ?oc=5",
-     "fecha": "2026-04-21T07:00:00Z",
-     "medio": "SGTEX Sindicato de Empleados Públicos de Extremadura"
-    },
-    {
-     "titulo": "Empresa forestal enviará a casi 700 trabajadores al seguro de paro en Tacuarembó",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbjRodnpac0FfbXllb3gxdkN3WDI0T1ZiZjUwNWZUdlA1VUZ3ZUlBeGJzYl96VWwtaldFQ2l2U0dLMkFSYi1XYUM2eldJb0Z2NlIybHU4djJKalFtTE1aUlprSDh2ZGNaYU5BdWxLcXYxbmxQZnY1WEtLQTFMQm54TUtEQWhQaUpfMGV4ODZZeHVFV0RSZlk4a3JLaVlwRGF0WmZHd1BXcWNHcUlYU2R3?oc=5",
-     "fecha": "2025-11-18T08:00:00Z",
-     "medio": "Portal PIT-CNT"
     }
    ]
   },

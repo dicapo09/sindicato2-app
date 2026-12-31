@@ -1,10 +1,16 @@
 {
- "actualizado": "2026-12-31T09:50:40Z",
+ "actualizado": "2026-12-31T18:08:14Z",
  "fuentes": [
   {
    "clave": "subpesca",
    "nombre": "Sernapesca y Subpesca",
    "items": [
+    {
+     "titulo": "Favet continuará como proveedor habilitado del PAC de Sernapesca durante 2027",
+     "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaThIR09JUDdDQWZzZnl3c1c4dVUtUU83UW9MTzhVT2FzS0dLTWk1dHltTFpSMmd0OFd2dDlENnVuUHpxV3VuQ0xmZ3ZjdkIzQXdWOHNKV2dqUUxDbXhwVTlUQy1aTmlGUDBlMDV0TkZMWHdvV3hwX0pWSXlmT3FJaEc3S3RpaEFNVTE2LUpTVzZfbUpRMnhxUE1QRVRNNTA?oc=5",
+     "fecha": "2026-12-31T09:54:18Z",
+     "medio": "Revista AQUA"
+    },
     {
      "titulo": "Incautan seis toneladas de huiro palo sin acreditar origen legal en planta de Vallenar",
      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0J6S3Y3MFVNTTlnU2dfNU5aTWtrSjlRNkpjbW9sMElGRG9XSmRqU2l5YWQtM2ZPQ3c3Szc0VjNETEF2YkRoT3JodzFpVVdQUmJOel9BU3AwR0p6VDJuQTlMQTlrdndRWWtsWGVnckZfLWRWMnY2dFpyNlRFYjRuVnRhbkYxdk96ZG5DRkRzTDd0MHBoX01YTTVTRjVUZkYyM2tlSTlVTjZhMFk0V2xMclZ6TQ?oc=5",
@@ -34,12 +40,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWc2YnJlMlpKeHd0SDFhSEh3QVhycm1KdVA4T1cyTURuQ1VWWkRIbkJzT0xKVm5mbEtpVWJHOGFjeDh2QnZfYlJsVWRIZndOaVpjMHRlUjFsVTBNLXVMd2NudjVnUXFTNVU0ZWMxZFN5dmVEUUhkUGUxRGlHUWJkTw?oc=5",
      "fecha": "2026-12-28T16:10:26Z",
      "medio": "Ex-ante"
-    },
-    {
-     "titulo": "Subpesca autoriza recolección excepcional de 1.342 toneladas de huiro negro en Huasco",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDBKb05zQ1hhS0tJcGN0b1ByS19VWkZjNjlUT0xLOUdpMUx4YkhkMzJBdTc3VGxtVFk4QW5BOHU2SmhwbkFMS2JMS0szaVVVVlh3clRGem1iTXpPRVR1Y0xSbUpOWlc1a3lvUGJFRUZxZzAyTFdWNEpCVm9NRWgtcVVpUGFTdWtQVE9uUWFscnhmaVlydUF6WDBwcFpVN0k3UjZJOWxsdDZjdw?oc=5",
-     "fecha": "2026-12-28T14:04:27Z",
-     "medio": "Revista AQUA"
     },
     {
      "titulo": "Sernapesca aprueba renovación sanitaria para la importación de material genético desde Islandia",
@@ -102,6 +102,12 @@
    "nombre": "Aqua",
    "items": [
     {
+     "titulo": "FNE da luz verde a operación entre alemana Saria y Fiordo Austral",
+     "enlace": "https://www.aqua.cl/fne-da-luz-verde-a-operacion-entre-grupo-aleman-saria-y-fiordo-austral/",
+     "fecha": "2026-12-31T13:00:00Z",
+     "medio": "Aqua"
+    },
+    {
      "titulo": "María Cecilia Martínez: “Tenemos la misión de demostrar y generar confianza entre los chilenos que no conocen la industria”",
      "enlace": "https://www.aqua.cl/maria-cecilia-martinez-tenemos-la-mision-de-demostrar-y-generar-confianza-entre-los-chilenos-que-no-conocen-la-industria/",
      "fecha": "2026-12-31T09:50:00Z",
@@ -154,12 +160,6 @@
      "enlace": "https://www.aqua.cl/aquachile-y-estudiantes-de-la-uc-exploran-nuevas-alternativas-para-economia-circular/",
      "fecha": "2026-12-30T17:00:34Z",
      "medio": "Aqua"
-    },
-    {
-     "titulo": "Estudio advierte desafíos logísticos y portuarios ante el potencial crecimiento de la acuicultura chilena",
-     "enlace": "https://www.aqua.cl/estudio-advierte-desafios-logisticos-y-portuarios-ante-el-potencial-crecimiento-de-la-acuicultura-chilena/",
-     "fecha": "2026-12-30T14:24:36Z",
-     "medio": "Aqua"
     }
    ]
   },
@@ -189,12 +189,6 @@
      "titulo": "Cómo Invermar transformó su gestión territorial y ambiental con inteligencia geoespacial",
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLUl4NmxKeHlFMENmalJsbG02TlpVdG1aR2k1NnQ0VjBaSTgxLUNuZ3F0eG5IakxRb0lFN3ZGbUdWelJhUVM2QnFsMlpOTXpFdUxPN2U1emNqSUFmRE0wSkdGd3lXbnVMQng0VXgzLUd5UUoxMy1RWlRrNUkwc2FkMnFrcGd1QXQ3UmxPTzRlVUNpbzZrSjR2M2RVZHFIRG00dUQ3UTNjbGplNy1NNXlrQW81bGhmTVZzamVhWUtSYk1rbFJhTEgtQWlObm9GY3RoNkRiN1dzVlZUekh2d1pjSmlGTkVVTFFrcVE?oc=5",
      "fecha": "2026-12-30T08:50:00Z",
-     "medio": "Salmonexpert"
-    },
-    {
-     "titulo": "Dan contundente respuesta a los 120 chef famosos que están contra el cultivo de salmón",
-     "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWEdaamR6bS1iV3hIZmxGZ21nZmZLTndDLWNVZkhPUjg4UWhiTWFXekVha0FwMG1pdnFQZHFaRkdndGlaSlNWQXQzZThNRzlSR2c4SEtjZUVVQ3dVTDRrWkZhWHppRW5RSC15LVBDX2NrOWdWQ0xaUV91b3llU3RndkNqY0xHYkdQaGJPd3VXRDk0MFBwOWg5UXdoVGk4dHdNM25OalRZMVFhUGJBUXB6UmdfYUx0aHZlSml1R3NGdVl1YzJKYTRMYVdKVHQwNkhtd0U5SW5zY2RVLUozb1Z4VWhjYzJQay1qRnc?oc=5",
-     "fecha": "2026-12-30T08:30:00Z",
      "medio": "Salmonexpert"
     },
     {
@@ -256,6 +250,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX3l0ZXNYN2xWSmlncW9NWlVTc2NEYngxeUJGZllBaDZlRHBVLUNFcEdYdE9wWXp5Rk1xWDk5U1BOaVhkQ3hub3NyRU1jRm9UdHZhQmlUdkZLYXpkanlPcWl1dmk0d0J6MUMtVVFKd1BfZ1FXZ1RVRkVqWWRyU1FqMTh2Ul9FSjFRbWpYdWY1Q0hfYmZ4bDRPQUhtdWtramhMVFN3enk0QVpsS2pVbl9qcWZ6OUs1dWRacS10Nk4zc3hfOTJYWHk1aElHWGVYRnZac3RGODRn?oc=5",
      "fecha": "2026-12-11T08:00:00Z",
      "medio": "Salmonexpert"
+    },
+    {
+     "titulo": "Biocontrol en salmón: identifican microorganismos para enfrentar la Flavobacteriosis",
+     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUTYzZGNkakt4NUg3c2FBNGp1d2tBV2hfcEw5UXNLX0tOTEFfT3lLR1ZyWURWSnJKeTFtM0RPNXA3UHd5TFlqbFZ0U0Z3SkFsR2RFVDlTMi1icFhhREhZMjh6QV9mR3JkQUlQSTg5NTdWX1oxSDdJODQ3dkRxalA1ZzRNNEt3Ty1kblNHSk56aDBicUhpUlNpc2F6dDBjQUJwdS1HUnhaQlR1Y2xFN2tqWnh6UzZqcF9uZXp2YVRIdlROZHNGUVJoX0RjODBYTllWb2RiN1Vpbkhjc2dCWE5GUG03NkF5dw?oc=5",
+     "fecha": "2026-12-11T08:00:00Z",
+     "medio": "Salmonexpert"
     }
    ]
   },
@@ -263,6 +263,18 @@
    "clave": "mundoacuicola",
    "nombre": "Mundo Acuícola",
    "items": [
+    {
+     "titulo": "Les Toques Blanches distingue a SalmonChile por su aporte a la formación gastronómica",
+     "enlace": "https://www.mundoacuicola.cl/new/les-toques-blanches-distingue-a-salmonchile-por-su-aporte-a-la-formacion-gastronomica/",
+     "fecha": "2026-12-31T15:00:34Z",
+     "medio": "Mundo Acuícola"
+    },
+    {
+     "titulo": "AquaChile fortalece su vínculo con la UC a través del programa Sin Límites",
+     "enlace": "https://www.mundoacuicola.cl/new/aquachile-fortalece-su-vinculo-con-la-uc-a-traves-del-programa-sin-limites/",
+     "fecha": "2026-12-31T12:16:12Z",
+     "medio": "Mundo Acuícola"
+    },
     {
      "titulo": "Cumbre Gases desarrolla KOLOX para la producción y reserva de oxígeno líquido en acuicultura",
      "enlace": "https://www.mundoacuicola.cl/new/cumbre-gases-desarrolla-kolox-para-la-produccion-y-reserva-de-oxigeno-liquido-en-acuicultura/",
@@ -309,18 +321,6 @@
      "titulo": "Los Lagos inicia su Centro Tecnológico de Economía Circular",
      "enlace": "https://www.mundoacuicola.cl/new/los-lagos-inicia-su-centro-tecnologico-de-economia-circular/",
      "fecha": "2026-12-29T14:00:03Z",
-     "medio": "Mundo Acuícola"
-    },
-    {
-     "titulo": "Tribunal Ambiental mantiene la RCA de la piscicultura Punta Capacho de Novofish",
-     "enlace": "https://www.mundoacuicola.cl/new/tribunal-ambiental-mantiene-la-rca-de-la-piscicultura-punta-capacho-de-novofish/",
-     "fecha": "2026-12-29T12:00:04Z",
-     "medio": "Mundo Acuícola"
-    },
-    {
-     "titulo": "Skretting Chile lanza Necto Gill, su nueva dieta funcional para la salud branquial del salmón",
-     "enlace": "https://www.mundoacuicola.cl/new/skretting-lanza-en-chile-necto-gill-su-nueva-dieta-funcional-para-la-salud-branquial-del-salmon/",
-     "fecha": "2026-12-29T01:00:05Z",
      "medio": "Mundo Acuícola"
     }
    ]
@@ -492,16 +492,16 @@
      "medio": "País Circular"
     },
     {
-     "titulo": "Pescadores de Ventanas y Maitencillo visitan Chiloé y conocen experiencias sobre acuicultura de pequeña escala, turismo y vigilancia de refugios marinos",
-     "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNZGNOaFhsNWpxRkJ4Umd6ZGlGN3gyb3NBT1ZUTEM5dmVUcWZnMmNwSlRCTkYwM3FTOFZVeUdBYlBneUF4bzNqR1FkUVNmX3dic3JmWUR3WVhCNzhOaXA4dWR2Nkg0czZxVnphT09FdGlHLW1jbi15UUwwcmZENUtuTjdxRmFoRWszUWlxYVpodXgxbVk5TEpOS0VVRGZyd0U2UWJKVGpYSGJIWDZoM3ZMVG1PM1BOeWlPakk4N3AyOThmN2ttN05RWTEtOEh6Mm1hb1pZNXk1QkZ4bUlxUDZsTnVLZ2ZCQVp5YkpQTXdHbU1GZGtsMzNHNWRJMEdoWWM5N1E5T1pUNUhubUFuczB0dlNRdw?oc=5",
-     "fecha": "2026-12-17T18:38:30Z",
-     "medio": "G5noticias"
-    },
-    {
      "titulo": "Pescadores artesanales de Los Lagos y Aysén impulsan uso",
      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPODVxM3A5MVV1ckVxZi1LOEFMOVJKWGVEaDhOQTlTNmw0TjJiMUpyV1BBMm83S3JCNWMtbUVjVzJpMi1pSmZNQzJ5eW9uaFY1YVI4c1l6c2JXeFBkVm5RdjJUVUdlSWIzTFM4MWlVdVJGeVgxczA1Z19qVU4zZDFZakgzN3hpUU15ZXV4NFp6QWVhV25nZFZSbmlwQ2lrQVlmNzY0VHU5aEFsNDc5c0MyaC0yUW9FeXdQbm9LWFdoeDJpUU9uOUJyQ1IyUE4tTkR3QTdBWlNoRQ?oc=5",
      "fecha": "2026-12-16T08:00:00Z",
      "medio": "Diario Constitucional"
+    },
+    {
+     "titulo": "Exportaciones de mejillones crecen un 26,5% en Los Lagos",
+     "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckRvbk5ITjIwejV0NzVFZEI5b0RSNUZlWUJfVThCZGY3U0t5R2RRR2tidm9rQ2JOb0pJTGxCZWVPbHhjU0VzcVh2U1Z0S1drcmstWGZqbVNUN3ZieDdqeHJ0aC0zNG5Pc3M4ekhrdjM0OGxLTjRwbHNwa0JuYjNPV2FsenNIZFQ4OFU2bzhUWHBaQQ?oc=5",
+     "fecha": "2026-12-15T20:11:31Z",
+     "medio": "Mundoacuicola"
     },
     {
      "titulo": "Subsecretario de Pesca conoce en terreno el potencial productivo de Blumar en Magallanes",

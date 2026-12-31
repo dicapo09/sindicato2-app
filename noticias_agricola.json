@@ -1,10 +1,46 @@
 {
- "actualizado": "2026-12-31T09:50:56Z",
+ "actualizado": "2026-12-31T18:08:31Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
+    {
+     "titulo": "\"Necesitamos respuestas\": Diputada Gazmuri oficia a 6 instituciones para esclarecer impactos de las descargas de Los Bronces",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUllqbm13N1JHUDQ3cWpubmtSWGpXNHVJS1pEaVZjNHc0cHIxWGhSczRYb0ZRUko5N1BaQUFmX3J3MWhsbU5JNzBGQUp6WlNpb2FXdml4clRRQlRPa0VuTmgyOENfVnExOVUzYVpoOEJ3UFZ0aTRIYXJSN3VkdVhGNWxuTFVLOU5rZUxNZllvYjhGMEtNQUpvdDZvWVJfa3V1WE9McGNvbWpvMHV5dGtwVDVqa0tIa3dRSTlqUkJqQWU0b1R6QW1kMWVaMUdTaWtOWmhBaDNnNkk0MGIwaUEzc3B6REw?oc=5",
+     "fecha": "2026-12-31T17:10:34Z",
+     "medio": "Contrapoder Chile"
+    },
+    {
+     "titulo": "El trigo en Chile inicia una cosecha complicada entre retrasos y precios en caída",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOENPR2RSdURWdEUydVRGUnNPTU5vWTFaNGptbmRCdXNFTHVXZHJsal9sSVRzd3BGT1NsdkY1TmpISHVhNmxSU3hNVTJEdUtVQ1o1REJ0LXNVU1dpYVY5cGlwbWF0SGFmemdmc2lPQzA0RzhhbVNPbnJVRG5fODk0Y3hnVUFhdF82WS1SY2pXc0JRQkxRMlIxNkdRdWZxbkJsb2FVcHNfb1lvWlVWazBfcHFMa0pVNXM2Q1VXUkdoaDdyWFRWc2M0cm1JckM?oc=5",
+     "fecha": "2026-12-31T13:22:13Z",
+     "medio": "AgroLatam"
+    },
+    {
+     "titulo": "SAG establece nuevas zonas de cuarentena por mosca de la fruta en la Región Metropolitana",
+     "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWXJnUlN5YndnRlpyeHV1M1labU5lamd4U1Q2YjdsSlJUb0dvYS1KTTRraDRuMjRNNFRXektFbWFWeFR1em5ZTmtpMXUzRU9pNlJQMUNXempaOEFBQXZsNGFMQnh2UWVaaTM5WVlVLW9GdlN6WEtzSWNRMVUyQzVqWnJickU0U0tqbHRTMXRUSEY2NXBxU19JX2tBdzZ0U19sRWR6cjBYVFB5RDFybUJxWmFyVHo4RThmcjZvN3ozTm53cENYeVA1NjVranY?oc=5",
+     "fecha": "2026-12-31T12:31:54Z",
+     "medio": "Portal Agro Chile"
+    },
+    {
+     "titulo": "Frutas de Chile se reúne con subsecretario de Agricultura para destrabar agenda pendiente con EE.UU",
+     "enlace": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQVFhXalRVblh3bEVyWG05R0k0SElmS1h1S3RicEllbF8yeWcwaUF4X0R4QlBHNnp0M2swZUJ2XzlDWVBLbzVybFBSQnI4VGhBTlAyLVVfWTdHMDNpdkZ1SFB2WnY5NTNtWjFGYXNfQjk2aXdqdDZXeDR4NkFRZVlydHlvMFRfMVJOUEZ2WEpidjZlNFNUaWxMcW9OYzNfbFNuXzFDcmNxXzcxWURIbE45c2xYVFViMUgyV3RJQVVDRE9hb1k4U2ZQaDJBWk5temNvaS0wYmRUWlhsdmhvTl9ZbFBhYVRucWstaHNubERpWW1QdDNtWDA3Vm1IenVWQ3VQbHFVZnF3MnEzNm1ubTc1aXZIb2txUk5DaXlLcG9GNnNLTzcyOHFuT2FPeHpfMjF5NngzQXJJYUtTbm91dS1fWWRpaFpyd283eUI4?oc=5",
+     "fecha": "2026-12-31T11:45:07Z",
+     "medio": "PortalPortuario"
+    },
+    {
+     "titulo": "Frutas de Chile solicita agilizar requisitos fitosanitarios para exportar a EE.UU.",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMFBraktDNFZ3dFNqa01WSWZxZEZIZnhNa3JWdFVFY2pKRkYybVNweTEzQWV2bVgxdG13ZXhSWm9GNWtJSFd4Q0c1SHJKaWJJLVR1Ry1nTFVnQmtNeEVJUEo3dS1VWWNJM3FWTFRHa1RDUURaVWs0WjMzZEVidVR6elYzamRiVUxydGZCeF94VThOWXFmY0U5bXJhT0FyRzNndmtlWmJybWFBZEpBdVY0dklRajI2bkg0YXNWb1ZLMGtRNFBnTHN1T3FtNDZYZVF6aVQyblhrdUU5MGdWemRqYll2N01TSVlFeDk5TlBB?oc=5",
+     "fecha": "2026-12-31T08:30:00Z",
+     "medio": "Agenda Logística"
+    },
+    {
+     "titulo": "Ministro de Agricultura visita predio agrícola en Curacaví y constata recuperación del suministro de agua para riego",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRHZ5dlItQ1lWZTJKYkpEQTNldTExa1ZGR2ZGOUdJM1NiVHdyeWF2YlVCRnZFTHV6UGV2cDAwMDZmVXNyZzBCZDMwd19SUU9XWXoxRndlUFpYa29Pem0zT204SzFGU1pTYldxTktyNkppQjVuSkxkQkN1eVU1Q1d2aU9LanB0Nmc3TS1Nc0xyOVQyVGxqUnZBRHRIMEtYOHZIQ19JYlpXZFRTQzlvejRnUGdkRlc0LTgzZjY0NHlLZ1o4LWlNYlV2LUFiMlB3VlJrcjZ5QWpacC1KYXdiWFE2eHNMNVQ?oc=5",
+     "fecha": "2026-12-31T00:33:31Z",
+     "medio": "G5noticias"
+    },
     {
      "titulo": "Con más de $1.380 millones ejecutados, INDAP Magallanes cierra un exitoso 2026.",
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVoxaG4zSnNUWmxjcm5fM3liOGQ2RFBpdFBqSkN6MENGUmRhLVU0aVJpZUxaRU1WQV95RUEzc1oyYkdlX01RNHR5MDYwY3dIM1VUT1RWRVJWbFBaM3ZUNGpySFFOYW0tWlR0NDJvd2ttSXI5SnU5cjVtY2R5Vk00Wk0yWFo5OXpuT2l0blZ6Nzc2aWZHQ2dCTkJuMnh3QldMNzBn?oc=5",
@@ -30,12 +66,6 @@
      "medio": "Radio Agricultura"
     },
     {
-     "titulo": "Ministro de Agricultura visita predio agrícola en Curacaví y constata recuperación del suministro de agua para riego",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcS1XY2VOYlNPSzViZEQ2M1lfMkt4WUh6eEh6dVg0NGJyb2lITnNPTkhoVzA1dkZkcnlvZlpJS2hkeDJQWlhxTWFjbDNMSzVYYzBtSTM5UnczbjFQM2RpTy1zN1dQcFprd2Jlb0E4TExjOUJNaE5xRlZvSFFsQ25nNlp6WVRaY0d4MFVrMmlwSzl1dS0zZG1IX2pUQXk4R2xTLXJkMW5IU0gwMElOZl9oeEUzYUJnbWhGelFLVk1VTm5CYWhwZlUwd2pFOVlFSGRJbkFkNHh4X1c2Q3VGdFl3VFZDdGtxYWR0VkNLRC1tcGU?oc=5",
-     "fecha": "2026-12-30T21:33:19Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
      "titulo": "INDAP entrega fertilizantes a 258 agricultores afectados por emergencia agrícola en Alto del Carmen",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMGUwLXdoUVdET1BKbkZjS2hrVGllOHp5T3FVbXRwMlhORWVJdm9TZzdlX2N2SmRweFAtbjZuYzh5SjNvbzBCSE5KS2V2cGd1dEVTSGFFTjNLcHB1RjhpN2M5NUVrMFprVVREaWVYUU02ZU8tcDNaRkJUUTdDM1drOGZFVHF2b09HRnVlUFVZYWNPZFVZUWxSdUt5dmhGQThpSmZ3ZDN3OTRNMTNtRWNleUY0c1B5LWo2M0JoSThPWWUxdw?oc=5",
      "fecha": "2026-12-30T21:10:37Z",
@@ -46,12 +76,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMElSd0cwbnhuWnhXZ0F1Qjd4UlJKaTZ5TVg3dVh3ajdNcmhZeGdYOXU4Xy1sN1F6VHdseWlzOEhIaFpjQXFMTDVmYTVTay02Ykw0SFp6dWRYZkV1S1ozVHVMQUtDMHI3T1ZFbzItLXoxN3pjemV0U0lTdEF5OUl3bVE1aHNLSERyd0U0NVhyN1pYTjBjVDNLTndycnU2N3JhaGtQdWtvYnFlaDJSMFR5N09jWWFSMW5lOXhtbVhqalM4cE84aWFkQjhFV0FoclB6Wl9vV1hDOEM1NEVZMkdpNHFfd1BvMjdUWjNv?oc=5",
      "fecha": "2026-12-30T19:57:20Z",
      "medio": "Radio Contacto 90.7 FM"
-    },
-    {
-     "titulo": "Frutas de Chile se reúne con subsecretario de Agricultura para destrabar agenda pendiente con EE.UU.",
-     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNENHWDhyd2t6Zll4M0VFdGkyZGVyby1zRVQwdFItcTJIZV90b25GWFI5R0tYR3MwbDhtdktyTThWbkE5WGx4TDYwbG8yUXRBeHp1OHRJdmNBYTR5SHNxMWhUTEpIcDhqb1ZNN0dzRUZPODJBUTZrMGQtQm1oaU5MUkQ0bWtOUWdoVzA1WnJwTEdwNXM4clRTMDVhZ3d4SUJnQ01TY3NjeDFYd2twV1FVSXBESUZsZ1dxOXRnRFlmZGtpWWdEbFE?oc=5",
-     "fecha": "2026-12-30T18:00:27Z",
-     "medio": "PortalPortuario"
     },
     {
      "titulo": "INDAP reitera llamado a postular a programas enfocados en riego y cuidado de los suelos en la región de Aysén",
@@ -70,30 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSlVUTWhvenktcGFpRVF5NWhHWEFNM2daS2pNbUxXeGhLX1lfLURpd1VsVTYwVW9zbmlsSjcyQWVseU9pZzNyUlliWGVFNG9keGxkTVFSVV9FOEdaSUtfNlVvM3dLSXBoS28wZDR2V3FNeGl0d0JJd3JoMnpBYTlNNi1CRjdXS3lMRDJzeXZrLUdFa252dFJDVWhkNjJQVDl5MkcxX1FIZ25GcFJhdzAxUUdWaFpjVkZhanQ5VUhkM21fZ2FvT1hlY3RvUU5VWGc?oc=5",
      "fecha": "2026-12-30T13:24:15Z",
      "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "La fruta chilena busca superar las barreras sanitarias que limitan su acceso a EE.UU.",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPalNrSm9ZWWRYSWUtSld3MGYxbXVUR0hMZk9XSU9lbHhBUnFaRGdNNHVVUElFT0lXMEFSWXBOY0gzRWl2LUdsc1ZtYkRaV0w5YkpxaUcxMFpsVEN3aTNic1NtbUVodU96azJMdVJ2ZkxVV3NzQWZBeDRIaUVhRmlxdzJsRnhseGZSX2wzcFdQXzJyUFNGcFR1UUZYdmg5bTJHR2lFT0hJT1VhUUhhT1VtSzgyOFFCNTd1WFBmczE5SUJCbHktNDBLNkN6cDZSME0t?oc=5",
-     "fecha": "2026-12-30T13:18:45Z",
-     "medio": "AgroLatam"
-    },
-    {
-     "titulo": "SAG inició campaña de erradicación de mosca de la fruta en Curicó",
-     "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaV9JM1RKOTlYTktoamh0eWxzQnlFRTEyQkdRWGczVHFScy05clV3X2UwS0ZCVmhNOEhMdWk2NExVSXZmX05CbVBtcmdsVGkzOTNHSkV1N05nMnczdlJiUWZhd2JyY29DazBPSGpidWl1SUEwa3J2OVE0WG9CZ3FUdWtsSUtmbUpxa0ZJa0gzc1pkMFFaRjFDaHdRdkNhWFNwYWwzN0NJUTdpTVBp?oc=5",
-     "fecha": "2026-12-30T12:39:28Z",
-     "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "Parlamentarios piden cuantificar daños agrícolas por el Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDN2WHZSUWs3RXlENTlpS2wxdVd2THFYbmd2UlBpOHFZQVUyWjNWRnN5MTJOMERYWkFJUlZacVNfbE1fOENtSTROQmZ4Ukd6VVZPRGhxQTBEaG9oek8zbHhGbTB5RVJJY2RsRjlObUxDV3FGNkxEY3Y1Y1pJN19CbFNfM3FVeHdUWUE?oc=5",
-     "fecha": "2026-12-30T11:01:00Z",
-     "medio": "SanCarlosOnline"
-    },
-    {
-     "titulo": "Gobierno evalúa medidas de apoyo para crianceros de Coquimbo tras cierre de las veranadas argentinas",
-     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMFhJLWVVQnUyQkJ2VlktZERSSHMzSTllT2J3SkQtTzhkMldlNlQyeWltWERxNkpPcU5QTUgxcXNXLWQ4WWFMdkVNSDZVMGJhSEpsNU9mX2hPNkRDajduSDYyZFc0RXhxR3RhNVZzQXFHRTF6Zm9JdGtISW5WZFIyZzU0VXJOWTFvcVlQRHdiWGZiUEFnaWd2a3Nxb1RyRExxMEg1bHNUeWg0QUtqQnFFZnM1S1kxZHMwd2h0dVQ2UkJHQXRxZU94NDNFX2hlWlczM3Q3VGVORTRBWjg?oc=5",
-     "fecha": "2026-12-30T03:59:59Z",
-     "medio": "Epicentro Chile"
     }
    ]
   },
@@ -144,10 +144,10 @@
      "medio": "Loncoche Informado"
     },
     {
-     "titulo": "Programa Territorial Integrado fortalecerá la producción de los horticultores de La Araucanía",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaTVhbWZudkl6TUluNTN2QWc2WXBhV04zdl9nOVZxbGd5MmJIX184Wi1rU1VFLWZQM09hRnJIbEY2YWlDY1FLZWdDVXphR2FycmplVlBmVUlMMjhEUmV6b1pWNHRfaks5UjdjSjBNdXUxQ01VZFhpRTVmelhCZHIzWFZ6THByUEI0R1J1R0tqanF1bkE1NU1HNXFLUDF5NzZYNGRjeGF5cWRlcGxBSHYwSkthN3o3MWNKc2dsZ3F3Z3E?oc=5",
-     "fecha": "2026-12-29T09:48:21Z",
-     "medio": "Radio Temuco"
+     "titulo": "PROGRAMA TERRITORIAL INTEGRADO FORTALECERÁ LA PRODUCCIÓN DE LOS HORTICULTORES DE LA ARAUCANÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazBYMUFHdWZGbkRxdF95YTVLMHdqMXlpVEM3Z3hHcmVZS0hNS1FpYUNDRU9MLW1NMWVKZ19zakU5UUhvV3phdXd0SldQMDBXclZXWFFJYnhBNkYxVDk0N0FHRUdTQlVnREloTkotbjZQQ044WnFmUmhydVNXT3lOdDBvTnhRNVFKTDhFWXBTeWg3cWMxRmZvVk41T2JLYmFWdEtpM2Vfc0MtSW9MSktwb1VnZ0NIblFJbUtSOE5UbE41SHNsUVQ3NnpuNHBib054bG1STw?oc=5",
+     "fecha": "2026-12-28T22:05:20Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "Programa Territorial Integrado fortalecerá la producción de horticultores de La Araucanía",
@@ -180,15 +180,15 @@
      "medio": "Diario Clave9.cl"
     },
     {
-     "titulo": "Agricultores alertan por futuro de la papa en La Araucanía: falta de semillas y precios inestables",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOak5HRWRzVFVfYnhrSFhSMlZ0YVUyWFNKRFUxc1JSeVNLTDVJT29LMC1WSFA2dmE2NWV2OUdZYmZHRWxsSFMwMjQ5eEpGanBCNVpLZFhLclFoODhnUXFaZnhCWTBibXNySGxBV2N1cy1uSmdIWkxwVEs3Q0dJc2E3aWx2d3hnamJCazZGQTJfZ0NEUVAyOHNFZWhtRGlTR3BsODN5V1Q5bDVKbEJwcXBDVWF4N0xMWHZNRmNpZ0szQQ?oc=5",
-     "fecha": "2026-12-15T01:59:47Z",
-     "medio": "Diario Tiempo21"
+     "titulo": "La Araucanía es una de las regiones con mayor acumulación de lluvia tras sistema frontal",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ0MwYmdkSjRqekdYTWt1QzRCVVJETjlkTHdrV01Pdi1Nb1hNNnNPZFcxVUVOVS16Y1l4YnpMUEI1Y3ZCTUtKNGZCMFJWWWh1LXdQcThlNkNSdTFNV0QwSm8ybURsZTAyQWtfeUpxVG9YOF9WYmVRRGpyQUY0TWpTWkJLR0JJbzFrNkhCZ0YxZ2xaTzNPRGV3a1RvNmJHV2llazdTelRNMXdRQlAteE0yNGVR?oc=5",
+     "fecha": "2026-12-18T08:00:00Z",
+     "medio": "elperiodico.cl"
     },
     {
-     "titulo": "Carabineros y Ejército refuerzan seguridad de cosechas en Malleco ante temporada frutícola",
-     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSXlrQlUzRGFIaS1LRDkwSHo1dGFReTFvVkMzLWlobGhlSm1VT2ljNVhPTzZwM3VoMnhVQlpZTWgyWkFkLW9ULS1sUVg3SHFYMWNaN0hCNVVBVkw5NHh2SEtrZVN0WjdWSjN1dEU2cnRDZWltbkd5OXNlS0N1NHZxUlN3SHVzMUVIbVUxaUJJM19oTlF0a2hvRGRRNG5raDdONW5YUTdwWXlfTjZvYnZMZWlBZC1SQQ?oc=5",
-     "fecha": "2026-12-14T20:29:13Z",
+     "titulo": "Más de 6.200 jóvenes agricultores buscan abrirse camino en La Araucanía ante el envejecimiento rural",
+     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX1kzYVJLYUhIa1kyNHF3d2FMRjk4RW5feTZLeHBMaHd5VlEyY0F0aFdNUjdndWFsUnVFNWdLZGJabDF4eVN1akpBeDJzNVRUaWljRGtSN01pX1hONkZmdTRCM3Z4Z1g5cTA5dEltSWp0aFdBTE9hUG1hc0VKNklpTzh5eVdnUmRLV2JzMUJjd05JYUc5ZTg4RkZBSzJJMk5BaVlOX3ZTOTB2RVlyanMyT0x1MXhjV2lpTjdfcnJhQUhnZlk?oc=5",
+     "fecha": "2026-12-17T01:09:59Z",
      "medio": "Diario Tiempo21"
     }
    ]

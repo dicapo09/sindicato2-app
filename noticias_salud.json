@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:50:53Z",
+ "actualizado": "2026-12-31T18:08:27Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -9,7 +9,7 @@
      "titulo": "Científicos chilenos crean primera red de datos clínicos para enfrentar demencias",
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTDd5cUNrMzAtMU04VWdQQ0xRTkRNa0J1TmNKNWV1c3hKc1VNVVZfRVZCYXhpa004UloxZ3dacW9IZVJuNFExZE5tM1BqUlp3SDlENnFZQkNIbDZsSEVZZmpTU0xPWlNkSkRuVXJNR2ZTXzlMYl9sQU5leHl5d1pRVXRVblN1alktTUlRcklwVEJqVkVKbnFENUlpaTdjcXk1UE9KanB4QjJ5d0FnNzdITzV5X1hzdFJ6Q0ZEYnhwa2RLNzFrVS00a2lqM1UwZEtfanp2d3pZMFMyZ9IB3wFBVV95cUxPb3NRMDhhVlNVQlZINmUtSVBaRElJRllfQnQ4dHIzZWd6ZEJSTzY0c1J0QU9oR0p5Znhqb2FUczNlbzBZZkZyX1N1b3oxcnFibHJkeVNCa0hweTV2RG44ZVJBTzFtZlZzYXNtSXZSNWcweWxKbWRGQzNrTUpfcjlzNEZqWlRjVC1QdFk1X2YzNnRNQVB4c2VZNVpHcDdDLTlsSG5IV1dsTmNYRjVuUnIwdVF5RFpLbTN0Y3ZkRTRmT0FwZjRRNTRZYWl0WUExYV9IVnhJYXhub2lqU3AyZjFz?oc=5",
      "fecha": "2026-12-31T02:24:00Z",
-     "medio": "Señal En VIVO TVN"
+     "medio": "TVN"
     },
     {
      "titulo": "Cómo funciona la IA que podría anticipar la fecha de parto tras una simple ecografía",
@@ -36,16 +36,16 @@
      "medio": "Diario Constitucional"
     },
     {
+     "titulo": "Los centros asistenciales con mejor reputación de Chile en 2026",
+     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORENYUmdkLUI3ZHduYjhvaUxneVZtNEVPYmdWQU9Ya3FGOUpXZ3JlODRfN3M1b1NDSzZUYkdJX1Zpd3MwbUE4dGVOMGdLWnZWeFk1REFiclZSZ1IxdG40THRvVGY0QkFWUzY4c0FYYUpVdENGTlpNYk5DWWh5dWJLdUN3RV9vSXFwVW9EUnBtZUIzR01URzVFaUNsUjR5cE9XV3diR3JyWUVkTGxTTTBwejA2RTFic25D?oc=5",
+     "fecha": "2026-11-18T10:01:29Z",
+     "medio": "Tour Innovación"
+    },
+    {
      "titulo": "Las Higueras de Talcahuano lidera en reputación entre los hospitales públicos de la Región del Biobío",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVl9QZjJMRTB4WnkzdExJYWROTi1yWU5WaWloWmwyQ09KUWt0LWIzMnhDZ1NhS001SDQ1MElaWmo5Qkd1NTdZUV9QNW55UF8yS2xwYlZvU2NKOWxBd3ZHYXRKWXU3a3czUTV2WEJIRzh1RGlFSkFDcG9MbnBocFFhMGpjal9nVWh1amhrTjVMdDc2REFrU0tZV2RYMVF2Y28zbGtEQUNhc1ZyQndiZjNnaFdZVmd1VE1md2FyNjhpemxUTEJ6dVE?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
      "medio": "Radio UdeC"
-    },
-    {
-     "titulo": "Los centros asistenciales con mejor reputación de Chile en 2026",
-     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORENYUmdkLUI3ZHduYjhvaUxneVZtNEVPYmdWQU9Ya3FGOUpXZ3JlODRfN3M1b1NDSzZUYkdJX1Zpd3MwbUE4dGVOMGdLWnZWeFk1REFiclZSZ1IxdG40THRvVGY0QkFWUzY4c0FYYUpVdENGTlpNYk5DWWh5dWJLdUN3RV9vSXFwVW9EUnBtZUIzR01URzVFaUNsUjR5cE9XV3diR3JyWUVkTGxTTTBwejA2RTFic25D?oc=5",
-     "fecha": "2026-11-18T08:00:00Z",
-     "medio": "Tour Innovación"
     },
     {
      "titulo": "Minsal publica detrás de cámaras de polémica campaña contra el tabaco y deja nuevas dudas",
@@ -102,6 +102,12 @@
    "nombre": "Gremios de salud y públicos",
    "items": [
     {
+     "titulo": "Más de 100 organizaciones sindicales de América y Europa expresaron su apoyo a Cuba.",
+     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTjhYblNraUxjVHU2dzdLVHhZMzMxSjB1VXJrZ2UyR0dMWll6ZkJWUXlPczlFWHZrRW1yc1RvQVlUc1VxakpIdHhQMUJ0bkxBcEtEbmxuTUsxSEtHQk5CdnhZTVhDcGxnY0VPZFlrOWJzM19iMkVaa1JmRzF2emZ0aXBueTVvU2IyRmFJUnJvcmt5RW1xbWpUUk1yR2FZd2EyZWc?oc=5",
+     "fecha": "2026-12-31T13:19:00Z",
+     "medio": "anef chile"
+    },
+    {
      "titulo": "ANEF advierte que más de 3.000 no renovaciones de contrata debilitarán la protección ciudadana",
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0pBOVVhN3A0NzREMnJiZThYcmNhYV9laDJNa3J3OU8zN1dQeVlVM3luVU0xMklmQi14WmtqZ29JdG4tSkRPQmg5RlFXeVNob0dyMmNMaGhpMVVsVEpGVGF2eDRuMUZ4YkxhYldJbjk4b1Z3TW9SSC1jRUxVUHllbkN4cXlZWkZwS0ZJcmNqSFdsb2lzd0JMRFpuTWFrQ19WTGVTbHR5Vkx4Qmd6Y19SeFpzRjZ2LTlyN0Vpc1FQcWNaX2dSY0lkLU1B?oc=5",
      "fecha": "2026-12-30T18:21:34Z",
@@ -136,12 +142,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTk1jcWt0VU9LWmE0LVFKdFh2NTFFTUxxVHo4X3VVZER4N3h6S1ZrcDA2azFQS2JpODl3enE2OHpQWnh3ZWlPcDNfRTRUeU53dXZ6RTlOYS15TUlsb3VxN3JrVEdXVmpZMmlIY0lhaHV1eDBneTkzaFlQR1BfTHV0NDRFVGFjejF4VE1RV3U2WkZZaXloaUVWaXZ4by1RM1oxNHhaMG5LRGFldUM4cjJqOUZCSXJlVU1aanllaDhGQQ?oc=5",
      "fecha": "2026-12-30T12:08:34Z",
      "medio": "RioenLinea"
-    },
-    {
-     "titulo": "ANEF Tarapacá estuvo presente en el reconocimiento a docentes jubilados y jubiladas",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUF0Q1VnLWEtd2tYVnZRV1FwekU3Qm9HVHdIaTZ3VTV4R1JseDE5bGZ5dDllSDNXam9sSmdxd1gxVkROWm80ZzN3aGsyRDBiUnBpdTVnVHdtUFhRY1lGYzd5ZUVST0UxUTJ4N0FCZ0dGMHIxb2NDbXFLbXREOHd1dXBjbVFyVHZzNTZjVU9pVnpMT1J5X3gwVThESEQ1THdBMUE?oc=5",
-     "fecha": "2026-12-29T19:16:06Z",
-     "medio": "anef chile"
     },
     {
      "titulo": "ANEF Tarapacá celebró su tradicional Fiesta de Navidad",
@@ -186,10 +186,10 @@
      "medio": "Radio Contacto 90.7 FM"
     },
     {
-     "titulo": "FENATS Nacional reacciona al cambio en la dirección del Servicio de Salud Aconcagua",
-     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0w0dW10TXo0RlU2b0txRFo4azhEMmdNVzRRN1h2NFhMRGFpYWtCVnQ0enRRWUJRTkczZ3pYdHpOUUd5WWxEaldHRVRVSUFNQkRHRkdWQzlDQ2p6TnQ5N2gtM2ZlRS1ueU1GRnVpYXFndHY5Tjc3UFI0cnFHQUFxVnhjWFloU21VWi1LQ0QzaFBQdDBJcTJRLUNDMTk2QnM0b3lkTlhialFkUzdIWXJHUlNn?oc=5",
-     "fecha": "2026-12-28T12:14:00Z",
-     "medio": "Canal VTV Los Andes"
+     "titulo": "ANEF y asociaciones de funcionarios de Salud revisaron con el Gobierno casos de no renovación de contratas para el año 2027.",
+     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2Y0TmdFT2U2dmNXT2RUQXlEX3ZnSnpuUG9yV2xmR1NmTm5oT2J0SklLYk5wazZVMkxLUTgwQU9pTUhsS2dpREE2LVBKcUdMQWNNeVVqOGpZRlVHVHREbFZWSmI3TThhR21lczVRcUdoVzZxMnljNDhfVEJJY2tZWjUzYkV2cTRBZXhOa2ZUNnJvallSYmhyQ25ZUDZHRmJXZUJJLU5pTS1PbzR0d3hFLUxISUw0YXNRRDBVM3djU2NSUjJicjljQXVXZks3cmw1ZXI1MHpvWTJVTXJGMFpJWHVHZkZmX1RxREJrMXRJUmxLd0ZIbkE?oc=5",
+     "fecha": "2026-12-26T23:56:01Z",
+     "medio": "OvejeroNoticias"
     }
    ]
   },
@@ -197,6 +197,12 @@
    "clave": "publico",
    "nombre": "Sector público",
    "items": [
+    {
+     "titulo": "La Ley de Presupuestos de C-LM para 2027 entrará en vigor este viernes",
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXJYQTRNU3B1ZDBlM2JJaE9NWElTZVNqZ2JkSENJRkh5S0owUWFJLXdJekdUMTdaSEo3WEd0SW9OTmI3WkVJckpDTW1ZbzQ5cUYtTnYwdDlPclRibmF2ZVVUTHNtMjZRb3ExZmgxVkczb0UwX3k5bkgyUWFOUTBCLXdJR1ZQYjFkb1J3UzRPUTJBZFZtV0Vod3FITzMtXzY1N0lUamFEUVRtVFZZVUFyd3hfODbSAboBQVVfeXFMT002NEZadGs2RXhkVlBQNU1xemNWaFJHc3JHeWptUk9pcG40SVlZOVFBRVBiQzRzamd3aHZOZkpQWTJJNzI5S3Q3a0VTeVZqVmNtRkQtempaem1jYkJPZ29ONFJJaFAwTGd6OFVKM0lVS1F6MmszU3U4RnI2VnhVV1J6YnJOWUpVaTFXUU1TQS1JV1Q5WER6RXpEM2RBQWk5YWFwOVBueHNSZldScHdjQk9xMDNpazltY0hR?oc=5",
+     "fecha": "2026-12-31T17:18:00Z",
+     "medio": "LaCerca.com"
+    },
     {
      "titulo": "Así quedó el reajuste del sector público en Chile para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2FfMzFQcDgyXzVWczFiTzhaZndTX29udVh5RDFyMDNRb2NmTmhZUzVPMmdDMlVyQ1pDLS1NZ25ZWUVRN01lVktYZVV0R18tbjdjbmd0TjJpdVV2UlBzZHpMcGVzN0hrMXpwd1BmdUNSdUs0YTNaeVI0X3lEYlpNdVdDTFVJRWdnQ2JyVE9hOG1ENDBVTTFkMTN5US1mTFk3S2dKdGdVOGU4SUlweXY3WdIBxAFBVV95cUxQRzlzUHJFM2czTk9mVmdEN0ZiZVU3X3lxTk15c2U3dEZ1VHFweUxvdUNjcXlLZk41X2FPWlYxbDJFQVpuVnA5MEVHNnRQdWswOUxuTkxSWkdPOTNNWkFCU3BmbzlEZ3hqVm1GV3Fudl9lMzNYZzRGNzdDUjNIWDFUVjhMQVJMaUZkZzhrb2wtS1JDdUcxWEM3cEhNbjJZYVcxYm9sU1VuNTlYTGt4YkNmeTZZN0ZmSms2UW9FdjJJYjF4Qk1T?oc=5",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVEI4bDY3bDVvOG54enFtdGhTN2djTy1VeTAtRzBSNk91Uk1mWVljNXRxTkFLUFkzNDhFNWhVZ1FmdkxyZGhmVEFWcFhGQ0Vhd1Y4Y2ZYTUdESTZJZXo5SWtidUIycVo0U25CQ3RXVF9oTnI2ZVZ3UFFyTTY2WmU0dUFTbzJ2bmw3UzVNcUFSSWl6T1FYVDZMMVg2UDFjREFtTm9SQUJObHA3bDVMSlJtVE5aWUd2WkRNb2JKYzNycjFUM1ZpenJadkZ2c210OExWUkdxX2VHRVN0QjdGN0JIR2xodnVXbkE3UVR2MA?oc=5",
      "fecha": "2026-12-29T12:06:29Z",
      "medio": "Gobierno de Castilla-La Mancha"
-    },
-    {
-     "titulo": "Publicada en el DOCM la Ley de Presupuestos para 2027, con un aumento del 7,56% en Educación",
-     "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iUzlzLVB4VTZZRFRQbnpRcVpsUnc4QU9uSkIyMUhGY2t1ZnlwNDdVSnMwekZkTmVNaUdSUUZJQ25KSHB2QlVZcW1oeGtkS0cxcTVSS2lpNXRncUhQeTdV?oc=5",
-     "fecha": "2026-12-29T07:52:43Z",
-     "medio": "UGT Servicios Públicos Castilla-La Mancha"
     }
    ]
   },
@@ -310,12 +310,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd3NrN1g0dGRwOTJFaERJaGJYZEZ6TVFLdmd5clZxS0wxOWtaaE1PbUNoN2RKYXJaNVIwUDVsU2xqRW40cFRHZXhlclJmRVdEN09tc2hfRmFzUGM2OFhiOEJOSzZhdWhlNllVWWdyYUQyVkQyaVFOSG9TRjZkUVU1VjJiaWTSAYQBQVVfeXFMTXdzazdYNHRkcDkyRWhESWhiWGRGek1RS3ZneXJWcUtMMTlrWmhNT21DaDdkSmFyWjVSMFA1bFNsakVuNHBUR2V4ZXJSZkVXRDdPbXNoX0Zhc1BjNjhYYjhCTks2YXVoZTZZVVlncmFEMlZEMmlRTkhvU0Y2ZFFVNVYyYmlk?oc=5",
      "fecha": "2026-12-18T14:06:00Z",
      "medio": "Loncoche Informado"
-    },
-    {
-     "titulo": "Anestesióloga fue encontrada muerta en sector de pabellones del Hospital de Villarrica",
-     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1RpaDhKWnpVTFlPZVAxQzFacXRFMndGOWluWFZEYUpYNFZReVdhUVkteUNKa1ZVY0ZMSTJMSWlja3ZFLTlKaThtMlU1LXBTQlZuSDJnejhTRDMzM1k0aFdFZlNMWmJoanpnYzByRDhOOEZNcmRvLWVmbVg5LTFxR1hoRUllVjA5aDJtODRTbzh0XzRMYmtOUWt3Slhab1BPQmYtTHZlNE1pbGw0ekc4?oc=5",
-     "fecha": "2026-12-18T08:00:00Z",
-     "medio": "elperiodico.cl"
     },
     {
      "titulo": "Temuco superó los 62 mil usuarios atendidos con programas municipales de salud durante 2026",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
      "fecha": "2026-11-18T14:45:51Z",
      "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "Cesfam El Carmen de Temuco sufrió tres robos en una semana y municipio anuncia querella criminal",
+     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUZqUmVhSHB5YjBWcGZtaTVIMDRWTDZTdkJIZ0ZSSHFxUWVGTnVYaHV6TWdzZVN0WkJCMTJMTThNNEhSV2FNVlV4cHRqWUExQlY0X3NVR1NFQ2t2ejhFOVJUd2dBSnpBUGFBLTI4TTdyMjhjS0VCbGFoNHB2QVF4WTRDVEt4dU1mcWZfbDFhdzZCQTg5TlF2RUQ1RFRwRHpNVDF3R1M4V0wxZUdWQmRSRk16WmYtemdRRmhjY2NhLUZtdw?oc=5",
+     "fecha": "2026-11-16T08:00:00Z",
+     "medio": "laopinon.cl"
     }
    ]
   }
