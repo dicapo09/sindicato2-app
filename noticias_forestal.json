@@ -1,27 +1,39 @@
 {
- "actualizado": "2026-12-30T19:53:29Z",
+ "actualizado": "2026-12-31T01:18:46Z",
  "fuentes": [
   {
    "clave": "forestal",
    "nombre": "Sector forestal",
    "items": [
     {
-     "titulo": "Declaran Alerta Roja en Villa Alemana por incendio forestal y piden evacuar Fundo Viña del Bosque",
-     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZENROHh3WG5Cc19sQ3ZpSFlkM001eC1wR2ZDMjBwMlVJNk9WV3dDbFJZZTdSUW9iV1p6ZFR6VFVoQ2pKeTAwN1pyRHVkcmdJMDFsQWxQckw3NXYwUVJQc0JkT09KVDBBc2szemJLaEp2U2RXVzZHR3M4aUI0Vlc3Y21aN1J3QXBSdHhhLXVMM2VlVUpuVldsc2E3NGxXNEYwWW01em0yQ2t3Q2dGSkpPbERLZHZzQzFjTl9HU183UEhpQ2NFd1Zhb2ZndURSMFFYeHI2eFN3c0RVWUhxSXVyRmVoVWttRktqOVNWbnVNa0EyejFYXzd3VGRNWVJlX0V5OE5BWFJ5MFBQanFH?oc=5",
-     "fecha": "2026-12-30T18:55:32Z",
-     "medio": "BioBioChile"
+     "titulo": "Declaran alerta roja en Lampa por incendio forestal cercano a un campamento",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlJNZHBzdVlqeU5PaWlIZm9LMU0xR3d6TUNoSUtfbUJWOE5XWTluOVJ0akpRY1JsVGZndkE1ZEdfMDhYQU1mNlM0d1FiWGRkdFc0T1J0Z2VnNDhJWjYwdFVJV2hhRzFhaDQ5cm03dUlKTUoxZ1FsSmRMMXczZTJramxUZlBySVlrdHlnZ0N5b1RfYjlaVXVMMjR2QjB6M1p2b1dSUGphcHc1ajlSWjJaNF82SWxpQW5GSnRr0gHcAUFVX3lxTFBuWjg1b2ZYNHRsNERWanRoZU92ckdFcWFDUml2SXRDNmRZb2dLOUMxOXgycWJmMU55M3RCbHBhWmsyWGpxYVE4ZGhTVUhnRERYR2p1YWZyMzVkV3UydXdVT18wci1TVTVfNFE2M1VNTVRjcUhlcWRzYmJ6T2xpb2xXNDVscmhCZHIwdnFtdFlCT3NrWEYyR3pZTWphRWhEZVNXS2pZWDJfZW8yN3ZFbDU5bWlJaWtfeGZEQ2V1N0RZMGJOa1ZGQVlMdlk1VWx1dzFBeFBoS3RldDR4XzE?oc=5",
+     "fecha": "2026-12-30T20:23:44Z",
+     "medio": "La Tercera"
     },
     {
      "titulo": "Declaran Alerta Roja en Villa Alemana por incendio forestal y activan evacuación en sector Fundo Viña del Bosque",
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVVlejRRTzJWZll0eUZobExRRS1fLXRrbURVLWlUQUhvU2hjZ1htbTdUbEpTb09BS3ZQZjhSeDc3ekRWejBNdjBzUU1qNUtBVkJMZWdpLTVOR0didmVKNG1NQlJkcHhYXzREVzYwR1pYRmpXbFpJWWFxVFZ3VndrakVZR3pQeHQ3SnVYb2FnTjNWSGtXUHhYNDlHMHkySWZOTzZjdUVVQnEzcDVhYnJ4c2N4MlozTjIzTWFVcm1CRGp4MmJ5ZzRpZW5QZHJnS05FUWVDak5ZNzF2c2RBLWhXRUxEaEVnUFk2bzNZ?oc=5",
-     "fecha": "2026-12-30T18:08:56Z",
+     "fecha": "2026-12-30T18:11:53Z",
      "medio": "Epicentro Chile"
+    },
+    {
+     "titulo": "Declaran Alerta Roja en Villa Alemana por incendio forestal y piden evacuar Fundo Viña del Bosque",
+     "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZENROHh3WG5Cc19sQ3ZpSFlkM001eC1wR2ZDMjBwMlVJNk9WV3dDbFJZZTdSUW9iV1p6ZFR6VFVoQ2pKeTAwN1pyRHVkcmdJMDFsQWxQckw3NXYwUVJQc0JkT09KVDBBc2szemJLaEp2U2RXVzZHR3M4aUI0Vlc3Y21aN1J3QXBSdHhhLXVMM2VlVUpuVldsc2E3NGxXNEYwWW01em0yQ2t3Q2dGSkpPbERLZHZzQzFjTl9HU183UEhpQ2NFd1Zhb2ZndURSMFFYeHI2eFN3c0RVWUhxSXVyRmVoVWttRktqOVNWbnVNa0EyejFYXzd3VGRNWVJlX0V5OE5BWFJ5MFBQanFH?oc=5",
+     "fecha": "2026-12-30T17:50:02Z",
+     "medio": "BioBioChile"
     },
     {
      "titulo": "Informe exonera caso narcomaderas",
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2Q1a3NtZHVhRHZIbkdFX29xWC03UlBZLVotODlKSmVzcEoxN1lpcUNOcTNfYU1aVi1nUklObE90NFV5UjREaEJ6aDJBZFFjNXlEWmlhLVdSUk00T0lJRzllOTdyVDh0bzV4eF91R1gzdFhJdldWNkIwU0IyWUp2NHNfNk1iX2FEVlJrNGRSMFJNYlBrV1NHMm9GZ1p4TWot?oc=5",
      "fecha": "2026-12-30T14:02:16Z",
      "medio": "Radio Panamericana"
+    },
+    {
+     "titulo": "Rebrote de incendio forestal en sector El Retiro de Quilpué moviliza a equipos de emergencia",
+     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcHBSb2MybDU1ZGJLVU0xUEJpdjl3UDdNVTRHYTNVWDkzQ2FxcEZfcG42VFh2ZWFoOFFrZkhuak5kTDdjY3RzbGREZWstbzFoS3NLOEVSQkFXVENSS2tyLWlWazBEOE1SZXpzTVRIQXpZOExpRGF5YVJXZ0x3cF9rbXU3SkFYbXBXZHgyMDFFRDFGUHVQVHhiZHJPUW5Hc1djOTROcEpzaXJBazQ3Y0ZxV193V08yUzdRYzFXbENRUkllTlBkWW1PeG5xNWZCbVVGNU5jcnY3OHRDUGVLWXdzN0xMQl9jUC1rVHBrU2NYaVpMa09ZMExYN2pDOEloX0dmOURuclFB?oc=5",
+     "fecha": "2026-12-27T16:36:44Z",
+     "medio": "BioBioChile"
     },
     {
      "titulo": "Incendio forestal en Quilpué moviliza a Bomberos y Conaf en el sector El Retiro",
@@ -43,19 +55,13 @@
     },
     {
      "titulo": "Francisco Ruiz-Tagle, gerente general de CMPC: “Que Chile no tenga una ley de fomento forestal es un error que la Región del Biobío está sufriendo”",
-     "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQaGxrM3pUclh2WmQ1NUFzSkp1d1FIRll1NUZPLWk1ZTdEbGpYZ3RFV21rUjlzY3E1VUlxRExpQ0lrUVl3ak4xZXdnQ0ZJY2VIUGVWQS01TmlaS292cmpGOWp3ZnkwdDZCZVVOa1J1NE5NeWExb2FVRnhaZk8yX0NudEo0UjhidTVQQ2M0THpZSnpOUThoa2E4OUY5VlAzd1JSM2NOa0FnQjJHR0Z0TlNTNWpqalBocHFWTmFDemRYMV82dWpEV2FtdW9LbWtlUERtUVRScWdoaVM4SGNHOWMyVnJ2dU43U0dkNW5EOEd1NFNraDUxaGF4VXNuTEN1QnZvd0VDNFl1eWVWTEE3V21mVER3UlRuX3JDVXl1OQ?oc=5",
-     "fecha": "2026-12-06T08:00:00Z",
-     "medio": "La Tercera"
+     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRGswN2JpbldjYTRIX2dEaDBVOE5mcklCWVpuSEpCMVFhcTdvM2lfc1YyV0NYSGYzcncxazdQY2M3Wm93S2Y3NnduS2dYRk1ITTg1c243Uzh0ak43a19mRjlucWFPLVF4Z0xTSGFLc3hiNWZSejlBc1R6MU5IczlIc2IzZDU4TnpCamhZazFJTWtXV2pXMlM1X0VRNEp4eGc3ZmZQLXU1QVFyQ0dVM25lSVJYVlU?oc=5",
+     "fecha": "2026-12-06T10:27:10Z",
+     "medio": "El Conquistador FM"
     },
     {
      "titulo": "Víctima fue baleada 10 veces: indagan muerte de hombre en sector Forestal Alto de Viña del Mar",
      "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMzdhaFRoRk1vbDFRZkw5QUhBbEgxczU2b2VxdGtKWGRxR3ZMQnVFVGlmTnd4ZHB3aENtU2E2dWRWZVdIUTI1b1MwSEJ5YmlEYUMyck1IUGZrZ3M1QTJoT0VHVV8tREtERWZBdHg4SFV1S3ZOR1ZhMEx3TFk3Y1lkLXU5Y3JBc0RvWGFiVDJoN3NIQnpYY25vSmYwa1dsNzZHQ3ZwZUlGbmMycTcyeXZRVG9IN05XUHZHQUViRk9uNlhvZUFtenU1RGRZeW1CTEdMcFh4QXB1dUJLaGprX3JBVEo0Tm11aXh3ZTFWTW9Zelp4YWk2czBjMkEwd0F1Njd2N09ycFZObw?oc=5",
-     "fecha": "2026-12-03T08:00:00Z",
-     "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Alcalde de Puerto Montt evalúa querella tras incendio forestal en sector Alerce: acusa intencionalidad",
-     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZ3Fpa19XMHU5YzVBQXNDb3Q3djM1MmxmQThENHNBVko4TUprcXRTbkRYcDVoVXZ3XzkyMmFHZktDOGlQVnBpMkY4bzcyczJPRTVCN0ZyZUJBY2t6T09RbVl4ZEpoaVZpWHdSbXRoMFJrWmYyNWxiTDFPUE1oekpUSWp4X1NHcTlKeVdnY0RHbmJIR0RzU1JFRFBUSmJpV0N2OGNmSHVyRmRPRkhEbjFMRGlnVkN4RHZZWW9oRU96VEwzblRodmRoQi11bVBXc1czcTM3bHpkcmJpS3NFZlJHZEl4SVQwVzlJbHlMRmxrenp3cjdLOV82c2NuelRJUzY0eFJEZEg1WDFTVFVDVEpCaw?oc=5",
      "fecha": "2026-12-03T08:00:00Z",
      "medio": "BioBioChile"
     },
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjVCY3N4NTE4bVRkWjV1NTZ2NDBUeWE3YWJUajJMYXFsTnRmTXU2M0hIVjE5NFBkWEtHRFRIXzJXU0o4TlBmTzZodldveVVlVkFKUEQ3WS1kN1FZZm9hclNTWmFrMkxqZXZ3emx1d3JzejlJNkdjdmtxc3ZzNFpwelZudzV0UTc4djJubTVDQkl2cV9ESHg4QjZ3aEhkLXBVYmFwYm1jOVBDVU0tSjhqc1p0Q0V4Vm05bWRseEZfOThwdlF5LUwyUTA0b2w2dWFWaVppVkdqcVE4dw?oc=5",
      "fecha": "2026-11-18T08:00:00Z",
      "medio": "Canal 9 Bío Bío Televisión"
-    },
-    {
-     "titulo": "En medio de complejo momento para sector forestal se realizará la versión 2026 de la Expocorma",
-     "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMWlkaUhzd05qYjBoU3dxdWFHTkVtUDR6TG9ZTlpkTkNEam5vTWZOMk1JRFR0djhqajJYMjEyeFRHZVhIQUtYZExuUVU2TU1ZaGlIN2tVR2xVb2VZanIwSTFQdmhJd016Uk9ZdlNDTU9QeEh3b2cxMGQ1bFdHRU9uSjQwQkNyTlpjWkR6V1RuakFtWm4wbXVTejYxdFdNOTVRTzIycnhVSU1COUMwd1lZSjNjTk5wU0RpN19KMUhqME9xdXR3SENsQVNWU3d2UTdoZXRNZjlTYVozeWd6Z1o0YTUxdG9SQzNqQ1lEWWg2cUFOWW9QUzFCbklfYmdhSEVIRms1eWFB?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "BioBioChile"
     }
    ]
   },
@@ -234,12 +234,6 @@
      "medio": "Araucanía Noticias Temuco"
     },
     {
-     "titulo": "CONAF ADVIERTE RIESGO DE RÁPIDA PROPAGACIÓN DE INCENDIOS FORESTALES EN CINCO COMUNAS DE LA ARAUCANÍA",
-     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbFlrNUZFakJqUm1Jc01CbDBPSFVhSmlLRzVCLUljS2d0NGc5Mk9OWVRZckYyb01nTXNZZFRQdnZucEJaaU51WlN6M1o4bzBtTXdNSEdJSDBvVVZ6RmZyOThHbXhUNWlRUGh4THVmT1NxdmFha08zTWJGWUNYSUQ2cVNVU0RoTFo4Yk80NHN0TVY0OFpqOHFDYzN2VExRQWVORUdnZXdYUVF0a0h3TkdtdGxPTzI3V0w3cFhFYW45eERPcHBHR251Y0x3UG53WEVna00tZVZtSE1ZMGNpY0E?oc=5",
-     "fecha": "2026-12-27T20:01:14Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
      "titulo": "Directora Nacional de CONAF aborda prevención de incendios en La Araucanía, seguridad y desafíos de SERNAFOR",
      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT09ZOF9Nak1LYmxtc0pTV0RKdFhDUmM3czRWc21sOTNBaGo5TmZ0LU5lek1LenpxNVFUZDNMQXFwam1ra0VPZE1yNUJmZG1TMmhNMnJ3S1ljRkdVY21sb3VRcHZhWUJhQmZhMHRYWnZtUVJSOGpvc20tZi1CaFJpZ1RWQ0V1SjRUdy1HZVhSaGNpaDhlRlhTZHppZlNpMlUyQm9ocnNSS0pIeU5CcXI2bmdBRkduRkxiV1V5Y2hEeXJPbGZPNU5tVDZjRzJqWEJrTGcyeUJNZmhJaVFPU3BpeUdwTkdYYms?oc=5",
      "fecha": "2026-12-24T02:32:45Z",
@@ -264,16 +258,16 @@
      "medio": "Cooperativa"
     },
     {
-     "titulo": "GOBIERNO REGIONAL LANZA ARAUCANÍA ALERTA PARA REFORZAR LA RESPUESTA ANTE INCENDIOS FORESTALES CON NUEVA TECNOLOGÍA",
-     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGFCeVlLNWVfY2pVOWJWQTg5dGlwNjJ1d3Z0S3NxZGtIWVByb1VIMWVXS21IckN4N3R0bTBYTjlNYkd0ZU8zLXNPQ1hjNnR6SHd6UWdReDc3bW44OEUwNi1DV25iUmF1TUxLRExXd29VNjRId3cyazVJZWQ2OV9qUE1qLXdGamZ3UTUwQnBDODRTbS1vTHdSQWVsazBNZTZzX1VnUlA4cFdWeUxxV1BkaDRZNTdvS3VhYlU0VlgxOG9mWS1sclJjM0tBaGJtTkNVWVhMQXoyS3ZRLWQzUjlxVV9QNTI0ZFRCbTBaWW1PQjk?oc=5",
-     "fecha": "2026-12-10T08:00:00Z",
-     "medio": "Araucanía Noticias Temuco"
-    },
-    {
      "titulo": "La Araucanía lleva un 56% de avance en cortafuegos de cara a temporada alta de incendios forestales",
      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdU1xRHZqcjBCUzk3S1c5VGUxeXVNeHlMdFU2NHhlcUxMTlcta0lfd3dCNUZZQ1VrNUJESExEcC1FLWk4R0JpSGZxSXU1bzI1aFRocXhyQU9Rb3VMTF9FVFNiQ2l2T2pvTkdTRUNveTlsMWhZUFRjNE9Ba1BYUFMtcUhRQkZmLS05Y0Y5dHpMTUJmdUxReTAwWEQ2VUZUcWR6ZFhzak95QzhaQk1wVmdTbUluY0Y4QTIwOGEtZzFlc1o5dWlHUHN6azdHZGZQLTZNaERGcHJyZG8?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
      "medio": "Atacama Noticias"
+    },
+    {
+     "titulo": "GOBIERNO REGIONAL LANZA ARAUCANÍA ALERTA PARA REFORZAR LA RESPUESTA ANTE INCENDIOS FORESTALES CON NUEVA TECNOLOGÍA",
+     "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGFCeVlLNWVfY2pVOWJWQTg5dGlwNjJ1d3Z0S3NxZGtIWVByb1VIMWVXS21IckN4N3R0bTBYTjlNYkd0ZU8zLXNPQ1hjNnR6SHd6UWdReDc3bW44OEUwNi1DV25iUmF1TUxLRExXd29VNjRId3cyazVJZWQ2OV9qUE1qLXdGamZ3UTUwQnBDODRTbS1vTHdSQWVsazBNZTZzX1VnUlA4cFdWeUxxV1BkaDRZNTdvS3VhYlU0VlgxOG9mWS1sclJjM0tBaGJtTkNVWVhMQXoyS3ZRLWQzUjlxVV9QNTI0ZFRCbTBaWW1PQjk?oc=5",
+     "fecha": "2026-12-10T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "La Araucanía refuerza la protección de sus comunidades educativas ante incendios forestales con programa Escuelas Preparadas",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2gtRWJLRXRaeW5SYzFfSHJ2dHFXbXRadXFXcXY4QnAwd2hNUGN6eGJjcHhzWDlwYVZ2OVR3c01YRTFrX2pUdEpydW8wVjRZX09ES0dUNlhrY1lVbTByRFZTUjFEelhZcHNyVTdKMDR4V01CenZ0Nzh6TUxwNDFoVEwyZXF3Zw?oc=5",
      "fecha": "2026-12-08T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
+     "titulo": "LA ARAUCANÍA REFUERZA SU PREPARACIÓN ANTE INCENDIOS FORESTALES CON CORTAFUEGOS, ALERTAS Y EVACUACIONES",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUW02ejdBZmE1NGJLdWJyd1BMMHgyNlFnUk9sYVhGX0RCd2JLNWlsNzVZdk5PbmJtVWwxeF83RDN3bkhJSmFGTWhCSlliQ0VHN01MS2hITnl4NWp4YTRvQVdKa0J4NVhIbWtwUG0yakkzVFJnOHJnZWRlWUwyajRTUjhwbjJ0X0U3aG5NNnhJNldHOGhCRlpZakFFczZsVGN1LUNjdWFqcEhtdEZpVGRVaDRlVS1sSFZDZFBzeUVGeGR6MHZvd2JFSVhlcjVpUHRNTEhWUkRTcFNHVjMzc3Fn?oc=5",
+     "fecha": "2026-12-07T08:00:00Z",
+     "medio": "Araucanía Noticias Temuco"
     }
    ]
   },
@@ -354,12 +354,6 @@
      "medio": "Economis"
     },
     {
-     "titulo": "UGT Ceuta reclama una prevención forestal permanente ante la ola de incendios que azota España",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaEtQQXFDRXdvNGthSGFHeUM3X2VKN2Zocl9LZ3o4QWk5MGpNM1JBM1JUR0hXR1RKckFEWVBPN3M3cjNjTE0wZzhzR1pBc2JuampZUHNKeEJOY2EzUzljalJRNXRrV2xDeFYtc1Q5djdsM3hkVklSb290OEpJRlM5NXlTOFBXTnd5Zm1XU3Jld1BnRVZQLVFHV0xwczB3dEFPOFV6aVpvNE01VGdDTnlVbVc4WlJsdzVKb21aa1Vjd3cxTjczYUllRDdEbjhLU1M4d24xSVFKaG01X20xWlB30gHkAUFVX3lxTFAyMjUxZzJDVnozR2w4OVBkWHBycE8tRGlKSGdvRlFVRjFGblF4OFVwR1RRQVp2VkhYTmcyQmJvSnhxX25GcVViZDdmTEh1amN0SVFSeGVkTlplMFY2UEJwT3l0WnhIUjhWWTlRTF9CbEI2cjZSemRIUDdMMDJCamRsOUIwVFhMV3V4S241Tm0zcmI4bk1NVGMxT0Zab09icWNuNF9ldVFiODA2dzRRT3pmOE1yNldNY3ZHV2cwb3Y0RWZ2emwxZVBfWDh1cHViZ1lvRVh3SlNhbjNnNGpIY2hjR196VQ?oc=5",
-     "fecha": "2026-07-25T07:00:00Z",
-     "medio": "Ceuta Actualidad"
-    },
-    {
      "titulo": "Conflicto laboral en Forestal Arauco: sindicatos denuncian despidos y precarización laboral",
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVk9obHVYQ0hUcTJZeHZabW91SDBwcGhPb1RjU0dKVTNFUF9RbmU4NDI2VVJNVWdHOWotMkZvemRaclFHYWVwNEZORzdJNGtxXzhoVUQzUjNnQU92NlFpeXhLMmdIMlNTVWFOS3p6ZzRhWUtkTVpOdXJHc3o0ejhFM2F3QXJIUXlZZnJtWm5SdW1lUQ?oc=5",
      "fecha": "2026-06-30T07:00:00Z",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLVhUR2lhdmMzOFFHclo3d1BWQm9ZOXNhQkpuUHljWU55NFE2NTBYZVpQa0N1bnZzR0t0MlNibmdoQlFjaHdDaHFfR0hKOXZIX1NIdHFHdjJEanhxWTFIWUZiNnVlT2Q1WW9QQm9MNlNfR2V5ZnpYQmhtUkJGQ1ZMMXVkdTd0b0FsbkJsMmtXYnF6UXVPSWNWWUU2cFVHeE1CdFFTbU9Yd3F5cUc2MlpaOG1nQThoLUdacjVqZUVuM3REbHBoUFk3VW1OVUl3RTY0dWg3STBTMkc3Y0Q2RmJmTUxNeUdXaHp5dzZ3?oc=5",
      "fecha": "2026-05-01T07:00:00Z",
      "medio": "Periódico Sierra Maestra"
+    },
+    {
+     "titulo": "Oposiciones. Distribución de aspirantes para el examen de la categoría Bombero/a Forestal Conductor/a",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdzNxYUZsdVNGbDMzUG54VVg0V09tSUdiRUJEd0cyVHpJX01xZnEybVRhSWJwNEU0djdDZHUwYnlUQW9hZDM1VUl2aDkzdW10czVmTFdKM3NNZGFaSDRnMEJ1bDhyT0ExZG50WXVyRUdGV09xRjd3b1E0VWZwcXhyRGVKcmczelpta3JTNmhEbThYd1dXS19Ta0F3Q3NlTERWTm1nRnNGTE1BT09paVNIVXZEZGpsdkZtc3UxdE1NdS1iR0dYOG1HUlJXSXVlQjNKUHVqWHJSWnM0UQ?oc=5",
+     "fecha": "2026-04-21T07:00:00Z",
+     "medio": "SGTEX Sindicato de Empleados Públicos de Extremadura"
     }
    ]
   },
@@ -400,12 +400,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZWhsWFd0czFqVDMtbk5DRjg1S2todF9IdFZQWDJJMnM2V1JHM3dUR0YwY1RUblpmbWl1Q0dTUGRDOVI3QTlzSHAzbUEyT21Gc1ltVjJWTG0wWWFta0NLYUVuMGJMSnc2dXVOc0gyZ0JnNnlyU25yeXF6aVVzdFZ2T01TUTUxTjR0X3JuNi1wTFViOVVHY0VqcEp0dS1BMlEzTlV3T1dzNXByR3U0ZUdZRjhfMFk0bmZyZmZ3?oc=5",
      "fecha": "2026-12-29T21:28:46Z",
      "medio": "Revista Digital Minera REDIMIN"
-    },
-    {
-     "titulo": "Dirección del Trabajo suspendió labores de 72 trabajadores del comercio para proteger su derecho al descanso en el feriado de Navidad",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oRzQ5SDRvVUdSQnQ5R2ZzRzdpWmZ5UjNjdmx3OWhCd1BoUjBpa245SmFCSDBSMmk2VDZEZ3NwNHVWZV9ROS1pOG1selJnNVFFS3UtWDV3VS1YR3hfWW52WHV6d3BxNms?oc=5",
-     "fecha": "2026-12-28T15:30:12Z",
-     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Ley de las 40 horas: el riesgo de trabajar más en menos tiempo",
@@ -440,7 +434,7 @@
     {
      "titulo": "El Gobierno de Kast propone revisar la jornada laboral de 40 horas semanales",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblZVRXgxYTZucTFCMnFhd0p3THJUd0cydnY0eEVDVUVDS2VMWkFBLVVyUjVLTm9YbUhOUV8zZ3E5Y05KTlZvbHlOUXJYSkMwOEdITV9ZSGNqYlBNMUtabTFEdkFxN3ZHRnl4dmZSQjJIOUdQWFNpMTE2RWNvX0pWX25HMFR4ZEl0MkpLTUJNNzg4WTlOQWI1YjFUODh5RExvOFBtYTBuNGJNMkFwSF84NlhhUnJ5d0Y40gHMAUFVX3lxTE54ZTRpMWlmaDdzc0Q2S003TG02bUJibmlVZW9DMzZzRDVVRDVvYXYzWXpyRFE2UTI4UkhYNjQ1d3NvOHkxTXVrU0p2aDlQUUVFaDI4OGN5anZKTFpTZlUyVFdrMHhtSkV6dXpkWGVpOG01SlBQdi1HZUtxWnNSMjN6Um4zNFBwWDRkVjZla0VnMkJOSUdLWVpqbWRGOVNrcGRJYVM4WnhZMDdLc000S2c3eHpwM0xqSjlNTllIODFnS0YxZ3ZUZ0x2Q2ZPMA?oc=5",
-     "fecha": "2026-12-20T18:00:06Z",
+     "fecha": "2026-12-20T08:00:00Z",
      "medio": "EL PAÍS"
     },
     {
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
      "fecha": "2026-12-13T08:00:00Z",
      "medio": "En Cancha"
+    },
+    {
+     "titulo": "Experto propone un \"gatillo económico\" para postergar la llegada de las 40 horas laborales",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3g1TFYtWkg4RlZBOTlqTVV0cnJ1Y0RGNWRtRE1ndHg2VnRUNG8tdTRQb29ycWQxSm1MOURxaW8xclRHYm1kUEZjQ0hUZWx6YkxoTUNYLXNSbzFlRm5DZHgybUpjWU9JUXVxRzlaTnlPMmpjRkhRTHpfNWxsODN6VlBpeDJ1NjhWUDRpbTBKRzZhdnJCNFhfRmdBX2p1alFScXNwQ05OMlJyR0UyU05PUVEtTDZ1ajl2clhDRlBEeFZycEVBbUszUlhwU1NZVnF3REx4ck5YOTdmdFlNZ2k1ejhpcDHSAYwBQVVfeXFMUFdKSlBjXzJVUloxOVo3cnRzOENlNzFweElrdmFUeFdCeGJNM1hfR3JrRWd5REdNZ1JJcDNqZVJ2QkM3cUxSY2pha1B4RmxfbmN5MnB1ZVUteUhnQjlNaXk1Y2tORllVWGtYRnExWHgySHQ4bUp5cVBrTzNuRUFGNWdXWGplQzVTY19SRGY?oc=5",
+     "fecha": "2026-12-11T08:00:00Z",
+     "medio": "Cooperativa"
     }
    ]
   }

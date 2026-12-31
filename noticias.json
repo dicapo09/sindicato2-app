@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T19:53:17Z",
+ "actualizado": "2026-12-31T01:18:34Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -168,6 +168,12 @@
    "nombre": "Minería Chilena",
    "items": [
     {
+     "titulo": "Anglo American designa a ejecutivo para liderar la respuesta ambiental y social al incidente en Los Bronces",
+     "enlace": "https://www.mch.cl/anglo-american-designa-a-ejecutivo-para-liderar-la-respuesta-ambiental-y-social-al-incidente-en-los-bronces/",
+     "fecha": "2026-12-30T20:01:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
      "titulo": "Anglo American anuncia fondo de US$100 millones para afectados por descargas de Los Bronces",
      "enlace": "https://www.mch.cl/anglo-american-anuncia-fondo-de-us100-millones-para-afectados-por-descargas-de-los-bronces/",
      "fecha": "2026-12-30T14:59:00Z",
@@ -220,12 +226,6 @@
      "enlace": "https://www.mch.cl/gelum-resources-identifica-tres-posibles-objetivos-de-porfido-en-proyecto-ubicado-en-la-region-de-atacama/",
      "fecha": "2026-12-29T14:21:00Z",
      "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "Proyecto La Coipa y Purén: Kinross finaliza proceso de Consulta Indígena",
-     "enlace": "https://www.mch.cl/proyecto-la-coipa-y-puren-kinross-finaliza-proceso-de-consulta-indigena/",
-     "fecha": "2026-12-29T13:02:00Z",
-     "medio": "Minería Chilena"
     }
    ]
   },
@@ -243,12 +243,6 @@
      "titulo": "Pacto Global Chile revoca reconocimiento a Anglo American y deja en revisión su participación en la red",
      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVdKRFpYTFMyNWYtTFoyUkxPeU9zMmQzdGR5RU9tSXZZUXBfcm9FZWROVm1HRWVOcVJNUEFhYlhiYnpLOEVUdTFramJpV01DUTlGN3FJZ1dJVnZ5bjF0QXlIRndYY2lYakZHS0lHaUYzQ01FaEx3b2tnSFhZaHNVTEVTT3VqZnF4TDB0WE5MNGRHV01PVjB0TkpqQlJ2bUVsOGNjVmJSaUczV2VWRGdMZFVyUnVteGdjR2hqRDJB?oc=5",
      "fecha": "2026-12-29T20:35:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Codelco propone bombear y reinyectar salmuera en Salar de Maricunga",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdXMtM2p0WlIweGpjR2xPRVlHcTB0dFhYS3AtT1hyVVowUnBRQ0Q4OUhLZWZjYVN5Z3VvWUVBQms4NXMwMnlrSGIwenlUdEV5emRkZDNPZFUzc0x5MmphMncweUlWekJfaGotVjduNVZfcUNyd0MxQS1sQ1UtTE9KSE9vWXB2X0VITVlYSldsWmwtRjIxRmJlUzFUZHEtTDkyemQwTHRSdlR2eDZIVWZ4cTJzSTF3Um5OMEVZVC13?oc=5",
-     "fecha": "2026-12-28T18:56:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -322,6 +316,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXBnVS15dUxvYU9HcEQ1b2hDTURrUlFqSEVWUGVjcmY4dTRZSElYTUVVSHEteERrYzlsaEhkMXZyaE5ZQ0xNS1BmbTgySTRZSTRjdVVyQ19NRkptVzgtWkZqQmRXcklfajVoaGU0c1o0SC1uVkY1WWdoS1NHNzctYTNuUXQyZ2tRTnJyZ1JIcVZ4VnV3WkFtMi1UcFBVd2Qw?oc=5",
      "fecha": "2026-11-11T08:00:00Z",
      "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "ENAMI abre postulaciones para su programa de prácticas profesionales 2027 con 80 cupos a nivel nacional",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSmZOM0dlSTBiU1MtWXhMcUlhSXhKZHgyODRfa3BqTGRycGlyY0c0RUhHZVhyQldsUmtrSjZKN0hPelAxMk5lc0czbk9wYzNQWVlXM0Z6NVBEZHZqX3JPalpLcS1hc2dsaXFJQlZNQnhDWHI3bHN0MDNCaXIxQnFJSEY2RTliSkRVWjdnU2lpUHBnSWUyVk16R3NNVTFqSTB6NUxwZkJTTWEyazAzclIzNmMwSUtOb0dUWm1YQWJVc29CakZfSG16cE0xMnNVNk4wT2RHM09sLUdzT20wbHYwV0VYMzFmdkpudkdkWkF3?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "Reporte Minero"
     }
    ]
   },
@@ -354,16 +354,22 @@
      "medio": "Interferencia |"
     },
     {
-     "titulo": "Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
-     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZIRFEtb3Bqc0pXOWJ3WWxwcVpxaW5UMWNNSU9zeGliZWh6TW1JTDhaUWR4T1RwVm0zMExnU09yQ1NUd3ZFZEpMMmRBRWhXQzNQRTZ6anVqcG5xZHlCMFVLRmpaNGlacTBqYldpRWRLYS1ZYVFQUUJZampEbjk1cEh0c1ZXWGxXVTI0cWVHODJadEVKVEU5MV9wdGVnM0pyVlpkazZhRW1KLV82MmU0R0RnSUNNZDJJTUx4b0ZKS0kyaXl2WWtVajdYbFgzdmhHN2lXZEFxMA?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "El Desconcierto"
+     "titulo": "Aysén marca un hito histórico: 95 estudiantes se certifican como Monitores de Seguridad Minera",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXNOUERpN2hNNzBrZ1dwUlk1MEpGRVNQQmtNNU1UMUhuOFpNaml2UzZrYVJ4SjJXcmlBN0poR0NrUGtqUmdiUG1haDE2UkNqdXBORmVFM2pFcXd0dk40anVNTllzb01MQ0FnZ0hhZE41MGJZLUhVWWFrMDVrVURWYlMxM1VkZGJXWS11RWVHZ3NlM01BOURqRTFKN0RRQjdLSFRWcDB2Z3dhOWJKOHpjSXhVZXc3VmhUWUdVSWhXVl82eTVSdXdkctIB0AFBVV95cUxOYS1xM2s2bTJwbjlncWNpUVJmckRtZXlhNW1BRnluOGtlM21BckxMMS1VQWc0dzZVRDFnUFhqV3VhUll3SlpRd1p0UjdsdGtpdGVxRnNNSmE5QnpVOUcxdFJaMVpQVWQzVWJwY3pBZkk1OUYybDA4SUdZUGRvODNuaDNqdUpOVTBOamNrRzZySHhlcUcyYnkyR3JQV3FNVkZXTTExeG4yY2s4WDZNRXc3TzdLNUVmSmdBc2hPQ3c5cG45c2hBQ1pEc3hhU21SRVNs?oc=5",
+     "fecha": "2026-11-20T08:00:00Z",
+     "medio": "Radio Las Nieves"
     },
     {
      "titulo": "[El Desconcierto] Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVGg0WkRSOVo1dG5rcGNGZC1MOENBb0NjcVlZek9Tek5mdGdJSFpJUWtGUmFqZkx0M2VwcTNRZUlQSnVmbU12UFlrUUJ3M0g4YUota1VQV1hRTmxNSUxBa2JyNThjb1Via3JKS3ktZUlrVUwtNjJ3d3dubVNmT05xVkxRN1Q5R1ZITzhzaENPazZiSUROSnV2ZmxDWTF0TlpvakhvVS1GcEpEQXU4Q05EU1MzMFJvRFRuRktpYjg0a3pYNzJaSkw4V0JyTjVqeU1SbExmQ2dn?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "Fundación Terram"
+    },
+    {
+     "titulo": "Avanza interés por minería de oro detrás del Parque Nacional Queulat, ícono turístico en la Patagonia",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZIRFEtb3Bqc0pXOWJ3WWxwcVpxaW5UMWNNSU9zeGliZWh6TW1JTDhaUWR4T1RwVm0zMExnU09yQ1NUd3ZFZEpMMmRBRWhXQzNQRTZ6anVqcG5xZHlCMFVLRmpaNGlacTBqYldpRWRLYS1ZYVFQUUJZampEbjk1cEh0c1ZXWGxXVTI0cWVHODJadEVKVEU5MV9wdGVnM0pyVlpkazZhRW1KLV82MmU0R0RnSUNNZDJJTUx4b0ZKS0kyaXl2WWtVajdYbFgzdmhHN2lXZEFxMA?oc=5",
+     "fecha": "2026-11-17T08:00:00Z",
+     "medio": "El Desconcierto"
     },
     {
      "titulo": "Director nacional de Sernageomin visita Aysén para reforzar fiscalización y seguridad minera",
@@ -409,15 +415,9 @@
     },
     {
      "titulo": "Organización de Aysén denuncia ante Cancillería visita del embajador de Australia a proyecto minero Los Domos",
-     "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTHBzSDNyei1ZS0JuUHdfU19zU3pvUU4ybTFNNzlmZjBSSjhNTVJKcmZ1VDdnMm42dzlyTDRlazNJRE45Y2M2WDZNWUlueGM2MjczYjJQZXItRmVfVXg2aldfOWM4enI1QnBRcFB5TnBtQmEyNUhPNEJXUnJWSDMzYlRsWUFCdVNDZEN5NWxyanhFb1lxd0pFX3pkVHNuMWUxOHJZa0Z2WGJvUjJOeVZ5TkhVWndQQkl2QlVuamlSNlhfd0dZZWhmS0FHQjNSclNv?oc=5",
-     "fecha": "2026-09-26T07:00:00Z",
-     "medio": "Insular FM"
-    },
-    {
-     "titulo": "Estudiantes de Aysén podrán formarse por primera vez como monitores de seguridad minera",
-     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT3dCeVFtSklnMVFnR01PR3ZCMjJnSThRTTktd3RGUHVSQ0dkRWhSYVlrY0YzVC1LZ0ZiR3JpZl9jNkxnMmNjekxrRDZQMEo5YXBCT3BKVk1TanY2S1ZQdmxFbnMzTjd5WDBmVFliNGFTRlRZMmpySlFuUzBJZmxDN1NGLUdmNjhpNlBXbzJkOWRGbHhIOUZuSnp3N3B2aGdpZHF0NjN0R3RVTTBlWG1wZk1ad01YdWJTelhNZ1MzWVpKV0dSNGxCMDZUdkd6ZUZUWUlidVJBaWNpaXpxU3dDVlV0Zw?oc=5",
-     "fecha": "2026-09-22T07:00:00Z",
-     "medio": "Diario Regional Aysén"
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdGZsQU1oQko4bk9HMXlHbXlZSWQ0aHRNaHFtV2N4elZkcUsxNUNXVU1QalhCS2NXTVpjRlNaVFdRWmRRc0Q5ZTRUS3J2ZWx3dnlyZkxlTmdwbkRJN0VjWUVtQ1RJb0RHSGUwanF4SXpZNDlfVEVCQ3hfYTZPWS01ZXI1X2FfSzlwa29DeTcwdU44ckkzVkx2dEhTRlZKMWpfdmRISjhPbTFNN05HOXlYb3Fyb21XNXN5TTh6WEZ1cHJBTzdlUGIwUklNRDU0Wk9WNDR5ODcxaUdNTE9rZ3Bj?oc=5",
+     "fecha": "2026-09-25T07:00:00Z",
+     "medio": "El Periodista"
     }
    ]
   },
@@ -468,10 +468,10 @@
      "medio": "Cooperativa"
     },
     {
-     "titulo": "La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
-     "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVTVwc3Z2aXdtZUFjOEF5MkdkOXdIOUpTMWF2LURlTHBUSTNZb3FFTVhaalhNWUF2aHhyZFZBbVhpall4cU5XQlZ3N0N1LWVTVF9Jd3pNSi1VaC1qX1RzSlJzYl9UY2tSckU3b1FpRGxEWXVZbko3aFVTV2g0WEQ1UkZtaENLaXdlMlBDT1F1V2tfbFBVNFdmX3U5N0J6cmlUWlNyX2lSbzc1ZTY0WjZXUEs3QmFRRUhxSVpWdS1vSXpUdmVwek5WeV9McEdtTF9EdkNRVWVIUzhadkc5dS1wT09TbnRTbGNnOUo5Ty12WGhWZ9IBjAJBVV95cUxPNnJZN1RVMVl0cmFuZ2ZNZlh5Ql8zUnVYVkNKNTNNNGQtVFJQTUFHbWFxVWNSYWktQmRIWEQ4RjhQOWJJZ1VocERRc3VhU2ljZWdRWGQtOWw3cDRzOEpSTm9wT0YyQUJDOG1ZaVdpX1hMdDFMdHcyUVJYcXFMRy1aZ2x3OTdzT3Q4Ums2VXBzR2s3dllaZm1nVm1SSWI3RzdBN1BYc2pwdWNjbkFkc3dMMk5nWk15Ym05LUZUa1hpS2t3ZjV2R3BtLUhtTzEwSGF1YmlhcWNEQWd1TjVtQV9FUS1laXA4aTdBeFNwamVDM3ZZRV8tTWdkRGhRTGI0VU1kZk01M1AyXzE3eFFt?oc=5",
+     "titulo": "Chile.- La mina chilena de cobre Centinela va a la huelga tras fracasar la mediación sobre la equiparación salarial",
+     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVZ4VC1OSGJvcmF0d3Y5dVI1SVJjSDktS2NJSXRfY2xUaFVZQWFSQjREeXhHZWtnYURYTDItVjNlMjkxaHdoREc1SDJQeThBQmRjbTl5dVVHalZOTzd1alJSYWNqc0Y3MHUtLTZERUJZYUEyZ05ZWkludV9JcEpNNlpRejB2Z3ZiS3E3WHJCNEprdGZaNm1yNF9feDNWQy0ydmNQcnkyOE9WeGxTc3dLejJPWVZSLXRPczIyNy1Idk1ZZ01OY0ktNGQxNWlhb1ZRX3VwRWQ4MUhjUC14aDd2U3I1Yw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
-     "medio": "Infobae"
+     "medio": "Notimérica"
     },
     {
      "titulo": "709 trabajadores de Minera Centinela inician huelga: empresa asegura que producción no se verá afectada",

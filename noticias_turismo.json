@@ -1,10 +1,22 @@
 {
- "actualizado": "2026-12-30T19:53:34Z",
+ "actualizado": "2026-12-31T01:18:51Z",
  "fuentes": [
   {
    "clave": "turismo",
    "nombre": "Turismo en Chile",
    "items": [
+    {
+     "titulo": "Humberstone y Santa Laura exigirán credencial y cédula a guías de turismo para entrar gratis desde el 2 de enero",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTUVPVFlCUXZteGR4UFhGOTZwWHVCazRaLS1oZEFEcGVfcFczNGhnSWx2bWdMYi0tb1FpaXU3THUxOVJabno0aDJuNklYUWE4UmFDclVCOUg0M2gwa2pYTXd6Mmxya0dxU0FRWkk2d1JRbU1JMkZCTjFBWTBYQVJiMTVNV0NvRDBsSldxVGxFNmRTaGt5dzBKS2w4dXIwOE9nMzFiTw?oc=5",
+     "fecha": "2026-12-30T19:35:52Z",
+     "medio": "Radio Paulina"
+    },
+    {
+     "titulo": "“Proyectamos 26 millones de viajes internos durante la temporada alta”: Subsecretaria de Turismo",
+     "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORzhNYUdIRnBkSm1zdHRTWElsLWtkUE05UnprbWpDVE8wV3JDc1Y1N3k4a1VqcWpfNU1nN2hqb3MwVVBQZGxTSl9OZkdYaUhOYlFpcm1MUG11UWVabmxRWVBLUnM5Q2VBS3l0R3FZVTI4R25Zb0ZLZkxpWTBUdGVyZzF3Zk9CM1BQWGlqYzFpMkJFeW1fZS1odXQtXy1vckxELTJDNzlGYzZRejNaYzg2SlZVaV91VWl3MmtjeEExSkZ4ZGowYjFzTWxNVnZ1ZVZKSHJQQnhaVGVPUHplZ2fSAeYBQVVfeXFMTmlRaHJ3MU5xX0lFbTdrX2toT2QyaTExTTVXNHp3Y0JRMTBVM0xzWFoxUmtqdDR0ZlE1S1MwNUFrT2VmS3huN0IyOEZ0bEVtYlViV2RMTEV0a3ExVjVQX0huc1FQT2hUNS00TDltQk11X1d6S2xkTkhwZzQyVGV2UG04TUd3ak1QZFMyS2xSTVY5ZWw3MUs2VUh5S3NfV0dkOEVpcW56ckhfaUhmcUQ1SndKZ092X2FoVG9OempUdmo2ZzREWl9zd1V5YlY3bnFMcTE5Sm03MThhZjBxbE9rOWc0dWdGeEE?oc=5",
+     "fecha": "2026-12-30T17:49:00Z",
+     "medio": "Infinita"
+    },
     {
      "titulo": "CMSy Sernatur suscriben nuevo convenio para ingreso liberado a guías de turismo acreditados que acompañen a grupos de visitantes",
      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWXFoSFhvZHgybFhHY19WbWZCVWtvcFhSRVFRVS1sLVJSYk53aGpqZUw0YTNWTl9qVEdfR1BEYnFOSVVXQzlmbWk2TnJLeG1Bd0pSNzJ5VFRRb2kwN3JiMVYtT3U0SkdUYzlFcHdYdzBaOW5vMVQxZUNfbVBtbV9ybWtqR3dYbUMzSnYwN2MzTmFjX2Z5ODNURHUtQkNfV1Nqb3YyWURTMER3a2NsSFd5bi1kbFpFSEt3UkduT0syeWtQazd2eU1TZEpyU1ZYWW1ybTZpdGFWQWVocnVTanRaWGRSREhqNENSQl9qX05tTUxac1Ry?oc=5",
@@ -72,22 +84,10 @@
      "medio": "El Mostrador"
     },
     {
-     "titulo": "Argentina supera a Brasil, Uruguay y Chile en el crecimiento de la demanda turística internacional para este verano",
-     "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEpLQlZ3X3pYNjVTc0lpZTdNcVJmLVdfWjB5eVV2TnU3N2tXNl90WDBTbzl2NXBZUDJYUHRVNWJPSG9keWhIZzNvTm9FN3ZUY0tGaEpwWlJ4cHk5V05zUlhDZmNNWmhQY1B1VGJWcmJyN1JnQmpicG1TNEYxYlZoSzRDV2RfYVpGVUtjYm1YYm9vSnBTMGk0N29Vb2hNbG5DOVVFTjVfX2dsVWZUSXA2djFMRExoVGZCRnMyYXp4TDhMTlltbUV5dHlGVVIxakEwRWI5eNIB2gFBVV95cUxPYThxanpDX2FiZHpabWZKSzZJaEt3X1B0TWxzc3Bmd1ptQ1QwLV9xX3I1aHpwQXV5NG1vMm1saVZfNmI5dVotTjh6TExLT3Y5X3VYTDB1UnR1SHBwYjE5Z3B6SnNCRGtGSEZVUkIwcGh5M096MkJLU3BaR24zYV9jY3pLNk50dEllMHNxTnIxdU4tTU5OLVVFTGkxVW1IbXdjU293aDVfSVA3NDkwbDlDcjd5LVB3aDZFV3l5RlMyOXFzbXdFOU5OTVViN3A1VnJwXzVQM3EyR1dndw?oc=5",
-     "fecha": "2026-12-29T11:09:00Z",
-     "medio": "Forbes Argentina"
-    },
-    {
      "titulo": "Chile, Chile lindo: Conoce los reconocimientos turísticos con los que el país despide el 2026",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRmY4S3dEUXVXSmExUW9sS1o1Q2E2VGg2aGxKOU1obnpOSVVXcVVTZEFjV3plYk9nRUYzTTJkNEJYRXoxLTZsRGpBU1pOMFlDTG1ndEZiWGtfZWNvZ2I0Yklzdk80TXFBT0xiRGtXVDRVcXh2eWZvRVJZM1pZV2xtSl9CUkxpdXpOdmY2Ql8yRGxJOTFPbW5jeWRxU3RoUk1aVG03Rnc4OENacVNYbXdKVmtJXzUzUGpu?oc=5",
      "fecha": "2026-12-28T21:18:38Z",
      "medio": "Canal 13"
-    },
-    {
-     "titulo": "Verano 2027: Chile proyecta 26 millones de viajes internos y más de 2 millones de turistas extranjeros",
-     "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaUNCQWhTMEJQbEtpaXVUWTdkT01XVEJKTXZrYWZReF9wbnM5M3lCdkNfdUpOZXZvS2ZsM2pORENicXNaVnNQajdUYk5tYlhsZ0kxSWFTVndJSFppY1Y1R2JlXzNEZDFsRDdvRGdidFA2Z1Rpb0t4QXJGWU5iN2trY0dFaXdLUEFVekF6eWZha3RVYnFqMG1nMEc3ZDE0UUotbkNVQk5BaXlRcE5CajFxRHR1WHZSd1lJYkplSDVFZ2dSbEpqcW5VMDVEdXhIOFBjcWw3NlRKUUNWdUV2?oc=5",
-     "fecha": "2026-12-28T14:45:26Z",
-     "medio": "Epicentro Chile"
     },
     {
      "titulo": "Cuando viajar deja huella: el desafío del turismo responsable en Chile",
@@ -101,6 +101,12 @@
    "clave": "lacustre",
    "nombre": "Villarrica y Pucón",
    "items": [
+    {
+     "titulo": "Pucón lanza Plan de Seguridad para el verano 2027 con refuerzo policial y vigilancia en los lagos",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHY2Z1I4SkRXSHRpZFZXVHlENGxCMFY5S1JJb1pPeXFaRHNkdjhFTkVyX3lwVTMyVjJXVm5YMlFxS0FYenJMUHZsUll0MmVIRGJuQVIzaVNPdmY4NnVmQU5QWmxMR2RLYzFtZ21DSXVET2NESEc3WS1NU28zM0NNTnIwdkt3UENl?oc=5",
+     "fecha": "2026-12-31T01:14:38Z",
+     "medio": "El diario de la Araucanía"
+    },
     {
      "titulo": "VILLARRICA Y LICAN RAY INVITAN A RECIBIR EL 2027 CON MÚSICA EN VIVO Y FUEGOS ARTIFICIALES DE BAJO IMPACTO",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV2k5QllMYnhXbjRDcXdRTWI5TGw4YkRqdzBKdEdnN1hOdkgtZ0FRUDl3Z0V5ZW90dXRqOU90dEhrYlRSMk4zSWw5eW9ZOHdISFFWdngtbFp1SVR5b1NrbGM1R0JiNkl2S1R2alM1WUZ1d3E1SzJGaG9TakVmZ3NYSzQtNmlTR0FrakpmN3ZKVF9WdDdEZmVWOVpHMzlnMXBkYnR4ajY4Q20ybGdKdFJ1aG5pSmF6MjkzOEVpdHBQcHQ1cTJ5YjA2MEw3SGp0R3lHWmozSWhPNms0ZmRpYzl5RmpMRXc?oc=5",
@@ -172,12 +178,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDVBTGhvVFZCUDRDV3lVNjB6M0FycWpNYkwzM3lBYWpaX0RXbjY3M2lNNGkwYmJoTWFVOERXOUtrRENnRFZlZ0oxcXBVXzFrUm83b3l0RUtOMzRYQ0c2THlCeWJjcHNYZzMyWEQ0TzZFVWN3Wk1PS19Nc2t5cUNvZ1dQc1l3MlVCMnN2Yk1UOUNybG9OcHVvd3JQWXBvWTBvQnFSLUxBdmxnLU1JSDlxV0pJYlc5MUxMRnVHUElOYw?oc=5",
      "fecha": "2026-09-07T07:00:00Z",
      "medio": "Araucanía Noticias Temuco"
-    },
-    {
-     "titulo": "MOP y vecinos inauguran camino Cudico-Pino Huacho en Villarrica",
-     "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnBWbmk4dE05Q2czbHNKbVZwMl9uX2hsVjFBbURPNHBGUGQydDFsOW9VSmpxUlNKOXpHaVpwV3NjRHM2UW1nOXRGemZVLVA1LUZaU3BIQzhucUxBeFV6aldaa25GOFRoTnNPeFFmNzdlWERSWHppSHpYWThLaWRvaFVxVnlabERieTUxWnZhMlZjTWJnOWZWeGhSZ3NrUQ?oc=5",
-     "fecha": "2026-09-06T07:00:00Z",
-     "medio": "El diario de la Araucanía"
     },
     {
      "titulo": "APRUEBAN HISTÓRICO PRESUPUESTO DE 1.630 MILLONES PARA POTENCIAR LA ECONOMÍA Y EL TURISMO EN VILLARRICA",
@@ -252,6 +252,12 @@
      "medio": "Meganoticias"
     },
     {
+     "titulo": "Sodexo busca trabajadores para minería: hay vacantes en Coquimbo y otras regiones",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVEttSExtZDRDV1UydWlvZ0h6d284TWNKYjh5TUNfbU9aNFpxZ0NnYmhfOWItZ04wZG9QY0cxV1VnaGxhem4yeVhSUHlQN29KV1F1c3pCOFp5RW92czJfajJXZXhUaFowdnY1ZVBIRTdhYXYwSFRFNGFXSXg4RWNyM0VMUFF2UmN1azl5WndOM2lZNlZNS2F4UjRsNjdpa0c5VHo1TVA3RWxRU29iUGFtV3UzbFV5R1QwV0pWbVdsZktwZkFT?oc=5",
+     "fecha": "2026-07-07T07:00:00Z",
+     "medio": "El Observatodo"
+    },
+    {
      "titulo": "Gastronomía y las 42 horas",
      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TQ3ZUTVdQTkloc1N0YVo5QUh4RTlISWJVU3M0eFZWZ0l5WHFBS1c2X1Nwb3FELXNBV2pJX19EclF6WGZRV3JvSWJzU2RnXzhWaEZiREp1ek9QcmJ1b1Z1dEotNzUxV3J5NkNB?oc=5",
      "fecha": "2026-04-08T17:22:26Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2pwcWU5VEFNdW5UVG1wN3JmYlFSWURfcDNiaEItWlVERnhieXZieXpybEZIU2F5VmpSS3BhOVl3Wl9TNktoNDVoU0RKR2NrRWFyaXlkblM3NXZEMmtPSWZ1a0FYRDNBNWppQzhfNXNuOGp3UlRyWFNFSExGVlVwemFuaFFBdDgyQzBmRFpUeWViZw?oc=5",
      "fecha": "2025-04-14T07:00:00Z",
      "medio": "GI Español"
-    },
-    {
-     "titulo": "LEY KARIN Y SU IMPACTO EN LOS RESTAURANTES: UNA OPORTUNIDAD PARA MEJORAR EL CLIMA LABORAL",
-     "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWZnM2xPNHhrTUlYZ3ZNcFJobTl2OWp6WVBSN3EzWUdUYl80cENRM2pwV1ptU3JCZHdVMjZ2bHEtajdlZVRDTEFzVmJWckJDLVZrOGhBVW9jQ2txMDlOUjNRdS04RVROTjRvc2lyNUFTWGNYSDNNOU03YTBCRjd5dWZhR0NQdVlPWGVPZjZkQWZoSWpsS2paLWx6Z3hrYmFVdGdaSWg0YlJSM0U3V3BRN0dFS05nRG9XZUFEcU1KRQ?oc=5",
-     "fecha": "2025-02-07T08:00:00Z",
-     "medio": "Achiga | Asociación Chilena de Gastronomía"
     }
    ]
   },
@@ -298,6 +298,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbmFLS0xZSVBQYXFiRVlPaklFaXpaaGNJbFg2X3JyWHR0MHJzREsxODNYa2U4VVEtcGxnalZyd2tMQm9Gc2tHOE1CWUNsODIwNlhVMzBDcVlNcGVpMHg1VThyckpvSi0xR291V1RMcDBqc0J0M0xMN21WYkxmaWpZS0FVTUF4Y3hwekV1OFRsempFSXNfbFVXVXhkNXlRbm4wVUE5dDlpOW9wZkhpWVI0bFk3OW1aMDFyekM3V1dQcHVlTkE?oc=5",
      "fecha": "2026-12-16T23:45:05Z",
      "medio": "G5noticias"
+    },
+    {
+     "titulo": "Nuevos detalles del presunto fraude en hotel de Camioneros Mar del Plata",
+     "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHR0NE1XUE8wai1NbFdjSi1OVVByaDQ5X2VXeV9kZW1uLXFlbmIwQ3NBT2FhWWVYRWQ4T29VZUxZWWkwX2JVV0xLTlQxbnBTLVF6NkZTS3VRdlRwZE90SVVGN2p5Q0pwcUdSWVJBXy00N0pseTlaQjIycTdTc01HU1U1bjVnY1FjMWVNdFNqRWFPWVJXZUZwUURfU1dvZkZUT1FKTHBSTmxWVEtnbUxlQURWcmphajjSAbwBQVVfeXFMTU5zTVVneC16T2Y3UEhySDF3NVBmUklsS3FVZURNNHVTUWUtbUR6ZlZvNXJNVkJPYXFwT1Btamw4Q3RWbnBYMEZES3R0NktQVzlMS0ZOUjMtMWtLeEpMbFRyNTRrN1dNdFJBeGw1UXdlU1hfY2QyZnpma1hXRmpsYmFJTXZRTDlkX19yMVo1YnFDY3pwRDU1UlRuNVlKNVBBTzQ5OVVtbWZ6ZFpPclp3SWR5Q1I2a0h5SjFJUEE?oc=5",
+     "fecha": "2026-12-15T08:00:00Z",
+     "medio": "iProfesional"
     },
     {
      "titulo": "Una pericia expuso los gastos millonarios en el hotel de Moyano: Casi 6.000 kilos de langostinos y 1.615 botellas de vino",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObUFoVUF3TE4za0JuaWVtWjdUTy13eENqR3N1MjVYUmFPZHd4YjJsVUw5aWM2UTJYMlYwTlpzQUU3SktnQmpFT1Y0UElTOW85MldkcUZ2X0JTaHRTZTFTa21nWjRaOXZ0REREenBDOWxyZG92eEsxWENWejFHYXVXWDVxcGw1bmtkcW1EYmdvOHU0X0pjN1VTSFRDcGRvTTMzaWVCX2wwX2xDWU1URUxYUjFJX01OUVd1?oc=5",
      "fecha": "2025-10-10T07:00:00Z",
      "medio": "Chef & Hotel"
-    },
-    {
-     "titulo": "Correos de Chile despide a 600 trabajadores y sindicatos piden al gobierno apoyo para revertir la medida",
-     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkNfV083akFyZU51R2dpZU02dnpkZlFRVEFreEx1aG5UZzJTS0ZBclUwS0g1Uk9ySGZ4cUY2N1NMWE9XZ3JMOGYxM2RJY1BueGQxbHJBS052c2pCTHVDYzhTb0tuOUd3VlR5TnpPOHFleTVqQnlEajROLWdIekkySy1OUWI0R0ZCYmkwMFNwbmtFb09QUVZyaHRUNlFWZThKNE5OY3A5VVlCWkdwMTFKQ2h2cFprenBwZXVfMXo4QS0wY200X2VoZ1Q1TUJjbmM?oc=5",
-     "fecha": "2025-09-30T07:00:00Z",
-     "medio": "La Tercera"
     }
    ]
   },
@@ -400,12 +400,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZWhsWFd0czFqVDMtbk5DRjg1S2todF9IdFZQWDJJMnM2V1JHM3dUR0YwY1RUblpmbWl1Q0dTUGRDOVI3QTlzSHAzbUEyT21Gc1ltVjJWTG0wWWFta0NLYUVuMGJMSnc2dXVOc0gyZ0JnNnlyU25yeXF6aVVzdFZ2T01TUTUxTjR0X3JuNi1wTFViOVVHY0VqcEp0dS1BMlEzTlV3T1dzNXByR3U0ZUdZRjhfMFk0bmZyZmZ3?oc=5",
      "fecha": "2026-12-29T21:28:46Z",
      "medio": "Revista Digital Minera REDIMIN"
-    },
-    {
-     "titulo": "Dirección del Trabajo suspendió labores de 72 trabajadores del comercio para proteger su derecho al descanso en el feriado de Navidad",
-     "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oRzQ5SDRvVUdSQnQ5R2ZzRzdpWmZ5UjNjdmx3OWhCd1BoUjBpa245SmFCSDBSMmk2VDZEZ3NwNHVWZV9ROS1pOG1selJnNVFFS3UtWDV3VS1YR3hfWW52WHV6d3BxNms?oc=5",
-     "fecha": "2026-12-28T15:30:12Z",
-     "medio": "Dirección del Trabajo"
     },
     {
      "titulo": "Ley de las 40 horas: el riesgo de trabajar más en menos tiempo",
@@ -440,7 +434,7 @@
     {
      "titulo": "El Gobierno de Kast propone revisar la jornada laboral de 40 horas semanales",
      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQblZVRXgxYTZucTFCMnFhd0p3THJUd0cydnY0eEVDVUVDS2VMWkFBLVVyUjVLTm9YbUhOUV8zZ3E5Y05KTlZvbHlOUXJYSkMwOEdITV9ZSGNqYlBNMUtabTFEdkFxN3ZHRnl4dmZSQjJIOUdQWFNpMTE2RWNvX0pWX25HMFR4ZEl0MkpLTUJNNzg4WTlOQWI1YjFUODh5RExvOFBtYTBuNGJNMkFwSF84NlhhUnJ5d0Y40gHMAUFVX3lxTE54ZTRpMWlmaDdzc0Q2S003TG02bUJibmlVZW9DMzZzRDVVRDVvYXYzWXpyRFE2UTI4UkhYNjQ1d3NvOHkxTXVrU0p2aDlQUUVFaDI4OGN5anZKTFpTZlUyVFdrMHhtSkV6dXpkWGVpOG01SlBQdi1HZUtxWnNSMjN6Um4zNFBwWDRkVjZla0VnMkJOSUdLWVpqbWRGOVNrcGRJYVM4WnhZMDdLc000S2c3eHpwM0xqSjlNTllIODFnS0YxZ3ZUZ0x2Q2ZPMA?oc=5",
-     "fecha": "2026-12-20T18:00:06Z",
+     "fecha": "2026-12-20T08:00:00Z",
      "medio": "EL PAÍS"
     },
     {
@@ -478,6 +472,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTh0MmtWOUlGOHZsT1FndkpNUVhjRE9rdGpsZ3RZMS1JT0hlZnZSWldZeEVLU014emhXWTcyLVhuYVU3MU04ZDZmcV85aE94MzFHV2xWWGxLUFpjM0hNWjVoMEJuazBxQmszaWNQT3VNT0g2Y0ljOEZJOVV0RXloTDdlSHpnbF8tbTJXNDNIdEFLX1NDdVlfZUxvNmxIZEd1QmZJS3E0OTlhLTlsamhFNmpQM0ZzVHpxYUk4NndIWWNhcU9tNnNj?oc=5",
      "fecha": "2026-12-13T08:00:00Z",
      "medio": "En Cancha"
+    },
+    {
+     "titulo": "Experto propone un \"gatillo económico\" para postergar la llegada de las 40 horas laborales",
+     "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3g1TFYtWkg4RlZBOTlqTVV0cnJ1Y0RGNWRtRE1ndHg2VnRUNG8tdTRQb29ycWQxSm1MOURxaW8xclRHYm1kUEZjQ0hUZWx6YkxoTUNYLXNSbzFlRm5DZHgybUpjWU9JUXVxRzlaTnlPMmpjRkhRTHpfNWxsODN6VlBpeDJ1NjhWUDRpbTBKRzZhdnJCNFhfRmdBX2p1alFScXNwQ05OMlJyR0UyU05PUVEtTDZ1ajl2clhDRlBEeFZycEVBbUszUlhwU1NZVnF3REx4ck5YOTdmdFlNZ2k1ejhpcDHSAYwBQVVfeXFMUFdKSlBjXzJVUloxOVo3cnRzOENlNzFweElrdmFUeFdCeGJNM1hfR3JrRWd5REdNZ1JJcDNqZVJ2QkM3cUxSY2pha1B4RmxfbmN5MnB1ZVUteUhnQjlNaXk1Y2tORllVWGtYRnExWHgySHQ4bUp5cVBrTzNuRUFGNWdXWGplQzVTY19SRGY?oc=5",
+     "fecha": "2026-12-11T08:00:00Z",
+     "medio": "Cooperativa"
     }
    ]
   }
