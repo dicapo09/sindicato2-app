@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:08:27Z",
+ "actualizado": "2026-12-31T23:53:23Z",
  "fuentes": [
   {
    "clave": "salud",
@@ -22,6 +22,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeWdCRjhsTE1PVnBRem9YZnNSM2VWRlVVRy16bVo2NlVraFc4cTAzY2NJbFphS0d4YUY0OG95bmlyYVg5aDREeHMzLXpqYzI3Q3dxUWZUTkowajJoVlItUENpT1RXX3RRclhTODdKVnB5QldzVHI5M3pQUUVQVzl6ODZ0S25QM0dwU1hIVTVNdjlNVjJfTXdaVFk5dElxOUdzZnA4OW8wNXJNcm5fLXpjTEhhb2xZWmFEdGZ0b2FhcnVYcFF4Vnlva0k4VHVodUtSbmpMZzc5S3dBNk1jMDVB?oc=5",
      "fecha": "2026-12-28T15:03:12Z",
      "medio": "Cooperativa Ciencia"
+    },
+    {
+     "titulo": "Estudio en hospitales públicos detecta demoras de hasta 6 horas y 36 minutos en la recuperación de camas tras el alta médica",
+     "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ2lYaDFHRG9QamtMWThYWTRvZTBxbUFJZDBsRUs0VjQ5SHJmT2xCVTdJR2ZrdV90Yl9LaW5FWG9ZdTJuQ1RIM1BUWnVYWkp2ZmlER2t2YnRneEliN0NCQ0d1YmZ6SWNNQVJnQlUxcnFGc2t4NTFCalFTbHV6MnM2T0pvTXI0VHg4aEVmc3h3UTUyNTNXTGRXb1ZpVmtKbHRpd2pBVW9GLV9sZXBYYi1zNllkMlJfV2xldnBsYmZyR3ZCSEpXZFZxWHV0NDFhaVlKOGRSN0R4Vm5mZnFmZk5hVmVzQ0tmeUhreFNqek9QdTI5OGJKZ3dvOTFuYw?oc=5",
+     "fecha": "2026-12-14T08:00:00Z",
+     "medio": "Epicentro Chile"
+    },
+    {
+     "titulo": "Creación y ampliación de hospitales públicos: Estamos al debe",
+     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzctTVZXVm02LS1nYjk1cDgxbFgxWEVqQTJiU1F4V1dLSDREYTNVZlFEc2NRajdTX3NuaWxLLUdDZFRyLWxUT1NpUnZNR3ljazRjemduQnFoWmRTWkhaVFRtSXBkT1NTNGV6ck8tMnk1dTRNRXdGdWpLMlMtb3VVRFd2cXNzVWNZNHVNc0ZMOGYtT1dBdkRfV0FfTkl4TDltU29n?oc=5",
+     "fecha": "2026-12-09T08:00:00Z",
+     "medio": "El Martutino"
     },
     {
      "titulo": "Hospital Militar de Santiago, líder en reputación a nivel Fuerzas Armadas y de Orden",
@@ -66,6 +78,12 @@
      "medio": "Diario Sustentable"
     },
     {
+     "titulo": "Hospital de Temuco entra al top 10 nacional de los hospitales públicos con mejor reputación",
+     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYlZkdUYxMVJUQXpzUVJwaWJYSUY4eGVnYWw2NmtIOEp1UmF2SzVpemZSb3V0UzRSYzdCU2ZiNmo5QVhqTVJJWWh4VzZxQzRvdEstZ1hiNUl2aHppcWI1cWl0T2JlSWw4eGluUXRkUnRrM3k4RzFfT2EzelY4bGtfbDVld3JDRGd1?oc=5",
+     "fecha": "2026-11-12T08:00:00Z",
+     "medio": "Alerta Noticias Temuco.cl"
+    },
+    {
      "titulo": "HOSPITAL DE TEMUCO ENTRA AL TOP 10 DE LOS CENTROS PÚBLICOS CON MEJOR REPUTACIÓN DE CHILE TRAS GRAN SALTO EN EL RANKING MERCO SALUD 2026",
      "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUXNMOTFKOXgzZm4xazE5YlFrZ0dLVlhjYmZiMWJZV0RrUF8tbE5KRk9MLTJyWEJHUjhuMkhLQWVzcFNpZTRSZGpLR05LZUl5SHRuMm5KN2lncWtBUXQxSngyOVdTSlNvMERBMGkwb3hrWEpIYlVfdDQwMjk5VGJsbHA3NDVMcV9WakxUYzJUc2piaTJVaEF2WmdrN3NsUHNyVkZoVXZkdjJaQ2wzam9HWE9DMWxQUldqYktRdlBjalQ2SHd2OTRxVWtvVWNLeUg5ZmpaczJDS09yeWdhS25WdU1xQnNZME1KTjE1NmhRX1kyQXZna3MyVnpVX21sRk5EWGFBOWFGaDUwOC1S?oc=5",
      "fecha": "2026-11-12T08:00:00Z",
@@ -76,24 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNLUtYQ3o0bDQ2M2p1WnNyazI3bWVjZGFVREhHMnpCa0t3SUp6eGdaZEZ4Ymo0dUR4SjI1NGRkZkZsZWM2eFRzUkFJVHY4OTczaHpJVWQ4czVKY2R6cGZib0Z0LXJwTkhNNmRWUTBaYkhKS1NOU2tkc3A3YmwxazhqQlBZRkd6Q0prUi16MS1aVDhxbW9RSXF5akU4S1FJMUJqRGRwWG9VOGVjX3dfRENvR1RaanNnNExKUU5YaXdTd2hMSmdHYjNEeW5qYUdMLUdqdV9ITmpGbXh5dDkwdWZJZlluTEdyXzg2cEF0OGxKbTZPQlZwbU5kODNaZG5WWndyQWhsN1ZmTmkzeTJHLUZ4SlJBbw?oc=5",
      "fecha": "2026-11-08T08:00:00Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "Con apoyo de ProChile, empresa chilena llevará soluciones inteligentes a hospitales de Costa Rica",
-     "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdkxLNVdMNXB0MEJnTFpsTEt3ZVFIM2o3X1VwOTdqdXJrNnZNalh6TUdzRV9GWmNOWEhRRUJWc3VqV2EtM0o1M0E0WU0wLTdBMDJ5R2JvU0JjSzVtd3VLa2tycGxOWTZuQXcxUkc3eUNIbDNQRW11UGlrakJuOUk4bC1KNTJZV3NscDNUSW41WHphOGs0dG5MTWhqSHNveDVpSzgwRFZmcE1YamJLWi0yd294ZlJwdVVCNExOQS0wQUp1Y2IybmNoOXM0TTN5V1Yxd0ZOUmpWbjdaYUlaY1ZJNmRreUpCRFVzRzdIbjR4VXV1VUlkbU5Dczh3?oc=5",
-     "fecha": "2026-10-26T07:00:00Z",
-     "medio": "Prochile"
-    },
-    {
-     "titulo": "Nace la primera Red de Hospitales Universitarios de Latinoamérica",
-     "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRmxZcmd6M1lFU2wwVjFCUXZEenVmQnB6RktERGVrQ0JvcVBmRWhnd2RLaGxwZkliUHZ6N2FxWWRRWHNWZmVhOEt1VDZrblBiM20xQkMtb09fOG14QkNNT1J2dDRnQ1ZhNl9fNUlXaUlfWlNJS3UwanN3SjZ4OFdvVlc5dElqOHFFemtfcVVfQkFaUU1WNDAzVVdPOVhqUHpzb0E?oc=5",
-     "fecha": "2026-10-15T07:00:00Z",
-     "medio": "Universidad de Chile"
-    },
-    {
-     "titulo": "Organizaciones de salud cuestionan presupuesto 2027: “Queda muy lejos de solucionar el problema”",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1JpX0w4Wm1GYTl1ME9uMXBnT05CUnQwNFVXejFEdzg3UEdaaURGeUJmQkJZcEhiSTgwNzd3bm13V2dkVkRibkY5OGh0TW02MHZvMTBFaTNtbHJDM1dSWkZmX3g3ZDVSRVlqcHQxQjhVVm1ub3pKSm5OM2VUMkJyOGRzemczc0NQaVhHVEZVRXBJZVZQZnpsUVZXRzNsamNmbXFNVW4xUXVsSWFmdm5RbURQdTNfRFZPX3Z4VWRLOFRRY2M4aWNZ?oc=5",
-     "fecha": "2026-10-03T07:00:00Z",
-     "medio": "Universidad de Chile"
     }
    ]
   },
@@ -130,12 +130,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkJKTnhiZXdRTDZHLUZQVHR0MlFnWFkzT2FVSC1lejhaUmZXaUdJSkdjVlhfaTl4Y3p4eTVDZTJteU9ENWR4ZHUwYzVyN2xMVTI3dE1YZWFTcmdTQVpEVDA3cXBqeWd1VElNc0dRekNwWHlyOXdhMkFTc0I1b2d4UzdQRmMxQmtGQU11dU1HVzAzZVYxMF94R1F2QzQxbWc?oc=5",
      "fecha": "2026-12-30T14:00:00Z",
      "medio": "Radio Polar"
-    },
-    {
-     "titulo": "Fenpruss fortalece alianza de trabajo con Anamuri",
-     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdHpDNlRXblNwZzgwTzAwTDhHZTRWQ2N3SjFqd29rQ3pFOHJ2ZldxdDFNZExPakZyMlR2YWViNHh3azh5VjN0bEswZjBBS0VERWJiY2tzMV9SVWZfQTAzZ04yOUlRUmZXcVNGbVpUWUdKTFpWTW9ZbG5iUEFhSkdfSw?oc=5",
-     "fecha": "2026-12-30T13:14:36Z",
-     "medio": "Fenpruss"
     },
     {
      "titulo": "Más de 100 despidos en el sector público de Los Ríos: ANEF cuestiona reincorporaciones parciales",
@@ -186,10 +180,16 @@
      "medio": "Radio Contacto 90.7 FM"
     },
     {
-     "titulo": "ANEF y asociaciones de funcionarios de Salud revisaron con el Gobierno casos de no renovación de contratas para el año 2027.",
-     "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ2Y0TmdFT2U2dmNXT2RUQXlEX3ZnSnpuUG9yV2xmR1NmTm5oT2J0SklLYk5wazZVMkxLUTgwQU9pTUhsS2dpREE2LVBKcUdMQWNNeVVqOGpZRlVHVHREbFZWSmI3TThhR21lczVRcUdoVzZxMnljNDhfVEJJY2tZWjUzYkV2cTRBZXhOa2ZUNnJvallSYmhyQ25ZUDZHRmJXZUJJLU5pTS1PbzR0d3hFLUxISUw0YXNRRDBVM3djU2NSUjJicjljQXVXZks3cmw1ZXI1MHpvWTJVTXJGMFpJWHVHZkZmX1RxREJrMXRJUmxLd0ZIbkE?oc=5",
-     "fecha": "2026-12-26T23:56:01Z",
-     "medio": "OvejeroNoticias"
+     "titulo": "FENATS Nacional reacciona al cambio en la dirección del Servicio de Salud Aconcagua",
+     "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa0w0dW10TXo0RlU2b0txRFo4azhEMmdNVzRRN1h2NFhMRGFpYWtCVnQ0enRRWUJRTkczZ3pYdHpOUUd5WWxEaldHRVRVSUFNQkRHRkdWQzlDQ2p6TnQ5N2gtM2ZlRS1ueU1GRnVpYXFndHY5Tjc3UFI0cnFHQUFxVnhjWFloU21VWi1LQ0QzaFBQdDBJcTJRLUNDMTk2QnM0b3lkTlhialFkUzdIWXJHUlNn?oc=5",
+     "fecha": "2026-12-28T12:14:00Z",
+     "medio": "Canal VTV Los Andes"
+    },
+    {
+     "titulo": "Teletrabajo e incentivo al retiro: los avances que Anef Magallanes destaca del reajuste público",
+     "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzNVaWlWVkVLZmhHLVdTakFOc2xyZVdVZ3pBbzB5NThuN2YzaVNuLXI0bl9RdGYxbGRpM3hUNDE5cHpxeG1hclNyV3pFRjhXSVUxd05KOHNMamp0Mk9JTU9FNDUtWUNVYWhjWDJVcHM0UjQyZmlCQ0hxcEY0NGhDVTBQQkFSZ3paSnZ2NGlSUVBubmwwamVtR3FnZEFxWUlYckxtMUtTckJNb0xXR1hqTTJzdTFKR1FNSVV4WjFzVlNtZ292aFFSZ3A1NDBMZw?oc=5",
+     "fecha": "2026-12-28T11:00:28Z",
+     "medio": "La Prensa Austral"
     }
    ]
   },
@@ -198,22 +198,22 @@
    "nombre": "Sector público",
    "items": [
     {
-     "titulo": "La Ley de Presupuestos de C-LM para 2027 entrará en vigor este viernes",
-     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdXJYQTRNU3B1ZDBlM2JJaE9NWElTZVNqZ2JkSENJRkh5S0owUWFJLXdJekdUMTdaSEo3WEd0SW9OTmI3WkVJckpDTW1ZbzQ5cUYtTnYwdDlPclRibmF2ZVVUTHNtMjZRb3ExZmgxVkczb0UwX3k5bkgyUWFOUTBCLXdJR1ZQYjFkb1J3UzRPUTJBZFZtV0Vod3FITzMtXzY1N0lUamFEUVRtVFZZVUFyd3hfODbSAboBQVVfeXFMT002NEZadGs2RXhkVlBQNU1xemNWaFJHc3JHeWptUk9pcG40SVlZOVFBRVBiQzRzamd3aHZOZkpQWTJJNzI5S3Q3a0VTeVZqVmNtRkQtempaem1jYkJPZ29ONFJJaFAwTGd6OFVKM0lVS1F6MmszU3U4RnI2VnhVV1J6YnJOWUpVaTFXUU1TQS1JV1Q5WER6RXpEM2RBQWk5YWFwOVBueHNSZldScHdjQk9xMDNpazltY0hR?oc=5",
-     "fecha": "2026-12-31T17:18:00Z",
-     "medio": "LaCerca.com"
+     "titulo": "Balance de la Policía para 2026: 40 grupos criminales desarticulados, 182 funcionarios públicos arrestados",
+     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNajNWajg2SzJKQ0RPRWx4djdiRzJQNll6U3RTeFpIdjlvTmJxNDFtLS11eDZJQzludGZzTDloTXdvc1ZUR25xMXlsRGoxbnhFU295ck1pTFU0Xy1KcXd1dDBjTjBVMjdwTGtzcmNSbWhMQ2pESnVNY1pnX014M2QwT3lYSUVhVWY3OXhGQ2NjaWtpdXlaem0ya2MtblQ1eWR3dGJaMFVvazRENXltUld2UjhmUXprdGVLeUxXd0c4d0lCZHE0SzNla2xDSQ?oc=5",
+     "fecha": "2026-12-31T20:35:00Z",
+     "medio": "www.dukagjini.com"
+    },
+    {
+     "titulo": "La Ley de Presupuestos de C-LM para 2027 entrará en vigor este viernes - Lanza Digital",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTFdhcWVwSzNyck85OUItaUtMZ2NNbGY4ejBXdTNlM2Y0UEgyczJUc3R1eFJQSGNfOG5yUGZfRXE2UFBIVHhQS1dYYUhQVUZ5bkFOLUlmS1lIRjBxZUJBTWRaVmRxWnU0R0UwY2lCQUYwT2pNYkNkNG9wZVhGd3hoSUxYZUc1d2RIWWxEQy1OdklodVozbm5oQ0M1Q2FvVHVZTmxqdlFxWXpjM0oyWVhmaFBreEQ4bi1heFlJ0gHAAUFVX3lxTFBjRGlpeDhCSEE5Qno1THlOR2NTeUQzLVVZXzJqN1NXWEotSjZYaEJydnlOdW11SlR6NlZmblJ2MUJUbHRvbmx1dlRCR2VvRGZhTzZTa1ZDdTVUZGFuY0I5VXF5N3EwamN4UmtaR3pldTBuWnlaWTl2emsxVE94eklPRjFvWXFsdXlnZXZlcFhjZWs3WWNidThoRGIydlRVLU9wSDc0bWMwTC1vWHN4WDMtZ3lZcm1DUGE4U3VCVGZPZQ?oc=5",
+     "fecha": "2026-12-31T18:55:28Z",
+     "medio": "Lanza Digital"
     },
     {
      "titulo": "Así quedó el reajuste del sector público en Chile para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR2FfMzFQcDgyXzVWczFiTzhaZndTX29udVh5RDFyMDNRb2NmTmhZUzVPMmdDMlVyQ1pDLS1NZ25ZWUVRN01lVktYZVV0R18tbjdjbmd0TjJpdVV2UlBzZHpMcGVzN0hrMXpwd1BmdUNSdUs0YTNaeVI0X3lEYlpNdVdDTFVJRWdnQ2JyVE9hOG1ENDBVTTFkMTN5US1mTFk3S2dKdGdVOGU4SUlweXY3WdIBxAFBVV95cUxQRzlzUHJFM2czTk9mVmdEN0ZiZVU3X3lxTk15c2U3dEZ1VHFweUxvdUNjcXlLZk41X2FPWlYxbDJFQVpuVnA5MEVHNnRQdWswOUxuTkxSWkdPOTNNWkFCU3BmbzlEZ3hqVm1GV3Fudl9lMzNYZzRGNzdDUjNIWDFUVjhMQVJMaUZkZzhrb2wtS1JDdUcxWEM3cEhNbjJZYVcxYm9sU1VuNTlYTGt4YkNmeTZZN0ZmSms2UW9FdjJJYjF4Qk1T?oc=5",
      "fecha": "2026-12-30T21:19:13Z",
      "medio": "Bloomberg Línea"
-    },
-    {
-     "titulo": "Gobierno no renovará contratos de más de 3 mil funcionarios públicos para 2027",
-     "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdDdQUGxZeTdpVk02RTBTc1ZPbnBSX0xlTGVZTjZ3RnNGNjZqbVRVdEdSLVNIMEVpMEtiZnJCTF9Eck9Va1dkZkZwSG91TkduSENwSTFlSF9zQ2dBcEZ6bjdVZi14clNCeS1kc0tQSVBBN0lQbWVacllUd05jaHM3Q2ZsMFU5RmFyQlRxZVdNYTA1cW0wcWE2NUMwMF85S1R5NDlz?oc=5",
-     "fecha": "2026-12-30T11:25:26Z",
-     "medio": "Publimicro"
     },
     {
      "titulo": "Ley de Presupuestos de Andalucía para 2027: medidas tributarias",
@@ -264,12 +264,6 @@
      "medio": "El Desconcierto"
     },
     {
-     "titulo": "SEREMI de Gobierno por reajuste del sector público: “Es fruto del diálogo y de la responsabilidad fiscal”",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTFR3X2E5R0ZVamlWYzVzc3BRLVMzeFJUaDVSTmgxX3pKZFBtMm1YbmpTd1BpVWRJeEVURmszVllvZXlUYkZydENRcGxDYVpSMTBWcGI0MHdfQm9oUzFZVVl1UFNiU1dXY3cyY1VQQW1DQlVQN3pqeXMzSlBRTUNHUHluNHlwMi1pblRwZ2h1ajlqem5XblBtLXlvLTdMUlAxajIwdEJXdkhvbGlvaVFBVlpvUTdsTTM0ekRpMmo2VEw5VFZJeWxDYWdxSGRvMEtqMUE?oc=5",
-     "fecha": "2026-12-29T14:29:22Z",
-     "medio": "https://agustinafm.cl/"
-    },
-    {
      "titulo": "Gobierno finaliza contratos de 3.079 funcionarios públicos para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUt4QzhkTm16QUtGeW1UWTNMem5KOGZZcjh4Vlp5eGlqQmdSNVhDZmJxNHRINWQzQjloQkVIZU5QY3N3OHRBeTVsNDAyTUN5d3RJekpuVGU3ejJQVElyVFJxakVQdENqeFpGOVFmN3kydFRyZWVFa0d2SWhfUl94U0JoeEJLbUhlWDcwWkoyak44aVpnVnZvR1dDMA?oc=5",
      "fecha": "2026-12-29T13:20:00Z",
@@ -286,6 +280,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVEI4bDY3bDVvOG54enFtdGhTN2djTy1VeTAtRzBSNk91Uk1mWVljNXRxTkFLUFkzNDhFNWhVZ1FmdkxyZGhmVEFWcFhGQ0Vhd1Y4Y2ZYTUdESTZJZXo5SWtidUIycVo0U25CQ3RXVF9oTnI2ZVZ3UFFyTTY2WmU0dUFTbzJ2bmw3UzVNcUFSSWl6T1FYVDZMMVg2UDFjREFtTm9SQUJObHA3bDVMSlJtVE5aWUd2WkRNb2JKYzNycjFUM1ZpenJadkZ2c210OExWUkdxX2VHRVN0QjdGN0JIR2xodnVXbkE3UVR2MA?oc=5",
      "fecha": "2026-12-29T12:06:29Z",
      "medio": "Gobierno de Castilla-La Mancha"
+    },
+    {
+     "titulo": "Publicada en el DOCM la Ley de Presupuestos para 2027, con un aumento del 7,56% en Educación",
+     "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iUzlzLVB4VTZZRFRQbnpRcVpsUnc4QU9uSkIyMUhGY2t1ZnlwNDdVSnMwekZkTmVNaUdSUUZJQ25KSHB2QlVZcW1oeGtkS0cxcTVSS2lpNXRncUhQeTdV?oc=5",
+     "fecha": "2026-12-29T07:52:43Z",
+     "medio": "UGT Servicios Públicos Castilla-La Mancha"
     }
    ]
   },
@@ -306,10 +306,22 @@
      "medio": "SoyChile.cl"
     },
     {
+     "titulo": "Aprueban más de $2 mil millones para construir dependencias provisorias de CESFAM Pueblo Nuevo en Temuco",
+     "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWldRRmFWYWZuVk1RZzA1NFFXZXJ3QkhUMHBudVZZbmxTTFo2bTNVU1cwRG41NDJIcExIRmt3VGxkZjlzbEFybER3MHgwTmhtc0ZRd3ZNMmRVTlMtUkZ0QTJ2SS1YNnBDdkNEd0pfLTZDQUJrOTU5Wi1jUTFCRnByeTFSTUY3U0NocWsxeE9pVXNlQ0RuSW9qR2ZPN2ZUemRDWTI2ejNQc0MyM3JLNmc?oc=5",
+     "fecha": "2026-12-21T14:07:12Z",
+     "medio": "SoyChile.cl"
+    },
+    {
      "titulo": "Aprueban más de $2.078 millones para el CESFAM provisorio de Pueblo Nuevo en Temuco",
      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd3NrN1g0dGRwOTJFaERJaGJYZEZ6TVFLdmd5clZxS0wxOWtaaE1PbUNoN2RKYXJaNVIwUDVsU2xqRW40cFRHZXhlclJmRVdEN09tc2hfRmFzUGM2OFhiOEJOSzZhdWhlNllVWWdyYUQyVkQyaVFOSG9TRjZkUVU1VjJiaWTSAYQBQVVfeXFMTXdzazdYNHRkcDkyRWhESWhiWGRGek1RS3ZneXJWcUtMMTlrWmhNT21DaDdkSmFyWjVSMFA1bFNsakVuNHBUR2V4ZXJSZkVXRDdPbXNoX0Zhc1BjNjhYYjhCTks2YXVoZTZZVVlncmFEMlZEMmlRTkhvU0Y2ZFFVNVYyYmlk?oc=5",
      "fecha": "2026-12-18T14:06:00Z",
      "medio": "Loncoche Informado"
+    },
+    {
+     "titulo": "Anestesióloga fue encontrada muerta en sector de pabellones del Hospital de Villarrica",
+     "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1RpaDhKWnpVTFlPZVAxQzFacXRFMndGOWluWFZEYUpYNFZReVdhUVkteUNKa1ZVY0ZMSTJMSWlja3ZFLTlKaThtMlU1LXBTQlZuSDJnejhTRDMzM1k0aFdFZlNMWmJoanpnYzByRDhOOEZNcmRvLWVmbVg5LTFxR1hoRUllVjA5aDJtODRTbzh0XzRMYmtOUWt3Slhab1BPQmYtTHZlNE1pbGw0ekc4?oc=5",
+     "fecha": "2026-12-18T08:00:00Z",
+     "medio": "elperiodico.cl"
     },
     {
      "titulo": "Temuco superó los 62 mil usuarios atendidos con programas municipales de salud durante 2026",
@@ -370,18 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYalBGN3dzR0Jyb0R2cExvWm85OUpnX2s4NkE1cHY0YTNac21lMzYzR1FEYUlBOTF0RFhibGtDVGZlaVN2aDdXRnBmbXlqQUVHa0ltZFFQTVJMQXlpY3hwd2ZaSFQ0ZGFjU194bUx2UkNWN183X19EWkR3UGo?oc=5",
      "fecha": "2026-11-23T08:00:00Z",
      "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Trekking interescolar fortalece la participación juvenil y abre espacios de diálogo sobre salud mental en Villarrica",
-     "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUVHY3c2T1BWXzM0bWFOYXFOalo0dUE3WmxqQ1cwVE5vS0ZYRVBWUTkzV0hLQk1SQmtzZm5fOTEzaUVabkpHRURBUE54VGVpQ2FmSG9peWU3ZF9TWjRrdUFIMHEyQXE1WnBxRlgyTXlLbllxQkVfbjM2V2xCZDhUNFNaRlIwcmJablh1eE9nZw?oc=5",
-     "fecha": "2026-11-18T14:45:51Z",
-     "medio": "Alerta Noticias Temuco.cl"
-    },
-    {
-     "titulo": "Cesfam El Carmen de Temuco sufrió tres robos en una semana y municipio anuncia querella criminal",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUZqUmVhSHB5YjBWcGZtaTVIMDRWTDZTdkJIZ0ZSSHFxUWVGTnVYaHV6TWdzZVN0WkJCMTJMTThNNEhSV2FNVlV4cHRqWUExQlY0X3NVR1NFQ2t2ejhFOVJUd2dBSnpBUGFBLTI4TTdyMjhjS0VCbGFoNHB2QVF4WTRDVEt4dU1mcWZfbDFhdzZCQTg5TlF2RUQ1RFRwRHpNVDF3R1M4V0wxZUdWQmRSRk16WmYtemdRRmhjY2NhLUZtdw?oc=5",
-     "fecha": "2026-11-16T08:00:00Z",
-     "medio": "laopinon.cl"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:08:19Z",
+ "actualizado": "2026-12-31T23:53:17Z",
  "fuentes": [
   {
    "clave": "retail",
@@ -66,12 +66,6 @@
      "medio": "Supermercado Al Día"
     },
     {
-     "titulo": "Symbotic desembarca en Chile tras sellar con Walmart millonario acuerdo de automatización",
-     "enlace": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fZlM4aTRaR1dOZ1Q3b0t4WEN1dGhvRjZqei05UkY0ekw3NmZOYzV2MnlicDNrd3R1aDlHc1JmQ0psY2hnSHVFR1FkM2lmbm9iMTQ4V0FNOUZnZnRpc1E?oc=5",
-     "fecha": "2026-12-14T08:00:00Z",
-     "medio": "https://roadshow.cl/"
-    },
-    {
      "titulo": "Walmart Chile sube nueve puestos y entra al top 10 del ranking de reputación Ipsos-INC",
      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHQ0bGktVlQ1Zjl2Q05lSVdUOWVzb3loTUdSVDBoaDRTbmRvQ3EyaTlHNDN1OUlKeEtjVi13YzlMcWF4Y1JhdE1pZ0JzTUx6N3dIeTIyZjNpamVXZWYyRlp2NnlDNUtOLTBCRVMtb1VmbnpnWm5ESVNKbnZRc1RQTzQxZS1Lc0V5LUJhMzF6bjRTM2ExR2dOQjA4RjktV0dXbGlMbVJsaDJsUGFHelVmWjY1RlRvbDBQVktrZDhrcC1DQQ?oc=5",
      "fecha": "2026-12-08T08:00:00Z",
@@ -93,6 +87,12 @@
      "titulo": "YouTube Shopping llega a Chile con Falabella y Mercado Libre como socios",
      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMmRmVTFyQUJsRlhVS2FrX05kdVMxS2JXeVN2Q2pBTVNVdlRFWDJ4SUhSbmpkTmZqc3NYNC1HYkl2SHdTcVZBOUdBRklWeEExUFp2c1NXLTBaV2Zya1UzbGlWdFk2cExiZGZnQjZZZjdOQmdjV0Jxc3VMUzNBMGFPUEIxdjFjUURYTDVTN0VWSTB3ZEk3aGM1QW9tWmF6VG11REVkZW5DbDFnbFl3TUk4?oc=5",
      "fecha": "2026-12-02T08:00:00Z",
+     "medio": "Supermercado Al Día"
+    },
+    {
+     "titulo": "Walmart Chile, Nestlé y P&G recuperarán espacios públicos",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdmJFZjVTUEpUcG9kYTgzYUhyT25jYTVyNUNBLUtjVEd1X0VXU0FhdTdEZnB4eG9NaXk0UDhpR0cwZjFpS1VTMjhqRTg3czVMNkl3NG1JZnZPYV90ckowOWVUc2w5MVdwTVVDN2NpWnJCRXB0NzNhMFJ2cUk0cVVxLWdQeFpENWY1eUNRaVByMUgyQzRqa2RTcVZMcXVrZDRCTmV1TXdUSV9tLXdOaGRXQ3lVZEJmVU5PbG9oel8yc0FUbkpjblpXTHA2RXNJSWdOZlhtOUxzMnlMUQ?oc=5",
+     "fecha": "2026-12-01T08:00:00Z",
      "medio": "Supermercado Al Día"
     }
    ]
@@ -294,9 +294,15 @@
    "nombre": "Comercio en La Araucanía",
    "items": [
     {
+     "titulo": "TEMUCO CIERRA EL 2026 CON OPERATIVO DE CONTROL A MOTOCICLISTAS QUE DEJA DOS MOTOS DECOMISADAS Y MÁS DE UNA DECENA DE MULTAS",
+     "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaDRUcWNzZ1RaVFZaWERPOEhyRDBFeEVFMzZxZk1pbkpaNk1mOHBJMHdSMnRYY3Nod184OWE4UTVEY3JkQ3R0TFQ3OTk5SE9wZlU0cFlIZ3p3U0xBd1l0djU4T0F4WHp5ZWNFUUJ1bnFqYnM5Q1VlZFNQbURYWlN3ZGI0MV9ma1JCenhXbWxfVzVvUHVocVJZLTExb3FsLWdRWHhyb18yalk0OExSdjdnMVItd1Z0d0xXQl9vMHlfTlhyYXB4Nm9DcG5rUW55amlNdnJwdEtpeEZuZ01sVnRNR1owTmNFYWxDVEl1QWRuUEFIa0sxTHdqczZhSDQ?oc=5",
+     "fecha": "2026-12-31T17:17:22Z",
+     "medio": "Araucanía Noticias Temuco"
+    },
+    {
      "titulo": "Operativos contra ambulantes dejó cerca de una tonelada de mercadería ilegal decomisada en Temuco",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMU52Z0pWZ3JETmxRU3NNbnlHU3dwSWlkMzh5eEk4OWF1X1Jxd2hLaWR2VWR3UlZlWmpUZUZfS25kTUppdWN4ajNNZUw3dkUtcUpxNmNXU0V2VGhmVDh3bWdMNDVIMUF0WHdMdDBPS3dubmxkVkdLLU12UWZRSGI4WGZiOTkzNUpSWFpnSnZ3VFlSeTJhSUhadzBMX1g0OTlaRU5aWnNvRGJxMVVyckRKMw?oc=5",
-     "fecha": "2026-12-31T15:49:04Z",
+     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUd0MVVLS0FGWXpwMS15Q2lqWmZURHR5aGdLeHg1MmRSY2JkU1NRc1AyZDFhaFVWNGZ4MVhqT1NZX3JFWks5dHoxQWhDWU1TNXl5OFNrUzhnRlhHaU43ZVE2dEZwSldybFZUdE5GUlpxbHVieU5obURNMGRHaUNBb2ZTcWtIZm9GWWl6aURic2tGZG5ZYTJ3RDdzTlc1SG1FeTVGVzFwX05zU3VpY1Mzag?oc=5",
+     "fecha": "2026-12-31T15:49:08Z",
      "medio": "SoyChile.cl"
     },
     {
@@ -312,16 +318,16 @@
      "medio": "Diario Tiempo21"
     },
     {
-     "titulo": "La Araucanía cierra 2026 con casi 50 mil personas desempleadas: tasa de desocupación sube al 10,1%",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3BxQ1g5aHhnSHZTSGtjMVFRcTUtd1BwTFlwZ0k3elM3Zmc1a2FLMzQ4dGNTcml3TEdKRUZEcUVWUnZWVlJJSjk4M2RadnJPZVZsUnE5eUNfNV8wRDNvbjJNQk91VDRYTXpBTWM3d1hhRk9MeTY2blVHdmJMOEdheS1uNDNwdl9rSFJ5bWMwZmhNZVZ1VlhPSmJTOFAwdGdEZXhsclZ1VVAwalNWOHUyaXRDSTZmRTdyYUNDcFNR?oc=5",
-     "fecha": "2026-12-30T12:51:35Z",
-     "medio": "Novena Digital"
-    },
-    {
      "titulo": "Refuerzan patrullajes en Temuco ante el aumento de las compras de fin de año",
      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVduaU8xaG1WU2p1Qnp1UmxVN2JLakQ5akZqT2FEbE1JT0JLaWE4eF9DUzBSVzNVVzJpenpnZ0VPQ3dYUmctdU5WVkNJLVFLY2NncmpqQlBrRUtxZ01sN2E0TzNmRnlVMTY5WVdzZWZzZVlPWVBPcDNEem4xNFJWVlZMbUV1eEExVlpZM3NkN2l6V2tVWHBFRWFnNTcxSThZbkhJ?oc=5",
      "fecha": "2026-12-30T12:35:26Z",
      "medio": "Diario Tiempo21"
+    },
+    {
+     "titulo": "TEMUCO FORTALECE LA SEGURIDAD EN MEDIO DEL AUMENTO DE COMPRAS DE FIN DE AÑO",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYy1seC0zZHlabURsWHJWeWF0WjdLejR6ME1SUl9Lb3lrelB5bUpkUGpGNHFlMjAyb1JBSGJHeWxOWXRMQnVmT0kyUmFCQ3h0a1cwZV80cWRFaTNBcXo2ZGdFVk0xWERmZlBlMjJBdW0tSjBkWWlfdmhmbk9HMTJOckUzVVUwcUp6QjkwX2NtelEwcHhCeGc5WFFMaHFYY2JYU3VXZ3hpQTYyY0tlNHFXSEtqRy0wNXVpSmJR?oc=5",
+     "fecha": "2026-12-29T15:19:58Z",
+     "medio": "Araucanía Noticias Temuco"
     },
     {
      "titulo": "Plan Navidad Segura deja 14 detenidos en Temuco durante su primera semana",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1RIb1FUSW54ZjBfSUlpTHNFazdYX2F2U2VnY2xRdGJiNDlpQXBMSzVPeUFmMmUwSUZGUkpvN2FBa08xZmlMU2xNTG5iTXJnM3g2cGdWNnM4TGdHeDhXT2R6N29FTzVvMlh6VWYzMmliTEdQamg4ZU1NMF9XeDBFNUJyVXZZZHh1RXB6QVF3NUxtQUtwQ2NJ0gGXAUFVX3lxTE9vVEhvUVRJbnhmMF9JSWlMc0VrN1hfYXZTZWdjbFF0YmI0OWlBcExLNU95QWYyZTBJRkZSSm83YUFrTzFmaUxTbE1MbmJNcmczeDZwZ1Y2czhMZ0d4OFdPZHo3b0VPNW8yWHpVZjMyaWJMR1BqaDhlTU0wX1d4MEU1QnJVdllkeHVFcHpBUXc1TG1BS3BDY0k?oc=5",
      "fecha": "2026-12-19T08:00:00Z",
      "medio": "Loncoche Informado"
-    },
-    {
-     "titulo": "CÁMARA DE COMERCIO DE LA ARAUCANÍA ADVIERTE SOBRE EL COMPLEJO ESCENARIO QUE VIVEN LAS VENTAS DEL SECTOR",
-     "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQkdKcDFyTDZCSnVSbkpKZlN2WjlKREd5WjdRLUJJZVprT3dkbDJENGI2bUw3TEJ5SHUwbXBjVTgxVVRWc3Z1Q056MElYXy1uRXBXMmxSeWdZM00yZ2tKTXo3dGFvQU9yOGpDSy1xaWs0ZG9QOExBb0hPQ0hPc1VueTVKQnp5M1JyeG5KRVFhc0pUMUxzaWtkTHRTZjZkbFJBSjNNa19tQzlSalhXNjZLSUNkRXRMdjBHVHhDdzJsZ0t5MGhobjU0VnVUa0dLTmRyOGVINTFyNmgxMXhQM0syOENR?oc=5",
-     "fecha": "2026-12-18T23:04:45Z",
-     "medio": "araucanianoticias.cl"
     }
    ]
   },

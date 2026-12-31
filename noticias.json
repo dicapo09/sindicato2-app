@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:08:09Z",
+ "actualizado": "2026-12-31T23:53:11Z",
  "fuentes": [
   {
    "clave": "pds",
@@ -168,6 +168,12 @@
    "nombre": "Minería Chilena",
    "items": [
     {
+     "titulo": "Codelco detalla alcances de ciberataque",
+     "enlace": "https://www.mch.cl/codelco-detalla-alcances-de-ciberataque/",
+     "fecha": "2026-12-31T18:26:00Z",
+     "medio": "Minería Chilena"
+    },
+    {
      "titulo": "BHP obtiene histórica aprobación para extender vida útil de Minera Escondida",
      "enlace": "https://www.mch.cl/bhp-obtiene-historica-aprobacion-para-extender-vida-util-de-minera-escondida/",
      "fecha": "2026-12-31T14:29:07Z",
@@ -220,12 +226,6 @@
      "enlace": "https://www.mch.cl/lundin-mining-candelaria-recibe-por-segundo-ano-consecutivo-premio-por-su-gestion-sostenible/",
      "fecha": "2026-12-31T12:30:00Z",
      "medio": "Minería Chilena"
-    },
-    {
-     "titulo": "INE detalla razones tras descenso del Índice de Producción Minera en noviembre 2026",
-     "enlace": "https://www.mch.cl/ine-detalla-razones-tras-descenso-del-indice-de-produccion-minera-en-noviembre-2026/",
-     "fecha": "2026-12-31T12:20:00Z",
-     "medio": "Minería Chilena"
     }
    ]
   },
@@ -237,12 +237,6 @@
      "titulo": "Escondida obtiene aprobación ambiental para millonaria inversión en Antofagasta",
      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmNCX3JXelBNYjQtWHZmblNubEo2eGZfSHN4TkV5b0p2VmllbTVuNzlhdzF0OHlIWnFKeTRqVUNsV25hZE5JNHFscVczQUJ3eEdYcGNuSnAzaFN1ejJXRHppRUt1dzdNRzMzZ0ZTV1lMY2U4bjQ0NUVGcEFHb0ZwZnJ6YUJJVlpyeWhDcUlUcHk1Z1RtNkZJVnRzZVZ2cFhHWEVyeG5VRDJIT2FFRTV0dUFMZjY1OWs?oc=5",
      "fecha": "2026-12-30T17:49:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
-     "titulo": "Pacto Global Chile revoca reconocimiento a Anglo American y deja en revisión su participación en la red",
-     "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVdKRFpYTFMyNWYtTFoyUkxPeU9zMmQzdGR5RU9tSXZZUXBfcm9FZWROVm1HRWVOcVJNUEFhYlhiYnpLOEVUdTFramJpV01DUTlGN3FJZ1dJVnZ5bjF0QXlIRndYY2lYakZHS0lHaUYzQ01FaEx3b2tnSFhZaHNVTEVTT3VqZnF4TDB0WE5MNGRHV01PVjB0TkpqQlJ2bUVsOGNjVmJSaUczV2VWRGdMZFVyUnVteGdjR2hqRDJB?oc=5",
-     "fecha": "2026-12-29T20:35:00Z",
      "medio": "Reporte Minero"
     },
     {
@@ -300,12 +294,6 @@
      "medio": "Reporte Minero"
     },
     {
-     "titulo": "Sernageomin publica Anuario 2025: cobre suma US$ 58.653 millones y empleo alcanza 348.076",
-     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkpkNGZfa2p4SmE3ck5ET0hlczNJWEF0QjJuQ2lRN1ZlbjN6X19sZlBkb1NzX3p5UVUyVEFhYXhnbGV3RXZLYWthbjU3UUxDQTlxMkFnSmhzdGxSVHY2eklMdHBGc1I0UVJwaDgwUDBOckQxUmQwZFl4NEZfRk9TRmtqOW9vRDdWSUY2cDJPT1JDMFBGUElwU0lWRFdLdUNtN19HWWk2Q01BajNCQk9oSUc5OENIZ2V4eE84VlVrc3Y?oc=5",
-     "fecha": "2026-11-25T08:00:00Z",
-     "medio": "Reporte Minero"
-    },
-    {
      "titulo": "SEA presenta plan para reducir 30% tiempos de evaluación ambiental",
      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzNLRGg5bEtDM3gzUWh2a2RoNjNvQS00Rm5TajNBb0tnV1p1U0pOaTBHcFpvcHRsZ2pKWVc2QkZjUHJKNThUQjdsbGNlZkVCdHNhNEtlQXJrUGdQTlRVOFNMUUlYWEtCMEwxcTRraHcxTVFJSGg5Yy1OOTdGakVDS21JZVVWeS1vQVZkbVNjRlJiTnhuejVVNFVxSFZJQWgzNjVta1NabjlzdHFRZjd1UTFJTGZPa0phZE16aFNFY3o?oc=5",
      "fecha": "2026-11-24T08:00:00Z",
@@ -321,6 +309,18 @@
      "titulo": "Producción de cobre nacional cae 15% en septiembre ante debilidad sectorial",
      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXBnVS15dUxvYU9HcEQ1b2hDTURrUlFqSEVWUGVjcmY4dTRZSElYTUVVSHEteERrYzlsaEhkMXZyaE5ZQ0xNS1BmbTgySTRZSTRjdVVyQ19NRkptVzgtWkZqQmRXcklfajVoaGU0c1o0SC1uVkY1WWdoS1NHNzctYTNuUXQyZ2tRTnJyZ1JIcVZ4VnV3WkFtMi1UcFBVd2Qw?oc=5",
      "fecha": "2026-11-11T08:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "ENAMI abre postulaciones para su programa de prácticas profesionales 2027 con 80 cupos a nivel nacional",
+     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSmZOM0dlSTBiU1MtWXhMcUlhSXhKZHgyODRfa3BqTGRycGlyY0c0RUhHZVhyQldsUmtrSjZKN0hPelAxMk5lc0czbk9wYzNQWVlXM0Z6NVBEZHZqX3JPalpLcS1hc2dsaXFJQlZNQnhDWHI3bHN0MDNCaXIxQnFJSEY2RTliSkRVWjdnU2lpUHBnSWUyVk16R3NNVTFqSTB6NUxwZkJTTWEyazAzclIzNmMwSUtOb0dUWm1YQWJVc29CakZfSG16cE0xMnNVNk4wT2RHM09sLUdzT20wbHYwV0VYMzFmdkpudkdkWkF3?oc=5",
+     "fecha": "2026-11-09T08:00:00Z",
+     "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Escasez en China sostiene el precio del cobre en US$ 6,55 la libra pese a cautela económica",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmVMb2FNblE0b3ZiWFBvRkhiemFOd2N2UnNxSW5PTHZ5SHAzY3B2d21MS003V2NSUVZqSTh1QVl5Zm5yX3R4aXlhOEdyS3NJZW5XRWJPVjlqaF9rNjdPQ294NHY2Z3kxbUlkYlk4ZllrZll2b0JFXzlQYnZZNWswVFpDdG1ZVlhVLWNSWURDYXhwMmY2LUd6d0MtZnJoNWFmS3BlaA?oc=5",
+     "fecha": "2026-10-30T07:00:00Z",
      "medio": "Reporte Minero"
     }
    ]
@@ -384,6 +384,12 @@
      "medio": "Canal Sur Patagonia"
     },
     {
+     "titulo": "Clase magistral presencial en Liceo Técnico Profesional Juan Pablo II, en el marco de el primer Curso de Monitor de Seguridad Minera en la región de Aysén.",
+     "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbEtXd3VsNnpjNmxoSWZadWxtWnFGLXVpZmROQnhUMUZrZ2wycmZpeVJtZ1RhTlBZMFBUUkRxN1gwVTRjeWk5TERsZzFISlpPcG91ZGlMZlRGOVNESjVKQTdfTThzZDFPUVhXMHhnNVdzM0UtMjdBeURQcGNxMk9RaVRNdFRTZEZTS0dxWHo0OWFyaS1CRUJ2XzJBV0lzcDMyZFNWYlBQeGVOV1NDaXlUVS15cWFGU2JSVURRZkl1ZzBNNWE5a25aMzA2UnFrbDBkZkcxZGJhTE12OW1yR1lNak5XUTdXZXRRcTk0dGhVVXg5WjdTTndHcHJhTkhqZVVpaExrcEtCU3VQVjZMUnUxM1c1VVpNQQ?oc=5",
+     "fecha": "2026-11-03T08:00:00Z",
+     "medio": "Canal Sur Patagonia"
+    },
+    {
      "titulo": "Seremi de Minería y Sernageomin de Aysén inician reuniones con empresas para fortalecer la seguridad minera",
      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc1ZER2ExaFJYMTl0YUp5STF4SGoxWEFvRmUxcXE4S05PVmxoRWJCYTNTZ0RXci1lQ2RhRXdORzFuMHZ2ME40ekpISF9DbS04ZXloVFNFemdvVWhibXVEaDV4aFlMcDkxTzNud1FXMjZfZzR4eFNYV1RkQ0hJYjBkQWkzSUVJYlV2b050dm8zUElYS3BBdE5SUWU0LXpVUGNVOTZzdWc3THJRT0hiVUJxOGgwcjMxVlFBb0ZoLXZhV2NoenhWd0xSeGx0Z0hjMWJmR2VGRXBieXVKQ0HSAeMBQVVfeXFMTml2bzVJcm9meHpnWDBWQU95YjI1VlhGcjB4QVcxc1FwSFVOanUta3g1SDRzUnZDRFZ0RXZnMDFHN3A1VUtiMWp5N04zTE56MWYtd19qN1lQeDZlM0x0VF9RYm1kRVlfQm54eVZvSHlDeDQ5eDRLTFNRaXhPXzhQMkQ4NkI5a01WUFp5bWp3dmVZUmFqRTBqRXFGS1JSazRSUnh1QjBkQVRHNEVTa3pGVnRGazVMY0hrMUZqMXV2dlJzXzkwSUx4dVFEamQtYzk1NE1WeDlTTmE2aFh3MUhjYWN2YTQ?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
@@ -412,12 +418,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUEQxNG9XOTY0M3M1UFdzVndhNkVvY0k1ODYxZWthQ3FWTW4tWTRCNjZFZUNGTVF4N1pWblVXUXdyS3RZbXpqYlZDZmRLZlhteE5QMVVzVjAyelBSOFZ6cHZRMHVCYzBaaGR2RUo4dy1iSlRQMjRpUmp1dndzR0RLQnVrSnEzQV83UWNVRU1nQXBIOUdIN0l3bHVjWjNGVFRLSmE3Snc0NTdISnNCaWROVUxyYk9NWnpNMWtmbzBOanFac081TUNYZUtYS3VuVHl4OEJLajN4ckN5MEt3amtNb244ZUtyaXNR0gHwAUFVX3lxTFA4dWZ1c0lwOXJib2JJXzNPQ1VYQkRNS1dqeGtFckRFNGM2TUNSVFE5M0NnQjU5d1JIWlE5Z2lLUlVLemhUUUE1eWdVeWRIOHZFTjc5RHpFU1c3TDNyc3Fzc1dxQk5QeEt4MlRoalBZZnJ0WVdQRFNRcEZGSzI3VzZWZUh3QWp0Vmp0bWtLc2pkS0lLZnp4NEhSRXE3QUZ3OTU2RTF5R1dMZnV3ZjlLWGw1Y09temhyY09XbkMyWGZsNzNvUW1QeGFLcUEyM2NNM2l4T2RHNFRqU2ppamhnbFZhRFRqdmh4NC1NMWpwM1BteQ?oc=5",
      "fecha": "2026-10-15T07:00:00Z",
      "medio": "Radio Las Nieves"
-    },
-    {
-     "titulo": "Más de 200 estudiantes de Aysén se inscribieron en el primer Curso de Monitor de Seguridad Minera de la región",
-     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX0lob0xDUmlJZm1FcnFFS1kzb2xNeEF6ZVlDWUtsZ2ViNllSTHdsQXdDNzN0ZjFMbG81NC0tbjVZZ3Y5SGNKYUZGY0pzNnE4N1BtZWxySjBNRTRobWF4NE1vcDRhTE9pdk84Vm9VcnVIYVUzMVdPSENoZUlkVF9tcmxfU1k5UUh6ZmRnWTBxVXVoMm13djJHWTNqakRIek1VZ0FTYlVXdWlOT2hwMjh4NWx5amgtTGJ1SUU0X3Y4Uzk0YXd6dkdRZlY4TXU0V2ppbGJ1TlpJZkVwVjhDb0NN0gHnAUFVX3lxTFB4QUtreXZXNUpJd3Y2YXhQUG1zc21nM3NVVVY3SUkyamE2M3ZHQi1lLTNhNGFkMGhyV29XdEczaDVwSTVEVzZDOGYzS1NtMEp4QkZCLUh2bnhudkd6d3ZzelVnSDFzeUJ5SXc0N0lUQ3hNQU5nUS1TZjhXazFYMUp1LU1oSVNuY2ZUOXJpbTR0UkQtaHZyWnFsZmo2c1FuZVFJcW0tR1EtR3NEMVhsRUVFRE8yZnRQdXNPMnowWGdJdjNtS1NfTkdEa0F3TkR2YWtzbTFBWmFHMWFVSGY1RDJqUU8xbzlSNA?oc=5",
-     "fecha": "2026-10-15T07:00:00Z",
-     "medio": "Radio Las Nieves"
     }
    ]
   },
@@ -425,12 +425,6 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
-    {
-     "titulo": "Megaoperativo contra sindicato minero FADECHI deja más de 20 detenidos en siete comunas de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkY2UTc5OFJlcWVYQloxUFl4NGNRX051ZjlyRFZnb0ZWMnhydFhvQjFGTnlXOTVHNldsNUQ4Z2ZIT0liNXliaE1xTGNxMzB4cVhYbXg1WWNDR3Q3NFRHT0xrNjNEcGxhekdfcHJ2a2YySXpjOXZRblVralRESG8zVTFoZFc0Zkh1UEV0RXNmUzBlbFpNWDlSRHNLLXh5b1FUb0d4YXdabl9xc2VyVWpHam54Vks0dmxDWHNz?oc=5",
-     "fecha": "2026-12-14T16:36:55Z",
-     "medio": "Revista Digital Minera REDIMIN"
-    },
     {
      "titulo": "Minera Centinela y Sindicato de Trabajadores N°1 culminan negociación colectiva anticipada",
      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1Z1bldkWWw1RFhzZ1RHcnhDay01dld6eWpXSThBWW9lXzB4ai1QM2RMcWRtd01tWjZpYmZsM2M1S3VtUXNxR2JHVkNfRHdabDNnOVdGWWpMbmVjX2lhcGd3UTljVWdqM181Q0VYdFVodEVIaFlDUUFkRTgwZkQzc2EyRnMtZy1Gb0R1QWp2RUpPLXR2VXhDdERZV2c?oc=5",
@@ -462,6 +456,12 @@
      "medio": "laizquierdadiario.cl"
     },
     {
+     "titulo": "Chile. Arranca huelga minera en Centinela de grupo Luksic: Empresa niega igualdad de condiciones para trabajadores que cumplen mismas tareas",
+     "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLVdJeHdJUHdFVUU3eXNvaU1qOU9LUlVwLVBxTDNaUjR5dE9ueGVCZnY0ZExnTzBHbk9HT0NiWEUyT3ZLQlhkeEY1aTNtU1MtaVc0b2NJenBoang2RUp2Y0dfMUs2OHFReVY5bjYzRHhMZFpZRzY5R3BwWk5kSmdDTnB4MkhMclhvcWxOXzA3dGR5eDZSZ0JvOFZPUmFNMnRmZVM1WE1uLWpCTXl5cTdjMUpISGNFTTB2NFV3WXJDZ01lSnlGUUZjZmlRNlBHd01Md3FScDZtWUg3N1RORG9oWGxiWldPOVBRUUVQWjdURjVaQ2N2UDNvcGN0dWczbkRSOW9JdVRXZjNBeE5mRHFyRzJscy1Rc2dGclpZ?oc=5",
+     "fecha": "2026-10-08T07:00:00Z",
+     "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
+    },
+    {
      "titulo": "Sindicatos de Minera Centinela inician huelga y advierten que \"impactará progresivamente\" en la producción de cobre",
      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1NSSFV5Q1RYSTN4M3ZLQk1DRTl1eFNoT255QXltMGdsVV90bW1seFhWSmswZ3hOdWs1UGFkVmpkeE5tOHlRY25menBsRnhVQU84Mi1mdE5TekJxU3FwMm9SZUtzWGZlcEFyQjNhN2NKOWU0WUF5aWozbkxONVl4RU5lVGxDbVNsM0ZjdVgzaw?oc=5",
      "fecha": "2026-10-07T07:00:00Z",
@@ -480,12 +480,6 @@
      "medio": "SoyChile.cl"
     },
     {
-     "titulo": "Chile. Arranca huelga minera en Centinela de grupo Luksic: Empresa niega igualdad de condiciones para trabajadores que cumplen mismas tareas",
-     "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLVdJeHdJUHdFVUU3eXNvaU1qOU9LUlVwLVBxTDNaUjR5dE9ueGVCZnY0ZExnTzBHbk9HT0NiWEUyT3ZLQlhkeEY1aTNtU1MtaVc0b2NJenBoang2RUp2Y0dfMUs2OHFReVY5bjYzRHhMZFpZRzY5R3BwWk5kSmdDTnB4MkhMclhvcWxOXzA3dGR5eDZSZ0JvOFZPUmFNMnRmZVM1WE1uLWpCTXl5cTdjMUpISGNFTTB2NFV3WXJDZ01lSnlGUUZjZmlRNlBHd01Md3FScDZtWUg3N1RORG9oWGxiWldPOVBRUUVQWjdURjVaQ2N2UDNvcGN0dWczbkRSOW9JdVRXZjNBeE5mRHFyRzJscy1Rc2dGclpZ?oc=5",
-     "fecha": "2026-10-07T07:00:00Z",
-     "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
-    },
-    {
      "titulo": "Sindicato de Trabajadores de Aramark aprueba la huelga con amplio respaldo",
      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFRyV1pweDJPUkJ0X3dQSmlHb1lZbVlOcGlXMlB3Tk1ldWgxRWU3YWJJcldOdTNWM1M5TzhaTzVaYXByekNLZDV6TXQ3ZzRfRk5NQWZNc05mSlNwdlhwYzlFM0VGaUxjczFtVWRDTy00bjlnX1BmVEE5b1BydnRjdmljNkZfa1E2QUJoZEdKMTZuMGl3SkViUUpfZzNnWlg4YWlDM2M1LWxYZVFJWFAxYnhiY2kwbjZyeTlVUGdTQkVyaTd1WWQ5WWp2U09XUQ?oc=5",
      "fecha": "2026-09-02T07:00:00Z",
@@ -498,12 +492,6 @@
      "medio": "FEDERACIÓN NACIONALSINDICATOS HOLDING HEINEKEN CCU"
     },
     {
-     "titulo": "Conversatorio en Antofagasta recordó la masacre de la Plaza Colón de 1906",
-     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV0dwWTBKc1JTUGowVFdKMWctQXNkMk13a3hGRUJsWFBMZURoN0VCU21aMWV0TGk3VG8xTWViLXZoRkpqWGFHWE9zblRGM0RISUIwMmdvT2wxWGtXSHRocUk2VGdxUTB0bGRGOEVvWE9ZanJhU2xsWTlrcm5hVzhxTW1iNi1TdEFPMjljMnRjYVBPZGNhUnl2TUhCcmhtVENfV0RhdXdHbGRLZ9IBsgFBVV95cUxNQWM2SnJrdy1DZTZhaGRRamFQeUdNTVNVZVRHRUZoY2RrZDRpWmNDS3E0YTM2RzBacERVUzMwMzhZM2lYazZKVTI0SjI0dmFwLVFxYkJVaVdaZXIxMzJWRm1LbzdfU0UyVlZSbXYwRm0zYUl3VUE4cE1FTkh5NUo4WTVnUUdMVVpnd29NSm51WmppTzVRZHRkNnBWZm5jTEVFM3FzdXJlSVVib0VIVURuUEtn?oc=5",
-     "fecha": "2026-02-08T08:00:00Z",
-     "medio": "laizquierdadiario.cl"
-    },
-    {
      "titulo": "CANDELARIA LUNDIN MINING ALCANZÓ ACUERDO ANTICIPADO DE NEGOCIACIÓN CON SINDICATOS",
      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEtoTVhCNk1zZEF1S2QtZENrWUxLQ01iWHV6ZzBOemQ3eDdWZlhGU2pIN1lybFRYQ0RyVXR1dFY2eGx6NlNqdVRTdjJCaVU5bVRod1JVQzdZRUFTaDhlOG9uMmVhZ1dQS21pT2x2WUEwckk2VkxkYlJlTVFEa0prSG5uQXJYOFZoRi15eXIxajZUcmJnUzQ1Z3RtaklhLWota1pja0JHLUFNeTA?oc=5",
      "fecha": "2025-12-21T08:00:00Z",
@@ -514,6 +502,18 @@
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRXJBWHhuck04R0dQTkowblpjajhQdlRKV2o1MmhmOUh5SmxtVWpZQkMwVjhwT05wRWRhUmFXUUxUZzRZNkgwaXZJSjY1d0NoZldEeVhnU3h1dmdzcmtPR3JwTUQ1NVhyNGdTX2RLN2ptcjBQTXhpUjgtS210TmNnbFdoRng2REFmbmhkN2JMbU1IZFVEOTAtR0FzWEdyeXMxTjZzUnY0QmN4RjM5QmxLcEo0NFJDLWhmRnlHRy00Q2dEYkgtYUJHb0hB?oc=5",
      "fecha": "2025-12-20T08:00:00Z",
      "medio": "Reporte Minero"
+    },
+    {
+     "titulo": "Nuevo presidente en el mayor sindicato minero de Chile: tras 12 años, Sebastián Liberona derrota a histórico líder de Escondida",
+     "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkEwRmtUVVNXR0Z2ZVlwU3NILTQtaGJ1X05rbjdZWS1Hb1JqNFlFSVg3eGhaOGV6NnRoOUhiNEUxUnFFRUNObDQ5WmRJT1U1Z25uOGxxVHk1T0FaODYtNlBKTUFKeWQ2bEpxLTNuZlpndm9ualZ5aG4zQkhCMEQxQ0NOM0JuMFlyTWtnNlJuVy1KVzI3bDluMmx3d1cwVkFob1dveA?oc=5",
+     "fecha": "2025-10-03T07:00:00Z",
+     "medio": "Diario Financiero"
+    },
+    {
+     "titulo": "Nace poderosa federación sindical en Antofagasta: Agrupa a más de 5 mil trabajadores de Escondida y Spence BHP",
+     "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRFhnVFpQYjRySkltWWRrUWZlYTR3RV8xdS1KRXlrNkZhRl9NaW1aV3F0eWN5NTdQNlBrXzIzdWNvRlNRLVBjYzl0RU96dGxZOTJfV1o4Y3BpNzJWaEcxc3pVWGpGYTlUUW1ZQ2VTQUF2TUg2UThwTi1oRkJveXRLRGY5V2Y3RkRPZGhsX3pjSEJLWUF2OVdBdzJNU1NlR2VrWk96b1RLbWhYQ1ZwdDRtVVBDVVkyTHhTZjhVMDQwaDc1aW10TndDTU52V2UyUFlfQ2lWS3VaQUF2dzdmWmJydnJJSWRVeWRBTWZEZEttbWRvTTBMNkZrTEVTbE5QOTUtRWo3eQ?oc=5",
+     "fecha": "2025-09-10T07:00:00Z",
+     "medio": "El Diario de Antofagasta"
     }
    ]
   }
