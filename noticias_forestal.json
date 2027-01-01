@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T07:38:10Z",
+ "actualizado": "2027-01-01T16:54:46Z",
  "fuentes": [
   {
    "clave": "forestal",
@@ -22,6 +22,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTVVlejRRTzJWZll0eUZobExRRS1fLXRrbURVLWlUQUhvU2hjZ1htbTdUbEpTb09BS3ZQZjhSeDc3ekRWejBNdjBzUU1qNUtBVkJMZWdpLTVOR0didmVKNG1NQlJkcHhYXzREVzYwR1pYRmpXbFpJWWFxVFZ3VndrakVZR3pQeHQ3SnVYb2FnTjNWSGtXUHhYNDlHMHkySWZOTzZjdUVVQnEzcDVhYnJ4c2N4MlozTjIzTWFVcm1CRGp4MmJ5ZzRpZW5QZHJnS05FUWVDak5ZNzF2c2RBLWhXRUxEaEVnUFk2bzNZ?oc=5",
      "fecha": "2026-12-30T18:11:53Z",
      "medio": "Epicentro Chile"
+    },
+    {
+     "titulo": "Incendio forestal en Villa Alemana: Senapred declara Alerta Roja y solicita evacuar sector",
+     "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdkpuREI4d0VZbVQ5SmJUcnFMOWFOTDhJdTZpVU1jMkpXNDNyN0hEYktVemlYaEswenduQzR3M1YtSWgtM0JfZU45ek05MW5PMU1KX1dsS2VVZUtEMlhFdHJfc2ZUZ2lQQmlreVlJdUdqbVYyZWE3MktfN3V4RHFMOV9MTnAtX1ZxTk8wRE9TSkJqTmhYS3hNX1VHLVRuXzVqVUh0MnVPbEFmeE9VWTMxaWZHa05vOGMwZnZyVEJzenhYaTZEQlZLSUQtdU1ZelI5M2lfbDNiONIB3AFBVV95cUxNRm40Ty1rNEdmV1RlWFBDdS1qS0otTm1SMGtaM1RWZTAxRlctaEpmUjQtTlVDMmVNc0wyNVp6S0hpbFEzVENiVTh3aU11Y0hFYWF3ZWlSM09CRUdVbk9MOGI4ckxSQy1ZMW85QlZkaUt2R3BHdmRBT3d2WnhraFRzb3NPMDN4OWNvN0FmLTMzYkFucU0zQ3BfdVdOV21YV2J2R0gyZm9CdDd0SUl2bHJwd0VNeTczOVpqTmIzWWFDNGJKRmJselVzTG5KeHpUT2VNemEwWTlTdzJSN1Z2?oc=5",
+     "fecha": "2026-12-30T18:05:00Z",
+     "medio": "Meganoticias"
     },
     {
      "titulo": "Declaran Alerta Roja en Villa Alemana por incendio forestal y piden evacuar Fundo Viña del Bosque",
@@ -88,12 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMWlkaUhzd05qYjBoU3dxdWFHTkVtUDR6TG9ZTlpkTkNEam5vTWZOMk1JRFR0djhqajJYMjEyeFRHZVhIQUtYZExuUVU2TU1ZaGlIN2tVR2xVb2VZanIwSTFQdmhJd016Uk9ZdlNDTU9QeEh3b2cxMGQ1bFdHRU9uSjQwQkNyTlpjWkR6V1RuakFtWm4wbXVTejYxdFdNOTVRTzIycnhVSU1COUMwd1lZSjNjTk5wU0RpN19KMUhqME9xdXR3SENsQVNWU3d2UTdoZXRNZjlTYVozeWd6Z1o0YTUxdG9SQzNqQ1lEWWg2cUFOWW9QUzFCbklfYmdhSEVIRms1eWFB?oc=5",
      "fecha": "2026-11-17T08:00:00Z",
      "medio": "BioBioChile"
-    },
-    {
-     "titulo": "CMPC vende sus operaciones forestales en Argentina por 170 millones de dólares",
-     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWFEblJ1WlcyWmtQdmQ2ZG9maGx6NGdFR1RKN3IxVHVveFE1YTduX0podXlzYTAwX0xCTTBMbVBwenhUcWh3TldSTFJwTUxKV21KZHhVeHZSRXpLdTRXc0p3OGJrTzh3ZjRrX2JNRkRXWVYwRUhoNlBiamgySnlIbHBUN0ZrMXFNeXUzX0NrMWtiTHdoX25OVzRR0gGfAUFVX3lxTE1sVzR3VThtbXpKS0drYVF0bW9uOFdEME9QM3lNOWNRVC1kZEVVMHVwbmFJeGNGa2dRRHVfaGk3UFBpemdCeDJvZ3FwT1hNTlhFS3l4TnNUWjV0Umxid09qMFY0ck5fSnBfODZLR25keWNvM3RnSkVDTHU5Y2l6YlVCXy1VNC1VMmQySi1Vc21CN0RPYWZsUm9YOEoyUkhBbw?oc=5",
-     "fecha": "2026-11-17T08:00:00Z",
-     "medio": "América Económica"
     }
    ]
   },
@@ -162,12 +162,6 @@
      "medio": "araucanianoticias.cl"
     },
     {
-     "titulo": "Punilla se prepara para incendios forestales: Conaf advierte una temporada “altamente compleja”",
-     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZE1nMmR6ZzVhQ0hpVHBMLTBLOXc5U00taFZRaVNVNjd6cUtaeWo2QXJ4TnJvSFFOM0RvR0Y0ejlUSGdnazQ3MXNwZlh1VjJkVG5YY3pXS0hPODQyX1h5eDNySzc5UGR2REM2al9UaUJGbzI0ZTVkcURLTm12cXR2T0NVaTJzYWc?oc=5",
-     "fecha": "2026-09-21T07:00:00Z",
-     "medio": "lafontana.cl"
-    },
-    {
      "titulo": "CONAF ÑUBLE instala sus primeras brigadas forestales de la temporada e intensifica operativos preventivos",
      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcm5QNjJCYWhEMlhBTFhWUnpCcFZsdUpWVGpPNTlnUmJtVHJNOWJHbVV5UURBNlIyS0hwdXdtN0ZjOHJPR2txcmE2ZVNZeFJEbHJZV3hIaExzQVZMVEx1WnV2eFdodjl2VHVPMm1IYzJfQ3NhSkpweG81aXYxbDEtemRKbURaUHpLTDJkOEVkWklRX3JtLUFoelJ4d2N3cDBzSGgyV2VfSEVzVTI0RDJCTXA0MFBHRldWeElhaEE2bUduYVcxcnc?oc=5",
      "fecha": "2026-09-17T07:00:00Z",
@@ -190,6 +184,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObHFRTWtfSFZoSFNBNEJXN0VTQk5zUEZpQmxWQ3ZiMml6ZHJYSnRNV3B2TVpjREtPaE5Rc25tRnRxWlZBbXdPUFlpSU1US055WHozMEdsVWFiVHItRlpBX2FocUV5ZWZkME1PYnVCa2ZUdDc1ekVKNDUyeVJ5bVlmbVVDZmIyUWVhTWhwSGQyYUwzQXBXS2JPR0NxbE9hRXpwLTE3RzZJamFNSERJS0tkMnVxREdYQW14RFpyeTBhU0JpM1RzRnVnLXdIU2Z3V2RyU0daVWs2U01xOXFBR1lGSF9oX2lnQ2xIRWw0WU1zN0FHazZEZGZER2tPSG9PM0ppcVBzVHAxSk50TmVBaUo4?oc=5",
      "fecha": "2026-09-16T07:00:00Z",
      "medio": "VLN Radio"
+    },
+    {
+     "titulo": "Región del Maule adelanta implementación de brigadas forestales de Conaf de cara a la temporada 2026-2027",
+     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjR0RDZjXzJPNFFQR2lLVXhDaEt2QWtsZTBoZ3o0OGFrUC1BX29uTjk5dGIwcTNKczlxbjRGZVRiXy0wSndLNkx2Ynp5c1lXZlQ2aVF0WHRqTUJrdGpkempQYzBIYjhqaEFOSXRtNnhoZ1doOWlRNzRLSWJSNHFlSDE3Yjc1QkZ1MTN6ODQ1ODBBMDlKc1p6MGVvQWdzVkRHNzYybTlWSkdMcGxnVDJ0VkprRTE3LURhZDdDS1l2Z0tSX3pmUUFKTg?oc=5",
+     "fecha": "2026-09-16T07:00:00Z",
+     "medio": "Radio Ancoa"
     }
    ]
   },
@@ -254,7 +254,7 @@
     {
      "titulo": "La Araucanía refuerza preparación ante incendios forestales: cortafuegos alcanzan un 96% de avance",
      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2hfVlVPRy1DVm5Dd2JPRWdpY1I5VGN6RF9PLVZRdmVLUnRLOXllaldPQkRVZ2JzdTMtb2hqeFk0Z0dyYlpYcTM0UWhNakwtdW91RXMxNmlGVzVGTUVhTkFialBRaGQyZ2ZidEF3RUYzS0RxOEEwM2Q5NzFOQk15RExVbGgyajhXd0lnaW1QZXN0aEhkTTJUWm4zcw?oc=5",
-     "fecha": "2026-12-18T02:09:01Z",
+     "fecha": "2026-12-17T08:00:00Z",
      "medio": "El diario de la Araucanía"
     },
     {
@@ -264,16 +264,16 @@
      "medio": "Cooperativa"
     },
     {
-     "titulo": "La Araucanía lleva un 56% de avance en cortafuegos de cara a temporada alta de incendios forestales",
-     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdU1xRHZqcjBCUzk3S1c5VGUxeXVNeHlMdFU2NHhlcUxMTlcta0lfd3dCNUZZQ1VrNUJESExEcC1FLWk4R0JpSGZxSXU1bzI1aFRocXhyQU9Rb3VMTF9FVFNiQ2l2T2pvTkdTRUNveTlsMWhZUFRjNE9Ba1BYUFMtcUhRQkZmLS05Y0Y5dHpMTUJmdUxReTAwWEQ2VUZUcWR6ZFhzak95QzhaQk1wVmdTbUluY0Y4QTIwOGEtZzFlc1o5dWlHUHN6azdHZGZQLTZNaERGcHJyZG8?oc=5",
-     "fecha": "2026-12-10T08:00:00Z",
-     "medio": "Atacama Noticias"
-    },
-    {
      "titulo": "GOBIERNO REGIONAL LANZA ARAUCANÍA ALERTA PARA REFORZAR LA RESPUESTA ANTE INCENDIOS FORESTALES CON NUEVA TECNOLOGÍA",
      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGFCeVlLNWVfY2pVOWJWQTg5dGlwNjJ1d3Z0S3NxZGtIWVByb1VIMWVXS21IckN4N3R0bTBYTjlNYkd0ZU8zLXNPQ1hjNnR6SHd6UWdReDc3bW44OEUwNi1DV25iUmF1TUxLRExXd29VNjRId3cyazVJZWQ2OV9qUE1qLXdGamZ3UTUwQnBDODRTbS1vTHdSQWVsazBNZTZzX1VnUlA4cFdWeUxxV1BkaDRZNTdvS3VhYlU0VlgxOG9mWS1sclJjM0tBaGJtTkNVWVhMQXoyS3ZRLWQzUjlxVV9QNTI0ZFRCbTBaWW1PQjk?oc=5",
      "fecha": "2026-12-10T08:00:00Z",
      "medio": "Araucanía Noticias Temuco"
+    },
+    {
+     "titulo": "La Araucanía lleva un 56% de avance en cortafuegos de cara a temporada alta de incendios forestales",
+     "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdU1xRHZqcjBCUzk3S1c5VGUxeXVNeHlMdFU2NHhlcUxMTlcta0lfd3dCNUZZQ1VrNUJESExEcC1FLWk4R0JpSGZxSXU1bzI1aFRocXhyQU9Rb3VMTF9FVFNiQ2l2T2pvTkdTRUNveTlsMWhZUFRjNE9Ba1BYUFMtcUhRQkZmLS05Y0Y5dHpMTUJmdUxReTAwWEQ2VUZUcWR6ZFhzak95QzhaQk1wVmdTbUluY0Y4QTIwOGEtZzFlc1o5dWlHUHN6azdHZGZQLTZNaERGcHJyZG8?oc=5",
+     "fecha": "2026-12-10T08:00:00Z",
+     "medio": "Atacama Noticias"
     },
     {
      "titulo": "La Araucanía refuerza la protección de sus comunidades educativas ante incendios forestales con programa Escuelas Preparadas",
@@ -293,12 +293,6 @@
    "clave": "sindical",
    "nombre": "Mundo sindical",
    "items": [
-    {
-     "titulo": "El periódico y la emisora ​​de radio y televisión Nghe An ganaron el primer premio en el concurso por crear vídeos y clips para promover la prevención y el control de los efectos nocivos del tabaco.",
-     "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUGpvSVRlSThnLTNxaklJYTZWTEZORWtOUGd5S3FrbFVqVGRXVzFLT1l2bjhKcGxYbmdYNEw2T3d0Nmt3WDA5WGoxaXctMFpXYU0wTDdBRkN5eUtHNUNpZXdIRUNkU3NKc0Y1NTd3YWVrQ05hOGhXWEloZ2M5cHFEMDY0XzZVcURIeGoxYkZhcWk0OTdLbW8xYkJ5ZEVlblVQTWt1VjBKSmUtaWhtV2tidFVtZFNEQlhvTW56TFF4cUpsb0VHYlBHWWM5N0ZETjVVbENNY2NJNkszVzZoZVVZcHNITTl5R3lJ?oc=5",
-     "fecha": "2026-12-29T15:35:21Z",
-     "medio": "Vietnam.vn"
-    },
     {
      "titulo": "Un estudio de UGT recalca que un 77% del sector forestal de Cantabria ve insuficiente la gestión preventiva de incendios",
      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWElpcTdnVU5GTFhpRHpISHJoWW9DZEJVRkR1Q0JXVVpTVl9xS292NDdpdVNCckl2bjZUbUZseTQxWTZNdmw3RlBWbmtyV19iNXZYRnhmaE85TjBzNHBqQ1hHbF9LZnZQcjJ2ajJudnZmemY2SWtEWno3NjhabVJweGFfNWJwMnRQMnBVeklta0VXUTVCNm96VTc0cDl5a3FWU3pLbjV4SERLcGZGMDFfODRiUk9ocDhha0lYMmQ0R2RjaU9WZzdZOWR6NVREcU9tbjAxZkw5M1k2eklId3RzQWFzSjMtdUVQNEZ2M2h3?oc=5",
@@ -382,6 +376,12 @@
      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLVhUR2lhdmMzOFFHclo3d1BWQm9ZOXNhQkpuUHljWU55NFE2NTBYZVpQa0N1bnZzR0t0MlNibmdoQlFjaHdDaHFfR0hKOXZIX1NIdHFHdjJEanhxWTFIWUZiNnVlT2Q1WW9QQm9MNlNfR2V5ZnpYQmhtUkJGQ1ZMMXVkdTd0b0FsbkJsMmtXYnF6UXVPSWNWWUU2cFVHeE1CdFFTbU9Yd3F5cUc2MlpaOG1nQThoLUdacjVqZUVuM3REbHBoUFk3VW1OVUl3RTY0dWg3STBTMkc3Y0Q2RmJmTUxNeUdXaHp5dzZ3?oc=5",
      "fecha": "2026-05-01T07:00:00Z",
      "medio": "Periódico Sierra Maestra"
+    },
+    {
+     "titulo": "Oposiciones. Distribución de aspirantes para el examen de la categoría Bombero/a Forestal Conductor/a",
+     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdzNxYUZsdVNGbDMzUG54VVg0V09tSUdiRUJEd0cyVHpJX01xZnEybVRhSWJwNEU0djdDZHUwYnlUQW9hZDM1VUl2aDkzdW10czVmTFdKM3NNZGFaSDRnMEJ1bDhyT0ExZG50WXVyRUdGV09xRjd3b1E0VWZwcXhyRGVKcmczelpta3JTNmhEbThYd1dXS19Ta0F3Q3NlTERWTm1nRnNGTE1BT09paVNIVXZEZGpsdkZtc3UxdE1NdS1iR0dYOG1HUlJXSXVlQjNKUHVqWHJSWnM0UQ?oc=5",
+     "fecha": "2026-04-21T07:00:00Z",
+     "medio": "SGTEX Sindicato de Empleados Públicos de Extremadura"
     }
    ]
   },
@@ -402,16 +402,16 @@
      "medio": "- CIPER Chile"
     },
     {
-     "titulo": "Jeannette Jara defiende la Ley de 40 Horas y critica a la ultraderecha chilena",
-     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZGYllHTDdLdEdrOWNiaDZ1M0RLSW90MXYyUGRXYXo4cHVya0lfQV9pU2h5dG5kbkZhQ1VlbW8zMDBVN3lJQjA4Z1ZDUFpmRHBLdW9ucm5aaGlsZi1nRVVsc25Zc1RCTHlEYjJOd1Yyc05ZV0RfR0phLUU4Yk1ON2tPblFXZzBoUUltVmo5cURtUy1MdkNsZmREby1mRTJ6cHVZNHNEQ0w?oc=5",
-     "fecha": "2026-12-22T14:02:30Z",
-     "medio": "Enfoque Digital TV"
-    },
-    {
      "titulo": "Con dardo a Schalper: Jara defiende las 40 Horas y niega relación con alto desempleo en Chile",
      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWnpDNlh1aGpCd0tjUm9XSEg4UFNmNC1uWFotUEx6aU9JT09KOTl0R0NhOUJmRVNxR3g1YUFWRFVTekQwMUVxMkRwX0liOC10UlZZQ2JPUXBzQ3ZudG9NcjhrZlBqUWhPZ0ZLeXJLTFhZb2Niejh5clo0LWZScGxiNE1GZWVWOUdRSERaWll1XzNCMk5NNGVqZXNEUjd2UEtFTzYzTTJtUklhMUVDNjJYbDNzMUtTRFFDOGJKdjhVY3pUTkFYbE5PRXhXV0VoSnVyNkYzQ1dSMTVmSzIxSHJRVjQwMlFsVHR4TUtrSHZIbDh6Zw?oc=5",
      "fecha": "2026-12-22T08:00:00Z",
      "medio": "BioBioChile"
+    },
+    {
+     "titulo": "Jeannette Jara defiende Ley de 40 Horas en Chile",
+     "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZGYllHTDdLdEdrOWNiaDZ1M0RLSW90MXYyUGRXYXo4cHVya0lfQV9pU2h5dG5kbkZhQ1VlbW8zMDBVN3lJQjA4Z1ZDUFpmRHBLdW9ucm5aaGlsZi1nRVVsc25Zc1RCTHlEYjJOd1Yyc05ZV0RfR0phLUU4Yk1ON2tPblFXZzBoUUltVmo5cURtUy1MdkNsZmREby1mRTJ6cHVZNHNEQ0w?oc=5",
+     "fecha": "2026-12-22T08:00:00Z",
+     "medio": "Enfoque Digital TV"
     },
     {
      "titulo": "Ministro Schalper descarta modificar cronograma de la Ley de 40 horas: “Este año son 42 y en abril del 2028 son 40”",

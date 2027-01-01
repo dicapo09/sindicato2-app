@@ -1,16 +1,10 @@
 {
- "actualizado": "2027-01-01T07:38:13Z",
+ "actualizado": "2027-01-01T16:54:50Z",
  "fuentes": [
   {
    "clave": "salud",
    "nombre": "Salud pública",
    "items": [
-    {
-     "titulo": "Científicos chilenos crean primera red de datos clínicos para enfrentar demencias",
-     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTDd5cUNrMzAtMU04VWdQQ0xRTkRNa0J1TmNKNWV1c3hKc1VNVVZfRVZCYXhpa004UloxZ3dacW9IZVJuNFExZE5tM1BqUlp3SDlENnFZQkNIbDZsSEVZZmpTU0xPWlNkSkRuVXJNR2ZTXzlMYl9sQU5leHl5d1pRVXRVblN1alktTUlRcklwVEJqVkVKbnFENUlpaTdjcXk1UE9KanB4QjJ5d0FnNzdITzV5X1hzdFJ6Q0ZEYnhwa2RLNzFrVS00a2lqM1UwZEtfanp2d3pZMFMyZ9IB3wFBVV95cUxPb3NRMDhhVlNVQlZINmUtSVBaRElJRllfQnQ4dHIzZWd6ZEJSTzY0c1J0QU9oR0p5Znhqb2FUczNlbzBZZkZyX1N1b3oxcnFibHJkeVNCa0hweTV2RG44ZVJBTzFtZlZzYXNtSXZSNWcweWxKbWRGQzNrTUpfcjlzNEZqWlRjVC1QdFk1X2YzNnRNQVB4c2VZNVpHcDdDLTlsSG5IV1dsTmNYRjVuUnIwdVF5RFpLbTN0Y3ZkRTRmT0FwZjRRNTRZYWl0WUExYV9IVnhJYXhub2lqU3AyZjFz?oc=5",
-     "fecha": "2026-12-31T02:24:00Z",
-     "medio": "TVN"
-    },
     {
      "titulo": "Cómo funciona la IA que podría anticipar la fecha de parto tras una simple ecografía",
      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbzdZdWY4QTFpSzJzajU5dnE5TGEwTkVRWWZ4ZHdIeVduY0RianR6X2hNX1pwa3RicXpyaGVyLU9fWlRPXy1Uci1nMHlaMTNiS3g5MXFnZkRKc01NSVZvRTRDM1FEQlNTVnNwdU0xR2d6MngwZWZaMXZsdnJ0dmJxQnYzUDROajB2QmFyTWpGb2FIMENkU0tMN0pNeUZGN1ZISkhLNWQ5bzNFWTFPVXgxaEc1VFQyQXBwdmN3ZVFoWWFrNkMy0gHfAUFVX3lxTFBiV3I3MHZNUnJSOVRfWXVfeWRjTlp1RG5HVlhtdVJSdFQ2aUJtMWhDR011bzN2bFhzaDNKNUhmQWpBTWNvcnB2ckFlNzZxWHBDZ0ZmNkNrVjVHM3MzcHZDeDVoOWp0VnMtQ1pWb0FLZms2VFZUQ1JfWnhlYmlOaV9ZVXJwWTJ3Ykt0M2ZCaUZuNTY4Y0tpQ1ZIZWVLVXhZVWIzT2xHV1FJTy1lZ1hFSlUyc3dwaVV6cklURUJJcGpDVlhzaHpXc2F1VG5pMTlldjdRQzlmZExZLW1JTEQ4c2s?oc=5",
@@ -66,12 +60,6 @@
      "medio": "Diario Sustentable"
     },
     {
-     "titulo": "Salud pública vivió dura semana con paro en Cesfam de Puente Alto y despido en Hospital del Salvador",
-     "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNLUtYQ3o0bDQ2M2p1WnNyazI3bWVjZGFVREhHMnpCa0t3SUp6eGdaZEZ4Ymo0dUR4SjI1NGRkZkZsZWM2eFRzUkFJVHY4OTczaHpJVWQ4czVKY2R6cGZib0Z0LXJwTkhNNmRWUTBaYkhKS1NOU2tkc3A3YmwxazhqQlBZRkd6Q0prUi16MS1aVDhxbW9RSXF5akU4S1FJMUJqRGRwWG9VOGVjX3dfRENvR1RaanNnNExKUU5YaXdTd2hMSmdHYjNEeW5qYUdMLUdqdV9ITmpGbXh5dDkwdWZJZlluTEdyXzg2cEF0OGxKbTZPQlZwbU5kODNaZG5WWndyQWhsN1ZmTmkzeTJHLUZ4SlJBbw?oc=5",
-     "fecha": "2026-11-08T08:00:00Z",
-     "medio": "BioBioChile"
-    },
-    {
      "titulo": "Con apoyo de ProChile, empresa chilena llevará soluciones inteligentes a hospitales de Costa Rica",
      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdkxLNVdMNXB0MEJnTFpsTEt3ZVFIM2o3X1VwOTdqdXJrNnZNalh6TUdzRV9GWmNOWEhRRUJWc3VqV2EtM0o1M0E0WU0wLTdBMDJ5R2JvU0JjSzVtd3VLa2tycGxOWTZuQXcxUkc3eUNIbDNQRW11UGlrakJuOUk4bC1KNTJZV3NscDNUSW41WHphOGs0dG5MTWhqSHNveDVpSzgwRFZmcE1YamJLWi0yd294ZlJwdVVCNExOQS0wQUp1Y2IybmNoOXM0TTN5V1Yxd0ZOUmpWbjdaYUlaY1ZJNmRreUpCRFVzRzdIbjR4VXV1VUlkbU5Dczh3?oc=5",
      "fecha": "2026-10-26T07:00:00Z",
@@ -90,10 +78,22 @@
      "medio": "Universidad de Chile"
     },
     {
+     "titulo": "Cerca de 200 mil personas viven con demencia en Chile: impulsan plataforma médica en siete hospitales públicos",
+     "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYlIyTTRVdFRFVDY1UXhGYVVHNFd2MUQ0anN3U3NMZ0dLUUQ5RlB3emU2SzNhQXBvOWcwb3lFSFd0b01xc19fMldxNXZJM25sZUNPdlNqUG5TQ3VJQ1h5aGx0el9sdnIwWVIwaGY2d3ZqbUZpOUliakQ5Z0dqQ3FVazkxX1E4dFpaWEpTVWRHY1JnTHdpYmVCWmtsQ0RobTVLdkZRV0ZTaFVYSmZpUlRfODBVT2FOYmpWVUtiYlRUMDNvT204RXl1SFd0ejQtYVlYaVdiQUV4UUptWTBjZmlj0gHkAUFVX3lxTE1lb2tIdTliRnF1RVpJM005Z1MzLVpucFZfYjFsSkJldk5IX042WG44R3dWdGNvVWY0NG55T1FDRlBuTnFsS25TOUZRUWdwOHVMeGtBcGVzZm1zOVBlbW41c0xUOTAwX3JYa1FZZXZLM01NSmpncXRfbzFlaXJmaTF0TW1UNEw3eTRYeEdwY0hreTlKdUxZbk0wcnY0VmJvLVR1Y09EaU9URFBzNUh6T0huNFJmNkZpUk55ZHYwNzBmcXpFeWhSVDk0cFhwaUF5QUJtN2RfdEhRQmVUMWY1UENLNzE3Rg?oc=5",
+     "fecha": "2026-09-17T07:00:00Z",
+     "medio": "The Clinic"
+    },
+    {
      "titulo": "Ministerio de Salud presenta proyectos de inversión 2026-2030 para fortalecer la atención oncológica en la red pública del país",
      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQckhya2FlR3IwUENPNy1ELVVyNm5ZSWYwX3JPWlFRcTMyN3V0aktnQVJRclRRZ0Q0V0RENGJKYlhZa0NrS21pejJ6NXFiQUFVSEpfV3RfN2JoYk1oNnd1NlluMWVVVWcxVElfcldvLXJ5Zmk5bzRrcUFpZE9iX1pFNUFFakNHenpFazM4U3h0a19EQmc5QTRERGxkVkxfeS1PQUw3QmlwVTlyTHZYZHNNU1QzS3Q0eHFubGhNTEl0ZWxOZWxsMnlLcnNnUGFjREg2VEtwUjNRVkQyOWg0R05lbnhBYzM?oc=5",
      "fecha": "2026-08-31T07:00:00Z",
      "medio": "Ministerio de Salud de Chile"
+    },
+    {
+     "titulo": "Gobierno le subirá la vara de eficiencia a los hospitales públicos para revertir su histórica sobreejecución",
+     "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0FNTkluY3VCVnFRa0dkSFByZjRUdjdDYmtDeUZic0xpY2lRaThiZjBQQmtVaDRfVTRpcEFUS0tqbmZCNFQzd2ZlVElXZVFhTFdEZElsMFpPbkgtYkpQeDZMTzU2bnVlV2g3SWtubjhMc3VkRV96WFBiQmRDTnFLaDh5U2o3VTVUT2swUThENXEyajI3aHRjUkJadE1DZklPeWJMbW13Q2FzdUpoN19oTk5uZWcxdw?oc=5",
+     "fecha": "2026-08-24T07:00:00Z",
+     "medio": "Diario Financiero"
     }
    ]
   },
@@ -198,6 +198,18 @@
    "nombre": "Sector público",
    "items": [
     {
+     "titulo": "Italia: Nueva Ley de Presupuestos 2027 entra en vigor entre críticas",
+     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzRsSURmOS1yaDEtSzJaXzhvakZ3ZU5tM241Z2tDNDBrSTZpT2lqVjVQbTZtbHFENXpkWE5NaU1qVUFXVVBYZ21QQUlzaXFHcWlpMzJmLUh1Rkp4Vm9ZUWw0b3NsazBDUjNMT3MwY1hSbzRkSWlZVk1vZTZhaC13STI0NDZXMU93dkJUa205Z0tTY1JWbzM4ZUFhT3lvSHNscUtpbHRyWmdBa2ZSOXZ4YjMtNG5RcU1vbFRyMGw2OVhYamdWOURMaWpCRHlObTlFOWc?oc=5",
+     "fecha": "2027-01-01T12:41:42Z",
+     "medio": "Tercera Información"
+    },
+    {
+     "titulo": "2027: subida salarial del 4,5% a los funcionarios públicos",
+     "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMjh2Y0I2alBtQU1mZW53NExmY25Ydy1BVVpTT2RlZXNRRDlZVXdMQlhWTnpLUUN4NzYwb0ZuNzc5Q0tJZDJpaWlLV2xCZ2RuMTNVS1hiNWNYRm1OYlU0MC1YZnMtanc0TVJrTWVtNFk3Q0RKbmhlRGNrcGdIS3pHQw?oc=5",
+     "fecha": "2027-01-01T11:56:00Z",
+     "medio": "h50 Digital Policial"
+    },
+    {
      "titulo": "La Ley de Presupuestos de CLM para 2027 entra hoy en vigor",
      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYklOdHd4Y215S291N21KOEdQSnZEZ0JVTTRKVFV1V0loemRiTjA2akx4eTJyTy13eWhURzNkNFlZTVVYYnpkVDZ1QTZwTzhKX092SVlyN194QUNZcVd4Q0RqWkM2ZkkwWXNBdVdXT3hBcWljc2tqUUl0X1REdDZ2YkN6TXl0eXNoNl9DZ0hvbzk2SGo1MjJ5bGZGVFVJUHpnbklDemw1MGo3N3Jmd0EwQWM2OUFBSXBHcnNxVVoycFdKdlNXRXctQzNsNTJuQmNzX2o1dXpib2Z3aFFWS2c?oc=5",
      "fecha": "2027-01-01T04:00:00Z",
@@ -264,12 +276,6 @@
      "medio": "El Periodista"
     },
     {
-     "titulo": "SEREMI de Gobierno por reajuste del sector público: “Es fruto del diálogo y de la responsabilidad fiscal”",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTFR3X2E5R0ZVamlWYzVzc3BRLVMzeFJUaDVSTmgxX3pKZFBtMm1YbmpTd1BpVWRJeEVURmszVllvZXlUYkZydENRcGxDYVpSMTBWcGI0MHdfQm9oUzFZVVl1UFNiU1dXY3cyY1VQQW1DQlVQN3pqeXMzSlBRTUNHUHluNHlwMi1pblRwZ2h1ajlqem5XblBtLXlvLTdMUlAxajIwdEJXdkhvbGlvaVFBVlpvUTdsTTM0ekRpMmo2VEw5VFZJeWxDYWdxSGRvMEtqMUE?oc=5",
-     "fecha": "2026-12-29T14:29:22Z",
-     "medio": "https://agustinafm.cl/"
-    },
-    {
      "titulo": "Gobierno finaliza contratos de 3.079 funcionarios públicos para 2027",
      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUt4QzhkTm16QUtGeW1UWTNMem5KOGZZcjh4Vlp5eGlqQmdSNVhDZmJxNHRINWQzQjloQkVIZU5QY3N3OHRBeTVsNDAyTUN5d3RJekpuVGU3ejJQVElyVFJxakVQdENqeFpGOVFmN3kydFRyZWVFa0d2SWhfUl94U0JoeEJLbUhlWDcwWkoyak44aVpnVnZvR1dDMA?oc=5",
      "fecha": "2026-12-29T13:20:00Z",
@@ -280,12 +286,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbU03YlJud1NYY3pFQ0d4cW1rMkViRUpEcUJ1TkpDM3kyWGx5VFByTUwzYUkzVzUyM0oxYzV4ZWJDUkZmVmRKME83UjdEY2t1czJ2OTZCanFWTEMyN1NxWTVjUjUxY0g3N2k0TmV1TUpSSlVPaHdaQjlpd245eUw5b3ZqcHl0NjRhYlAyeDhzR3JvNmpPLURsOWJhTlhNN0NxUXJSNHNFT1gzaDVCOURpeXFFU1BSMDVZcVN5Yko4REJBbUhoWHRZTVBLNUE1T2FBWWEzcDlDOXJtaVFfSkRSRXhIRzAzZ0RKYUpuNkswQkxhTWJ2YlhxZnlESEVaNEJJQU1DanRLeXA?oc=5",
      "fecha": "2026-12-29T12:51:47Z",
      "medio": "noticiaslosrios.cl"
-    },
-    {
-     "titulo": "El DOCM publica la Ley de Presupuestos de Castilla-La Mancha para 2027, dirigidos a potenciar el gasto social, las políticas de vivienda, el desarrollo económico y el reto demográfico",
-     "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVEI4bDY3bDVvOG54enFtdGhTN2djTy1VeTAtRzBSNk91Uk1mWVljNXRxTkFLUFkzNDhFNWhVZ1FmdkxyZGhmVEFWcFhGQ0Vhd1Y4Y2ZYTUdESTZJZXo5SWtidUIycVo0U25CQ3RXVF9oTnI2ZVZ3UFFyTTY2WmU0dUFTbzJ2bmw3UzVNcUFSSWl6T1FYVDZMMVg2UDFjREFtTm9SQUJObHA3bDVMSlJtVE5aWUd2WkRNb2JKYzNycjFUM1ZpenJadkZ2c210OExWUkdxX2VHRVN0QjdGN0JIR2xodnVXbkE3UVR2MA?oc=5",
-     "fecha": "2026-12-29T12:06:29Z",
-     "medio": "Gobierno de Castilla-La Mancha"
     }
    ]
   },
