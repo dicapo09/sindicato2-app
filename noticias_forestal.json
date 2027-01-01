@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T23:53:20Z",
+ "actualizado": "2027-01-01T07:38:10Z",
  "fuentes": [
   {
    "clave": "forestal",
@@ -54,6 +54,12 @@
      "medio": "BioBioChile"
     },
     {
+     "titulo": "Alcalde de Puerto Montt evalúa querella tras incendio forestal en sector Alerce: acusa intencionalidad",
+     "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZ3Fpa19XMHU5YzVBQXNDb3Q3djM1MmxmQThENHNBVko4TUprcXRTbkRYcDVoVXZ3XzkyMmFHZktDOGlQVnBpMkY4bzcyczJPRTVCN0ZyZUJBY2t6T09RbVl4ZEpoaVZpWHdSbXRoMFJrWmYyNWxiTDFPUE1oekpUSWp4X1NHcTlKeVdnY0RHbmJIR0RzU1JFRFBUSmJpV0N2OGNmSHVyRmRPRkhEbjFMRGlnVkN4RHZZWW9oRU96VEwzblRodmRoQi11bVBXc1czcTM3bHpkcmJpS3NFZlJHZEl4SVQwVzlJbHlMRmxrenp3cjdLOV82c2NuelRJUzY0eFJEZEg1WDFTVFVDVEpCaw?oc=5",
+     "fecha": "2026-12-03T08:00:00Z",
+     "medio": "BioBioChile"
+    },
+    {
      "titulo": "Incendio forestal afecta al sector Alerce en Puerto Montt: Bomberos desplegó 10 carros",
      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZkhVYW96WFQycDA0WUpCa2llR0p2RVp4dnF1LUpPOGkwSkp4T1JnTFc4RzlnbXNBTnVkN1I4dXdpUDJlR3RzektjZ2FXb2ZWcUNJVGhYWlY5OFdnaEE4LVdBZEpVUWtYdkdDTkJZTkJrOVpYVHdsSUJoa3ZLOFZjMUZzcXBXemNIRHNyaERubE5hWjhXUjA4djRHUmNzZVBxRmk3VVd5NHdTX2xzajRZQjJpVFpuQVdjX2w4b18zdmwyOTFXZkZEemh30gHPAUFVX3lxTE8ydjVLMUxUdFlHWDgwbGpvVlVib1JhVHMtZWxscVF1c2JDOERDYkdWblBBN0Q0SDJfajhxaGhVdG0zQVVRcHl4WFFmdUxTcFQtWFpfdXBUNERsZnh2RDhYS0FrWm9IVzdmSDFQMDRwcTdtdFA0WTBzSC1EZnd5OGwwcmo4TU0xMTFmQ01IZG1kZU05YkFBTEkzb2FzZ0JvR2pCUTBvMEZ4RE9yNnhKVlN6bWFta0lCLU9mRmhpUGNubFpEWVg0UHJkMmpGVEFVWQ?oc=5",
      "fecha": "2026-12-02T08:00:00Z",
@@ -64,12 +70,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzlOM2xJa2p6V1l0TEJmSGhmdXBxaHNlRGVFaTlnZlRYdlZrOWVBb01weW1rSG43aThvZkI5YlA4V2pxaEtURVJtTkxsZG1XdWVYNTRNandYXzdodUhqV2dhZjVlVldBM1Z6RExKS1llN0hiUjBVNUZsZS1mcFpVNVlXaUpELWpsQWhGU3UybHlYWlFjR1R2elZMa2V6dXJSRnhSY2ZROWdyTEdmX1hkWUYybw?oc=5",
      "fecha": "2026-11-27T08:00:00Z",
      "medio": "Forestal UChile"
-    },
-    {
-     "titulo": "ExpoCorma muestra cómo el sector forestal se prepara para un verano bajo amenaza de incendios",
-     "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSGlhWExHUnhTbk9idGtCOFFsNmR5Z21qeS1ZS2QzbWtsVWFXTHJBcVVEMmVTUUpfaWwyUmNsUkVEbk5qb2FOV1VBMDAzMzFUdHJWcjRiN2swZHB5RlRwTjlnUFN3X3FGMVpfR2wyanMzM3pOVi1HSThXZEhMUGRyOXpXaGMzVjRtZVZiUGNQLVNOeTRiT0F3aEFVb1dIdjNzN3dmR2lrdzIyYWJ0MlVfa3FPdkNrZTExekoyVEgtcmNqRi1ZYks1aW1VQm11TUJoOFE?oc=5",
-     "fecha": "2026-11-19T08:00:00Z",
-     "medio": "Portal Agro Chile"
     },
     {
      "titulo": "Ministro (s) de Agricultura aborda recuperación del sector forestal en ExpoCorma 2026",
@@ -254,7 +254,7 @@
     {
      "titulo": "La Araucanía refuerza preparación ante incendios forestales: cortafuegos alcanzan un 96% de avance",
      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd2hfVlVPRy1DVm5Dd2JPRWdpY1I5VGN6RF9PLVZRdmVLUnRLOXllaldPQkRVZ2JzdTMtb2hqeFk0Z0dyYlpYcTM0UWhNakwtdW91RXMxNmlGVzVGTUVhTkFialBRaGQyZ2ZidEF3RUYzS0RxOEEwM2Q5NzFOQk15RExVbGgyajhXd0lnaW1QZXN0aEhkTTJUWm4zcw?oc=5",
-     "fecha": "2026-12-17T08:00:00Z",
+     "fecha": "2026-12-18T02:09:01Z",
      "medio": "El diario de la Araucanía"
     },
     {
