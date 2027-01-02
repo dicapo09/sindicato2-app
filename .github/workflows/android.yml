@@ -26,7 +26,7 @@ jobs:
           else
             echo "::warning::Sin GOOGLE_SERVICES_JSON: el APK se compila sin notificaciones push."
           fi
-      - name: Llave de firma (secretos KEYSTORE_B64 y KEYSTORE_PASS del repositorio)
+      - name: Llave de firma (secretos KEYSTORE_B64, KEYSTORE_PASS y, opcional, KEYSTORE_ALIAS)
         env:
           KS: ${{ secrets.KEYSTORE_B64 }}
         run: |
@@ -41,7 +41,7 @@ jobs:
         env:
           SIGN_STORE_PASS: ${{ secrets.KEYSTORE_PASS }}
           SIGN_KEY_PASS: ${{ secrets.KEYSTORE_PASS }}
-          SIGN_KEY_ALIAS: sindicato2
+          SIGN_KEY_ALIAS: ${{ secrets.KEYSTORE_ALIAS || 'sindicato2' }}
         run: gradle --no-daemon assembleDirectoRelease bundlePlayRelease -Pvc=${{ inputs.version_code }} -Pvn=${{ inputs.version_name }}
       - name: Reunir archivos
         run: |
