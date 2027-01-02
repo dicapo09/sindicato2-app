@@ -1,15 +1,27 @@
 {
- "actualizado": "2027-01-01T16:54:54Z",
+ "actualizado": "2027-01-02T00:08:08Z",
  "fuentes": [
   {
    "clave": "agro",
    "nombre": "Agro en Chile",
    "items": [
     {
+     "titulo": "INDAP Magallanes cierra 2026 con una ejecución presupuestaria superior a los $1.380 millones",
+     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWlVrTlpiOWh2MnhKbEIzQ1EySnFiN3pIUkVER1pyaUZac0xrMVFvNGRyUTd4cEVoWDN5SEs1Zk9UTENOQW91VFM1ZlluWkUzc0F3U0x3Z2JmRkFOSk5mU2ZjbDJYbGs5LUlRN0FBUXZkVzV6Q1pRUGlESEM4c2pkb2RPOE0yamN1bDVQXzNBQmNoTXBHamd0YklPdWpEZVc4aTRneGl3RFVQQUNzNm5ESllFMV9feUo2YndR?oc=5",
+     "fecha": "2027-01-01T19:35:57Z",
+     "medio": "Radio Magallanes"
+    },
+    {
      "titulo": "Hito en la Armada de Chile: Marcela Vidal se convierte en la primera mujer en ascender a capitán de navío",
      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcC16SW01UFJYeExOV1ZjNHBhM2puQ05pMkNxNThyU1pDVTVTYXpOQmljNDBHQ0QzeDljeHBoSkJ5a3Rmblo4REJjVFEzdjB0X1JZQU95ZGo2TDRHd1o1TlpJR1FNUjROMHJiQUNVWi1vVEwzWW5LaTZhcEEtaUZJZUpsZ1BEbUE1ZU9fVXVaNTNLdU56T1cwOGQ1WG5UV0xTTkZna2l4Nks0TFRDdnN1LUhJN2xna29sZ09UTklNQVdSZ25GNjlnRDBBYWpBclg0MjdCRnNvVC1xbzNrZDgxQWJES183ZTI5Q0lRdlQtOFFRZC02cktB?oc=5",
      "fecha": "2026-12-31T23:50:10Z",
      "medio": "Radio Agricultura"
+    },
+    {
+     "titulo": "Chile calificó como “un deber de justicia” el fondo de USD 100 millones de Anglo American para los afectados por la contaminación del río Mapocho",
+     "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbzJWSFNaZDdBQkN2NDhJRTN3VDdRc2VZV1RaRF85WEN4Wmx1UzJFUzJReExCZTFhXzFSRzN0bFBZN3ZOSTRPc3haZ2pjM0ctYjhkQXJkZjhSYkw3U1NvUW1Id00wUnd5bnByR2ZveDhmYS12WmtFZmxyUDc0MVRteExweTVFc3JfVllKM25MR0REUTRpaGdqSlNVV3RBWWx4ZGp3eEFNRDZTNWNmdlE0Vm9hUVhjT0pyX1dacWplTzNRUmdHNENEQllkblZQU016T18wVVBxNmdUSGkxdnBGSGlNci05cm5LWGRxTGVsbVpNcG5WUmVyZ1JxM0ZHQ1NteFdVbEhKUDJiVlRyUTNNWGR3U2N6ZFdqd1JOc3FFN3hhNkVUZFRHQjdn0gHEAkFVX3lxTE94d0daMGp0VkNiQ1c3NmVza3EyUUhNNFg5ZWJvel9QTjM0MWNaLWFrLVFCcXhkSmo0akxlLTdFa3lIb09GMm1iMVhXT2tkNHN5QWY2UG9ibFpvWmIyX2RTdkRucUVFU09ISWFXd0lIZWlmcjU4TDhkMV9oV1dBMzlmSUlMUEFrM0NfSndJMUpZMFdOLWlTdlg1dXVzZkk3eW5JNkRiVXZhUE5hZmZ5TklHRDdxLVNkM3NBY0dPMm1tdVNPQ285WWZyYlZUcHpuOVY1YlZDMGhHQ3BwZmg0Nkc3aHRSNmZtQVpBWnRNUFFtM2xmWkRMdWpCTzMycXJhYnItaWQtc3FIVF8xVU5JbEtOUGE5VFdBOXJFMkpzdkV4dmM2OHo0SkVhWUxxSERIYmVFemV1Yl83NkJkd0lMdUUyY04tTQ?oc=5",
+     "fecha": "2026-12-31T22:46:00Z",
+     "medio": "Infobae"
     },
     {
      "titulo": "\"Necesitamos respuestas\": Diputada Gazmuri oficia a 6 instituciones para esclarecer impactos de las descargas de Los Bronces",
@@ -30,6 +42,12 @@
      "medio": "AgroLatam"
     },
     {
+     "titulo": "INDAP entrega fertilizantes a 258 agricultores afectados por emergencia agrícola en Alto del Carmen",
+     "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXJ1MWstdlJPTDJMZU9LMGI3WGc0SVdrcndEUXZIQzZ6emZFZ0ZnOEVVNDRzYVNneTRpN0hFUU5RODFGWjZXdjRfT3o0MVQtRjdGYVRfTUxzbDU3YjB3N212Mk5wY25GVVRJRGo4c0NoUU1FcDdRV0lfT2ItSFFycURjc3RxWWVSS2xBSjY5N2NfSEt6ODJSMU5fVjVzaUIyLVJmQ0Q0WUNRbHd5SXkyM3llbzd0S1VyWnJ3NGtlbXFRTmhY?oc=5",
+     "fecha": "2026-12-31T13:13:07Z",
+     "medio": "NOSTÁLGICA cl"
+    },
+    {
      "titulo": "Frutas de Chile se reúne con el subsecretario de Agricultura para destrabar agenda pendiente con Estados Unidos",
      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMmhGWFIzbmhqZjBUU2ZpN2JiMnhVMEtFZ3d4NVNHM3JHXzhSSlprNUU3RzAtNkc5eGlNLTVSZGV4VUcwREdzdW9SUGZLaFlPVjF4LXh2OTgzdXhiV0V5WjVxd3lNeUJJUl9ZNmdTYVhFX0MzdmZ2Y3lrSnN4NEZqcDM2OVk3cGo3U1pyMkF6WW9WbTdxdXllNlNVcFRaM0tkUU5EUmYwd0h0YWJxaDA0LWhRbmNVd250SkNrck8tWlVjZ1JLOXVfdjJIU3NzLUFzMGVrb19rQUEwUzVPNnBPNGZMUWE3cGx3N0E?oc=5",
      "fecha": "2026-12-31T12:34:54Z",
@@ -48,22 +66,16 @@
      "medio": "PortalPortuario"
     },
     {
-     "titulo": "Frutas de Chile solicita agilizar requisitos fitosanitarios para exportar a EE.UU.",
-     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMFBraktDNFZ3dFNqa01WSWZxZEZIZnhNa3JWdFVFY2pKRkYybVNweTEzQWV2bVgxdG13ZXhSWm9GNWtJSFd4Q0c1SHJKaWJJLVR1Ry1nTFVnQmtNeEVJUEo3dS1VWWNJM3FWTFRHa1RDUURaVWs0WjMzZEVidVR6elYzamRiVUxydGZCeF94VThOWXFmY0U5bXJhT0FyRzNndmtlWmJybWFBZEpBdVY0dklRajI2bkg0YXNWb1ZLMGtRNFBnTHN1T3FtNDZYZVF6aVQyblhrdUU5MGdWemRqYll2N01TSVlFeDk5TlBB?oc=5",
-     "fecha": "2026-12-31T08:30:00Z",
-     "medio": "Agenda Logística"
-    },
-    {
      "titulo": "Temblor se registra en el norte de Chile: revisa la magnitud y el epicentro",
      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU3k2MXlYREZiT0l6SkpxX2ZBTWl4ck9Xa0tZRDlyVktLc0pVMzlIZjlXVXhYVEtHWW55SHkzYnVibHEwU2xJZnAwcXlDc2tlWVc0aHJ1cHk3bDBsZW9zdTFDWGZtZVdIUUFBMWJjTW5KVGpGamtINmhzQWpSYXJITkFYUURURG81LVRINnhsVXE3cHp6WHFvemgxV1BpYk4zamYydE8xQkM5ZFZ6YklLb3RIaUpaS3FsMTlxVkNSNDlFcjhmZXV5X181UFdPbE5nVnc?oc=5",
      "fecha": "2026-12-30T22:17:50Z",
      "medio": "Radio Agricultura"
     },
     {
-     "titulo": "INDAP entrega fertilizantes a 258 agricultores afectados por emergencia agrícola en Alto del Carmen",
-     "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMGUwLXdoUVdET1BKbkZjS2hrVGllOHp5T3FVbXRwMlhORWVJdm9TZzdlX2N2SmRweFAtbjZuYzh5SjNvbzBCSE5KS2V2cGd1dEVTSGFFTjNLcHB1RjhpN2M5NUVrMFprVVREaWVYUU02ZU8tcDNaRkJUUTdDM1drOGZFVHF2b09HRnVlUFVZYWNPZFVZUWxSdUt5dmhGQThpSmZ3ZDN3OTRNMTNtRWNleUY0c1B5LWo2M0JoSThPWWUxdw?oc=5",
-     "fecha": "2026-12-30T21:10:37Z",
-     "medio": "Indap"
+     "titulo": "Ministro Campos constata recuperación del riego en Curacaví y precisa que “la evaluación requerirá varias semanas”",
+     "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ0xqMEJ4b193eG5BVFJqR2pvaFhtS3BrZ3NZWDZWcXpjRHY5OVJWbTlwV3hnM2I3UThtTXJkQ1hMQ3BrSFAzcC1tUDNiMTVaSkRxOE1JelltVmd0Q0lCWkJpcnBwZ210cFRsZXdUeFJMV0toYUdUamhQRmVqTlhiUEt5S3diZmFNdncxRjE3QWJXUGJFSHhHRFBIWk9aUWRzdl9FTEJqdHIwaWRnLXAyajREYm9qbGZuUDdEQU5xSThwUTV6Q3N4aWxTOTBTaHNhdEVqNHVoeWtwS3Y2ak9pR0o5ZGY1Tno2VGRTYThpQzZUcU14cFpIQUowWEdsc0NNLXc?oc=5",
+     "fecha": "2026-12-30T21:45:58Z",
+     "medio": "Radio Agricultura"
     },
     {
      "titulo": "Chile descartó que residuos mineros que contaminaron el río Mapocho hayan afectado la flora y fauna local",
@@ -82,18 +94,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaV9JM1RKOTlYTktoamh0eWxzQnlFRTEyQkdRWGczVHFScy05clV3X2UwS0ZCVmhNOEhMdWk2NExVSXZmX05CbVBtcmdsVGkzOTNHSkV1N05nMnczdlJiUWZhd2JyY29DazBPSGpidWl1SUEwa3J2OVE0WG9CZ3FUdWtsSUtmbUpxa0ZJa0gzc1pkMFFaRjFDaHdRdkNhWFNwYWwzN0NJUTdpTVBp?oc=5",
      "fecha": "2026-12-30T12:39:28Z",
      "medio": "Portal Agro Chile"
-    },
-    {
-     "titulo": "7° Encuentro Panamericano de Jóvenes Lecheros recibe importante patrocinio del Ministerio de Agricultura de Chile",
-     "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSVhoVlNpcUw2UEdvVjFHeUFoelUtNnVKcGNJclBVOHZmYTlialp1MTJSSUlaWG5HU3o1VGxZTFRlQ0NIM1gwSmU0cEpCTVFIZDc0emxCU3NCbW1ReHNqVFM3SkEtbldwQzlmLXhuQXJRWTYzeGhMRjJIMW13SmoyRFk0OWg5R2RKRzVUdWUzRUN1VDRES041cW04Vy1wQ3lUaDhTbzZiZFMxMXAzOGQ3OHZCQUFpcWxJbk1rZVJPd1BTX3pVTGlUMUpuSGdacjlQdUM1VUhZMXpVZnNnSFc1WEw0WTNsRVlYV3Z0TmpvNnYtbS1CUzdqNmRXSzFDZXZMdmVqVm5GVkVTSU5TUDBRUDY0RWE?oc=5",
-     "fecha": "2026-12-30T11:47:56Z",
-     "medio": "FEDELECHE F.G."
-    },
-    {
-     "titulo": "Parlamentarios piden cuantificar daños agrícolas por el Mapocho",
-     "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDN2WHZSUWs3RXlENTlpS2wxdVd2THFYbmd2UlBpOHFZQVUyWjNWRnN5MTJOMERYWkFJUlZacVNfbE1fOENtSTROQmZ4Ukd6VVZPRGhxQTBEaG9oek8zbHhGbTB5RVJJY2RsRjlObUxDV3FGNkxEY3Y1Y1pJN19CbFNfM3FVeHdUWUE?oc=5",
-     "fecha": "2026-12-30T11:01:00Z",
-     "medio": "SanCarlosOnline"
     }
    ]
   },
@@ -101,6 +101,12 @@
    "clave": "araucania",
    "nombre": "Agro en La Araucanía",
    "items": [
+    {
+     "titulo": "sismo en La Araucanía",
+     "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1UnlKUUpNUVZzM3NnYlVOYnFFbTU1Uy0xM0tKTU9Jc1B2aVZQZi15cEd3NWJ0VzBmQ3pVVGFwdXZGRWNucEVVSWFBUUY3OUlock9qZXJJWWxJOV9wNHRRX2NydTJLOXFaQVE?oc=5",
+     "fecha": "2027-01-01T05:35:16Z",
+     "medio": "Radio Agricultura"
+    },
     {
      "titulo": "PDI fiscalizó a 30 extranjeros en La Araucanía: 11 fueron denunciados por infracciones migratorias",
      "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91NXVkekprVWpheWROU2g4YnV3WjhEVnBNcWNwZ1BLUVV4NTBSUDhnSXQyd1NWSlNzX0NBRUJYcFJpMVJ2bS1aQlVtRzVlLUc1WlJEdmxGVFJHeTBuN2x5cTNINWpydnZFZmFOQWlBZWcxbU1mTms1Z0VkX1BvN2c?oc=5",
@@ -135,7 +141,7 @@
      "titulo": "NUEVA VARIEDAD DE AVENA ANDRÓMEDA MEJORA EL RENDIMIENTO Y CALIDAD NUTRICIONAL EN LA ARAUCANÍA",
      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdG0weF9ZOTA4NlRHUXJjMEVwS0YwcDdkQVNQR3BZTUJrNjBEU1QwU0hoMk5tWjZydXpBVXM5Tkh2alB2M1Q3X09sMG5JeFN6c3NLQUw0ZWFldnpsd1BCdzZGWk9UQTRCNHNGTEMzLWdrSFpHeC10MDFTem9MVG4zd3dyZV9jbU1OR1dKOUNKRjRCYmtZR3RwV20tbHBWRjJabnJnbXQ1a0drNDVFRUhmbVo1ZmE0VGxSUXRzck9Ncjh1OENZLXphZmpSTGFzdlQ4bHBHcA?oc=5",
      "fecha": "2026-12-30T21:17:02Z",
-     "medio": "Araucanía Noticias Temuco"
+     "medio": "araucanianoticias.cl"
     },
     {
      "titulo": "De Freire a Japón: Indap fortalece el desarrollo productivo de cooperativa de berries",
@@ -180,16 +186,10 @@
      "medio": "Loncoche Informado"
     },
     {
-     "titulo": "Emprendedora rural de Loncoche inaugura sala de procesos y obtiene resolución sanitaria",
-     "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0dKdjBkOWkxRFNoNW8zc3o3YklCSGExUlRhc090bUZFYUJtNEVWX1dJZ25FVEJVWXoybmV5dk9OaEZsN3hET2ppUkhwSTZPOTc4NFRXVlY2cS0wTmk5RjBfMmhObjctN3BVYjhyWkxMdEtVQmJSQTVrU011MlQzc3FjZ05uUi1oNFhydXJ0TlE0aE92ZUpLQQ?oc=5",
-     "fecha": "2026-12-26T12:30:18Z",
-     "medio": "El diario de la Araucanía"
-    },
-    {
-     "titulo": "De quesos de oveja a turismo rural: INDAP fortalece emprendimientos innovadores en Curacautín",
-     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaUVFT2hTMWV4c25qa1lvWGdhc1hRaC1MRVRwSGtFc2RETnhMREpmR2xVQVJzUHNESlZZNmNPUnRtYTNYSzczVy10amVxM1pNdGI0N0twQWtaNmc1Mm41RlN3ejk1Z2ZNSk14d0w4bmRieE9PQ3ktYlh0T0JnZ1dVaFJhcHNSSHBNZ05veWhDWnk4VmxqWXBPZzV4V3M1ZnNNTDNpRVdfdW9ZSWVSUmVLdVNYYTB1V2hMYmJyNXVSem9uZjdndXVj?oc=5",
-     "fecha": "2026-12-23T22:01:26Z",
-     "medio": "TemucoDiario.cl"
+     "titulo": "La Araucanía concentra la mayor inversión del país en el convenio entre el Servicio de Biodiversidad y Áreas Protegidas y Conaf",
+     "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQR0R0U1dSbkZPMWZZdFhzbW5GaHNsSmh6dFNZWHB0dHFEUHhMbFUwcmRXVmVmX08xVlFPbWx4Z1NvZWZYVFdabGhWcldZTHMzX3FuNTlkSFFuYW1fLWhPa1dQX1JrMDFKSm15bzgyYXVPTFc2Y253bzgzNllsSHNBWFM2SHNScjRzYkMyekJhbmw5a3YwYUY5Z3paNWJicWNsdmRyY3VYVTI1WGtwNFN3WmZuWVZDdE9LUXQwN0tEV0laT1VsV1p4eVhIR05UbXJsX1M4RE9UZnlKZjU1aEx2bng0aC04RVVBWHNVdkJVOUw4V1U?oc=5",
+     "fecha": "2026-12-21T06:38:33Z",
+     "medio": "Diario Clave9.cl"
     }
    ]
   },
@@ -324,6 +324,12 @@
      "medio": "La Silla Rota"
     },
     {
+     "titulo": "Los sindicatos exigen un Pacto de Estado contra la especulación en el sector agrícola para garantizar el relevo generacional",
+     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckttM3JMQmxDc0pIVW1GUEZTdmo4RHB6UGVBUGE2dFhCcURtdTk4NnRmSTYtYlpvaTRld3FzM3NJZ0N2UzlnNkJ6RHFXekFuTEZBUEhUbE56NkhUU255RlRGVk9DQXdqVTNEaDJaNF9BbjBOUHR4dFFlbDJISExSdF9lVjNoTUg2RXJtel8wVXB6YWFsQXFaS1ZmVFR1ZGNQWFo4Y3JoY0R2UTZEd2NVQi1KOVM5eVNzTWtrOdIBwgFBVV95cUxPRk9tWnFoWG0xWk9BLXJsYjhWZHVqc2hRTm1scFpyeWxpQnJrYlI1TF9pTGo0T01zQ2RCalNTdlNNa0F3RkNUVjZzSU9mQmZreVBZdWhuRkNIMExvRThuWl9vdEpNZ0g1Rjd1V0Z2bng0ajdpT01adGxuSlRnTnhvMUoyT1RVNU5hRDU4YllnVWNUQ2RrTmZZTHlzX2hZcDZuSjNfNGl6OEVQbnhKRHFpSmhYOHNBMFlPQm5wblNrakVIQQ?oc=5",
+     "fecha": "2026-11-04T08:00:00Z",
+     "medio": "La Comarca"
+    },
+    {
      "titulo": "Murió a los 96 años Dolores Huerta, histórica líder sindical y activista de izquierda",
      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdU4xXzloM1RQSGdvQmItX0RfZFZYUVZiWnoydjgySFhEWkpveXFnejJ6bXJoLVpUbFRfQUxrdXppQjdHdHNSQjFPUDhRcFNZTDhxS2JqZ2VIY0RsWUZhTG1LSjhHWHdRTnNvWVNObEpkb2Q5ZTlyMExiaGFtTHFUdXk3T0U4aEVnbV9EaWRkbV9oVUZVN29DM3h6OGtpRFE0UU1kX0wyeHdSckdBc0RFbHZ3TnczcjlDR2o3MlkySmVKOHBjbFFOd0RTbw?oc=5",
      "fecha": "2026-10-29T11:40:43Z",
@@ -376,12 +382,6 @@
      "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qUmtNWllvTGh4THNWNUtYczlhSV9sdS1wWDRyTWRpZXpibEZ1Y01aU2p5azhlU0RFQ3VsbHk4NXNoeEN5RlIwU2ZmaFctUWdNSVhDSjB5Z25RWjJSLU0tbmNwTlhGVFl0UldZWWlwTjVrQ0xa?oc=5",
      "fecha": "2026-10-28T07:00:00Z",
      "medio": "teleSUR"
-    },
-    {
-     "titulo": "Muere Dolores Huerta, pionera latina del movimiento sindical y campesino en EE.UU.",
-     "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObEJXdkctVXl3bnpRQkFPb2xxU0J5cTdZdm4zaWw1bGhlODByb19XNUJGU1NZN3ZhbmpNbHROQmljQWNVY2ZwNjZ3SWhCMlFBVnctcTRvTkZpT2NrUC1mNmhPM1drcmlCTkNsVDNjcE1URV9nUFNRdmtFTW5KQU15Wmc1WjNzTmU5T2dqaDB3ZjFxR1lIaDNQV0d0SHlERlFBdWtBcnlnTHVwdmUyLWR2ZQ?oc=5",
-     "fecha": "2026-10-28T07:00:00Z",
-     "medio": "Aristegui Noticias"
     }
    ]
   },
